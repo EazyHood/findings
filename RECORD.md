@@ -349,19 +349,19 @@ Generated automatically on 2026-11-28. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#3247](https://github.com/zerocracy/judges-action/pull/3247) | Explain unexpected terrain measurements in failing assertions | open |
+| [#3247](https://github.com/zerocracy/judges-action/pull/3247) | Explain unexpected terrain measurements in failing assertions | **merged** |
 | [#3246](https://github.com/zerocracy/judges-action/pull/3246) | Limit README version updates to the exact action reference | open |
-| [#3245](https://github.com/zerocracy/judges-action/pull/3245) | Check the first occurrence of each pattern within a shared log line | open |
-| [#3244](https://github.com/zerocracy/judges-action/pull/3244) | Lint both shell extensions watched by the Bashate workflow | open |
-| [#3243](https://github.com/zerocracy/judges-action/pull/3243) | Write the Docker image ID as part of the successful build | open |
-| [#3242](https://github.com/zerocracy/judges-action/pull/3242) | Fail negative log assertions when grep cannot read the log | open |
+| [#3245](https://github.com/zerocracy/judges-action/pull/3245) | Check the first occurrence of each pattern within a shared log line | **merged** |
+| [#3244](https://github.com/zerocracy/judges-action/pull/3244) | Lint both shell extensions watched by the Bashate workflow | **merged** |
+| [#3243](https://github.com/zerocracy/judges-action/pull/3243) | Write the Docker image ID as part of the successful build | **merged** |
+| [#3242](https://github.com/zerocracy/judges-action/pull/3242) | Fail negative log assertions when grep cannot read the log | **merged** |
 | [#3241](https://github.com/zerocracy/judges-action/pull/3241) | Use the entry process status when checking an integration run | open |
-| [#3240](https://github.com/zerocracy/judges-action/issues/3240) | log_precedes accepts reversed patterns on the same log line | open |
+| [#3240](https://github.com/zerocracy/judges-action/issues/3240) | log_precedes accepts reversed patterns on the same log line | closed |
 | [#3239](https://github.com/zerocracy/judges-action/issues/3239) | The README version updater rewrites unrelated owners and removes trailing Markdown | open |
-| [#3238](https://github.com/zerocracy/judges-action/issues/3238) | Bashate reports success without checking .bash files that trigger its workflow | open |
-| [#3237](https://github.com/zerocracy/judges-action/issues/3237) | The Docker image marker can remain empty after the second Make build fails | open |
+| [#3238](https://github.com/zerocracy/judges-action/issues/3238) | Bashate reports success without checking .bash files that trigger its workflow | closed |
+| [#3237](https://github.com/zerocracy/judges-action/issues/3237) | The Docker image marker can remain empty after the second Make build fails | closed |
 | [#3236](https://github.com/zerocracy/judges-action/pull/3236) | #2181 Check restored issues independently of fact insertion order | open |
-| [#3235](https://github.com/zerocracy/judges-action/issues/3235) | log_not_contains passes when the integration log is missing | open |
+| [#3235](https://github.com/zerocracy/judges-action/issues/3235) | log_not_contains passes when the integration log is missing | closed |
 | [#3234](https://github.com/zerocracy/judges-action/issues/3234) | run_entry_script reports a failed entry as successful when pipefail is disabled | open |
 | [#3233](https://github.com/zerocracy/judges-action/pull/3233) | Discover metric scripts relative to the literal judge directory | open |
 | [#3232](https://github.com/zerocracy/judges-action/pull/3232) | Restore WebMock connection settings when a fake GitHub scope ends | open |
@@ -400,6 +400,7 @@ Generated automatically on 2026-11-28. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
 | [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
 | [#64803](https://github.com/tenstorrent/tt-metal/pull/64803) | [Bug fix] ttnn graph capture: label ND-sharded buffers ND_SHARDED instead of UNKNOWN | open |
 | [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
@@ -439,19 +440,19 @@ Generated automatically on 2026-11-28. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#1541](https://github.com/zerocracy/pages-action/pull/1541) | #1537 Keep a known login when a later identity has no name | open |
-| [#1540](https://github.com/zerocracy/pages-action/pull/1540) | #1536 Count complete UTC months independently of the viewer time zone | open |
+| [#1540](https://github.com/zerocracy/pages-action/pull/1540) | #1536 Count complete UTC months independently of the viewer time zone | **merged** |
 | [#1539](https://github.com/zerocracy/pages-action/pull/1539) | #1535 Record the image ID during the build that tags pages-action | open |
-| [#1538](https://github.com/zerocracy/pages-action/pull/1538) | #1530 Trim newline whitespace around comma-separated dump columns | open |
+| [#1538](https://github.com/zerocracy/pages-action/pull/1538) | #1530 Trim newline whitespace around comma-separated dump columns | **merged** |
 | [#1537](https://github.com/zerocracy/pages-action/issues/1537) | A nameless identity record erases a known contributor login in the awards table | open |
-| [#1536](https://github.com/zerocracy/pages-action/issues/1536) | The month-end relative-time example from #969 still miscounts west of UTC | open |
+| [#1536](https://github.com/zerocracy/pages-action/issues/1536) | The month-end relative-time example from #969 still miscounts west of UTC | closed |
 | [#1535](https://github.com/zerocracy/pages-action/issues/1535) | The Docker recipe builds the image twice just to record the image ID | open |
-| [#1534](https://github.com/zerocracy/pages-action/pull/1534) | #1529 Check publication destinations before replacing the previous report | open |
-| [#1533](https://github.com/zerocracy/pages-action/pull/1533) | #1528 Verify all six documented Docker outputs | open |
+| [#1534](https://github.com/zerocracy/pages-action/pull/1534) | #1529 Check publication destinations before replacing the previous report | **merged** |
+| [#1533](https://github.com/zerocracy/pages-action/pull/1533) | #1528 Verify all six documented Docker outputs | **merged** |
 | [#1532](https://github.com/zerocracy/pages-action/pull/1532) | #1526 Omit unavailable repository figures from the vitals list | open |
 | [#1531](https://github.com/zerocracy/pages-action/pull/1531) | #1522 Keep equal instants in one weekly chart bucket | open |
-| [#1530](https://github.com/zerocracy/pages-action/issues/1530) | A multiline comma-separated columns list passes a newline as part of a property name | open |
-| [#1529](https://github.com/zerocracy/pages-action/issues/1529) | A directory in place of an output file leaves a partially replaced report | open |
-| [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | open |
+| [#1530](https://github.com/zerocracy/pages-action/issues/1530) | A multiline comma-separated columns list passes a newline as part of a property name | closed |
+| [#1529](https://github.com/zerocracy/pages-action/issues/1529) | A directory in place of an output file leaves a partially replaced report | closed |
+| [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | closed |
 | [#1527](https://github.com/zerocracy/pages-action/pull/1527) | Handle overflow when computing earned-value ratios | open |
 | [#1526](https://github.com/zerocracy/pages-action/issues/1526) | Repositories with partial metadata show empty star, fork and issue counts | open |
 | [#1525](https://github.com/zerocracy/pages-action/pull/1525) | Keep valid timestamps when a fact has an invalid when value | open |

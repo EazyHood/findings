@@ -1,14 +1,24 @@
 {
   "totals": {
     "generatedAt": "2026-11-28",
-    "prsOpened": 708,
-    "prsMerged": 221,
+    "prsOpened": 709,
+    "prsMerged": 230,
     "issuesOpened": 133,
-    "issuesClosed": 52,
+    "issuesClosed": 60,
     "organizations": 46,
     "truncated": false
   },
   "items": [
+    {
+      "repo": "tenstorrent/tt-metal",
+      "number": 67645,
+      "title": "[Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding",
+      "url": "https://github.com/tenstorrent/tt-metal/pull/67645",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-28T10:59:35Z"
+    },
     {
       "repo": "Chain-Love/chain-love",
       "number": 5934,
@@ -124,8 +134,8 @@
       "number": 1540,
       "title": "#1536 Count complete UTC months independently of the viewer time zone",
       "url": "https://github.com/zerocracy/pages-action/pull/1540",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:36:16Z"
     },
@@ -144,8 +154,8 @@
       "number": 1538,
       "title": "#1530 Trim newline whitespace around comma-separated dump columns",
       "url": "https://github.com/zerocracy/pages-action/pull/1538",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:35:47Z"
     },
@@ -154,8 +164,8 @@
       "number": 3247,
       "title": "Explain unexpected terrain measurements in failing assertions",
       "url": "https://github.com/zerocracy/judges-action/pull/3247",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:35:36Z"
     },
@@ -204,7 +214,7 @@
       "number": 1536,
       "title": "The month-end relative-time example from #969 still miscounts west of UTC",
       "url": "https://github.com/zerocracy/pages-action/issues/1536",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:29:42Z"
@@ -264,8 +274,8 @@
       "number": 1534,
       "title": "#1529 Check publication destinations before replacing the previous report",
       "url": "https://github.com/zerocracy/pages-action/pull/1534",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:28:57Z"
     },
@@ -274,8 +284,8 @@
       "number": 1533,
       "title": "#1528 Verify all six documented Docker outputs",
       "url": "https://github.com/zerocracy/pages-action/pull/1533",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:28:45Z"
     },
@@ -334,8 +344,8 @@
       "number": 3245,
       "title": "Check the first occurrence of each pattern within a shared log line",
       "url": "https://github.com/zerocracy/judges-action/pull/3245",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:27:49Z"
     },
@@ -354,8 +364,8 @@
       "number": 3244,
       "title": "Lint both shell extensions watched by the Bashate workflow",
       "url": "https://github.com/zerocracy/judges-action/pull/3244",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:27:18Z"
     },
@@ -364,8 +374,8 @@
       "number": 3243,
       "title": "Write the Docker image ID as part of the successful build",
       "url": "https://github.com/zerocracy/judges-action/pull/3243",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:27:02Z"
     },
@@ -374,8 +384,8 @@
       "number": 3242,
       "title": "Fail negative log assertions when grep cannot read the log",
       "url": "https://github.com/zerocracy/judges-action/pull/3242",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:26:31Z"
     },
@@ -404,7 +414,7 @@
       "number": 1530,
       "title": "A multiline comma-separated columns list passes a newline as part of a property name",
       "url": "https://github.com/zerocracy/pages-action/issues/1530",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:25:31Z"
@@ -434,7 +444,7 @@
       "number": 3240,
       "title": "log_precedes accepts reversed patterns on the same log line",
       "url": "https://github.com/zerocracy/judges-action/issues/3240",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:20:12Z"
@@ -464,7 +474,7 @@
       "number": 1529,
       "title": "A directory in place of an output file leaves a partially replaced report",
       "url": "https://github.com/zerocracy/pages-action/issues/1529",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:19:46Z"
@@ -514,7 +524,7 @@
       "number": 1528,
       "title": "make verify succeeds when the Docker run omits its documented SVG badge",
       "url": "https://github.com/zerocracy/pages-action/issues/1528",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:19:22Z"
@@ -554,7 +564,7 @@
       "number": 3238,
       "title": "Bashate reports success without checking .bash files that trigger its workflow",
       "url": "https://github.com/zerocracy/judges-action/issues/3238",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:18:28Z"
@@ -674,7 +684,7 @@
       "number": 3237,
       "title": "The Docker image marker can remain empty after the second Make build fails",
       "url": "https://github.com/zerocracy/judges-action/issues/3237",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:17:12Z"
@@ -704,7 +714,7 @@
       "number": 3235,
       "title": "log_not_contains passes when the integration log is missing",
       "url": "https://github.com/zerocracy/judges-action/issues/3235",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:17:03Z"
