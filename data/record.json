@@ -1,8 +1,8 @@
 {
   "totals": {
-    "generatedAt": "2026-11-28",
+    "generatedAt": "2026-11-29",
     "prsOpened": 709,
-    "prsMerged": 230,
+    "prsMerged": 231,
     "issuesOpened": 133,
     "issuesClosed": 60,
     "organizations": 46,
@@ -1214,8 +1214,8 @@
       "number": 297,
       "title": "#268: pin the PDD and XML checker action revisions",
       "url": "https://github.com/objectionary/reo/pull/297",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:08:39Z"
     },

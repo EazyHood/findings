@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-11-28. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## Chain-Love/chain-love
 
@@ -995,7 +995,7 @@ Generated automatically on 2026-11-28. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#298](https://github.com/objectionary/reo/pull/298) | #270: embed snapshot templates for library consumers | open |
-| [#297](https://github.com/objectionary/reo/pull/297) | #268: pin the PDD and XML checker action revisions | open |
+| [#297](https://github.com/objectionary/reo/pull/297) | #268: pin the PDD and XML checker action revisions | **merged** |
 
 ## objectionary/wpa
 
