@@ -547,16 +547,16 @@ Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#584](https://github.com/objectionary/eo-lsp-server/pull/584) | #472: recognize compact and throwing test attribute markers | open |
-| [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | open |
-| [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | open |
+| [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | **merged** |
+| [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | **merged** |
 | [#581](https://github.com/objectionary/eo-lsp-server/pull/581) | #469: parse vertical voids and typed atom declarations | open |
 | [#580](https://github.com/objectionary/eo-lsp-server/pull/580) | #473: recognize the EO terminator and identity heads | open |
-| [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | open |
-| [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | open |
-| [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | open |
-| [#576](https://github.com/objectionary/eo-lsp-server/pull/576) | #466: parse the program header and all top-level objects | open |
-| [#575](https://github.com/objectionary/eo-lsp-server/pull/575) | #458: split multiline semantic tokens at line boundaries | open |
-| [#574](https://github.com/objectionary/eo-lsp-server/pull/574) | #454: remove compatibility assertions that do not exercise the server | open |
+| [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | **merged** |
+| [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | **merged** |
+| [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | **merged** |
+| [#576](https://github.com/objectionary/eo-lsp-server/pull/576) | #466: parse the program header and all top-level objects | **merged** |
+| [#575](https://github.com/objectionary/eo-lsp-server/pull/575) | #458: split multiline semantic tokens at line boundaries | **merged** |
+| [#574](https://github.com/objectionary/eo-lsp-server/pull/574) | #454: remove compatibility assertions that do not exercise the server | **merged** |
 | [#551](https://github.com/objectionary/eo-lsp-server/pull/551) | Track text blocks even when the opener indentation is invalid | **merged** |
 | [#550](https://github.com/objectionary/eo-lsp-server/pull/550) | Report trailing whitespace in source and text-block lines | **merged** |
 | [#549](https://github.com/objectionary/eo-lsp-server/pull/549) | Accept one trailing blank line after the top-level object | **merged** |
@@ -715,12 +715,12 @@ Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs`
 | [#9930](https://github.com/objectionary/eo/pull/9930) | fix(#8613): share identifier and fragile-dispatch checks | **merged** |
 | [#9929](https://github.com/objectionary/eo/pull/9929) | fix(#8604): reuse chain emission and suffix marks | **merged** |
 | [#9928](https://github.com/objectionary/eo/pull/9928) | fix(#8713): remove the unused before-stars transformation | **merged** |
-| [#9927](https://github.com/objectionary/eo/pull/9927) | fix(#8579): avoid redundant scans during placement | open |
+| [#9927](https://github.com/objectionary/eo/pull/9927) | fix(#8579): avoid redundant scans during placement | **merged** |
 | [#9926](https://github.com/objectionary/eo/pull/9926) | fix(#8600): reuse dispatch parsing and argument emission | **merged** |
 | [#9925](https://github.com/objectionary/eo/pull/9925) | fix(#9915): reject noninteger tuple indexes before traversal | **merged** |
 | [#9924](https://github.com/objectionary/eo/pull/9924) | fix(#9912): terminate invalid chunk slot operations | **merged** |
 | [#9923](https://github.com/objectionary/eo/pull/9923) | fix(#9914): document the message argument of fallback callbacks | **merged** |
-| [#9922](https://github.com/objectionary/eo/pull/9922) | fix(#9913): preserve exact dividends in zero-division diagnostics | open |
+| [#9922](https://github.com/objectionary/eo/pull/9922) | fix(#9913): preserve exact dividends in zero-division diagnostics | **merged** |
 
 ## StellarLend/Stellarlend-frontend
 
@@ -820,9 +820,9 @@ Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#2077](https://github.com/objectionary/jeo-maven-plugin/pull/2077) | #716: document the XMIR method body and opcode layout | open |
 | [#2076](https://github.com/objectionary/jeo-maven-plugin/pull/2076) | #1625: exercise format listing overrides and invalid properties | open |
-| [#2075](https://github.com/objectionary/jeo-maven-plugin/pull/2075) | #1627: remove the unused stack-size property from Maven projects | open |
+| [#2075](https://github.com/objectionary/jeo-maven-plugin/pull/2075) | #1627: remove the unused stack-size property from Maven projects | **merged** |
 | [#2074](https://github.com/objectionary/jeo-maven-plugin/pull/2074) | #1619: name URL encoder and decoder while retaining the original API | open |
-| [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | open |
+| [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | **merged** |
 | [#1912](https://github.com/objectionary/jeo-maven-plugin/pull/1912) | #1873: preserve literal plus and percent signs in JVM names | **merged** |
 
 ## jcabi/jcabi-urn
@@ -947,7 +947,7 @@ Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#171](https://github.com/objectionary/jucs/pull/171) | #114: cover fixture discovery inside a directory containing a dot | open |
+| [#171](https://github.com/objectionary/jucs/pull/171) | #114: cover fixture discovery inside a directory containing a dot | **merged** |
 | [#168](https://github.com/objectionary/jucs/pull/168) | #89: Report fixture expectations in the correct assertion order | **merged** |
 | [#167](https://github.com/objectionary/jucs/pull/167) | #142: Traverse directories before applying resource globs | **merged** |
 
