@@ -1,8 +1,8 @@
 {
   "totals": {
-    "generatedAt": "2026-11-29",
+    "generatedAt": "2026-11-30",
     "prsOpened": 709,
-    "prsMerged": 244,
+    "prsMerged": 245,
     "issuesOpened": 133,
     "issuesClosed": 60,
     "organizations": 46,
@@ -1274,8 +1274,8 @@
       "number": 285,
       "title": "#231: pin PDD and XML lint actions to immutable revisions",
       "url": "https://github.com/objectionary/xax/pull/285",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:00:41Z"
     },

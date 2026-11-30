@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-11-30. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## Chain-Love/chain-love
 
@@ -840,7 +840,7 @@ Generated automatically on 2026-11-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#285](https://github.com/objectionary/xax/pull/285) | #231: pin PDD and XML lint actions to immutable revisions | open |
+| [#285](https://github.com/objectionary/xax/pull/285) | #231: pin PDD and XML lint actions to immutable revisions | **merged** |
 | [#276](https://github.com/objectionary/xax/pull/276) | #217: Evaluate false skip flags normally | **merged** |
 | [#275](https://github.com/objectionary/xax/pull/275) | #216: Evaluate the decorated story output | **merged** |
 | [#274](https://github.com/objectionary/xax/pull/274) | #245: Reject stories without XPath assertions | **merged** |
