@@ -1,14 +1,94 @@
 {
   "totals": {
-    "generatedAt": "2026-12-02",
-    "prsOpened": 763,
-    "prsMerged": 259,
-    "issuesOpened": 158,
-    "issuesClosed": 76,
-    "organizations": 46,
+    "generatedAt": "2026-12-03",
+    "prsOpened": 767,
+    "prsMerged": 260,
+    "issuesOpened": 162,
+    "issuesClosed": 77,
+    "organizations": 47,
     "truncated": false
   },
   "items": [
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2362,
+      "title": "fix(devshard): handle every Unimplemented episode of the host-event feed",
+      "url": "https://github.com/gonka-ai/gonka/pull/2362",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:11:55Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2361,
+      "title": "fix(gateway): export one clock-divergence series per host, or none",
+      "url": "https://github.com/gonka-ai/gonka/pull/2361",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:11:53Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2360,
+      "title": "fix(gateway): pay the owed-vote book at the end of a chained refusal",
+      "url": "https://github.com/gonka-ai/gonka/pull/2360",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:11:46Z"
+    },
+    {
+      "repo": "nih-at/libzip",
+      "number": 677,
+      "title": "Fix race conditions when cloning the archive on macOS",
+      "url": "https://github.com/nih-at/libzip/pull/677",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:10:44Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1572,
+      "title": "Changing the Actions summary writer leaves the local Docker image marked up to date",
+      "url": "https://github.com/zerocracy/pages-action/issues/1572",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T22:12:46Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 26,
+      "title": "Liquicheck skips migration files when its directory is an absolute path",
+      "url": "https://github.com/zerocracy/pgtk/issues/26",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T22:12:41Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 655,
+      "title": "durable_load combines byte ranges from different versions of the same file",
+      "url": "https://github.com/zerocracy/baza.rb/issues/655",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T22:12:36Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 654,
+      "title": "Cover an empty cached valve result without invoking the computation",
+      "url": "https://github.com/zerocracy/baza.rb/issues/654",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T21:20:56Z"
+    },
     {
       "repo": "zerocracy/pages-action",
       "number": 1569,
@@ -934,8 +1014,8 @@
       "number": 1539,
       "title": "#1535 Record the image ID during the build that tags pages-action",
       "url": "https://github.com/zerocracy/pages-action/pull/1539",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:36:02Z"
     },
@@ -1034,7 +1114,7 @@
       "number": 1535,
       "title": "The Docker recipe builds the image twice just to record the image ID",
       "url": "https://github.com/zerocracy/pages-action/issues/1535",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:29:26Z"
