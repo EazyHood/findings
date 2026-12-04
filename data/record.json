@@ -1,21 +1,111 @@
 {
   "totals": {
     "generatedAt": "2026-12-04",
-    "prsOpened": 812,
-    "prsMerged": 268,
+    "prsOpened": 821,
+    "prsMerged": 271,
     "issuesOpened": 199,
     "issuesClosed": 83,
-    "organizations": 48,
+    "organizations": 49,
     "truncated": false
   },
   "items": [
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2381,
+      "title": "fix(devshard): report the block feed not live when polls keep failing",
+      "url": "https://github.com/gonka-ai/gonka/pull/2381",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T17:48:09Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2380,
+      "title": "fix(gateway): name every PG* variable pgx reads in the SQLite warning",
+      "url": "https://github.com/gonka-ai/gonka/pull/2380",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T17:48:01Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2379,
+      "title": "fix(devshard): send the mempool tail when execution fails after a chunked receipt",
+      "url": "https://github.com/gonka-ai/gonka/pull/2379",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T16:13:52Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2378,
+      "title": "fix(gateway): count a verifier reject cause spelled \"unknown\" as other",
+      "url": "https://github.com/gonka-ai/gonka/pull/2378",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T16:12:54Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2377,
+      "title": "fix(gateway): count the votes a race leaves on the schedule as owed",
+      "url": "https://github.com/gonka-ai/gonka/pull/2377",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T16:12:51Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2376,
+      "title": "fix(devshard): keep the previous epoch's restored heights at the first epoch advance",
+      "url": "https://github.com/gonka-ai/gonka/pull/2376",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T16:12:48Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6201,
+      "title": "Add the outreach registry row for davila7/claude-code-templates",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6201",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T13:41:42Z"
+    },
+    {
+      "repo": "davila7/claude-code-templates",
+      "number": 1873,
+      "title": "Add Chain.Love remote MCP server (devtools)",
+      "url": "https://github.com/davila7/claude-code-templates/pull/1873",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T13:40:57Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2375,
+      "title": "fix(gateway): refuse a height-sync cadence whose slots exceed K",
+      "url": "https://github.com/gonka-ai/gonka/pull/2375",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-04T13:03:14Z"
+    },
     {
       "repo": "Chain-Love/chain-love",
       "number": 6196,
       "title": "Add the outreach registry row for bkrem/awesome-solidity",
       "url": "https://github.com/Chain-Love/chain-love/pull/6196",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-04T03:52:39Z"
     },
@@ -1714,8 +1804,8 @@
       "number": 5934,
       "title": "Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers",
       "url": "https://github.com/Chain-Love/chain-love/pull/5934",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-27T17:34:23Z"
     },
