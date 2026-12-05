@@ -351,17 +351,17 @@ Generated automatically on 2026-12-05. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#1587](https://github.com/zerocracy/pages-action/pull/1587) | #1586 Add keyboard controls for chart-line visibility in Vitals | open |
-| [#1586](https://github.com/zerocracy/pages-action/issues/1586) | Keyboard users cannot show a hidden series in the Quantity of Deliverables chart | open |
-| [#1585](https://github.com/zerocracy/pages-action/pull/1585) | #1584 Run CSS validation without the renderer JARs | open |
-| [#1584](https://github.com/zerocracy/pages-action/issues/1584) | CSS validation stops before compiling stylesheets when XML Resolver is unavailable | open |
-| [#1583](https://github.com/zerocracy/pages-action/pull/1583) | #1581 Keep an unchanged normalized sample when its average is unusable | open |
-| [#1582](https://github.com/zerocracy/pages-action/pull/1582) | #1580 Check the source of each repository counter in the vitals report | open |
-| [#1581](https://github.com/zerocracy/pages-action/issues/1581) | normalize-metrics rewrites an unchanged raw-sample fact when its average is unusable | open |
-| [#1580](https://github.com/zerocracy/pages-action/issues/1580) | Repository rendering tests accept the open-issue count under the fork label | open |
+| [#1587](https://github.com/zerocracy/pages-action/pull/1587) | #1586 Add keyboard controls for chart-line visibility in Vitals | **merged** |
+| [#1586](https://github.com/zerocracy/pages-action/issues/1586) | Keyboard users cannot show a hidden series in the Quantity of Deliverables chart | closed |
+| [#1585](https://github.com/zerocracy/pages-action/pull/1585) | #1584 Run CSS validation without the renderer JARs | **merged** |
+| [#1584](https://github.com/zerocracy/pages-action/issues/1584) | CSS validation stops before compiling stylesheets when XML Resolver is unavailable | closed |
+| [#1583](https://github.com/zerocracy/pages-action/pull/1583) | #1581 Keep an unchanged normalized sample when its average is unusable | **merged** |
+| [#1582](https://github.com/zerocracy/pages-action/pull/1582) | #1580 Check the source of each repository counter in the vitals report | **merged** |
+| [#1581](https://github.com/zerocracy/pages-action/issues/1581) | normalize-metrics rewrites an unchanged raw-sample fact when its average is unusable | closed |
+| [#1580](https://github.com/zerocracy/pages-action/issues/1580) | Repository rendering tests accept the open-issue count under the fork label | closed |
 | [#1579](https://github.com/zerocracy/pages-action/pull/1579) | #1578: publish reports from read-only factbases | open |
 | [#1578](https://github.com/zerocracy/pages-action/issues/1578) | Publishing a read-only factbase fails during enrichment and leaves the output empty | open |
-| [#1572](https://github.com/zerocracy/pages-action/issues/1572) | Changing the Actions summary writer leaves the local Docker image marked up to date | open |
+| [#1572](https://github.com/zerocracy/pages-action/issues/1572) | Changing the Actions summary writer leaves the local Docker image marked up to date | closed |
 | [#1569](https://github.com/zerocracy/pages-action/pull/1569) | #1568: Scope GitHub repository lookups and links to their source | open |
 | [#1568](https://github.com/zerocracy/pages-action/issues/1568) | GitHub repository IDs are looked up without checking the fact's source | open |
 | [#1566](https://github.com/zerocracy/pages-action/pull/1566) | #1565: Show the observation date of each weekly chart point | open |
@@ -756,6 +756,30 @@ Generated automatically on 2026-12-05. Do not edit by hand: `scripts/update.mjs`
 | [#139](https://github.com/Hazyshades/Sendly-Test-Repo/pull/139) | fix: abort uploads safely on unmount | **merged** |
 | [#138](https://github.com/Hazyshades/Sendly-Test-Repo/pull/138) | fix(test): repair and deduplicate file upload suite | **merged** |
 
+## gonka-ai/gonka
+
+| | Title | State |
+| --- | --- | --- |
+| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
+| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
+| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
+| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
+| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
+| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | open |
+| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
+| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
+| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
+| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | open |
+| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | open |
+| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
+| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
+| [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
+| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | open |
+| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | open |
+| [#2222](https://github.com/gonka-ai/gonka/pull/2222) | fix(poc): bound validation_sample_size by the proof request limit | open |
+| [#1969](https://github.com/gonka-ai/gonka/pull/1969) | fix(admin): fail setup report when cold funds cannot cover epoch fees | open |
+| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
+
 ## zerocracy/zerocracy-mcp-server
 
 | | Title | State |
@@ -803,29 +827,6 @@ Generated automatically on 2026-12-05. Do not edit by hand: `scripts/update.mjs`
 | [#111](https://github.com/objectionary/eo-graphs/pull/111) | Compare Kruskal edge weights without subtraction overflow | open |
 | [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
 | [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
-
-## gonka-ai/gonka
-
-| | Title | State |
-| --- | --- | --- |
-| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
-| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
-| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
-| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
-| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | fix(gateway): count the votes a race leaves on the schedule as owed | open |
-| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
-| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
-| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
-| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | open |
-| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | open |
-| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
-| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
-| [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
-| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | open |
-| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | open |
-| [#2222](https://github.com/gonka-ai/gonka/pull/2222) | fix(poc): bound validation_sample_size by the proof request limit | open |
-| [#1969](https://github.com/gonka-ai/gonka/pull/1969) | fix(admin): fail setup report when cold funds cannot cover epoch fees | open |
-| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## yegor256/judges
 

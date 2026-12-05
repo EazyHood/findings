@@ -1,14 +1,24 @@
 {
   "totals": {
     "generatedAt": "2026-12-05",
-    "prsOpened": 821,
-    "prsMerged": 271,
+    "prsOpened": 822,
+    "prsMerged": 275,
     "issuesOpened": 199,
-    "issuesClosed": 83,
+    "issuesClosed": 88,
     "organizations": 49,
     "truncated": false
   },
   "items": [
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2388,
+      "title": "fix(bls): refuse a DKG quorum fraction below one half",
+      "url": "https://github.com/gonka-ai/gonka/pull/2388",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-05T17:30:55Z"
+    },
     {
       "repo": "gonka-ai/gonka",
       "number": 2381,
@@ -52,7 +62,7 @@
     {
       "repo": "gonka-ai/gonka",
       "number": 2377,
-      "title": "fix(gateway): count the votes a race leaves on the schedule as owed",
+      "title": "docs(gateway): say the owed timeout votes gauge counts error-miss claims",
       "url": "https://github.com/gonka-ai/gonka/pull/2377",
       "state": "open",
       "merged": false,
@@ -124,8 +134,8 @@
       "number": 1587,
       "title": "#1586 Add keyboard controls for chart-line visibility in Vitals",
       "url": "https://github.com/zerocracy/pages-action/pull/1587",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T20:25:31Z"
     },
@@ -134,7 +144,7 @@
       "number": 1586,
       "title": "Keyboard users cannot show a hidden series in the Quantity of Deliverables chart",
       "url": "https://github.com/zerocracy/pages-action/issues/1586",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T20:25:05Z"
@@ -174,8 +184,8 @@
       "number": 1585,
       "title": "#1584 Run CSS validation without the renderer JARs",
       "url": "https://github.com/zerocracy/pages-action/pull/1585",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T17:55:42Z"
     },
@@ -184,7 +194,7 @@
       "number": 1584,
       "title": "CSS validation stops before compiling stylesheets when XML Resolver is unavailable",
       "url": "https://github.com/zerocracy/pages-action/issues/1584",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T17:55:24Z"
@@ -194,8 +204,8 @@
       "number": 1583,
       "title": "#1581 Keep an unchanged normalized sample when its average is unusable",
       "url": "https://github.com/zerocracy/pages-action/pull/1583",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T17:32:14Z"
     },
@@ -204,8 +214,8 @@
       "number": 1582,
       "title": "#1580 Check the source of each repository counter in the vitals report",
       "url": "https://github.com/zerocracy/pages-action/pull/1582",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T17:30:39Z"
     },
@@ -214,7 +224,7 @@
       "number": 1581,
       "title": "normalize-metrics rewrites an unchanged raw-sample fact when its average is unusable",
       "url": "https://github.com/zerocracy/pages-action/issues/1581",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T17:29:40Z"
@@ -224,7 +234,7 @@
       "number": 1580,
       "title": "Repository rendering tests accept the open-issue count under the fork label",
       "url": "https://github.com/zerocracy/pages-action/issues/1580",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T17:29:28Z"
@@ -964,7 +974,7 @@
       "number": 1572,
       "title": "Changing the Actions summary writer leaves the local Docker image marked up to date",
       "url": "https://github.com/zerocracy/pages-action/issues/1572",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-02T22:12:46Z"
