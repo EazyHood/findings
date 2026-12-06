@@ -1,14 +1,1014 @@
 {
   "totals": {
-    "generatedAt": "2026-12-05",
-    "prsOpened": 822,
+    "generatedAt": "2026-12-06",
+    "prsOpened": 872,
     "prsMerged": 275,
-    "issuesOpened": 199,
+    "issuesOpened": 249,
     "issuesClosed": 88,
     "organizations": 49,
     "truncated": false
   },
   "items": [
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 216,
+      "title": "#214 Require the advertised management advice tool in the inspector check",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/216",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:40:56Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2143,
+      "title": "#2139 Recognize structured JSON media types in 403 diagnostics",
+      "url": "https://github.com/zerocracy/fbe/pull/2143",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:40:47Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2142,
+      "title": "#2138 Retry interrupted GraphQL reads after a connection reset or EOF",
+      "url": "https://github.com/zerocracy/fbe/pull/2142",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:40:39Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2141,
+      "title": "#2135 Keep non-default ports in GitHub API trace URLs",
+      "url": "https://github.com/zerocracy/fbe/pull/2141",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:40:28Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2140,
+      "title": "#2132 Recognize the GitHub Enterprise Server REST path prefix in quota tracking",
+      "url": "https://github.com/zerocracy/fbe/pull/2140",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:40:13Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 679,
+      "title": "#676 Reject metadata entries that the push header cannot represent",
+      "url": "https://github.com/zerocracy/baza.rb/pull/679",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:40:01Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 678,
+      "title": "#675 Continue immediately when a ranged download received data",
+      "url": "https://github.com/zerocracy/baza.rb/pull/678",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:39:51Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 677,
+      "title": "#672 Return the server job ID from push",
+      "url": "https://github.com/zerocracy/baza.rb/pull/677",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:39:43Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1621,
+      "title": "#1613 Include the average reward in the Vitals badge text alternative",
+      "url": "https://github.com/zerocracy/pages-action/pull/1621",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:39:33Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1620,
+      "title": "#1612 Expose the open and closed state of award details",
+      "url": "https://github.com/zerocracy/pages-action/pull/1620",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:39:24Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1619,
+      "title": "#1611 Normalize the configured day count before building the awards window",
+      "url": "https://github.com/zerocracy/pages-action/pull/1619",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:39:13Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1618,
+      "title": "#1610 Sort weekly payout entries by their recorded instants",
+      "url": "https://github.com/zerocracy/pages-action/pull/1618",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:39:05Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1617,
+      "title": "#1608 Check the denominator used by each earned-value index",
+      "url": "https://github.com/zerocracy/pages-action/pull/1617",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:57Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1616,
+      "title": "#1607 Check for a source factbase collision before generating reports",
+      "url": "https://github.com/zerocracy/pages-action/pull/1616",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:48Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1615,
+      "title": "#1603 Separate the report from existing Markdown in the step summary",
+      "url": "https://github.com/zerocracy/pages-action/pull/1615",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:41Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1614,
+      "title": "#1601 Use the public Pages URL fallback only for GitHub.com repositories",
+      "url": "https://github.com/zerocracy/pages-action/pull/1614",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:32Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3306,
+      "title": "Ignore nonpositive stored windows when scheduling coverage",
+      "url": "https://github.com/zerocracy/judges-action/pull/3306",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:24Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3305,
+      "title": "Reuse a release comparison for contributors and commit metrics",
+      "url": "https://github.com/zerocracy/judges-action/pull/3305",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:16Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3304,
+      "title": "Reuse each owner listing across wildcard repository masks",
+      "url": "https://github.com/zerocracy/judges-action/pull/3304",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:08Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3303,
+      "title": "Retry unavailable review comment counts without blocking other pulls",
+      "url": "https://github.com/zerocracy/judges-action/pull/3303",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:38:00Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3302,
+      "title": "Skip undated assignment facts during unassignment checks",
+      "url": "https://github.com/zerocracy/judges-action/pull/3302",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:52Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3301,
+      "title": "Compare GitHub releases with predecessors from the same source",
+      "url": "https://github.com/zerocracy/judges-action/pull/3301",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:43Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3300,
+      "title": "Use the reported merger when repairing a pull closure",
+      "url": "https://github.com/zerocracy/judges-action/pull/3300",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:35Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3299,
+      "title": "Keep identified contributors when a release listing includes an anonymous contributor",
+      "url": "https://github.com/zerocracy/judges-action/pull/3299",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:27Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3298,
+      "title": "Keep terrain snapshots inside the observation window",
+      "url": "https://github.com/zerocracy/judges-action/pull/3298",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:19Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3297,
+      "title": "Keep churn metadata in a per-run temporary file",
+      "url": "https://github.com/zerocracy/judges-action/pull/3297",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:11Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3296,
+      "title": "Skip comment role attribution when the pull author is unknown",
+      "url": "https://github.com/zerocracy/judges-action/pull/3296",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:37:01Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3295,
+      "title": "Match the whole suggestion language in Markdown fences",
+      "url": "https://github.com/zerocracy/judges-action/pull/3295",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:36:52Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1613,
+      "title": "The Vitals discipline badge hides the average reward from its text alternative",
+      "url": "https://github.com/zerocracy/pages-action/issues/1613",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:34:51Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1612,
+      "title": "The award-details link does not expose whether its rows are expanded",
+      "url": "https://github.com/zerocracy/pages-action/issues/1612",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:34:03Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2139,
+      "title": "A 403 carrying the GitHub vendor JSON media type loses its compact diagnostic",
+      "url": "https://github.com/zerocracy/fbe/issues/2139",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:33:29Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3294,
+      "title": "Stored empty or inverted QoS windows suppress the next valid coverage interval",
+      "url": "https://github.com/zerocracy/judges-action/issues/3294",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:33:22Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2138,
+      "title": "GraphQL queries abort after a single dropped TCP connection",
+      "url": "https://github.com/zerocracy/fbe/issues/2138",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:32:47Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3293,
+      "title": "A release after the first one downloads the same commit comparison twice per event",
+      "url": "https://github.com/zerocracy/judges-action/issues/3293",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:32:43Z"
+    },
+    {
+      "repo": "zerocracy/sales-deck",
+      "number": 66,
+      "title": "#65 Convert CSS hex colors to six-digit xcolor definitions",
+      "url": "https://github.com/zerocracy/sales-deck/pull/66",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:32:23Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 676,
+      "title": "push serializes an empty metadata item identically to an empty metadata list",
+      "url": "https://github.com/zerocracy/baza.rb/issues/676",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:32:20Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3292,
+      "title": "Each wildcard mask for one owner fetches the same full repository listing again",
+      "url": "https://github.com/zerocracy/judges-action/issues/3292",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:32:15Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3291,
+      "title": "A null review comment count aborts the repair of unrelated pull facts",
+      "url": "https://github.com/zerocracy/judges-action/issues/3291",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:31:55Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 215,
+      "title": "#213 Launch the inspector fixture with Node on Windows and Unix",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/215",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:31:43Z"
+    },
+    {
+      "repo": "zerocracy/words",
+      "number": 43,
+      "title": "#42 Describe contributor earnings as a credit to their account",
+      "url": "https://github.com/zerocracy/words/pull/43",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:31:32Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 38,
+      "title": "#37 Check every executable used by the local PostgreSQL task",
+      "url": "https://github.com/zerocracy/pgtk/pull/38",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:31:21Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2137,
+      "title": "#2131 Keep review pages distinct in batched GraphQL requests",
+      "url": "https://github.com/zerocracy/fbe/pull/2137",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:31:10Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2136,
+      "title": "#2130 Keep Git commit history inside the requested time window",
+      "url": "https://github.com/zerocracy/fbe/pull/2136",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:31:00Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2135,
+      "title": "HTTP requests to different ports are merged into one GitHub API trace entry",
+      "url": "https://github.com/zerocracy/fbe/issues/2135",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:51Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2134,
+      "title": "#2129 Report the push trigger on the simulated shellcheck workflow",
+      "url": "https://github.com/zerocracy/fbe/pull/2134",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:30:49Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2133,
+      "title": "#2128 Keep simulated release timestamps stable between requests",
+      "url": "https://github.com/zerocracy/fbe/pull/2133",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:30:35Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 675,
+      "title": "Durable downloads pause after every streamed range without Content-Length",
+      "url": "https://github.com/zerocracy/baza.rb/issues/675",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:34Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3290,
+      "title": "An imported assignment without a timestamp stops unassignment checks for other issues",
+      "url": "https://github.com/zerocracy/judges-action/issues/3290",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:23Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1611,
+      "title": "Whitespace in days_of_running_balance prevents the awards window from rendering",
+      "url": "https://github.com/zerocracy/pages-action/issues/1611",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:21Z"
+    },
+    {
+      "repo": "zerocracy/brand-book",
+      "number": 101,
+      "title": "#100 Keep the font download and cleanup in the same shell on GNU Make 3.81",
+      "url": "https://github.com/zerocracy/brand-book/pull/101",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:30:16Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3289,
+      "title": "Release comparisons can use a tag from another source with the same repository ID",
+      "url": "https://github.com/zerocracy/judges-action/issues/3289",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:14Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2132,
+      "title": "The quota middleware charges Enterprise search requests to the core bucket",
+      "url": "https://github.com/zerocracy/fbe/issues/2132",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:13Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3288,
+      "title": "Repairing a closed-then-merged pull credits its earlier closer instead of the reported merger",
+      "url": "https://github.com/zerocracy/judges-action/issues/3288",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:03Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1610,
+      "title": "Multiple payouts in a weekly cell appear in import order instead of transaction order",
+      "url": "https://github.com/zerocracy/pages-action/issues/1610",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:30:00Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 674,
+      "title": "#671 Exercise binary factbase bodies in the pull Pact",
+      "url": "https://github.com/zerocracy/baza.rb/pull/674",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:29:56Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3287,
+      "title": "A contributor without a GitHub ID prevents the first release event from being recorded",
+      "url": "https://github.com/zerocracy/judges-action/issues/3287",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:29:52Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 673,
+      "title": "#670 Read all upload chunks from the original file descriptor",
+      "url": "https://github.com/zerocracy/baza.rb/pull/673",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:29:19Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1609,
+      "title": "#1599 Drop cached repositories after their last source reference disappears",
+      "url": "https://github.com/zerocracy/pages-action/pull/1609",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:28:47Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1608,
+      "title": "A zero in a later cost or planned-value entry hides a valid earned-value chart index",
+      "url": "https://github.com/zerocracy/pages-action/issues/1608",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:28:39Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1607,
+      "title": "Publishing to the source directory can replace the input factbase with its XML dump",
+      "url": "https://github.com/zerocracy/pages-action/issues/1607",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:28:27Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3286,
+      "title": "A future terrain snapshot absorbs measurements when running for an earlier date",
+      "url": "https://github.com/zerocracy/judges-action/issues/3286",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:28:27Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1606,
+      "title": "#1598 Identify award recipients by account ID when their login is unavailable",
+      "url": "https://github.com/zerocracy/pages-action/pull/1606",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:28:23Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 214,
+      "title": "The integration test passes when the Inspector lists no management advice tool",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/214",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:28:20Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3285,
+      "title": "Local action runs overwrite churn.txt in the shared action directory",
+      "url": "https://github.com/zerocracy/judges-action/issues/3285",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:28:19Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3284,
+      "title": "Comments are attributed to a missing pull author",
+      "url": "https://github.com/zerocracy/judges-action/issues/3284",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:28:11Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1605,
+      "title": "#1597 Select the first nonblank text value of an assessment",
+      "url": "https://github.com/zerocracy/pages-action/pull/1605",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:28:07Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3283,
+      "title": "Suggestion metrics count fenced code samples in unrelated languages starting with suggestion",
+      "url": "https://github.com/zerocracy/judges-action/issues/3283",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:27:58Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1604,
+      "title": "#1596 Check the truth value of report fixture XPath assertions",
+      "url": "https://github.com/zerocracy/pages-action/pull/1604",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:57Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1603,
+      "title": "Appending a report to an unterminated summary line can leave its figures inside a code fence",
+      "url": "https://github.com/zerocracy/pages-action/issues/1603",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:27:49Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1602,
+      "title": "#1595 Require nonempty generated artifacts in Docker verification",
+      "url": "https://github.com/zerocracy/pages-action/pull/1602",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:46Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1601,
+      "title": "Reports from an enterprise GitHub host advertise an unrelated github.io publication URL",
+      "url": "https://github.com/zerocracy/pages-action/issues/1601",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:27:46Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1600,
+      "title": "#1594 Propagate HTML Tidy execution failures while allowing warnings",
+      "url": "https://github.com/zerocracy/pages-action/pull/1600",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:38Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3282,
+      "title": "Validate all input properties before filling a fact",
+      "url": "https://github.com/zerocracy/judges-action/pull/3282",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:29Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3281,
+      "title": "Reject unknown expectations in run_entry_script",
+      "url": "https://github.com/zerocracy/judges-action/pull/3281",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:20Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3280,
+      "title": "Protect the factbase from a colliding SQLite cache path",
+      "url": "https://github.com/zerocracy/judges-action/pull/3280",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:11Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 672,
+      "title": "BazaRb#push discards the JobId returned by the server",
+      "url": "https://github.com/zerocracy/baza.rb/issues/672",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:27:01Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3279,
+      "title": "Require regular files in the entry artifact assertions",
+      "url": "https://github.com/zerocracy/judges-action/pull/3279",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:27:00Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3278,
+      "title": "Reject an invalid cycle count before pulling the factbase",
+      "url": "https://github.com/zerocracy/judges-action/pull/3278",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T00:26:48Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2131,
+      "title": "A batched review query conflicts when it asks for two pages of the same pull request",
+      "url": "https://github.com/zerocracy/fbe/issues/2131",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:25:15Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1599,
+      "title": "A removed repository stays in the report because its cached details reference themselves",
+      "url": "https://github.com/zerocracy/pages-action/issues/1599",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:25:08Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1598,
+      "title": "An award with only a contributor ID links to the GitHub home page",
+      "url": "https://github.com/zerocracy/pages-action/issues/1598",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:25:05Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2130,
+      "title": "Commit statistics include a commit from before the start of a fractional time window",
+      "url": "https://github.com/zerocracy/fbe/issues/2130",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:24:57Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 213,
+      "title": "The integration fixture cannot launch the server through stdio on Windows",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/213",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:24:51Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2129,
+      "title": "The fake shellcheck workflow reports an event GitHub Actions never emits",
+      "url": "https://github.com/zerocracy/fbe/issues/2129",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:24:18Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2128,
+      "title": "The same simulated release changes its publication time between list and detail requests",
+      "url": "https://github.com/zerocracy/fbe/issues/2128",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:24:12Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 671,
+      "title": "The consumer Pact cannot serve a binary factbase response containing NUL bytes",
+      "url": "https://github.com/zerocracy/baza.rb/issues/671",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:24:04Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1597,
+      "title": "A blank first text value hides a later nonblank assessment in the same fact",
+      "url": "https://github.com/zerocracy/pages-action/issues/1597",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:56Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3277,
+      "title": "fill_fact_by_hash keeps earlier properties when validation rejects a later property",
+      "url": "https://github.com/zerocracy/judges-action/issues/3277",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:32Z"
+    },
+    {
+      "repo": "zerocracy/words",
+      "number": 42,
+      "title": "The earning guide describes an incoming contributor payment as a debit",
+      "url": "https://github.com/zerocracy/words/issues/42",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:24Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1596,
+      "title": "A false boolean XPath in a report fixture passes make validation",
+      "url": "https://github.com/zerocracy/pages-action/issues/1596",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:21Z"
+    },
+    {
+      "repo": "zerocracy/brand-book",
+      "number": 100,
+      "title": "GNU Make 3.81 loses the temporary font filename during the brand book build",
+      "url": "https://github.com/zerocracy/brand-book/issues/100",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:17Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 37,
+      "title": "PgsqlTask selects a partial PostgreSQL installation in automatic mode",
+      "url": "https://github.com/zerocracy/pgtk/issues/37",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:09Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3276,
+      "title": "A misspelled expected result lets a failed entry script pass its integration test",
+      "url": "https://github.com/zerocracy/judges-action/issues/3276",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:09Z"
+    },
+    {
+      "repo": "zerocracy/sales-deck",
+      "number": 65,
+      "title": "The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors",
+      "url": "https://github.com/zerocracy/sales-deck/issues/65",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:23:03Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3275,
+      "title": "Pointing sqlite-cache at the factbase replaces the pulled data with the HTTP cache",
+      "url": "https://github.com/zerocracy/judges-action/issues/3275",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:22:59Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 670,
+      "title": "Chunked durable uploads mix file versions after an atomic replacement of the source path",
+      "url": "https://github.com/zerocracy/baza.rb/issues/670",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:22:53Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1595,
+      "title": "make verify accepts a zero-byte SVG badge as a complete Docker output",
+      "url": "https://github.com/zerocracy/pages-action/issues/1595",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:21:57Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1594,
+      "title": "Make treats an unavailable HTML validator as a successful check",
+      "url": "https://github.com/zerocracy/pages-action/issues/1594",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:21:48Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3274,
+      "title": "Entry tests accept a directory in place of a factbase or SQLite file",
+      "url": "https://github.com/zerocracy/judges-action/issues/3274",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:21:41Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3273,
+      "title": "An invalid cycles input lets pull overwrite the local factbase before the action exits",
+      "url": "https://github.com/zerocracy/judges-action/issues/3273",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-06T00:21:37Z"
+    },
     {
       "repo": "gonka-ai/gonka",
       "number": 2388,
