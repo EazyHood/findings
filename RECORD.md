@@ -1339,6 +1339,42 @@ Generated automatically on 2026-12-06. Do not edit by hand: `scripts/update.mjs`
 | [#61](https://github.com/sendaifun/solana-new/pull/61) | fix(setup): honour CLAUDE_CONFIG_DIR so the skills land where Claude looks | open |
 | [#60](https://github.com/sendaifun/solana-new/pull/60) | fix(apply-grant): export the right session with CLAUDE_CONFIG_DIR and on Windows | open |
 
+## iamlukethedev/The-Ninth-Vigil
+
+| | Title | State |
+| --- | --- | --- |
+| [#49](https://github.com/iamlukethedev/The-Ninth-Vigil/pull/49) | Release movement orders when a pointer is cancelled | open |
+
+## democratizedspace/dspace
+
+| | Title | State |
+| --- | --- | --- |
+| [#4950](https://github.com/democratizedspace/dspace/pull/4950) | Give players a choice for the final solar charge in the energy reserve quest | open |
+
+## jeletor/colony-game
+
+| | Title | State |
+| --- | --- | --- |
+| [#5](https://github.com/jeletor/colony-game/pull/5) | Add two-thumb touch controls and replay to Colony Platformer | open |
+
+## craftmygame/little-city
+
+| | Title | State |
+| --- | --- | --- |
+| [#7](https://github.com/craftmygame/little-city/pull/7) | Add Beimen, Taipei’s walk-through North Gate | open |
+
+## o-moba/omoba-bevy
+
+| | Title | State |
+| --- | --- | --- |
+| [#168](https://github.com/o-moba/omoba-bevy/pull/168) | Add Calyx Lantern to Verdant Confluence | open |
+
+## new-frontiers-14/frontier-station-14
+
+| | Title | State |
+| --- | --- | --- |
+| [#5046](https://github.com/new-frontiers-14/frontier-station-14/pull/5046) | Add FSC Crossfell, a tier-one cross-dock freighter | closed unmerged |
+
 ## davila7/claude-code-templates
 
 | | Title | State |

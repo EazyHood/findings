@@ -1,14 +1,74 @@
 {
   "totals": {
     "generatedAt": "2026-12-06",
-    "prsOpened": 872,
+    "prsOpened": 878,
     "prsMerged": 275,
     "issuesOpened": 249,
     "issuesClosed": 88,
-    "organizations": 49,
+    "organizations": 55,
     "truncated": false
   },
   "items": [
+    {
+      "repo": "iamlukethedev/The-Ninth-Vigil",
+      "number": 49,
+      "title": "Release movement orders when a pointer is cancelled",
+      "url": "https://github.com/iamlukethedev/The-Ninth-Vigil/pull/49",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T19:56:41Z"
+    },
+    {
+      "repo": "democratizedspace/dspace",
+      "number": 4950,
+      "title": "Give players a choice for the final solar charge in the energy reserve quest",
+      "url": "https://github.com/democratizedspace/dspace/pull/4950",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T19:56:12Z"
+    },
+    {
+      "repo": "jeletor/colony-game",
+      "number": 5,
+      "title": "Add two-thumb touch controls and replay to Colony Platformer",
+      "url": "https://github.com/jeletor/colony-game/pull/5",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T19:55:52Z"
+    },
+    {
+      "repo": "craftmygame/little-city",
+      "number": 7,
+      "title": "Add Beimen, Taipei’s walk-through North Gate",
+      "url": "https://github.com/craftmygame/little-city/pull/7",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T19:55:22Z"
+    },
+    {
+      "repo": "o-moba/omoba-bevy",
+      "number": 168,
+      "title": "Add Calyx Lantern to Verdant Confluence",
+      "url": "https://github.com/o-moba/omoba-bevy/pull/168",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T19:35:02Z"
+    },
+    {
+      "repo": "new-frontiers-14/frontier-station-14",
+      "number": 5046,
+      "title": "Add FSC Crossfell, a tier-one cross-dock freighter",
+      "url": "https://github.com/new-frontiers-14/frontier-station-14/pull/5046",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-06T19:29:53Z"
+    },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 216,
