@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-06. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-07. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## Chain-Love/chain-love
 
@@ -368,7 +368,7 @@ Generated automatically on 2026-12-06. Do not edit by hand: `scripts/update.mjs`
 | [#3292](https://github.com/zerocracy/judges-action/issues/3292) | Each wildcard mask for one owner fetches the same full repository listing again | open |
 | [#3291](https://github.com/zerocracy/judges-action/issues/3291) | A null review comment count aborts the repair of unrelated pull facts | open |
 | [#3290](https://github.com/zerocracy/judges-action/issues/3290) | An imported assignment without a timestamp stops unassignment checks for other issues | open |
-| [#3289](https://github.com/zerocracy/judges-action/issues/3289) | Release comparisons can use a tag from another source with the same repository ID | open |
+| [#3289](https://github.com/zerocracy/judges-action/issues/3289) | Release comparisons can use a tag from another source with the same repository ID | closed |
 | [#3288](https://github.com/zerocracy/judges-action/issues/3288) | Repairing a closed-then-merged pull credits its earlier closer instead of the reported merger | open |
 | [#3287](https://github.com/zerocracy/judges-action/issues/3287) | A contributor without a GitHub ID prevents the first release event from being recorded | open |
 | [#3286](https://github.com/zerocracy/judges-action/issues/3286) | A future terrain snapshot absorbs measurements when running for an earlier date | open |
@@ -881,7 +881,7 @@ Generated automatically on 2026-12-06. Do not edit by hand: `scripts/update.mjs`
 | [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
 | [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
 | [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
-| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | open |
+| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
 | [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
 | [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
 | [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |

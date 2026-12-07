@@ -1,10 +1,10 @@
 {
   "totals": {
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "prsOpened": 878,
-    "prsMerged": 275,
+    "prsMerged": 276,
     "issuesOpened": 249,
-    "issuesClosed": 88,
+    "issuesClosed": 89,
     "organizations": 55,
     "truncated": false
   },
@@ -574,7 +574,7 @@
       "number": 3289,
       "title": "Release comparisons can use a tag from another source with the same repository ID",
       "url": "https://github.com/zerocracy/judges-action/issues/3289",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:30:14Z"
@@ -1124,8 +1124,8 @@
       "number": 2377,
       "title": "docs(gateway): say the owed timeout votes gauge counts error-miss claims",
       "url": "https://github.com/gonka-ai/gonka/pull/2377",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-04T16:12:51Z"
     },

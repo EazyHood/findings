@@ -8,9 +8,9 @@ outcome column is not my claim — it is what the maintainers did. Where somethi
 says so.
 
 <!-- AUTO:TOTALS -->
-**Totals as of 2026-12-06:** 878 pull requests opened, **275 merged**; 249 issues opened, 88 closed. Across 55 organizations. The complete list is in [RECORD.md](RECORD.md), regenerated automatically.
+**Totals as of 2026-12-07:** 878 pull requests opened, **276 merged**; 249 issues opened, 89 closed. Across 55 organizations. The complete list is in [RECORD.md](RECORD.md), regenerated automatically.
 
-Two honest notes on those totals. First, 84 of the 275 merges come from two high-volume repositories (`Chain-Love/chain-love` and `zerocracy/judges-action`) where the work was individually small — the range is better shown by the other 191. Second, 161 of the 249 issues are still open, which is ordinary for issues filed against large projects and is not evidence of anything either way.
+Two honest notes on those totals. First, 84 of the 276 merges come from two high-volume repositories (`Chain-Love/chain-love` and `zerocracy/judges-action`) where the work was individually small — the range is better shown by the other 192. Second, 160 of the 249 issues are still open, which is ordinary for issues filed against large projects and is not evidence of anything either way.
 <!-- /AUTO:TOTALS -->
 
 ---
