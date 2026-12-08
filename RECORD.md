@@ -200,7 +200,7 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
 | [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | open |
 | [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | open |
-| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | open |
+| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
 | [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
 | [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
 | [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
@@ -291,10 +291,6 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#1925](https://github.com/Chain-Love/chain-love/pull/1925) | Add Lighthouse storage listing action links | closed unmerged |
 | [#1924](https://github.com/Chain-Love/chain-love/pull/1924) | Add Crust and Pinata storage listing action links | closed unmerged |
 | [#1923](https://github.com/Chain-Love/chain-love/pull/1923) | Add Zeeve storage listing action links | closed unmerged |
-| [#1922](https://github.com/Chain-Love/chain-love/pull/1922) | Add AllThatNode and OMNIA API listing action links | closed unmerged |
-| [#1921](https://github.com/Chain-Love/chain-love/pull/1921) | Add BlockEden API listing action links | closed unmerged |
-| [#1920](https://github.com/Chain-Love/chain-love/pull/1920) | Add verified analytics listing action links | closed unmerged |
-| [#1919](https://github.com/Chain-Love/chain-love/pull/1919) | Add remaining verified bridge action links | closed unmerged |
 | [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
 | [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
 
@@ -485,6 +481,10 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3387](https://github.com/zerocracy/judges-action/pull/3387) | #3386 Avoid rescanning every saved QoS window for each gap | open |
+| [#3386](https://github.com/zerocracy/judges-action/issues/3386) | Sparse coverage histories are rescanned once per missing interval | open |
+| [#3385](https://github.com/zerocracy/judges-action/pull/3385) | #3384 Stop the event uniqueness scan at the second match | open |
+| [#3384](https://github.com/zerocracy/judges-action/issues/3384) | The GitHub event uniqueness check scans the remaining factbase after a duplicate is established | open |
 | [#3382](https://github.com/zerocracy/judges-action/pull/3382) | #3381 Link published run metadata and summaries to the producing workflow attempt | open |
 | [#3381](https://github.com/zerocracy/judges-action/issues/3381) | A rerun silently changes which attempt is opened from historical run metadata and the earlier job summary | open |
 | [#3380](https://github.com/zerocracy/judges-action/pull/3380) | #3379 Discover the calling repository’s configuration in the shared YAML check | open |
@@ -644,6 +644,12 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2215](https://github.com/zerocracy/fbe/pull/2215) | #2214 Expose Octokit link relations on offline fake resources | open |
+| [#2214](https://github.com/zerocracy/fbe/issues/2214) | Fake GitHub resources lose the link relations Octokit exposes for the same URL fields | open |
+| [#2213](https://github.com/zerocracy/fbe/pull/2213) | #2212 Stop expired judges before contacting the GitHub quota endpoint | open |
+| [#2212](https://github.com/zerocracy/fbe/issues/2212) | A judge past its lifetime or timeout still starts an HTTP quota check | open |
+| [#2211](https://github.com/zerocracy/fbe/pull/2211) | #2210 Share one schema initialization between concurrent Graph queries | open |
+| [#2210](https://github.com/zerocracy/fbe/issues/2210) | Concurrent first queries on a shared Graph client each fetch the full GitHub schema | open |
 | [#2209](https://github.com/zerocracy/fbe/pull/2209) | #2208 Preserve SQLite cache files that cannot be opened for writing | open |
 | [#2208](https://github.com/zerocracy/fbe/issues/2208) | Opening a read-only cache in a writable directory replaces the original database | open |
 | [#2207](https://github.com/zerocracy/fbe/pull/2207) | #2206 Use SQLite’s existing unique indexes for cache keys | open |
@@ -667,8 +673,8 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#2189](https://github.com/zerocracy/fbe/pull/2189) | Append review-comment pages to an owned result array | open |
 | [#2188](https://github.com/zerocracy/fbe/pull/2188) | Reuse a named value class for project management plan properties | open |
 | [#2187](https://github.com/zerocracy/fbe/pull/2187) | Recognize follow projections only in query expressions | open |
-| [#2186](https://github.com/zerocracy/fbe/pull/2186) | Reuse a Sawyer agent for resources from the same testing client | open |
-| [#2185](https://github.com/zerocracy/fbe/pull/2185) | Expose distinct release URLs and node IDs in the testing client | open |
+| [#2186](https://github.com/zerocracy/fbe/pull/2186) | Reuse a Sawyer agent for resources from the same testing client | **merged** |
+| [#2185](https://github.com/zerocracy/fbe/pull/2185) | Expose distinct release URLs and node IDs in the testing client | **merged** |
 | [#2184](https://github.com/zerocracy/fbe/pull/2184) | Resolve unqualified commit-count branches under refs/heads | open |
 | [#2183](https://github.com/zerocracy/fbe/pull/2183) | Keep second-precision GitHub searches inside the requested time window | closed unmerged |
 | [#2182](https://github.com/zerocracy/fbe/pull/2182) | Omit unused commit IDs from the repository statistics query | open |
@@ -890,6 +896,8 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#65](https://github.com/zerocracy/pgtk/pull/65) | #64 Propagate deterministic PostgreSQL errors without retrying the SELECT | open |
+| [#64](https://github.com/zerocracy/pgtk/issues/64) | Retry replaces deterministic SELECT errors with Exhausted after repeating the query | open |
 | [#63](https://github.com/zerocracy/pgtk/pull/63) | #62 Backport PostgreSQL connection URL parsing for the Zerocracy fork | open |
 | [#62](https://github.com/zerocracy/pgtk/issues/62) | Backport PostgreSQL URL component parsing from upstream PGTK | open |
 | [#61](https://github.com/zerocracy/pgtk/pull/61) | #60 Invalidate cached reads across PostgreSQL partition hierarchies | open |
@@ -969,6 +977,43 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
 | [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
 
+## zerocracy/zerocracy-mcp-server
+
+| | Title | State |
+| --- | --- | --- |
+| [#228](https://github.com/zerocracy/zerocracy-mcp-server/pull/228) | #227 Report the installed release version in the MCP handshake | open |
+| [#227](https://github.com/zerocracy/zerocracy-mcp-server/issues/227) | MCP initialization reports version 0.0.0 even for a release-stamped package | open |
+| [#223](https://github.com/zerocracy/zerocracy-mcp-server/pull/223) | #222 Run the complete recommended TypeScript ESLint preset | open |
+| [#222](https://github.com/zerocracy/zerocracy-mcp-server/issues/222) | The lint config loads only the first entry of the recommended TypeScript preset | open |
+| [#221](https://github.com/zerocracy/zerocracy-mcp-server/pull/221) | Complete product names in the productivity prompt and resource template | open |
+| [#220](https://github.com/zerocracy/zerocracy-mcp-server/pull/220) | Show how to select a Zerocracy product for management advice | open |
+| [#219](https://github.com/zerocracy/zerocracy-mcp-server/pull/219) | Exercise the management advice handler with a valid tools/call request | open |
+| [#218](https://github.com/zerocracy/zerocracy-mcp-server/pull/218) | #217 Keep local build output out of the npm tarball | open |
+| [#217](https://github.com/zerocracy/zerocracy-mcp-server/issues/217) | The npm package includes generated coverage and build output | open |
+| [#216](https://github.com/zerocracy/zerocracy-mcp-server/pull/216) | #214 Require the advertised management advice tool in the inspector check | open |
+| [#215](https://github.com/zerocracy/zerocracy-mcp-server/pull/215) | #213 Launch the inspector fixture with Node on Windows and Unix | open |
+| [#214](https://github.com/zerocracy/zerocracy-mcp-server/issues/214) | The integration test passes when the Inspector lists no management advice tool | open |
+| [#213](https://github.com/zerocracy/zerocracy-mcp-server/issues/213) | The integration fixture cannot launch the server through stdio on Windows | open |
+| [#212](https://github.com/zerocracy/zerocracy-mcp-server/pull/212) | #211 Point setup instructions to the Claude Desktop configuration file | open |
+| [#211](https://github.com/zerocracy/zerocracy-mcp-server/issues/211) | Setup instructions name a different file from Claude Desktop’s MCP configuration | open |
+| [#210](https://github.com/zerocracy/zerocracy-mcp-server/pull/210) | #209 Set the release version without changing dependency ranges | open |
+| [#209](https://github.com/zerocracy/zerocracy-mcp-server/issues/209) | Stamping a release tag also rewrites Jest and ESLint dependency ranges | open |
+| [#208](https://github.com/zerocracy/zerocracy-mcp-server/pull/208) | #207 Check the speaker of the productivity prompt | open |
+| [#207](https://github.com/zerocracy/zerocracy-mcp-server/issues/207) | The prompts/get test accepts the productivity request as an assistant message | open |
+| [#206](https://github.com/zerocracy/zerocracy-mcp-server/pull/206) | Launch Jest through its JavaScript entry point on Windows | open |
+| [#205](https://github.com/zerocracy/zerocracy-mcp-server/issues/205) | The test target passes npm’s Windows shell shim to Node instead of Jest | open |
+| [#199](https://github.com/zerocracy/zerocracy-mcp-server/pull/199) | #196 Preserve the exact product name when building MCP text | open |
+| [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
+| [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
+| [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
+| [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | open |
+| [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
+| [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
+| [#166](https://github.com/zerocracy/zerocracy-mcp-server/pull/166) | #132: deduplicate product resources after normalizing names | open |
+| [#165](https://github.com/zerocracy/zerocracy-mcp-server/pull/165) | #130, #152: Bound Baza requests by deadlines and MCP cancellation | open |
+| [#164](https://github.com/zerocracy/zerocracy-mcp-server/pull/164) | #128: accept a trailing slash in ZEROCRACY_HOST | open |
+| [#163](https://github.com/zerocracy/zerocracy-mcp-server/pull/163) | #127: make the example MCP configuration valid JSON | open |
+
 ## yegor256/judges
 
 | | Title | State |
@@ -1005,41 +1050,6 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#1367](https://github.com/yegor256/judges/pull/1367) | #1366: Protect the options file when writing churn | open |
 | [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
 | [#1300](https://github.com/yegor256/judges/pull/1300) | #196: Exercise printed reports in headless Chromium | open |
-
-## zerocracy/zerocracy-mcp-server
-
-| | Title | State |
-| --- | --- | --- |
-| [#223](https://github.com/zerocracy/zerocracy-mcp-server/pull/223) | #222 Run the complete recommended TypeScript ESLint preset | open |
-| [#222](https://github.com/zerocracy/zerocracy-mcp-server/issues/222) | The lint config loads only the first entry of the recommended TypeScript preset | open |
-| [#221](https://github.com/zerocracy/zerocracy-mcp-server/pull/221) | Complete product names in the productivity prompt and resource template | open |
-| [#220](https://github.com/zerocracy/zerocracy-mcp-server/pull/220) | Show how to select a Zerocracy product for management advice | open |
-| [#219](https://github.com/zerocracy/zerocracy-mcp-server/pull/219) | Exercise the management advice handler with a valid tools/call request | open |
-| [#218](https://github.com/zerocracy/zerocracy-mcp-server/pull/218) | #217 Keep local build output out of the npm tarball | open |
-| [#217](https://github.com/zerocracy/zerocracy-mcp-server/issues/217) | The npm package includes generated coverage and build output | open |
-| [#216](https://github.com/zerocracy/zerocracy-mcp-server/pull/216) | #214 Require the advertised management advice tool in the inspector check | open |
-| [#215](https://github.com/zerocracy/zerocracy-mcp-server/pull/215) | #213 Launch the inspector fixture with Node on Windows and Unix | open |
-| [#214](https://github.com/zerocracy/zerocracy-mcp-server/issues/214) | The integration test passes when the Inspector lists no management advice tool | open |
-| [#213](https://github.com/zerocracy/zerocracy-mcp-server/issues/213) | The integration fixture cannot launch the server through stdio on Windows | open |
-| [#212](https://github.com/zerocracy/zerocracy-mcp-server/pull/212) | #211 Point setup instructions to the Claude Desktop configuration file | open |
-| [#211](https://github.com/zerocracy/zerocracy-mcp-server/issues/211) | Setup instructions name a different file from Claude Desktop’s MCP configuration | open |
-| [#210](https://github.com/zerocracy/zerocracy-mcp-server/pull/210) | #209 Set the release version without changing dependency ranges | open |
-| [#209](https://github.com/zerocracy/zerocracy-mcp-server/issues/209) | Stamping a release tag also rewrites Jest and ESLint dependency ranges | open |
-| [#208](https://github.com/zerocracy/zerocracy-mcp-server/pull/208) | #207 Check the speaker of the productivity prompt | open |
-| [#207](https://github.com/zerocracy/zerocracy-mcp-server/issues/207) | The prompts/get test accepts the productivity request as an assistant message | open |
-| [#206](https://github.com/zerocracy/zerocracy-mcp-server/pull/206) | Launch Jest through its JavaScript entry point on Windows | open |
-| [#205](https://github.com/zerocracy/zerocracy-mcp-server/issues/205) | The test target passes npm’s Windows shell shim to Node instead of Jest | open |
-| [#199](https://github.com/zerocracy/zerocracy-mcp-server/pull/199) | #196 Preserve the exact product name when building MCP text | open |
-| [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
-| [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
-| [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
-| [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | open |
-| [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
-| [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
-| [#166](https://github.com/zerocracy/zerocracy-mcp-server/pull/166) | #132: deduplicate product resources after normalizing names | open |
-| [#165](https://github.com/zerocracy/zerocracy-mcp-server/pull/165) | #130, #152: Bound Baza requests by deadlines and MCP cancellation | open |
-| [#164](https://github.com/zerocracy/zerocracy-mcp-server/pull/164) | #128: accept a trailing slash in ZEROCRACY_HOST | open |
-| [#163](https://github.com/zerocracy/zerocracy-mcp-server/pull/163) | #127: make the example MCP configuration valid JSON | open |
 
 ## objectionary/eo-lsp-server
 
@@ -1216,25 +1226,6 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
 | [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
 
-## Disciplr-Org/Disciplr-backend
-
-| | Title | State |
-| --- | --- | --- |
-| [#798](https://github.com/Disciplr-Org/Disciplr-backend/pull/798) | test: organization service lifecycle and uniqueness | closed unmerged |
-| [#797](https://github.com/Disciplr-Org/Disciplr-backend/pull/797) | feat: add verification idempotency keys | closed unmerged |
-| [#796](https://github.com/Disciplr-Org/Disciplr-backend/pull/796) | feat: add job queue depth and stuck-job sweeper | closed unmerged |
-| [#795](https://github.com/Disciplr-Org/Disciplr-backend/pull/795) | test: cover accountability vault partial payout boundaries | closed unmerged |
-| [#794](https://github.com/Disciplr-Org/Disciplr-backend/pull/794) | feat: validate webhook event filters | closed unmerged |
-| [#793](https://github.com/Disciplr-Org/Disciplr-backend/pull/793) | test: transaction repository cursor stability | closed unmerged |
-| [#792](https://github.com/Disciplr-Org/Disciplr-backend/pull/792) | test: ETL batch exactly-once guards | closed unmerged |
-| [#791](https://github.com/Disciplr-Org/Disciplr-backend/pull/791) | test: milestone repository soft-delete and verifier queries | closed unmerged |
-| [#790](https://github.com/Disciplr-Org/Disciplr-backend/pull/790) | test: WebAuthn counter rollback | closed unmerged |
-| [#789](https://github.com/Disciplr-Org/Disciplr-backend/pull/789) | test: step-up action binding | closed unmerged |
-| [#788](https://github.com/Disciplr-Org/Disciplr-backend/pull/788) | test: prismaScope concurrent no-leakage | closed unmerged |
-| [#787](https://github.com/Disciplr-Org/Disciplr-backend/pull/787) | test: rate limiter tenant isolation | closed unmerged |
-| [#786](https://github.com/Disciplr-Org/Disciplr-backend/pull/786) | Harden S3 evidence object-key validation | closed unmerged |
-| [#785](https://github.com/Disciplr-Org/Disciplr-backend/pull/785) | perf: audit org-scoped list indexes | closed unmerged |
-
 ## zerocracy/words
 
 | | Title | State |
@@ -1268,6 +1259,22 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
 | [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | open |
 | [#321](https://github.com/zerocracy/swarm-template/pull/321) | #295: pass an explicit summary mode to judges update | open |
+
+## Disciplr-Org/Disciplr-backend
+
+| | Title | State |
+| --- | --- | --- |
+| [#798](https://github.com/Disciplr-Org/Disciplr-backend/pull/798) | test: organization service lifecycle and uniqueness | closed unmerged |
+| [#797](https://github.com/Disciplr-Org/Disciplr-backend/pull/797) | feat: add verification idempotency keys | closed unmerged |
+| [#796](https://github.com/Disciplr-Org/Disciplr-backend/pull/796) | feat: add job queue depth and stuck-job sweeper | closed unmerged |
+| [#795](https://github.com/Disciplr-Org/Disciplr-backend/pull/795) | test: cover accountability vault partial payout boundaries | closed unmerged |
+| [#794](https://github.com/Disciplr-Org/Disciplr-backend/pull/794) | feat: validate webhook event filters | closed unmerged |
+| [#793](https://github.com/Disciplr-Org/Disciplr-backend/pull/793) | test: transaction repository cursor stability | closed unmerged |
+| [#792](https://github.com/Disciplr-Org/Disciplr-backend/pull/792) | test: ETL batch exactly-once guards | closed unmerged |
+| [#791](https://github.com/Disciplr-Org/Disciplr-backend/pull/791) | test: milestone repository soft-delete and verifier queries | closed unmerged |
+| [#790](https://github.com/Disciplr-Org/Disciplr-backend/pull/790) | test: WebAuthn counter rollback | closed unmerged |
+| [#789](https://github.com/Disciplr-Org/Disciplr-backend/pull/789) | test: step-up action binding | closed unmerged |
+| [#788](https://github.com/Disciplr-Org/Disciplr-backend/pull/788) | test: prismaScope concurrent no-leakage | closed unmerged |
 
 ## APN-Network/bugs
 

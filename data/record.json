@@ -2,13 +2,153 @@
   "totals": {
     "generatedAt": "2026-12-08",
     "prsOpened": 1000,
-    "prsMerged": 277,
-    "issuesOpened": 348,
+    "prsMerged": 280,
+    "issuesOpened": 355,
     "issuesClosed": 89,
     "organizations": 55,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 65,
+      "title": "#64 Propagate deterministic PostgreSQL errors without retrying the SELECT",
+      "url": "https://github.com/zerocracy/pgtk/pull/65",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:27:51Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 64,
+      "title": "Retry replaces deterministic SELECT errors with Exhausted after repeating the query",
+      "url": "https://github.com/zerocracy/pgtk/issues/64",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:27:41Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3387,
+      "title": "#3386 Avoid rescanning every saved QoS window for each gap",
+      "url": "https://github.com/zerocracy/judges-action/pull/3387",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:25:15Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3386,
+      "title": "Sparse coverage histories are rescanned once per missing interval",
+      "url": "https://github.com/zerocracy/judges-action/issues/3386",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:25:07Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3385,
+      "title": "#3384 Stop the event uniqueness scan at the second match",
+      "url": "https://github.com/zerocracy/judges-action/pull/3385",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:22:39Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3384,
+      "title": "The GitHub event uniqueness check scans the remaining factbase after a duplicate is established",
+      "url": "https://github.com/zerocracy/judges-action/issues/3384",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:22:30Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 228,
+      "title": "#227 Report the installed release version in the MCP handshake",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/228",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:20:04Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 227,
+      "title": "MCP initialization reports version 0.0.0 even for a release-stamped package",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/227",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:19:55Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2215,
+      "title": "#2214 Expose Octokit link relations on offline fake resources",
+      "url": "https://github.com/zerocracy/fbe/pull/2215",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:17:27Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2214,
+      "title": "Fake GitHub resources lose the link relations Octokit exposes for the same URL fields",
+      "url": "https://github.com/zerocracy/fbe/issues/2214",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:17:21Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2213,
+      "title": "#2212 Stop expired judges before contacting the GitHub quota endpoint",
+      "url": "https://github.com/zerocracy/fbe/pull/2213",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:14:53Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2212,
+      "title": "A judge past its lifetime or timeout still starts an HTTP quota check",
+      "url": "https://github.com/zerocracy/fbe/issues/2212",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:14:46Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2211,
+      "title": "#2210 Share one schema initialization between concurrent Graph queries",
+      "url": "https://github.com/zerocracy/fbe/pull/2211",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-08T05:12:18Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2210,
+      "title": "Concurrent first queries on a shared Graph client each fetch the full GitHub schema",
+      "url": "https://github.com/zerocracy/fbe/issues/2210",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-08T05:12:11Z"
+    },
     {
       "repo": "zerocracy/fbe",
       "number": 2209,
@@ -1714,8 +1854,8 @@
       "number": 2186,
       "title": "Reuse a Sawyer agent for resources from the same testing client",
       "url": "https://github.com/zerocracy/fbe/pull/2186",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:42:41Z"
     },
@@ -1724,8 +1864,8 @@
       "number": 2185,
       "title": "Expose distinct release URLs and node IDs in the testing client",
       "url": "https://github.com/zerocracy/fbe/pull/2185",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:42:31Z"
     },
@@ -11514,8 +11654,8 @@
       "number": 3324,
       "title": "data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4)",
       "url": "https://github.com/Chain-Love/chain-love/pull/3324",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-08-31T03:05:56Z"
     },
@@ -13378,76 +13518,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-06-27T02:33:27Z"
-    },
-    {
-      "repo": "Disciplr-Org/Disciplr-backend",
-      "number": 787,
-      "title": "test: rate limiter tenant isolation",
-      "url": "https://github.com/Disciplr-Org/Disciplr-backend/pull/787",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:33:03Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 1922,
-      "title": "Add AllThatNode and OMNIA API listing action links",
-      "url": "https://github.com/Chain-Love/chain-love/pull/1922",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:25:48Z"
-    },
-    {
-      "repo": "Disciplr-Org/Disciplr-backend",
-      "number": 786,
-      "title": "Harden S3 evidence object-key validation",
-      "url": "https://github.com/Disciplr-Org/Disciplr-backend/pull/786",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:22:56Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 1921,
-      "title": "Add BlockEden API listing action links",
-      "url": "https://github.com/Chain-Love/chain-love/pull/1921",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:18:30Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 1920,
-      "title": "Add verified analytics listing action links",
-      "url": "https://github.com/Chain-Love/chain-love/pull/1920",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:10:11Z"
-    },
-    {
-      "repo": "Disciplr-Org/Disciplr-backend",
-      "number": 785,
-      "title": "perf: audit org-scoped list indexes",
-      "url": "https://github.com/Disciplr-Org/Disciplr-backend/pull/785",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:06:49Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 1919,
-      "title": "Add remaining verified bridge action links",
-      "url": "https://github.com/Chain-Love/chain-love/pull/1919",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:00:31Z"
     },
     {
       "repo": "Chain-Love/chain-love",
