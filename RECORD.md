@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-09. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## Chain-Love/chain-love
 
@@ -198,8 +198,8 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
 | [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
 | [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
-| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | open |
-| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | open |
+| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
+| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
 | [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
 | [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
 | [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
@@ -290,7 +290,6 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#1926](https://github.com/Chain-Love/chain-love/pull/1926) | Add Aleph and Filebase storage listing action links | closed unmerged |
 | [#1925](https://github.com/Chain-Love/chain-love/pull/1925) | Add Lighthouse storage listing action links | closed unmerged |
 | [#1924](https://github.com/Chain-Love/chain-love/pull/1924) | Add Crust and Pinata storage listing action links | closed unmerged |
-| [#1923](https://github.com/Chain-Love/chain-love/pull/1923) | Add Zeeve storage listing action links | closed unmerged |
 | [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
 | [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
 
@@ -1151,7 +1150,7 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
 | [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
 | [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
-| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | open |
+| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
 | [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
 | [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
 | [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
@@ -1464,6 +1463,14 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | [#132](https://github.com/jcabi/jcabi-immutable/issues/132) | Collection equality and hashing violate List, Set and Map contracts | open |
 | [#131](https://github.com/jcabi/jcabi-immutable/issues/131) | toArray(T[]) returns Object[] unless the supplied array has exactly the collection size | closed |
 
+## EazyHood/AppCloner
+
+| | Title | State |
+| --- | --- | --- |
+| [#3](https://github.com/EazyHood/AppCloner/pull/3) | Clones no longer inherit AppCloner's PyInstaller environment | open |
+| [#2](https://github.com/EazyHood/AppCloner/pull/2) | AppCloner Plus: optional supporter license (backups, hotkeys, window arranging) — v4.3.0 | open |
+| [#1](https://github.com/EazyHood/AppCloner/pull/1) | v4: rebuild the launch engine, icons and isolation | **merged** |
+
 ## objectionary/jucs
 
 | | Title | State |
@@ -1510,13 +1517,6 @@ Generated automatically on 2026-12-08. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#2](https://github.com/zerocracy/.github/pull/2) | Offer a Zerocracy vitals starter in the organization's workflow gallery | open |
 | [#1](https://github.com/zerocracy/.github/pull/1) | Explain how the organization’s example report is rendered and published | open |
-
-## EazyHood/AppCloner
-
-| | Title | State |
-| --- | --- | --- |
-| [#2](https://github.com/EazyHood/AppCloner/pull/2) | AppCloner Plus: optional supporter license (backups, hotkeys, window arranging) — v4.3.0 | open |
-| [#1](https://github.com/EazyHood/AppCloner/pull/1) | v4: rebuild the launch engine, icons and isolation | **merged** |
 
 ## objectionary/reo
 
