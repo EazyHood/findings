@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-09. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-10. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## Chain-Love/chain-love
 
@@ -941,6 +941,7 @@ Generated automatically on 2026-12-09. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | open |
 | [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
 | [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
 | [#64803](https://github.com/tenstorrent/tt-metal/pull/64803) | [Bug fix] ttnn graph capture: label ND-sharded buffers ND_SHARDED instead of UNKNOWN | open |
@@ -1259,22 +1260,6 @@ Generated automatically on 2026-12-09. Do not edit by hand: `scripts/update.mjs`
 | [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | open |
 | [#321](https://github.com/zerocracy/swarm-template/pull/321) | #295: pass an explicit summary mode to judges update | open |
 
-## Disciplr-Org/Disciplr-backend
-
-| | Title | State |
-| --- | --- | --- |
-| [#798](https://github.com/Disciplr-Org/Disciplr-backend/pull/798) | test: organization service lifecycle and uniqueness | closed unmerged |
-| [#797](https://github.com/Disciplr-Org/Disciplr-backend/pull/797) | feat: add verification idempotency keys | closed unmerged |
-| [#796](https://github.com/Disciplr-Org/Disciplr-backend/pull/796) | feat: add job queue depth and stuck-job sweeper | closed unmerged |
-| [#795](https://github.com/Disciplr-Org/Disciplr-backend/pull/795) | test: cover accountability vault partial payout boundaries | closed unmerged |
-| [#794](https://github.com/Disciplr-Org/Disciplr-backend/pull/794) | feat: validate webhook event filters | closed unmerged |
-| [#793](https://github.com/Disciplr-Org/Disciplr-backend/pull/793) | test: transaction repository cursor stability | closed unmerged |
-| [#792](https://github.com/Disciplr-Org/Disciplr-backend/pull/792) | test: ETL batch exactly-once guards | closed unmerged |
-| [#791](https://github.com/Disciplr-Org/Disciplr-backend/pull/791) | test: milestone repository soft-delete and verifier queries | closed unmerged |
-| [#790](https://github.com/Disciplr-Org/Disciplr-backend/pull/790) | test: WebAuthn counter rollback | closed unmerged |
-| [#789](https://github.com/Disciplr-Org/Disciplr-backend/pull/789) | test: step-up action binding | closed unmerged |
-| [#788](https://github.com/Disciplr-Org/Disciplr-backend/pull/788) | test: prismaScope concurrent no-leakage | closed unmerged |
-
 ## APN-Network/bugs
 
 | | Title | State |
@@ -1290,6 +1275,21 @@ Generated automatically on 2026-12-09. Do not edit by hand: `scripts/update.mjs`
 | [#195](https://github.com/APN-Network/bugs/issues/195) | Homepage password field has no accessible name: placeholder is its only label | closed |
 | [#144](https://github.com/APN-Network/bugs/issues/144) | Public bug page uses bug@apn.tech while reward docs use bugs@apn.tech | closed |
 | [#143](https://github.com/APN-Network/bugs/issues/143) | README tells testers to sign in even though APN advertises no signup/no email | open |
+
+## Disciplr-Org/Disciplr-backend
+
+| | Title | State |
+| --- | --- | --- |
+| [#798](https://github.com/Disciplr-Org/Disciplr-backend/pull/798) | test: organization service lifecycle and uniqueness | closed unmerged |
+| [#797](https://github.com/Disciplr-Org/Disciplr-backend/pull/797) | feat: add verification idempotency keys | closed unmerged |
+| [#796](https://github.com/Disciplr-Org/Disciplr-backend/pull/796) | feat: add job queue depth and stuck-job sweeper | closed unmerged |
+| [#795](https://github.com/Disciplr-Org/Disciplr-backend/pull/795) | test: cover accountability vault partial payout boundaries | closed unmerged |
+| [#794](https://github.com/Disciplr-Org/Disciplr-backend/pull/794) | feat: validate webhook event filters | closed unmerged |
+| [#793](https://github.com/Disciplr-Org/Disciplr-backend/pull/793) | test: transaction repository cursor stability | closed unmerged |
+| [#792](https://github.com/Disciplr-Org/Disciplr-backend/pull/792) | test: ETL batch exactly-once guards | closed unmerged |
+| [#791](https://github.com/Disciplr-Org/Disciplr-backend/pull/791) | test: milestone repository soft-delete and verifier queries | closed unmerged |
+| [#790](https://github.com/Disciplr-Org/Disciplr-backend/pull/790) | test: WebAuthn counter rollback | closed unmerged |
+| [#789](https://github.com/Disciplr-Org/Disciplr-backend/pull/789) | test: step-up action binding | closed unmerged |
 
 ## objectionary/eolang.sty
 

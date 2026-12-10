@@ -1,6 +1,6 @@
 {
   "totals": {
-    "generatedAt": "2026-12-09",
+    "generatedAt": "2026-12-10",
     "prsOpened": 1000,
     "prsMerged": 282,
     "issuesOpened": 355,
@@ -9,6 +9,16 @@
     "truncated": true
   },
   "items": [
+    {
+      "repo": "tenstorrent/tt-metal",
+      "number": 69230,
+      "title": "[Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight",
+      "url": "https://github.com/tenstorrent/tt-metal/pull/69230",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-10T02:48:14Z"
+    },
     {
       "repo": "EazyHood/AppCloner",
       "number": 3,
@@ -13508,16 +13518,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-06-27T02:46:20Z"
-    },
-    {
-      "repo": "Disciplr-Org/Disciplr-backend",
-      "number": 788,
-      "title": "test: prismaScope concurrent no-leakage",
-      "url": "https://github.com/Disciplr-Org/Disciplr-backend/pull/788",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-06-27T02:38:46Z"
     },
     {
       "repo": "Chain-Love/chain-love",
