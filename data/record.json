@@ -2,9 +2,9 @@
   "totals": {
     "generatedAt": "2026-12-10",
     "prsOpened": 1000,
-    "prsMerged": 282,
+    "prsMerged": 286,
     "issuesOpened": 355,
-    "issuesClosed": 89,
+    "issuesClosed": 90,
     "organizations": 55,
     "truncated": true
   },
@@ -3204,8 +3204,8 @@
       "number": 168,
       "title": "Add Calyx Lantern to Verdant Confluence",
       "url": "https://github.com/o-moba/omoba-bevy/pull/168",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-06T19:35:02Z"
     },
@@ -4454,8 +4454,8 @@
       "number": 3267,
       "title": "#5 Track the full release tag of the issue title action",
       "url": "https://github.com/zerocracy/judges-action/pull/3267",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T17:28:38Z"
     },
@@ -5694,8 +5694,8 @@
       "number": 1552,
       "title": "#1551: Count named contributors without IDs in Vitals descriptions",
       "url": "https://github.com/zerocracy/pages-action/pull/1552",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T04:21:01Z"
     },
@@ -5704,7 +5704,7 @@
       "number": 1551,
       "title": "Vitals descriptions omit named contributors whose award records have no account ID",
       "url": "https://github.com/zerocracy/pages-action/issues/1551",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:20:51Z"
@@ -8444,8 +8444,8 @@
       "number": 2038,
       "title": "Exercise the closing anchor after a negated Unicode property",
       "url": "https://github.com/yegor256/factbase/pull/2038",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T16:41:48Z"
     },
