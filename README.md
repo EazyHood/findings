@@ -8,9 +8,9 @@ outcome column is not my claim — it is what the maintainers did. Where somethi
 says so.
 
 <!-- AUTO:TOTALS -->
-**Totals as of 2026-12-10:** 1000 pull requests opened, **286 merged**; 355 issues opened, 90 closed. Across 55 organizations. The complete list is in [RECORD.md](RECORD.md), regenerated automatically.
+**Totals as of 2026-12-11:** 1000 pull requests opened, **361 merged**; 355 issues opened, 140 closed. Across 55 organizations. The complete list is in [RECORD.md](RECORD.md), regenerated automatically.
 
-Two honest notes on those totals. First, 87 of the 286 merges come from two high-volume repositories (`Chain-Love/chain-love` and `zerocracy/judges-action`) where the work was individually small — the range is better shown by the other 199. Second, 265 of the 355 issues are still open, which is ordinary for issues filed against large projects and is not evidence of anything either way.
+Two honest notes on those totals. First, 132 of the 361 merges come from two high-volume repositories (`zerocracy/judges-action` and `Chain-Love/chain-love`) where the work was individually small — the range is better shown by the other 229. Second, 215 of the 355 issues are still open, which is ordinary for issues filed against large projects and is not evidence of anything either way.
 
 > Note: the GitHub search API caps at 1,000 results and that ceiling has been reached, so these totals are a floor rather than a count.
 <!-- /AUTO:TOTALS -->
