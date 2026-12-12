@@ -33,18 +33,28 @@ async function api(url) {
   }
 }
 
-async function searchAll(type) {
+// The search API returns at most SEARCH_CAP items per query, but its total_count is
+// exact. Totals therefore come from total_count, never from counting the items, and
+// the newest-first sort keeps the listed window stable from one run to the next.
+async function searchAll(qualifiers) {
   const items = [];
   let declared = null;
-  for (let page = 1; page <= 10; page++) {
-    const url = `https://api.github.com/search/issues?q=author:${USER}+type:${type}&per_page=100&page=${page}`;
+  for (let page = 1; page <= SEARCH_CAP / 100; page++) {
+    const url =
+      `https://api.github.com/search/issues?q=author:${USER}+${qualifiers}` +
+      `&sort=created&order=desc&per_page=100&page=${page}`;
     const data = await api(url);
     declared ??= data.total_count;
     items.push(...data.items);
     if (items.length >= declared || data.items.length === 0) break;
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    await new Promise((resolve) => setTimeout(resolve, 2500));
   }
   return { items, declared };
+}
+
+async function countOf(qualifiers) {
+  const url = `https://api.github.com/search/issues?q=author:${USER}+${qualifiers}&per_page=1`;
+  return (await api(url)).total_count;
 }
 
 function repoOf(item) {
@@ -52,8 +62,15 @@ function repoOf(item) {
 }
 
 console.log(`Collecting the public record for ${USER}`);
-const prs = await searchAll("pr");
-const issues = await searchAll("issue");
+const prs = await searchAll("type:pr");
+// Merged pull requests are fetched on their own, so every one of them is listed even
+// when the newest SEARCH_CAP pull requests no longer reach back to the oldest merges.
+const merged = await searchAll("type:pr+is:merged");
+const issues = await searchAll("type:issue");
+const issuesClosedCount = await countOf("type:issue+is:closed");
+
+// Newest pull requests plus every merged one, without duplicates.
+const listedPrs = [...new Map([...prs.items, ...merged.items].map((item) => [item.html_url, item])).values()];
 
 // --- Guards -----------------------------------------------------------------
 // A source that always returns something returning nothing is an exception, not
@@ -72,12 +89,13 @@ try {
 
 const totals = {
   generatedAt: new Date().toISOString().slice(0, 10),
-  prsOpened: prs.items.length,
-  prsMerged: prs.items.filter((x) => x.pull_request?.merged_at).length,
-  issuesOpened: issues.items.length,
-  issuesClosed: issues.items.filter((x) => x.state === "closed").length,
-  organizations: new Set([...prs.items, ...issues.items].map((x) => repoOf(x).split("/")[0])).size,
-  truncated: prs.declared >= SEARCH_CAP || issues.declared >= SEARCH_CAP,
+  prsOpened: prs.declared,
+  prsMerged: merged.declared,
+  issuesOpened: issues.declared,
+  issuesClosed: issuesClosedCount,
+  organizations: new Set([...listedPrs, ...issues.items].map((x) => repoOf(x).split("/")[0])).size,
+  // The totals are exact either way; this only says the listing is shorter than them.
+  truncated: listedPrs.length < prs.declared || issues.items.length < issues.declared,
 };
 
 // The record only grows. A large drop means a partial response, not lost work.
@@ -96,7 +114,7 @@ if (previous) {
 
 // --- The honest caveat, computed rather than hardcoded -----------------------
 const mergedByRepo = {};
-for (const pr of prs.items.filter((x) => x.pull_request?.merged_at)) {
+for (const pr of merged.items) {
   mergedByRepo[repoOf(pr)] = (mergedByRepo[repoOf(pr)] ?? 0) + 1;
 }
 const topTwo = Object.entries(mergedByRepo)
@@ -120,8 +138,9 @@ const block = [
   "",
   caveat,
   totals.truncated
-    ? "\n> Note: the GitHub search API caps at 1,000 results and that ceiling has been reached, so " +
-      "these totals are a floor rather than a count."
+    ? "\n> Note: the totals above are the search API's own counts and are exact. The search API returns " +
+      "at most 1,000 results per query, so RECORD.md lists every merged pull request but only the newest " +
+      "1,000 pull requests and issues overall, and the organization count is a floor."
     : "",
 ]
   .join("\n")
@@ -140,7 +159,7 @@ const after = readme.slice(readme.indexOf(END));
 await writeFile("README.md", `${before}\n${block}\n${after}`, "utf8");
 
 const byRepo = {};
-for (const item of [...prs.items, ...issues.items]) {
+for (const item of [...listedPrs, ...issues.items]) {
   (byRepo[repoOf(item)] ??= []).push(item);
 }
 
@@ -183,7 +202,7 @@ await writeFile(
   `${JSON.stringify(
     {
       totals,
-      items: [...prs.items, ...issues.items]
+      items: [...listedPrs, ...issues.items]
         .map((item) => ({
           repo: repoOf(item),
           number: item.number,
