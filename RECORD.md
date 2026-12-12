@@ -2,484 +2,70 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs` overwrites this file.
-
-## Chain-Love/chain-love
-
-| | Title | State |
-| --- | --- | --- |
-| [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
-| [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
-| [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
-| [#5876](https://github.com/Chain-Love/chain-love/pull/5876) | data(fuse): list the ConnectKit wallet connection library | open |
-| [#5874](https://github.com/Chain-Love/chain-love/pull/5874) | data(filecoin): add the Rust SIMD piece commitment library | open |
-| [#5873](https://github.com/Chain-Love/chain-love/pull/5873) | data(filecoin): add the go-libipni storage-provider discovery library | open |
-| [#5872](https://github.com/Chain-Love/chain-love/pull/5872) | data(fuse): add the LayerZero Solidity SDK and its mainnet deployment | open |
-| [#5871](https://github.com/Chain-Love/chain-love/pull/5871) | data(sdks): list RainbowKit for Filecoin EVM and Fuse | open |
-| [#5870](https://github.com/Chain-Love/chain-love/pull/5870) | data(sdks): add Safe-eth-py for Filecoin and Fuse | open |
-| [#5869](https://github.com/Chain-Love/chain-love/pull/5869) | data(filecoin): list Fireblocks Wallets-as-a-Service | open |
-| [#5868](https://github.com/Chain-Love/chain-love/pull/5868) | data(analytics): list Staking Rewards for Filecoin and Fuse | open |
-| [#5597](https://github.com/Chain-Love/chain-love/pull/5597) | docs: add two Before you submit checks, link the provider logo guide, refresh the PR template | open |
-| [#5596](https://github.com/Chain-Love/chain-love/pull/5596) | feat(validate-csv): require a unique website, X and LinkedIn per provider | open |
-| [#5588](https://github.com/Chain-Love/chain-love/pull/5588) | fix(sdks): write only the npm username to sdks.maintainer | open |
-| [#5587](https://github.com/Chain-Love/chain-love/pull/5587) | data(starknet): remove discontinued Lava public RPC listing (endpoint 410 Gone) | open |
-| [#5580](https://github.com/Chain-Love/chain-love/pull/5580) | data(zcash): remove Zecwallet Lite, sunset by its developer | open |
-| [#5579](https://github.com/Chain-Love/chain-love/pull/5579) | feat(csv-to-json): skip all-networks EVM API rows on non-EVM networks | closed unmerged |
-| [#5577](https://github.com/Chain-Love/chain-love/pull/5577) | data(platforms): remove THX Network, shut down on 1 February 2025 | open |
-| [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
-| [#5443](https://github.com/Chain-Love/chain-love/pull/5443) | Reuse successful schema checks across network listings | open |
-| [#5429](https://github.com/Chain-Love/chain-love/pull/5429) | data(ton): remove OpenMask, unmaintained and its domain has lapsed | open |
-| [#5428](https://github.com/Chain-Love/chain-love/pull/5428) | data(storages): remove Tableland, now redirecting to the Recall Labs wind-down notice | open |
-| [#5427](https://github.com/Chain-Love/chain-love/pull/5427) | data(sui): correct BlockVision's Sui rows to gRPC and drop plans that lack the service | open |
-| [#5426](https://github.com/Chain-Love/chain-love/pull/5426) | data(providers): clear dead Discord invites for Fireblocks and Rainbow | open |
-| [#5425](https://github.com/Chain-Love/chain-love/pull/5425) | data(bsc): remove duplicate Binance Wallet listing | open |
-| [#5423](https://github.com/Chain-Love/chain-love/pull/5423) | data(ramps): point Alix Pay docs at its public developer portal | open |
-| [#5422](https://github.com/Chain-Love/chain-love/pull/5422) | data(security): add Contact Sales to Dedaub Security Suite Team and Enterprise | open |
-| [#5420](https://github.com/Chain-Love/chain-love/pull/5420) | data(security): add Quantstamp Penetration Testing for all-networks | open |
-| [#5419](https://github.com/Chain-Love/chain-love/pull/5419) | data(services): add Fireblocks Wallets-as-a-Service for Algorand | open |
-| [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
-| [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
-| [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
-| [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
-| [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
-| [#5273](https://github.com/Chain-Love/chain-love/pull/5273) | data(services): correct AlgoKit LocalNet access to Public | open |
-| [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
-| [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
-| [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
-| [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
-| [#5067](https://github.com/Chain-Love/chain-love/pull/5067) | data(security): add Revoke.cash for Fuse | open |
-| [#5063](https://github.com/Chain-Love/chain-love/pull/5063) | data(analytics): add CoinMarketCap Keyless Public API for Filecoin | open |
-| [#5060](https://github.com/Chain-Love/chain-love/pull/5060) | data(platforms): add Privy Core tier for all networks | open |
-| [#5056](https://github.com/Chain-Love/chain-love/pull/5056) | data(mcpservers): add UluCoreMCP for Algorand | open |
-| [#5052](https://github.com/Chain-Love/chain-love/pull/5052) | assets: add missing DataCurve provider logo | open |
-| [#5051](https://github.com/Chain-Love/chain-love/pull/5051) | assets: add missing Nodies provider logo | open |
-| [#5050](https://github.com/Chain-Love/chain-love/pull/5050) | assets: add missing Tally (now Cactus) provider logo | open |
-| [#5049](https://github.com/Chain-Love/chain-love/pull/5049) | data(mcpservers): add GoPlausible Algorand Remote MCP for Algorand | open |
-| [#5047](https://github.com/Chain-Love/chain-love/pull/5047) | assets: add missing Sentry by Aleno provider logo | open |
-| [#5046](https://github.com/Chain-Love/chain-love/pull/5046) | assets: add missing Sprintcheckout provider logo | open |
-| [#5045](https://github.com/Chain-Love/chain-love/pull/5045) | assets: add missing WatchData provider logo | open |
-| [#5044](https://github.com/Chain-Love/chain-love/pull/5044) | assets: add missing Rivet provider logo | open |
-| [#5043](https://github.com/Chain-Love/chain-love/pull/5043) | assets: add missing Uniblock provider logo | open |
-| [#5042](https://github.com/Chain-Love/chain-love/pull/5042) | assets: add missing Multicall3 provider logo | open |
-| [#5015](https://github.com/Chain-Love/chain-love/pull/5015) | data(security): add Sherlock Bug Bounties for all-networks | open |
-| [#5010](https://github.com/Chain-Love/chain-love/pull/5010) | data(security): add Immunefi Audit Competitions for all-networks | open |
-| [#5007](https://github.com/Chain-Love/chain-love/pull/5007) | data(security): add Solodit for all-networks | open |
-| [#5001](https://github.com/Chain-Love/chain-love/pull/5001) | data(services): add CertiK Skylens for Avalanche | open |
-| [#5000](https://github.com/Chain-Love/chain-love/pull/5000) | data(platforms): add AvaCloud Testnet Starter for Avalanche | open |
-| [#4999](https://github.com/Chain-Love/chain-love/pull/4999) | data(platforms): add AvaCloud Testnet Pro for Avalanche | open |
-| [#4998](https://github.com/Chain-Love/chain-love/pull/4998) | data(platforms): add AvaCloud Mainnet Starter for Avalanche | open |
-| [#4996](https://github.com/Chain-Love/chain-love/pull/4996) | data(platforms): add AvaCloud Mainnet Pro for Avalanche | open |
-| [#4980](https://github.com/Chain-Love/chain-love/pull/4980) | data(security): add Cyfrin smart contract audits for Avalanche | open |
-| [#4966](https://github.com/Chain-Love/chain-love/pull/4966) | data(services): add Everstake Staking for Somnia | open |
-| [#4965](https://github.com/Chain-Love/chain-love/pull/4965) | data(services): add Nodely AVAIL for Algorand | open |
-| [#4964](https://github.com/Chain-Love/chain-love/pull/4964) | data(services): add Nodely Archival Snapshots for Algorand | open |
-| [#4963](https://github.com/Chain-Love/chain-love/pull/4963) | data(storages): add Lumera Cascade for all-networks | open |
-| [#4962](https://github.com/Chain-Love/chain-love/pull/4962) | data(analytics): add CryptoSlam for Avalanche | open |
-| [#4961](https://github.com/Chain-Love/chain-love/pull/4961) | data(analytics): add Google Cloud Blockchain Analytics for Avalanche | open |
-| [#4960](https://github.com/Chain-Love/chain-love/pull/4960) | data(services): add Superfluid for Avalanche | open |
-| [#4959](https://github.com/Chain-Love/chain-love/pull/4959) | data(mcpservers): add Arkham MCP for Avalanche | open |
-| [#4958](https://github.com/Chain-Love/chain-love/pull/4958) | data(mcpservers): add SQD Portal MCP for Avalanche | open |
-| [#4957](https://github.com/Chain-Love/chain-love/pull/4957) | data(services): add Kiln Validators for Avalanche | open |
-| [#4956](https://github.com/Chain-Love/chain-love/pull/4956) | data(services): add Chorus One Public Nodes for Avalanche | open |
-| [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
-| [#4936](https://github.com/Chain-Love/chain-love/pull/4936) | data(gnosis): correct the GetBlock rows and remove shared archive plans | open |
-| [#4935](https://github.com/Chain-Love/chain-love/pull/4935) | data(storages): add Autonomi for all-networks | open |
-| [#4934](https://github.com/Chain-Love/chain-love/pull/4934) | data(storages): add Autonomys Auto Drive for all-networks | open |
-| [#4933](https://github.com/Chain-Love/chain-love/pull/4933) | data(faucets): add Chainlink CCIP Test Tokens for Avalanche Fuji | open |
-| [#4932](https://github.com/Chain-Love/chain-love/pull/4932) | data(services): add Chainlink CRE CLI for Avalanche | open |
-| [#4931](https://github.com/Chain-Love/chain-love/pull/4931) | data(services): add CreateX for Avalanche | open |
-| [#4824](https://github.com/Chain-Love/chain-love/pull/4824) | docs(contributing): fix the dead pipx installation link | open |
-| [#4821](https://github.com/Chain-Love/chain-love/pull/4821) | data(filecoin): retire the ChainSafe Calibration DataCap faucet (FIP-0118) | open |
-| [#4820](https://github.com/Chain-Love/chain-love/pull/4820) | data(kaia): correct availableApis and inherited values on the GetBlock free plan | open |
-| [#4819](https://github.com/Chain-Love/chain-love/pull/4819) | data(algorand): correct availableApis on the Blockdaemon dedicated plans | open |
-| [#4818](https://github.com/Chain-Love/chain-love/pull/4818) | data(avalanche): correct availableApis on the NOWNodes free plan | open |
-| [#4817](https://github.com/Chain-Love/chain-love/pull/4817) | data(filecoin): correct tokensSupport and staking on the Atomic and MetaMask wallets | open |
-| [#4816](https://github.com/Chain-Love/chain-love/pull/4816) | data(somnia): correct tokensSupport on the MetaMask wallet | open |
-| [#4788](https://github.com/Chain-Love/chain-love/pull/4788) | data(xrpl): add the public XRPL servers listed on xrpl.org (Ripple, InFTF, Honeycluster, XRPL Labs) | closed unmerged |
-| [#4764](https://github.com/Chain-Love/chain-love/pull/4764) | data(ramps): add Bitnovo Ramp on Avalanche | open |
-| [#4763](https://github.com/Chain-Love/chain-love/pull/4763) | data(analytics): add Formo with Growth, Scale and Enterprise plans listed on Avalanche C-Chain and Fuji | open |
-| [#4762](https://github.com/Chain-Love/chain-love/pull/4762) | data(security): list MetaSleuth for Avalanche | open |
-| [#4761](https://github.com/Chain-Love/chain-love/pull/4761) | data(avalanche): list GeckoTerminal for Avalanche | open |
-| [#4760](https://github.com/Chain-Love/chain-love/pull/4760) | data(avalanche): add the Ultravioleta DAO x402 facilitator | open |
-| [#4759](https://github.com/Chain-Love/chain-love/pull/4759) | data(avalanche): add the Aave MCP server | open |
-| [#4758](https://github.com/Chain-Love/chain-love/pull/4758) | data(avalanche): add the KyberSwap MCP server | open |
-| [#4757](https://github.com/Chain-Love/chain-love/pull/4757) | data(storages): add ArDrive and its Turbo upload service | open |
-| [#4756](https://github.com/Chain-Love/chain-love/pull/4756) | data(storages): add the Lighthouse IPFS Walrus plans | open |
-| [#4755](https://github.com/Chain-Love/chain-love/pull/4755) | data(security): add MistTrack Premium plans for Avalanche | open |
-| [#4754](https://github.com/Chain-Love/chain-love/pull/4754) | data(avalanche): add Octav portfolio analytics with its five plans | open |
-| [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
-| [#4740](https://github.com/Chain-Love/chain-love/pull/4740) | data(security): drop source-language tokens from executionEnvironment (#3825) and set Public on Chimera | open |
-| [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
-| [#4520](https://github.com/Chain-Love/chain-love/pull/4520) | data(platforms): list Goldsky Compose on Avalanche and add Cogitus by Zeeve | open |
-| [#4519](https://github.com/Chain-Love/chain-love/pull/4519) | data(storages): add AIOZ Storage and AIOZ Pin from AIOZ Network to all-networks | open |
-| [#4518](https://github.com/Chain-Love/chain-love/pull/4518) | data(platforms): add Para embedded wallet plans on Avalanche | open |
-| [#4517](https://github.com/Chain-Love/chain-love/pull/4517) | data(storages): add Pinner IPFS pinning and hosting plans to all-networks | open |
-| [#4516](https://github.com/Chain-Love/chain-love/pull/4516) | data(analytics): add Cielo wallet tracker and Cielo API plans listed on Avalanche C-Chain | open |
-| [#4515](https://github.com/Chain-Love/chain-love/pull/4515) | data(analytics): add Birdeye with 11 Birdeye Data API plans listed on Avalanche C-Chain | open |
-| [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
-| [#4485](https://github.com/Chain-Love/chain-love/pull/4485) | Add registry rows for the mcpHQ and Optimism outreach PRs | **merged** |
-| [#4435](https://github.com/Chain-Love/chain-love/pull/4435) | Add registry rows for Harun's handed-over outreach and toolsdk-ai | **merged** |
-| [#4430](https://github.com/Chain-Love/chain-love/pull/4430) | data(wallets): native=FALSE on 7 multichain wallet offers, evm=TRUE on Coinomi and Zypto (per #3042, #3064) | open |
-| [#4429](https://github.com/Chain-Love/chain-love/pull/4429) | data(mcpservers): set planType to Public for 23 docs MCP servers that need no registration (2/2) | open |
-| [#4428](https://github.com/Chain-Love/chain-love/pull/4428) | data(mcpservers): set planType to Public for 20 docs MCP servers that need no registration (1/2) | open |
-| [#4422](https://github.com/Chain-Love/chain-love/pull/4422) | data(sdks): add Trust Wallet Core Swift, Android and WebAssembly libraries on Algorand, Filecoin and Avalanche | open |
-| [#4421](https://github.com/Chain-Love/chain-love/pull/4421) | data(mcpservers): add official Etherscan keyless, Chainbase Tops and CryptoQuant MCP servers | open |
-| [#4420](https://github.com/Chain-Love/chain-love/pull/4420) | data(wallets): add imKey Pro, Arculus, Hex Safe and Safeheron MPC Self-Custody | open |
-| [#4419](https://github.com/Chain-Love/chain-love/pull/4419) | data(mcpservers): add official Binance, Gate, Bybit and Kraken MCP servers | open |
-| [#4418](https://github.com/Chain-Love/chain-love/pull/4418) | data(sdks): add Envio HyperSync Node.js, Python and Rust clients on Somnia and Avalanche | open |
-| [#4416](https://github.com/Chain-Love/chain-love/pull/4416) | data(bridges): add Frax Mesh (Frax Finance) with Somnia and Avalanche listings | open |
-| [#4379](https://github.com/Chain-Love/chain-love/pull/4379) | fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow | **merged** |
-| [#4377](https://github.com/Chain-Love/chain-love/pull/4377) | data(providers): add 11 missing provider logos for Avalanche-listed providers | open |
-| [#4376](https://github.com/Chain-Love/chain-love/pull/4376) | data(avalanche): list Avalanche Explorer and Routescan on Fuji testnet | open |
-| [#4375](https://github.com/Chain-Love/chain-love/pull/4375) | data(avalanche): list 8 security offers from 6 maintained EVM tools on Avalanche C-Chain | open |
-| [#4374](https://github.com/Chain-Love/chain-love/pull/4374) | data(avalanche): add the UMA oracle listing on Avalanche C-Chain | open |
-| [#4373](https://github.com/Chain-Love/chain-love/pull/4373) | data(avalanche): add AvaCloud Starter and Pro plans by Ava Labs | closed unmerged |
-| [#4370](https://github.com/Chain-Love/chain-love/pull/4370) | data(security): add ChainGPT Smart Contract Auditor offers for Avalanche, Filecoin and Somnia | open |
-| [#4369](https://github.com/Chain-Love/chain-love/pull/4369) | data(security): add ExVul smart contract, chain and wallet audits and Web3 penetration testing to all-networks | open |
-| [#4368](https://github.com/Chain-Love/chain-love/pull/4368) | data(security): add SecureDApp Solidity Shield plans for Filecoin and Somnia | open |
-| [#4367](https://github.com/Chain-Love/chain-love/pull/4367) | data(security): add Formal Land formal verification services, rocq-of-rust and Garden | open |
-| [#4366](https://github.com/Chain-Love/chain-love/pull/4366) | data(security): add zeroShadow investigations, Torch packages and security consulting | open |
-| [#4365](https://github.com/Chain-Love/chain-love/pull/4365) | data(security): add Opsek operational security services and SEAL certification assessment | open |
-| [#4318](https://github.com/Chain-Love/chain-love/pull/4318) | data(services): add Cryptoworth crypto accounting on Algorand and Filecoin | open |
-| [#4317](https://github.com/Chain-Love/chain-love/pull/4317) | data(security): add HYDN smart contract audits, red team and pentest | open |
-| [#4316](https://github.com/Chain-Love/chain-love/pull/4316) | data(security): add Safe Edges smart contract, dApp, wallet, protocol and AI agent audits, pentesting, incident response and Bastion Security | open |
-| [#4315](https://github.com/Chain-Love/chain-love/pull/4315) | data(security): add ImmuneBytes Web3 security audits and fuzz testing consultancy to all-networks | open |
-| [#4292](https://github.com/Chain-Love/chain-love/pull/4292) | data(security): add Security Alliance (SEAL) 911 hotline, frameworks and wargames | open |
-| [#4291](https://github.com/Chain-Love/chain-love/pull/4291) | data(security): add TrustSec and yAudit audits, retainers, boosted audits and consulting | open |
-| [#4290](https://github.com/Chain-Love/chain-love/pull/4290) | data(security): add zkSecurity audits, incident response and zkao AI bug detection | open |
-| [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
-| [#4285](https://github.com/Chain-Love/chain-love/pull/4285) | data(sdks): add official Hardhat plugins documented for Somnia and Filecoin | open |
-| [#4284](https://github.com/Chain-Love/chain-love/pull/4284) | data(security): add Composable Security audit, threat modeling and consultation services to all-networks | open |
-| [#4283](https://github.com/Chain-Love/chain-love/pull/4283) | data(security): add Softstack audit, pentest and compliance security services to all-networks | open |
-| [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
-| [#4281](https://github.com/Chain-Love/chain-love/pull/4281) | data(security): add Neodyme smart contract and core blockchain audits, protocol design reviews and blockchain training | open |
-| [#4280](https://github.com/Chain-Love/chain-love/pull/4280) | data(security): add Shieldify security review and audit subscription | open |
-| [#4279](https://github.com/Chain-Love/chain-love/pull/4279) | data(security): add Olympix static analyzer, test generation, BugScout and BugPoCer | open |
-| [#4259](https://github.com/Chain-Love/chain-love/pull/4259) | data: correct Aleph, Livepeer and Dfns prices and complete Dfns SDK sources | open |
-| [#4258](https://github.com/Chain-Love/chain-love/pull/4258) | data(algorand): add the Algorand Randomness Beacon oracle (mainnet + testnet) | open |
-| [#4257](https://github.com/Chain-Love/chain-love/pull/4257) | data(analytics): add Coinalyze free futures data API, listed on Filecoin, Algorand and Somnia | open |
-| [#4256](https://github.com/Chain-Love/chain-love/pull/4256) | data(mcpservers): add official Santiment MCP connector and Token Terminal MCP server (Pro), listed on Algorand, Filecoin and Somnia | open |
-| [#4255](https://github.com/Chain-Love/chain-love/pull/4255) | data(storages): add StorX decentralized storage plans to all-networks | open |
-| [#4254](https://github.com/Chain-Love/chain-love/pull/4254) | data(security): add Auditware audits, Sentry, OpSec training and W3OS to all-networks | open |
-| [#4253](https://github.com/Chain-Love/chain-love/pull/4253) | data(mcpservers): add official GitBook docs MCP servers for Filecoin, Tinyman, Glassnode, DEX Screener, CryptoQuant, GetBlock and Stork | open |
-| [#4252](https://github.com/Chain-Love/chain-love/pull/4252) | data(analytics): add CoinGlass API plans, listed on Filecoin, Algorand and Somnia | open |
-| [#4230](https://github.com/Chain-Love/chain-love/pull/4230) | data(providers): fix moved, dead or wrong links in 18 provider rows and add 6 GitHub orgs | open |
-| [#4229](https://github.com/Chain-Love/chain-love/pull/4229) | data: point action buttons at pages that moved or were retired | open |
-| [#4228](https://github.com/Chain-Love/chain-love/pull/4228) | data(algorand): add txnDuck transaction builder to services | open |
-| [#4227](https://github.com/Chain-Love/chain-love/pull/4227) | data(storages): add QuickNode IPFS plans to all-networks | open |
-| [#4226](https://github.com/Chain-Love/chain-love/pull/4226) | data(analytics): add Codex API plans, listed on Somnia mainnet | open |
-| [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
-| [#4224](https://github.com/Chain-Love/chain-love/pull/4224) | data(security): add Zealynx Security and Savant Chat audit offers to all-networks | open |
-| [#4223](https://github.com/Chain-Love/chain-love/pull/4223) | data(security): add Adevar Labs audit, preaudit and security services to all-networks | open |
-| [#4222](https://github.com/Chain-Love/chain-love/pull/4222) | data(security): add Decurity and Pessimistic audit and security services to all-networks | open |
-| [#4204](https://github.com/Chain-Love/chain-love/pull/4204) | data(security): add Cyberscope and Sayfer audit, pentest and KYC offers to all-networks | open |
-| [#4203](https://github.com/Chain-Love/chain-love/pull/4203) | data(analytics): list the GeckoTerminal offer on Filecoin and Somnia | open |
-| [#4202](https://github.com/Chain-Love/chain-love/pull/4202) | data(algorand): add wen.tools no-code platform | open |
-| [#4158](https://github.com/Chain-Love/chain-love/pull/4158) | data(algorand): add ASA Stats portfolio analytics (free tier and 4 subscription plans) | open |
-| [#4157](https://github.com/Chain-Love/chain-love/pull/4157) | data(storages): add Hippius S3 and Drive plans to all-networks | open |
-| [#4156](https://github.com/Chain-Love/chain-love/pull/4156) | data(security): add Paladin and BailSec security services | open |
-| [#4095](https://github.com/Chain-Love/chain-love/pull/4095) | data(analytics): add Talos with its Coin Metrics data, listed on Algorand, Filecoin and Somnia | open |
-| [#3980](https://github.com/Chain-Love/chain-love/issues/3980) | Ramp Network is listed on Algorand and Mercuryo on Filecoin, but neither sells that network's asset | closed |
-| [#3979](https://github.com/Chain-Love/chain-love/issues/3979) | [DBIP] explorers mixes eight kinds of product with no field to tell them apart: 120 of 410 listings are not block explorers | open |
-| [#3978](https://github.com/Chain-Love/chain-love/pull/3978) | data(faucets): remove the LearnWeb3 faucet, suspended since August | **merged** |
-| [#3977](https://github.com/Chain-Love/chain-love/pull/3977) | data(ramps): list Guardarian on Algorand and Filecoin | closed unmerged |
-| [#3858](https://github.com/Chain-Love/chain-love/pull/3858) | data(algorand): add Folks Finance TestNet faucet | **merged** |
-| [#3857](https://github.com/Chain-Love/chain-love/pull/3857) | data(filecoin): list RedStone FIL/USD push feeds on mainnet and Calibration | **merged** |
-| [#3856](https://github.com/Chain-Love/chain-love/pull/3856) | data(explorers): remove tokenterminal-explorer, already listed under analytics | **merged** |
-| [#3855](https://github.com/Chain-Love/chain-love/pull/3855) | data(somnia): add Hyperlane Explorer for Somnia mainnet and testnet | closed unmerged |
-| [#3854](https://github.com/Chain-Love/chain-love/pull/3854) | data(somnia): list the Pinata storage plans used by the Somnia NFT metadata guide | closed unmerged |
-| [#3853](https://github.com/Chain-Love/chain-love/pull/3853) | data(filecoin): add Singularity data onboarding tool | closed unmerged |
-| [#3852](https://github.com/Chain-Love/chain-love/issues/3852) | 18 provider rows carry a Discord invite that no longer resolves | open |
-| [#3851](https://github.com/Chain-Love/chain-love/pull/3851) | fix(hooks): look for the venv interpreter where Windows puts it | **merged** |
-| [#3850](https://github.com/Chain-Love/chain-love/pull/3850) | data(providers): repair two dead Discord invites and normalise eleven link values | **merged** |
-| [#3849](https://github.com/Chain-Love/chain-love/pull/3849) | data(providers): fill 18 verified link cells and repoint one dead docs host | open |
-| [#3687](https://github.com/Chain-Love/chain-love/pull/3687) | data(sui): add Walrus decentralized storage | closed unmerged |
-| [#3577](https://github.com/Chain-Love/chain-love/pull/3577) | data(providers): fill 6 missing github organisations, matched by website domain (batch 1 of 1) | **merged** |
-| [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
-| [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
-| [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
-| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
-| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
-| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
-| [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
-| [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
-| [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
-| [#3303](https://github.com/Chain-Love/chain-love/issues/3303) | [DBIP] Clean 36 genuine duplicate JSON-list cells; preserve two positional QuickNode values | closed |
-| [#3302](https://github.com/Chain-Love/chain-love/issues/3302) | [DBIP] `historicalData` holds a word from the row's own slug in 20 rows, and the same file shows where that concept belongs | open |
-| [#3301](https://github.com/Chain-Love/chain-love/issues/3301) | [DBIP] References-Syntax says writing `null` prevents inheritance; the converter treats it exactly like a blank | closed |
-| [#3300](https://github.com/Chain-Love/chain-love/issues/3300) | [DBIP] Six category pages teach a `chain` column that does not exist in the offer masters, shifting every field after it | closed |
-| [#3299](https://github.com/Chain-Love/chain-love/issues/3299) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 7 tagged offers out of 804 | closed |
-| [#3293](https://github.com/Chain-Love/chain-love/issues/3293) | [DBIP] References-Syntax states that writing `null` blocks inheritance; running csv_to_json.py shows it inherits exactly like a blank, and the same paragraph says "provider" three times where it means "offer" | open |
-| [#3292](https://github.com/Chain-Love/chain-love/issues/3292) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 4 tagged offers out of 802 | closed |
-| [#3291](https://github.com/Chain-Love/chain-love/issues/3291) | [DBIP] The worked example on 13 of 14 category pages is shifted one column: 12 share a single cause, and SDKs currently teaches `starred = TBD` | closed |
-| [#3254](https://github.com/Chain-Love/chain-love/issues/3254) | [DBIP] Storage columns for `storages` (answering RFDBIP #433): it is the only category besides `services` with no columns of its own, and `toolType` reads `Storage` in all 41 rows | open |
-| [#3252](https://github.com/Chain-Love/chain-love/pull/3252) | Add Kaiko market data provider to analytics | open |
-| [#3251](https://github.com/Chain-Love/chain-love/pull/3251) | fix(offers): point 10 offer URLs at current destinations | open |
-| [#3250](https://github.com/Chain-Love/chain-love/pull/3250) | data(providers): consolidate 201 verified contact and social fields from five conflicting PRs | closed unmerged |
-| [#3240](https://github.com/Chain-Love/chain-love/issues/3240) | [DBIP] `planType` asks contributors to open a DBIP before adding a value; 13 arrived without one, and the undocumented spelling of `Pay-As-You-Go` now outnumbers the documented one 51 to 16 | open |
-| [#3239](https://github.com/Chain-Love/chain-love/issues/3239) | [DBIP] The classification guide defines 13 of 14 categories; the missing one is `services`, which Services.md calls the purgatory the guide is supposed to route t | closed |
-| [#3234](https://github.com/Chain-Love/chain-love/issues/3234) | [DBIP] `offer` is documented Blank: No but is empty in 1,228 of 1,460 canonical rows, leaving 138 providers with several unnamed offers | closed |
-| [#3212](https://github.com/Chain-Love/chain-love/issues/3212) | [DBIP] #584 was closed as completed in February; none of its four changes are in the tree | closed |
-| [#3156](https://github.com/Chain-Love/chain-love/issues/3156) | [DBIP] oracles and ramps are the only categories with no price column at all | closed |
-| [#3153](https://github.com/Chain-Love/chain-love/pull/3153) | data(algorand): add Biatec Scan explorer | open |
-| [#3152](https://github.com/Chain-Love/chain-love/pull/3152) | data(filecoin): add Forest Explorer USDFC faucet | **merged** |
-| [#3145](https://github.com/Chain-Love/chain-love/pull/3145) | Add Folks Feed Oracle price feeds for Algorand | closed unmerged |
-| [#3137](https://github.com/Chain-Love/chain-love/pull/3137) | List Dynamic's platform plans on Algorand | open |
-| [#3136](https://github.com/Chain-Love/chain-love/pull/3136) | data(providers): fill 14 verified contact and social fields on 12 providers | **merged** |
-| [#3135](https://github.com/Chain-Love/chain-love/pull/3135) | Add Faucet Trade and ZalalenA testnet faucets for Somnia Shannon | open |
-| [#2995](https://github.com/Chain-Love/chain-love/pull/2995) | data(solana): correct `technology` on 18 rows that declare EVM on a non-EVM chain | **merged** |
-| [#2993](https://github.com/Chain-Love/chain-love/pull/2993) | data(providers): fill 97 verified contact and social fields on 50 providers | closed unmerged |
-| [#2685](https://github.com/Chain-Love/chain-love/issues/2685) | [DBIP] starred sits after pricing in 6 explorers.csv listings and after additionalFeatures in the master and the other 72 | closed |
-| [#2684](https://github.com/Chain-Love/chain-love/issues/2684) | [DBIP] 36 of 42 services.csv network listings order planName before planType, against the master and the byte-identical storages schema | closed |
-| [#2683](https://github.com/Chain-Love/chain-love/issues/2683) | [DBIP] Normalize literal NULL/null sentinels in APIs, bridges and faucets | open |
-| [#2682](https://github.com/Chain-Love/chain-love/issues/2682) | [DBIP] wallets names its audit column `audit`; the three other audit-carrying categories name it `auditsPerformed` | open |
-| [#2681](https://github.com/Chain-Love/chain-love/issues/2681) | [DBIP] economicalSecurity/economicalSecurityNote misspell "economic security" in all 219 bridge and oracle files | open |
-| [#2638](https://github.com/Chain-Love/chain-love/pull/2638) | data(providers): fill missing contact and social fields (batch 4) | closed unmerged |
-| [#2637](https://github.com/Chain-Love/chain-love/pull/2637) | data(providers): fill missing contact and social fields (batch 3) | closed unmerged |
-| [#2636](https://github.com/Chain-Love/chain-love/pull/2636) | data(providers): fill missing contact and social fields (batch 2) | closed unmerged |
-| [#2635](https://github.com/Chain-Love/chain-love/pull/2635) | data(providers): fill missing contact and social fields (batch 1) | closed unmerged |
-| [#2554](https://github.com/Chain-Love/chain-love/issues/2554) | [DBIP] toolType is used as a closed vocabulary but never documented as one - 119 of 126 services cells sit outside its examples | open |
-| [#2553](https://github.com/Chain-Love/chain-love/issues/2553) | [Documentation] planType is a closed vocabulary that is missing the value #233 approved, and 93 cells sit outside it | closed |
-| [#2551](https://github.com/Chain-Love/chain-love/issues/2551) | [DBIP] The six columns #584 decided to remove are all still in the database, five months on | open |
-| [#2550](https://github.com/Chain-Love/chain-love/issues/2550) | [Documentation] providers.csv is the root table of the model and the only one with no Column Definitions page | open |
-| [#2537](https://github.com/Chain-Love/chain-love/pull/2537) | fix(offers): point 18 offer URLs at the destinations these providers moved to | closed unmerged |
-| [#2482](https://github.com/Chain-Love/chain-love/issues/2482) | [Documentation] The schema.json published in the wiki is 6 definitions and 22 columns behind the one the CI validates against | closed |
-| [#2481](https://github.com/Chain-Love/chain-love/issues/2481) | [DBIP] explorers is the only category that names the common price column `pricing` | open |
-| [#2480](https://github.com/Chain-Love/chain-love/issues/2480) | [DBIP] Three columns documented as never-blank are missing entirely from up to 9 of the 14 categories | closed |
-| [#2460](https://github.com/Chain-Love/chain-love/issues/2460) | [DBIP] The `github` column holds two different kinds of value | closed |
-| [#2458](https://github.com/Chain-Love/chain-love/pull/2458) | Add 9 missing provider logos; fix lunarcrush filename case | **merged** |
-| [#2457](https://github.com/Chain-Love/chain-love/pull/2457) | Add missing CDP Faucet networks and assets (Ethereum Sepolia, Solana Devnet, USDC/EURC/cbBTC) | open |
-| [#2456](https://github.com/Chain-Love/chain-love/pull/2456) | Add Ripio and Bitnob to ramps (LATAM / Africa) | open |
-| [#2455](https://github.com/Chain-Love/chain-love/pull/2455) | Add Flipside, Amberdata and Kaiko analytics providers | closed unmerged |
-| [#2454](https://github.com/Chain-Love/chain-love/pull/2454) | Add Solscan, Starkscan and Voyager block explorers | open |
-| [#2453](https://github.com/Chain-Love/chain-love/pull/2453) | Add Sia and Walrus decentralized storage networks | **merged** |
-| [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
-| [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
-| [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
-| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
-| [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
-| [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
-| [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
-| [#2443](https://github.com/Chain-Love/chain-love/pull/2443) | Remove Dapp Pocket: domain lapsed and now redirects to unrelated content | **merged** |
-| [#1989](https://github.com/Chain-Love/chain-love/pull/1989) | Fix OMNIA website links | **merged** |
-| [#1988](https://github.com/Chain-Love/chain-love/pull/1988) | Remove sunset Blocknative API listings | **merged** |
-| [#1987](https://github.com/Chain-Love/chain-love/pull/1987) | Fix Altitude links | **merged** |
-| [#1986](https://github.com/Chain-Love/chain-love/pull/1986) | Fix Umbria bridge links | **merged** |
-| [#1985](https://github.com/Chain-Love/chain-love/pull/1985) | Fix Gate Web3 wallet links | **merged** |
-| [#1984](https://github.com/Chain-Love/chain-love/pull/1984) | Fix Uniblock JSON-RPC docs links | **merged** |
-| [#1983](https://github.com/Chain-Love/chain-love/pull/1983) | Update Chainbase Chain RPC links | **merged** |
-| [#1982](https://github.com/Chain-Love/chain-love/pull/1982) | Remove unavailable Cookbook MCP listing | **merged** |
-| [#1981](https://github.com/Chain-Love/chain-love/pull/1981) | Remove unsupported Banxa MCP listing | **merged** |
-| [#1979](https://github.com/Chain-Love/chain-love/pull/1979) | Fix LlamaNodes premium links | **merged** |
-| [#1978](https://github.com/Chain-Love/chain-love/pull/1978) | Remove decommissioned Hashport bridge listings | **merged** |
-| [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
-| [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
-| [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
-| [#1938](https://github.com/Chain-Love/chain-love/pull/1938) | Add third MCP server listing link batch | closed unmerged |
-| [#1937](https://github.com/Chain-Love/chain-love/pull/1937) | Add second MCP server listing link batch | closed unmerged |
-| [#1936](https://github.com/Chain-Love/chain-love/pull/1936) | Add MCP server listing links | closed unmerged |
-| [#1935](https://github.com/Chain-Love/chain-love/pull/1935) | Add eighth wallet listing link batch | closed unmerged |
-| [#1934](https://github.com/Chain-Love/chain-love/pull/1934) | Add seventh wallet listing link batch | closed unmerged |
-| [#1933](https://github.com/Chain-Love/chain-love/pull/1933) | Add sixth wallet listing link batch | closed unmerged |
-| [#1932](https://github.com/Chain-Love/chain-love/pull/1932) | Add fifth wallet listing link batch | closed unmerged |
-| [#1931](https://github.com/Chain-Love/chain-love/pull/1931) | Add fourth wallet listing link batch | closed unmerged |
-| [#1930](https://github.com/Chain-Love/chain-love/pull/1930) | Add third wallet listing link batch | closed unmerged |
-| [#1929](https://github.com/Chain-Love/chain-love/pull/1929) | Add more wallet listing links | closed unmerged |
-| [#1928](https://github.com/Chain-Love/chain-love/pull/1928) | Add core wallet listing links | closed unmerged |
-| [#1927](https://github.com/Chain-Love/chain-love/pull/1927) | Add platform listing action links | closed unmerged |
-| [#1926](https://github.com/Chain-Love/chain-love/pull/1926) | Add Aleph and Filebase storage listing action links | closed unmerged |
-| [#1925](https://github.com/Chain-Love/chain-love/pull/1925) | Add Lighthouse storage listing action links | closed unmerged |
-| [#1924](https://github.com/Chain-Love/chain-love/pull/1924) | Add Crust and Pinata storage listing action links | closed unmerged |
-| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
-| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
-
-## zerocracy/pages-action
-
-| | Title | State |
-| --- | --- | --- |
-| [#1720](https://github.com/zerocracy/pages-action/pull/1720) | #1719 Keep a custom judges executable path intact across entry dispatch | **merged** |
-| [#1719](https://github.com/zerocracy/pages-action/issues/1719) | Running entry fixtures from a checkout with spaces splits the judges executable path | closed |
-| [#1718](https://github.com/zerocracy/pages-action/pull/1718) | #1717 Keep the report body visible when its embedded stylesheet is empty | **merged** |
-| [#1717](https://github.com/zerocracy/pages-action/issues/1717) | An empty embedded stylesheet produces a blank browser page even though the Vitals transform succeeds | closed |
-| [#1716](https://github.com/zerocracy/pages-action/pull/1716) | #1715 Select the most recent finite observation per metric and week | open |
-| [#1715](https://github.com/zerocracy/pages-action/issues/1715) | A late non-finite sample removes an earlier usable measurement from the weekly chart | open |
-| [#1714](https://github.com/zerocracy/pages-action/pull/1714) | #1713 Track the Vitals page and SVG badge as outputs of each local fixture | **merged** |
-| [#1713](https://github.com/zerocracy/pages-action/issues/1713) | Rebuilding a local HTML fixture succeeds while its removed Vitals or badge output stays missing | closed |
-| [#1712](https://github.com/zerocracy/pages-action/pull/1712) | #1711 Expose the plotted weekly measurements in a native HTML table | open |
-| [#1711](https://github.com/zerocracy/pages-action/issues/1711) | Weekly QoS, QoD and EVA measurements cannot be read when the chart scripts are unavailable | open |
-| [#1710](https://github.com/zerocracy/pages-action/pull/1710) | #1709 Resolve the action directory against the invocation directory independently of CDPATH | **merged** |
-| [#1709](https://github.com/zerocracy/pages-action/issues/1709) | An explicit relative action directory is resolved inside the input workspace before judges update | closed |
-| [#1708](https://github.com/zerocracy/pages-action/pull/1708) | #1707 Read scalar repository metadata consistently when a fact has multiple values | **merged** |
-| [#1707](https://github.com/zerocracy/pages-action/issues/1707) | A repository detail with multiple stored values produces a nonexistent link and inflated counters in Vitals | closed |
-| [#1706](https://github.com/zerocracy/pages-action/pull/1706) | #1705 Index award identities by the same scalar account ID as their reconciliations | open |
-| [#1705](https://github.com/zerocracy/pages-action/issues/1705) | The awards report can assign a multi-valued contributor ID to someone else and repeatedly scans the identity history | open |
-| [#1704](https://github.com/zerocracy/pages-action/pull/1704) | #1703 Make award and payout details readable with JavaScript disabled | open |
-| [#1703](https://github.com/zerocracy/pages-action/issues/1703) | A static Vitals page opened with JavaScript disabled hides every award reason, source link and payout | open |
-| [#1702](https://github.com/zerocracy/pages-action/pull/1702) | #1701 Keep week headers visible above Dimensions of Terrain measurements on narrow screens | open |
-| [#1701](https://github.com/zerocracy/pages-action/issues/1701) | The Dimensions of Terrain table hides the weeks of its measurements on narrow screens | open |
-| [#1700](https://github.com/zerocracy/pages-action/pull/1700) | #1699 Announce a successful badge copy in the vitals report | open |
-| [#1699](https://github.com/zerocracy/pages-action/issues/1699) | Copying badge Markdown provides no accessible success message | open |
-| [#1698](https://github.com/zerocracy/pages-action/pull/1698) | #1697 Look up historical names only when a report recipient needs one | open |
-| [#1697](https://github.com/zerocracy/pages-action/issues/1697) | Repeated report enrichment reads and sorts the entire identity history even when every award already has a login | open |
-| [#1696](https://github.com/zerocracy/pages-action/pull/1696) | #1695 Forward a job cancellation to the active report renderer | open |
-| [#1695](https://github.com/zerocracy/pages-action/issues/1695) | Cancelling report generation during a Saxon transform or HTML minification leaves the renderer working | open |
-| [#1694](https://github.com/zerocracy/pages-action/pull/1694) | #1693 Update the README example from the latest published release | **merged** |
-| [#1693](https://github.com/zerocracy/pages-action/issues/1693) | The README can recommend a Git tag that has never been published as a stable release | closed |
-| [#1692](https://github.com/zerocracy/pages-action/pull/1692) | #1691 Keep repository facts when a refresh returns their existing metadata | open |
-| [#1691](https://github.com/zerocracy/pages-action/issues/1691) | Refreshing identical repository metadata replaces its fact and attributes it to a later report job | open |
-| [#1690](https://github.com/zerocracy/pages-action/pull/1690) | #1689 Escape Markdown delimiters in the published badge destinations | open |
-| [#1689](https://github.com/zerocracy/pages-action/issues/1689) | A literal parenthesis in the report base URL breaks the badge copied into a GitHub README | open |
-| [#1688](https://github.com/zerocracy/pages-action/pull/1688) | #1687 Skip the release lookup when an adless report has no update banner | **merged** |
-| [#1687](https://github.com/zerocracy/pages-action/issues/1687) | Adless reports query the latest GitHub release even though they never display its result | closed |
-| [#1686](https://github.com/zerocracy/pages-action/pull/1686) | #1685 Preserve the proportions of wide project logos in narrow Vitals headers | **merged** |
-| [#1685](https://github.com/zerocracy/pages-action/issues/1685) | Wide PNG project logos are squeezed horizontally in narrow Vitals headers | closed |
-| [#1684](https://github.com/zerocracy/pages-action/pull/1684) | #1683 Build the Docker smoke-test fixture without installing the renderer on the host | **merged** |
-| [#1683](https://github.com/zerocracy/pages-action/issues/1683) | The Docker smoke test fails before creating its fixture when the host cannot download XML Resolver | closed |
-| [#1682](https://github.com/zerocracy/pages-action/pull/1682) | #1681 Keep the current assessment summary when its text, date and count match | **merged** |
-| [#1681](https://github.com/zerocracy/pages-action/issues/1681) | Rendering identical assessments replaces the assessment summary and records a new job even when its sources are identical | closed |
-| [#1680](https://github.com/zerocracy/pages-action/pull/1680) | #1679 Attribute awards and reconciliations to accounts within their source | open |
-| [#1679](https://github.com/zerocracy/pages-action/issues/1679) | GitHub and GitLab users with the same numeric account ID share one award row and payable balance | open |
-| [#1678](https://github.com/zerocracy/pages-action/pull/1678) | Deduplicate repository IDs as the facts are read | **merged** |
-| [#1677](https://github.com/zerocracy/pages-action/pull/1677) | Calculate award dates only for facts that contain an award | open |
-| [#1676](https://github.com/zerocracy/pages-action/pull/1676) | Group terrain observations by week before calculating table cells | **merged** |
-| [#1675](https://github.com/zerocracy/pages-action/pull/1675) | Share the chronological week order across chart axes and series | **merged** |
-| [#1674](https://github.com/zerocracy/pages-action/pull/1674) | Stream the exact log from a failed entry test | open |
-| [#1673](https://github.com/zerocracy/pages-action/pull/1673) | Find each metric’s normalization baseline during the chronological pass | **merged** |
-| [#1672](https://github.com/zerocracy/pages-action/pull/1672) | Read just the report metadata when preparing the Actions summary | open |
-| [#1671](https://github.com/zerocracy/pages-action/pull/1671) | #1670 Anchor the local ESLint installation to the pages-action checkout | **merged** |
-| [#1670](https://github.com/zerocracy/pages-action/issues/1670) | make install puts the local ESLint dependency into an unrelated parent npm project | closed |
-| [#1669](https://github.com/zerocracy/pages-action/pull/1669) | Preserve selected report text across relative-time refreshes | **merged** |
-| [#1668](https://github.com/zerocracy/pages-action/pull/1668) | #1667 Show the weekly values of the selected Vitals chart line | **merged** |
-| [#1667](https://github.com/zerocracy/pages-action/issues/1667) | Keyboard users can select Vitals chart lines but cannot read their weekly values | closed |
-| [#1666](https://github.com/zerocracy/pages-action/pull/1666) | #1665 Install HTML Tidy directly when the Linux build already runs as root | **merged** |
-| [#1665](https://github.com/zerocracy/pages-action/issues/1665) | make install cannot install HTML Tidy in a root Debian environment without sudo | closed |
-| [#1664](https://github.com/zerocracy/pages-action/pull/1664) | Give the standalone award badge one accessible name and score | open |
-| [#1663](https://github.com/zerocracy/pages-action/pull/1663) | Show the points and source for awards before the first visible week | closed unmerged |
-| [#1662](https://github.com/zerocracy/pages-action/pull/1662) | Make links and status text distinguishable in the vitals report | open |
-| [#1661](https://github.com/zerocracy/pages-action/pull/1661) | Expose the report header, main content and footer to landmark navigation | open |
-| [#1660](https://github.com/zerocracy/pages-action/pull/1660) | Identify the measurement for each row of the weekly terrain report | open |
-| [#1659](https://github.com/zerocracy/pages-action/pull/1659) | Honor reduced motion when displaying and updating report charts | open |
-| [#1658](https://github.com/zerocracy/pages-action/pull/1658) | Resolve custom social preview images against the published report directory | open |
-| [#1657](https://github.com/zerocracy/pages-action/pull/1657) | Make the badge copy control work with Space and describe its action | **merged** |
-| [#1656](https://github.com/zerocracy/pages-action/pull/1656) | #1655 Exclude retired identity records when resolving award logins | open |
-| [#1655](https://github.com/zerocracy/pages-action/issues/1655) | Retired identity observations override active contributor logins in the awards report | open |
-| [#1654](https://github.com/zerocracy/pages-action/pull/1654) | #1653 Render local and Docker fixtures from private working copies | open |
-| [#1653](https://github.com/zerocracy/pages-action/issues/1653) | Running the Docker fixture changes the data exported by the next local fixture build | open |
-| [#1652](https://github.com/zerocracy/pages-action/pull/1652) | #1651 Validate the value used to normalize each scalar metric | **merged** |
-| [#1651](https://github.com/zerocracy/pages-action/issues/1651) | An unused non-finite value drops an otherwise valid scalar QoS metric from the chart | closed |
-| [#1650](https://github.com/zerocracy/pages-action/pull/1650) | #1649 Rebuild a missing Docker image before running the build fixture | **merged** |
-| [#1649](https://github.com/zerocracy/pages-action/issues/1649) | make entry cannot recover after the locally built Docker image is pruned | closed |
-| [#1648](https://github.com/zerocracy/pages-action/pull/1648) | #1647 Validate the generated SVG without enabling HTTP connections | **merged** |
-| [#1647](https://github.com/zerocracy/pages-action/issues/1647) | The standalone SVG badge validation raises NameError before reading a valid local SVG | closed |
-| [#1646](https://github.com/zerocracy/pages-action/pull/1646) | #1645 Stop Vitals publication if a required browser asset cannot be read | **merged** |
-| [#1645](https://github.com/zerocracy/pages-action/issues/1645) | An unreadable stylesheet or JavaScript bundle is published as an empty inline asset | closed |
-| [#1644](https://github.com/zerocracy/pages-action/pull/1644) | #1643 Use one nonblank login from multi-valued identity names | **merged** |
-| [#1643](https://github.com/zerocracy/pages-action/issues/1643) | An identity with multiple name values yields a missing award login or a profile URL combining several handles | closed |
-| [#1642](https://github.com/zerocracy/pages-action/pull/1642) | #1641 Keep the existing bylaws fact when the policy HTML is unchanged | **merged** |
-| [#1641](https://github.com/zerocracy/pages-action/issues/1641) | Publishing unchanged bylaws records a deletion and insertion on every run | closed |
-| [#1640](https://github.com/zerocracy/pages-action/pull/1640) | #1639 Handle service-unavailable responses from the online HTML validator | open |
-| [#1639](https://github.com/zerocracy/pages-action/issues/1639) | The optional online HTML check fails the entire make job when the W3C service returns HTTP 503 | open |
-| [#1638](https://github.com/zerocracy/pages-action/pull/1638) | #1637 Rebuild the Vitals JavaScript bundle after a source file is removed | **merged** |
-| [#1637](https://github.com/zerocracy/pages-action/issues/1637) | Removing a browser script leaves its old code in target/js/main.js after make assets | closed |
-| [#1636](https://github.com/zerocracy/pages-action/pull/1636) | #1635 Include the extension-only factbase in automatic discovery | **merged** |
-| [#1635](https://github.com/zerocracy/pages-action/issues/1635) | Auto-detection misses a factbase named .fb and silently selects a different file if both exist | closed |
-| [#1634](https://github.com/zerocracy/pages-action/pull/1634) | #1633 Check only artifacts produced by the current Docker fixture run | **merged** |
-| [#1633](https://github.com/zerocracy/pages-action/issues/1633) | make verify accepts a badge left by an earlier Docker run when the current run omits it | closed |
-| [#1632](https://github.com/zerocracy/pages-action/pull/1632) | #1631 Keep entry scripts from consuming the discovery stream | open |
-| [#1631](https://github.com/zerocracy/pages-action/issues/1631) | An entry that reads standard input consumes later test paths and leaves make entries green | open |
-| [#1621](https://github.com/zerocracy/pages-action/pull/1621) | #1613 Include the average reward in the Vitals badge text alternative | **merged** |
-| [#1620](https://github.com/zerocracy/pages-action/pull/1620) | #1612 Expose the open and closed state of award details | **merged** |
-| [#1619](https://github.com/zerocracy/pages-action/pull/1619) | #1611 Normalize the configured day count before building the awards window | open |
-| [#1618](https://github.com/zerocracy/pages-action/pull/1618) | #1610 Sort weekly payout entries by their recorded instants | open |
-| [#1617](https://github.com/zerocracy/pages-action/pull/1617) | #1608 Check the denominator used by each earned-value index | open |
-| [#1616](https://github.com/zerocracy/pages-action/pull/1616) | #1607 Check for a source factbase collision before generating reports | open |
-| [#1615](https://github.com/zerocracy/pages-action/pull/1615) | #1603 Separate the report from existing Markdown in the step summary | open |
-| [#1614](https://github.com/zerocracy/pages-action/pull/1614) | #1601 Use the public Pages URL fallback only for GitHub.com repositories | open |
-| [#1613](https://github.com/zerocracy/pages-action/issues/1613) | The Vitals discipline badge hides the average reward from its text alternative | closed |
-| [#1612](https://github.com/zerocracy/pages-action/issues/1612) | The award-details link does not expose whether its rows are expanded | closed |
-| [#1611](https://github.com/zerocracy/pages-action/issues/1611) | Whitespace in days_of_running_balance prevents the awards window from rendering | open |
-| [#1610](https://github.com/zerocracy/pages-action/issues/1610) | Multiple payouts in a weekly cell appear in import order instead of transaction order | open |
-| [#1609](https://github.com/zerocracy/pages-action/pull/1609) | #1599 Drop cached repositories after their last source reference disappears | open |
-| [#1608](https://github.com/zerocracy/pages-action/issues/1608) | A zero in a later cost or planned-value entry hides a valid earned-value chart index | open |
-| [#1607](https://github.com/zerocracy/pages-action/issues/1607) | Publishing to the source directory can replace the input factbase with its XML dump | open |
-| [#1606](https://github.com/zerocracy/pages-action/pull/1606) | #1598 Identify award recipients by account ID when their login is unavailable | open |
-| [#1605](https://github.com/zerocracy/pages-action/pull/1605) | #1597 Select the first nonblank text value of an assessment | open |
-| [#1604](https://github.com/zerocracy/pages-action/pull/1604) | #1596 Check the truth value of report fixture XPath assertions | open |
-| [#1603](https://github.com/zerocracy/pages-action/issues/1603) | Appending a report to an unterminated summary line can leave its figures inside a code fence | open |
-| [#1602](https://github.com/zerocracy/pages-action/pull/1602) | #1595 Require nonempty generated artifacts in Docker verification | open |
-| [#1601](https://github.com/zerocracy/pages-action/issues/1601) | Reports from an enterprise GitHub host advertise an unrelated github.io publication URL | open |
-| [#1600](https://github.com/zerocracy/pages-action/pull/1600) | #1594 Propagate HTML Tidy execution failures while allowing warnings | open |
-| [#1599](https://github.com/zerocracy/pages-action/issues/1599) | A removed repository stays in the report because its cached details reference themselves | open |
-| [#1598](https://github.com/zerocracy/pages-action/issues/1598) | An award with only a contributor ID links to the GitHub home page | open |
-| [#1597](https://github.com/zerocracy/pages-action/issues/1597) | A blank first text value hides a later nonblank assessment in the same fact | open |
-| [#1596](https://github.com/zerocracy/pages-action/issues/1596) | A false boolean XPath in a report fixture passes make validation | open |
-| [#1595](https://github.com/zerocracy/pages-action/issues/1595) | make verify accepts a zero-byte SVG badge as a complete Docker output | open |
-| [#1594](https://github.com/zerocracy/pages-action/issues/1594) | Make treats an unavailable HTML validator as a successful check | open |
-| [#1587](https://github.com/zerocracy/pages-action/pull/1587) | #1586 Add keyboard controls for chart-line visibility in Vitals | **merged** |
-| [#1586](https://github.com/zerocracy/pages-action/issues/1586) | Keyboard users cannot show a hidden series in the Quantity of Deliverables chart | closed |
-| [#1585](https://github.com/zerocracy/pages-action/pull/1585) | #1584 Run CSS validation without the renderer JARs | **merged** |
-| [#1584](https://github.com/zerocracy/pages-action/issues/1584) | CSS validation stops before compiling stylesheets when XML Resolver is unavailable | closed |
-| [#1583](https://github.com/zerocracy/pages-action/pull/1583) | #1581 Keep an unchanged normalized sample when its average is unusable | **merged** |
-| [#1582](https://github.com/zerocracy/pages-action/pull/1582) | #1580 Check the source of each repository counter in the vitals report | **merged** |
-| [#1581](https://github.com/zerocracy/pages-action/issues/1581) | normalize-metrics rewrites an unchanged raw-sample fact when its average is unusable | closed |
-| [#1580](https://github.com/zerocracy/pages-action/issues/1580) | Repository rendering tests accept the open-issue count under the fork label | closed |
-| [#1579](https://github.com/zerocracy/pages-action/pull/1579) | #1578: publish reports from read-only factbases | open |
-| [#1578](https://github.com/zerocracy/pages-action/issues/1578) | Publishing a read-only factbase fails during enrichment and leaves the output empty | open |
-| [#1572](https://github.com/zerocracy/pages-action/issues/1572) | Changing the Actions summary writer leaves the local Docker image marked up to date | closed |
-| [#1569](https://github.com/zerocracy/pages-action/pull/1569) | #1568: Scope GitHub repository lookups and links to their source | open |
-| [#1568](https://github.com/zerocracy/pages-action/issues/1568) | GitHub repository IDs are looked up without checking the fact's source | open |
-| [#1566](https://github.com/zerocracy/pages-action/pull/1566) | #1565: Show the observation date of each weekly chart point | open |
-| [#1565](https://github.com/zerocracy/pages-action/issues/1565) | Hovering an earlier weekly metric shows the date of a different observation | open |
-| [#1564](https://github.com/zerocracy/pages-action/pull/1564) | #1563: Include every repository ID referenced by a fact | **merged** |
-| [#1563](https://github.com/zerocracy/pages-action/issues/1563) | The repository list drops all but the first repository referenced by a fact | closed |
-| [#1562](https://github.com/zerocracy/pages-action/pull/1562) | #1561: Select the most recent recorded login when identity facts are absent | **merged** |
-| [#1561](https://github.com/zerocracy/pages-action/issues/1561) | Out-of-order awards link to a contributor’s old GitHub login | closed |
-| [#1560](https://github.com/zerocracy/pages-action/pull/1560) | #1559: Keep rendering bylaws when an award formula has incomplete syntax | open |
-| [#1559](https://github.com/zerocracy/pages-action/issues/1559) | An incomplete award formula stops Vitals from publishing the other bylaws | open |
-| [#1558](https://github.com/zerocracy/pages-action/pull/1558) | #1557: Expand details for the selected contributor identity | **merged** |
-| [#1557](https://github.com/zerocracy/pages-action/issues/1557) | Award details from two contributors with the same login expand together | closed |
-| [#1556](https://github.com/zerocracy/pages-action/pull/1556) | #1555: Use raw QoS samples when their reported average is unusable | **merged** |
-| [#1555](https://github.com/zerocracy/pages-action/issues/1555) | An unusable reported average hides valid raw QoS samples | closed |
-| [#1554](https://github.com/zerocracy/pages-action/pull/1554) | #1553: Render indented award policies in bylaws | **merged** |
-| [#1553](https://github.com/zerocracy/pages-action/issues/1553) | Valid indented award policies are missing from the generated bylaws | closed |
-| [#1552](https://github.com/zerocracy/pages-action/pull/1552) | #1551: Count named contributors without IDs in Vitals descriptions | **merged** |
-| [#1551](https://github.com/zerocracy/pages-action/issues/1551) | Vitals descriptions omit named contributors whose award records have no account ID | closed |
-| [#1541](https://github.com/zerocracy/pages-action/pull/1541) | #1537 Keep a known login when a later identity has no name | **merged** |
-| [#1540](https://github.com/zerocracy/pages-action/pull/1540) | #1536 Count complete UTC months independently of the viewer time zone | **merged** |
-| [#1539](https://github.com/zerocracy/pages-action/pull/1539) | #1535 Record the image ID during the build that tags pages-action | **merged** |
-| [#1538](https://github.com/zerocracy/pages-action/pull/1538) | #1530 Trim newline whitespace around comma-separated dump columns | **merged** |
-| [#1537](https://github.com/zerocracy/pages-action/issues/1537) | A nameless identity record erases a known contributor login in the awards table | closed |
-| [#1536](https://github.com/zerocracy/pages-action/issues/1536) | The month-end relative-time example from #969 still miscounts west of UTC | closed |
-| [#1535](https://github.com/zerocracy/pages-action/issues/1535) | The Docker recipe builds the image twice just to record the image ID | closed |
-| [#1534](https://github.com/zerocracy/pages-action/pull/1534) | #1529 Check publication destinations before replacing the previous report | **merged** |
-| [#1533](https://github.com/zerocracy/pages-action/pull/1533) | #1528 Verify all six documented Docker outputs | **merged** |
-| [#1532](https://github.com/zerocracy/pages-action/pull/1532) | #1526 Omit unavailable repository figures from the vitals list | **merged** |
-| [#1531](https://github.com/zerocracy/pages-action/pull/1531) | #1522 Keep equal instants in one weekly chart bucket | open |
-| [#1530](https://github.com/zerocracy/pages-action/issues/1530) | A multiline comma-separated columns list passes a newline as part of a property name | closed |
-| [#1529](https://github.com/zerocracy/pages-action/issues/1529) | A directory in place of an output file leaves a partially replaced report | closed |
-| [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | closed |
-| [#1527](https://github.com/zerocracy/pages-action/pull/1527) | Handle overflow when computing earned-value ratios | **merged** |
-| [#1526](https://github.com/zerocracy/pages-action/issues/1526) | Repositories with partial metadata show empty star, fork and issue counts | closed |
-| [#1525](https://github.com/zerocracy/pages-action/pull/1525) | Keep valid timestamps when a fact has an invalid when value | open |
-| [#1524](https://github.com/zerocracy/pages-action/pull/1524) | #909 Track Saxon-HE as a Maven dependency in Renovate | open |
-| [#1523](https://github.com/zerocracy/pages-action/pull/1523) | #700 Keep the awards week headers visible on scroll | open |
-| [#1522](https://github.com/zerocracy/pages-action/issues/1522) | The QoS chart puts equal instants into different weeks when their offsets differ | open |
-| [#1521](https://github.com/zerocracy/pages-action/issues/1521) | Finite earned-value amounts can overflow the CPI or SPI and abort vitals rendering | closed |
-| [#1520](https://github.com/zerocracy/pages-action/issues/1520) | A mixed valid and malformed when property aborts the vitals transform | open |
-| [#1477](https://github.com/zerocracy/pages-action/pull/1477) | fix(#1178): track pinned npm build tools with Renovate | open |
-| [#1476](https://github.com/zerocracy/pages-action/pull/1476) | Append the published vitals figures to the Actions summary | **merged** |
-| [#1475](https://github.com/zerocracy/pages-action/pull/1475) | Publish the vitals figures as a JSON summary | open |
-| [#1474](https://github.com/zerocracy/pages-action/pull/1474) | Use the published vitals report as its canonical URL | **merged** |
-| [#1473](https://github.com/zerocracy/pages-action/pull/1473) | Use the project logo for adless social previews | **merged** |
-| [#1472](https://github.com/zerocracy/pages-action/pull/1472) | Limit contributor-name writes to awards and reconciliations | **merged** |
-| [#1471](https://github.com/zerocracy/pages-action/pull/1471) | Test bylaws selection with a non-HR PMP before HR | **merged** |
-| [#1462](https://github.com/zerocracy/pages-action/pull/1462) | #1433: invalidate the Docker image when a source is deleted | open |
-| [#1361](https://github.com/zerocracy/pages-action/pull/1361) | #1356: round decimal halves away from zero | **merged** |
+Generated automatically on 2026-12-12. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#3449](https://github.com/zerocracy/judges-action/pull/3449) | #3448 Record same-second removals of issue assignees | open |
+| [#3448](https://github.com/zerocracy/judges-action/issues/3448) | A same-second removal leaves an issue assignment active | open |
+| [#3447](https://github.com/zerocracy/judges-action/issues/3447) | Overlapping workflow runs across a quality window can yield a negative repair time | closed |
+| [#3446](https://github.com/zerocracy/judges-action/pull/3446) | #2929 Keep pull measurements pending when repository lookup times out | open |
+| [#3445](https://github.com/zerocracy/judges-action/pull/3445) | #3443 Reconcile repeated active pull closures into one merge | open |
+| [#3444](https://github.com/zerocracy/judges-action/pull/3444) | #3442 Give deferred quality collectors a turn within the per-fact budget | open |
+| [#3443](https://github.com/zerocracy/judges-action/issues/3443) | Two active closures of the same pull request become two merge facts during repair | open |
+| [#3442](https://github.com/zerocracy/judges-action/issues/3442) | An unavailable quality metric consumes every cycle when the per-fact budget is one | open |
+| [#3441](https://github.com/zerocracy/judges-action/pull/3441) | #3440 Separate the run heading from earlier step summary text | open |
+| [#3440](https://github.com/zerocracy/judges-action/issues/3440) | A run heading joins the previous text in a step summary without a trailing newline | open |
+| [#3439](https://github.com/zerocracy/judges-action/pull/3439) | #3437 Defer historical service and deliverable metrics until each coverage window closes | open |
+| [#3438](https://github.com/zerocracy/judges-action/pull/3438) | #3436 Preserve caller time offsets when recording coverage windows | open |
+| [#3437](https://github.com/zerocracy/judges-action/issues/3437) | Historical quality and quantity runs measure future coverage windows before they end | open |
+| [#3436](https://github.com/zerocracy/judges-action/issues/3436) | Coverage scheduling leaves an incomplete window when the observation time has a frozen offset | open |
+| [#3435](https://github.com/zerocracy/judges-action/pull/3435) | #3432 Count release changes once across consecutive windows | open |
+| [#3434](https://github.com/zerocracy/judges-action/pull/3434) | #2924 Count workflow runs once across adjacent sampling windows | open |
+| [#3433](https://github.com/zerocracy/judges-action/pull/3433) | #3430 Exclude workflow successes completed before the failure | open |
+| [#3432](https://github.com/zerocracy/judges-action/issues/3432) | A release published at a shared QoS window boundary contributes its size twice | open |
+| [#3431](https://github.com/zerocracy/judges-action/pull/3431) | #3429 Measure the first qualifying issue triage label | open |
+| [#3430](https://github.com/zerocracy/judges-action/issues/3430) | Concurrent runs can give a failed workflow a negative time to repair | open |
+| [#3429](https://github.com/zerocracy/judges-action/issues/3429) | An early label hides a later qualifying issue triage in the QoS sample | open |
+| [#3428](https://github.com/zerocracy/judges-action/pull/3428) | #2435 Compute the build success rate on each repository default branch | **merged** |
+| [#3427](https://github.com/zerocracy/judges-action/pull/3427) | #2437 Count pushed commits when GitHub reports zero repository size | **merged** |
+| [#3426](https://github.com/zerocracy/judges-action/pull/3426) | Verify single-page GitHub searches against real pagination links | open |
+| [#3425](https://github.com/zerocracy/judges-action/pull/3425) | Exercise metric timestamp collection at the GitHub quota boundary | open |
+| [#3424](https://github.com/zerocracy/judges-action/pull/3424) | Exercise quality-of-service metrics and rate decisions over GitHub HTTP | open |
+| [#3423](https://github.com/zerocracy/judges-action/pull/3423) | Exercise GitHub event collection over HTTP and respect the configured release endpoint | open |
+| [#3422](https://github.com/zerocracy/judges-action/pull/3422) | Exercise terrain metrics and GitHub quota handling over HTTP | open |
+| [#3421](https://github.com/zerocracy/judges-action/pull/3421) | Exercise merged pull request decisions through the GitHub HTTP interface | open |
+| [#3420](https://github.com/zerocracy/judges-action/pull/3420) | Exercise review recording and transport failures through the loopback GitHub server | open |
+| [#3419](https://github.com/zerocracy/judges-action/pull/3419) | Exercise deliverables metric requests through the loopback GitHub server | open |
+| [#3418](https://github.com/zerocracy/judges-action/pull/3418) | Exercise pull request metrics through the loopback GitHub server | open |
+| [#3417](https://github.com/zerocracy/judges-action/pull/3417) | Exercise issue backfill searches through the loopback GitHub server | open |
+| [#3416](https://github.com/zerocracy/judges-action/pull/3416) | Exercise repository mask expansion through the loopback GitHub server | open |
+| [#3415](https://github.com/zerocracy/judges-action/pull/3415) | Exercise GitHub search transport failures and secondary rate limits over HTTP | open |
+| [#3414](https://github.com/zerocracy/judges-action/pull/3414) | Verify issue type timeline requests and GraphQL node identifiers | open |
+| [#3413](https://github.com/zerocracy/judges-action/pull/3413) | Exercise historical review-comment backfills over HTTP | open |
+| [#3412](https://github.com/zerocracy/judges-action/pull/3412) | Verify missing pull recovery across successive HTTP scans | open |
+| [#3411](https://github.com/zerocracy/judges-action/pull/3411) | Verify issue closure and label timelines through the local GitHub API | open |
+| [#3410](https://github.com/zerocracy/judges-action/pull/3410) | Verify review facts when the pull request omits activity counts | open |
+| [#3409](https://github.com/zerocracy/judges-action/pull/3409) | Exercise milestone discovery and lookup failures over HTTP | open |
+| [#3408](https://github.com/zerocracy/judges-action/pull/3408) | Verify issue assignment lookups over the local GitHub API | open |
+| [#3407](https://github.com/zerocracy/judges-action/pull/3407) | Exercise label attachment timelines through the local GitHub server | open |
+| [#3406](https://github.com/zerocracy/judges-action/pull/3406) | Verify which issue timelines the unassignment judge polls | open |
+| [#3405](https://github.com/zerocracy/judges-action/pull/3405) | Exercise pull closure corrections and transport timeouts over HTTP | open |
+| [#3404](https://github.com/zerocracy/judges-action/pull/3404) | Verify missing and forbidden user lookups through HTTP | open |
+| [#3403](https://github.com/zerocracy/judges-action/pull/3403) | Verify latest issue discovery and cursor updates through HTTP | open |
+| [#3402](https://github.com/zerocracy/judges-action/pull/3402) | Verify earliest issue discovery through the local GitHub server | open |
+| [#3401](https://github.com/zerocracy/judges-action/pull/3401) | Exercise repository cleanup decisions through the local GitHub server | open |
+| [#3400](https://github.com/zerocracy/judges-action/pull/3400) | Verify revival retry schedules through the local GitHub server | open |
+| [#3399](https://github.com/zerocracy/judges-action/pull/3399) | Exercise pull-opening lookup failures through the local GitHub server | open |
+| [#3398](https://github.com/zerocracy/judges-action/pull/3398) | Verify closed pull review counts through the local GitHub server | open |
+| [#3397](https://github.com/zerocracy/judges-action/pull/3397) | Verify the milestone judge handles a missing repository over HTTP | open |
+| [#3396](https://github.com/zerocracy/judges-action/pull/3396) | Exercise repeated scans of a missing repository through FakeGithub | open |
+| [#3395](https://github.com/zerocracy/judges-action/pull/3395) | Exercise release authorship with the local GitHub server | open |
+| [#3394](https://github.com/zerocracy/judges-action/pull/3394) | Verify user classification after a repository disappears over local HTTP | open |
+| [#3393](https://github.com/zerocracy/judges-action/pull/3393) | Exercise duplicate issue closure on the local GitHub server | open |
+| [#3392](https://github.com/zerocracy/judges-action/pull/3392) | Validate action time limits before requesting or modifying the factbase | open |
 | [#3387](https://github.com/zerocracy/judges-action/pull/3387) | #3386 Avoid rescanning every saved QoS window for each gap | **merged** |
 | [#3386](https://github.com/zerocracy/judges-action/issues/3386) | Sparse coverage histories are rescanned once per missing interval | closed |
 | [#3385](https://github.com/zerocracy/judges-action/pull/3385) | #3384 Stop the event uniqueness scan at the second match | open |
@@ -639,10 +225,621 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#3132](https://github.com/zerocracy/judges-action/pull/3132) | #3080: order parallel Make consumers before cleanup | open |
 | [#3130](https://github.com/zerocracy/judges-action/pull/3130) | Populate the default project name for valve operations | open |
 
+## zerocracy/pages-action
+
+| | Title | State |
+| --- | --- | --- |
+| [#1761](https://github.com/zerocracy/pages-action/pull/1761) | #1760 Stop refreshing repository names when GitHub rate-limits the scan | open |
+| [#1760](https://github.com/zerocracy/pages-action/issues/1760) | Repository name refresh keeps making requests after GitHub rate-limits the scan | open |
+| [#1757](https://github.com/zerocracy/pages-action/pull/1757) | #1754 Keep complete repository metadata when a refresh write fails | open |
+| [#1756](https://github.com/zerocracy/pages-action/pull/1756) | #1751 Distinguish the report generation time from its data cutoff | open |
+| [#1755](https://github.com/zerocracy/pages-action/pull/1755) | #1750 Keep the latest assessment stable across unrelated note edits | open |
+| [#1754](https://github.com/zerocracy/pages-action/issues/1754) | A failed metadata write removes the previous repository from the stored report data | open |
+| [#1753](https://github.com/zerocracy/pages-action/pull/1753) | #1746 Preserve comparable baselines across Vitals metric source changes | open |
+| [#1752](https://github.com/zerocracy/pages-action/pull/1752) | #1748 Keep tied metric baselines stable across unrelated edits | open |
+| [#1751](https://github.com/zerocracy/pages-action/issues/1751) | Vitals reports the data cutoff as the time the page was generated | open |
+| [#1750](https://github.com/zerocracy/pages-action/issues/1750) | Editing an unrelated note changes the assessment shown in Vitals | open |
+| [#1749](https://github.com/zerocracy/pages-action/pull/1749) | #1747 Open Vitals chart controls on a visible series | open |
+| [#1748](https://github.com/zerocracy/pages-action/issues/1748) | An unrelated edit changes QoD growth when the earliest observations share a timestamp | open |
+| [#1747](https://github.com/zerocracy/pages-action/issues/1747) | Opening the QoS chart table shows a hidden series instead of the only plotted line | open |
+| [#1746](https://github.com/zerocracy/pages-action/issues/1746) | A QoS metric loses its baseline when a later week switches between a recorded average and raw samples | open |
+| [#1745](https://github.com/zerocracy/pages-action/pull/1745) | #1743 Match the EVA summary to the chart when observations are tied | open |
+| [#1744](https://github.com/zerocracy/pages-action/pull/1744) | #1742 Identify normalized changes in QoS and QoD chart values | open |
+| [#1743](https://github.com/zerocracy/pages-action/issues/1743) | The EVA summary and chart report different indices for observations tied at the latest timestamp | open |
+| [#1742](https://github.com/zerocracy/pages-action/issues/1742) | Vitals presents normalized QoS and QoD changes as raw metric values | open |
+| [#1741](https://github.com/zerocracy/pages-action/pull/1741) | #1740 Preserve observed values in Vitals chart tooltips | open |
+| [#1740](https://github.com/zerocracy/pages-action/issues/1740) | Vitals chart tooltips round distinct nonzero changes to zero | open |
+| [#1739](https://github.com/zerocracy/pages-action/pull/1739) | #1738 Warn about large Vitals downloads using each exported file size | open |
+| [#1738](https://github.com/zerocracy/pages-action/issues/1738) | Vitals checks the binary Factbase size when warning about large XML and HTML downloads | open |
+| [#1737](https://github.com/zerocracy/pages-action/pull/1737) | #1736 Identify local Vitals builds without a release link | open |
+| [#1736](https://github.com/zerocracy/pages-action/issues/1736) | The default local Vitals build links its version to a nonexistent release | open |
+| [#1735](https://github.com/zerocracy/pages-action/pull/1735) | #1734 Wrap long project and repository names in Vitals | open |
+| [#1734](https://github.com/zerocracy/pages-action/issues/1734) | Long project and repository names widen Vitals beyond a phone viewport | open |
+| [#1733](https://github.com/zerocracy/pages-action/pull/1733) | #1730 Preserve an existing product report when output filenames collide | open |
+| [#1732](https://github.com/zerocracy/pages-action/pull/1732) | #1731 Report unavailable Fbe version metadata in Vitals | open |
+| [#1731](https://github.com/zerocracy/pages-action/issues/1731) | Vitals displays an empty Fbe version when package metadata is unavailable | open |
+| [#1730](https://github.com/zerocracy/pages-action/issues/1730) | Publishing foo-vitals.fb overwrites the Vitals page generated from foo.fb | open |
+| [#1729](https://github.com/zerocracy/pages-action/pull/1729) | #2 Migrate the Renovate base preset to config:recommended | open |
+| [#1728](https://github.com/zerocracy/pages-action/pull/1728) | Distinguish downloadable facts from facts added while generating Vitals | open |
+| [#1727](https://github.com/zerocracy/pages-action/pull/1727) | Keep award balances and contributor counts together across GitHub login casing | open |
+| [#1726](https://github.com/zerocracy/pages-action/pull/1726) | Resolve historical award logins to one recipient in Vitals | open |
+| [#1720](https://github.com/zerocracy/pages-action/pull/1720) | #1719 Keep a custom judges executable path intact across entry dispatch | **merged** |
+| [#1719](https://github.com/zerocracy/pages-action/issues/1719) | Running entry fixtures from a checkout with spaces splits the judges executable path | closed |
+| [#1718](https://github.com/zerocracy/pages-action/pull/1718) | #1717 Keep the report body visible when its embedded stylesheet is empty | **merged** |
+| [#1717](https://github.com/zerocracy/pages-action/issues/1717) | An empty embedded stylesheet produces a blank browser page even though the Vitals transform succeeds | closed |
+| [#1716](https://github.com/zerocracy/pages-action/pull/1716) | #1715 Select the most recent finite observation per metric and week | open |
+| [#1715](https://github.com/zerocracy/pages-action/issues/1715) | A late non-finite sample removes an earlier usable measurement from the weekly chart | open |
+| [#1714](https://github.com/zerocracy/pages-action/pull/1714) | #1713 Track the Vitals page and SVG badge as outputs of each local fixture | **merged** |
+| [#1713](https://github.com/zerocracy/pages-action/issues/1713) | Rebuilding a local HTML fixture succeeds while its removed Vitals or badge output stays missing | closed |
+| [#1712](https://github.com/zerocracy/pages-action/pull/1712) | #1711 Expose the plotted weekly measurements in a native HTML table | open |
+| [#1711](https://github.com/zerocracy/pages-action/issues/1711) | Weekly QoS, QoD and EVA measurements cannot be read when the chart scripts are unavailable | open |
+| [#1710](https://github.com/zerocracy/pages-action/pull/1710) | #1709 Resolve the action directory against the invocation directory independently of CDPATH | **merged** |
+| [#1709](https://github.com/zerocracy/pages-action/issues/1709) | An explicit relative action directory is resolved inside the input workspace before judges update | closed |
+| [#1708](https://github.com/zerocracy/pages-action/pull/1708) | #1707 Read scalar repository metadata consistently when a fact has multiple values | **merged** |
+| [#1707](https://github.com/zerocracy/pages-action/issues/1707) | A repository detail with multiple stored values produces a nonexistent link and inflated counters in Vitals | closed |
+| [#1706](https://github.com/zerocracy/pages-action/pull/1706) | #1705 Index award identities by the same scalar account ID as their reconciliations | open |
+| [#1705](https://github.com/zerocracy/pages-action/issues/1705) | The awards report can assign a multi-valued contributor ID to someone else and repeatedly scans the identity history | open |
+| [#1704](https://github.com/zerocracy/pages-action/pull/1704) | #1703 Make award and payout details readable with JavaScript disabled | open |
+| [#1703](https://github.com/zerocracy/pages-action/issues/1703) | A static Vitals page opened with JavaScript disabled hides every award reason, source link and payout | open |
+| [#1702](https://github.com/zerocracy/pages-action/pull/1702) | #1701 Keep week headers visible above Dimensions of Terrain measurements on narrow screens | open |
+| [#1701](https://github.com/zerocracy/pages-action/issues/1701) | The Dimensions of Terrain table hides the weeks of its measurements on narrow screens | open |
+| [#1700](https://github.com/zerocracy/pages-action/pull/1700) | #1699 Announce a successful badge copy in the vitals report | open |
+| [#1699](https://github.com/zerocracy/pages-action/issues/1699) | Copying badge Markdown provides no accessible success message | open |
+| [#1698](https://github.com/zerocracy/pages-action/pull/1698) | #1697 Look up historical names only when a report recipient needs one | open |
+| [#1697](https://github.com/zerocracy/pages-action/issues/1697) | Repeated report enrichment reads and sorts the entire identity history even when every award already has a login | open |
+| [#1696](https://github.com/zerocracy/pages-action/pull/1696) | #1695 Forward a job cancellation to the active report renderer | open |
+| [#1695](https://github.com/zerocracy/pages-action/issues/1695) | Cancelling report generation during a Saxon transform or HTML minification leaves the renderer working | open |
+| [#1694](https://github.com/zerocracy/pages-action/pull/1694) | #1693 Update the README example from the latest published release | **merged** |
+| [#1693](https://github.com/zerocracy/pages-action/issues/1693) | The README can recommend a Git tag that has never been published as a stable release | closed |
+| [#1692](https://github.com/zerocracy/pages-action/pull/1692) | #1691 Keep repository facts when a refresh returns their existing metadata | open |
+| [#1691](https://github.com/zerocracy/pages-action/issues/1691) | Refreshing identical repository metadata replaces its fact and attributes it to a later report job | open |
+| [#1690](https://github.com/zerocracy/pages-action/pull/1690) | #1689 Escape Markdown delimiters in the published badge destinations | open |
+| [#1689](https://github.com/zerocracy/pages-action/issues/1689) | A literal parenthesis in the report base URL breaks the badge copied into a GitHub README | open |
+| [#1688](https://github.com/zerocracy/pages-action/pull/1688) | #1687 Skip the release lookup when an adless report has no update banner | **merged** |
+| [#1687](https://github.com/zerocracy/pages-action/issues/1687) | Adless reports query the latest GitHub release even though they never display its result | closed |
+| [#1686](https://github.com/zerocracy/pages-action/pull/1686) | #1685 Preserve the proportions of wide project logos in narrow Vitals headers | **merged** |
+| [#1685](https://github.com/zerocracy/pages-action/issues/1685) | Wide PNG project logos are squeezed horizontally in narrow Vitals headers | closed |
+| [#1684](https://github.com/zerocracy/pages-action/pull/1684) | #1683 Build the Docker smoke-test fixture without installing the renderer on the host | **merged** |
+| [#1683](https://github.com/zerocracy/pages-action/issues/1683) | The Docker smoke test fails before creating its fixture when the host cannot download XML Resolver | closed |
+| [#1682](https://github.com/zerocracy/pages-action/pull/1682) | #1681 Keep the current assessment summary when its text, date and count match | **merged** |
+| [#1681](https://github.com/zerocracy/pages-action/issues/1681) | Rendering identical assessments replaces the assessment summary and records a new job even when its sources are identical | closed |
+| [#1680](https://github.com/zerocracy/pages-action/pull/1680) | #1679 Attribute awards and reconciliations to accounts within their source | open |
+| [#1679](https://github.com/zerocracy/pages-action/issues/1679) | GitHub and GitLab users with the same numeric account ID share one award row and payable balance | open |
+| [#1678](https://github.com/zerocracy/pages-action/pull/1678) | Deduplicate repository IDs as the facts are read | **merged** |
+| [#1677](https://github.com/zerocracy/pages-action/pull/1677) | Calculate award dates only for facts that contain an award | open |
+| [#1676](https://github.com/zerocracy/pages-action/pull/1676) | Group terrain observations by week before calculating table cells | **merged** |
+| [#1675](https://github.com/zerocracy/pages-action/pull/1675) | Share the chronological week order across chart axes and series | **merged** |
+| [#1674](https://github.com/zerocracy/pages-action/pull/1674) | Stream the exact log from a failed entry test | open |
+| [#1673](https://github.com/zerocracy/pages-action/pull/1673) | Find each metric’s normalization baseline during the chronological pass | **merged** |
+| [#1672](https://github.com/zerocracy/pages-action/pull/1672) | Read just the report metadata when preparing the Actions summary | open |
+| [#1671](https://github.com/zerocracy/pages-action/pull/1671) | #1670 Anchor the local ESLint installation to the pages-action checkout | **merged** |
+| [#1670](https://github.com/zerocracy/pages-action/issues/1670) | make install puts the local ESLint dependency into an unrelated parent npm project | closed |
+| [#1669](https://github.com/zerocracy/pages-action/pull/1669) | Preserve selected report text across relative-time refreshes | **merged** |
+| [#1668](https://github.com/zerocracy/pages-action/pull/1668) | #1667 Show the weekly values of the selected Vitals chart line | **merged** |
+| [#1667](https://github.com/zerocracy/pages-action/issues/1667) | Keyboard users can select Vitals chart lines but cannot read their weekly values | closed |
+| [#1666](https://github.com/zerocracy/pages-action/pull/1666) | #1665 Install HTML Tidy directly when the Linux build already runs as root | **merged** |
+| [#1665](https://github.com/zerocracy/pages-action/issues/1665) | make install cannot install HTML Tidy in a root Debian environment without sudo | closed |
+| [#1664](https://github.com/zerocracy/pages-action/pull/1664) | Give the standalone award badge one accessible name and score | open |
+| [#1663](https://github.com/zerocracy/pages-action/pull/1663) | Show the points and source for awards before the first visible week | closed unmerged |
+| [#1662](https://github.com/zerocracy/pages-action/pull/1662) | Make links and status text distinguishable in the vitals report | open |
+| [#1661](https://github.com/zerocracy/pages-action/pull/1661) | Expose the report header, main content and footer to landmark navigation | open |
+| [#1660](https://github.com/zerocracy/pages-action/pull/1660) | Identify the measurement for each row of the weekly terrain report | open |
+| [#1659](https://github.com/zerocracy/pages-action/pull/1659) | Honor reduced motion when displaying and updating report charts | open |
+| [#1658](https://github.com/zerocracy/pages-action/pull/1658) | Resolve custom social preview images against the published report directory | open |
+| [#1657](https://github.com/zerocracy/pages-action/pull/1657) | Make the badge copy control work with Space and describe its action | **merged** |
+| [#1656](https://github.com/zerocracy/pages-action/pull/1656) | #1655 Exclude retired identity records when resolving award logins | open |
+| [#1655](https://github.com/zerocracy/pages-action/issues/1655) | Retired identity observations override active contributor logins in the awards report | open |
+| [#1654](https://github.com/zerocracy/pages-action/pull/1654) | #1653 Render local and Docker fixtures from private working copies | open |
+| [#1653](https://github.com/zerocracy/pages-action/issues/1653) | Running the Docker fixture changes the data exported by the next local fixture build | open |
+| [#1652](https://github.com/zerocracy/pages-action/pull/1652) | #1651 Validate the value used to normalize each scalar metric | **merged** |
+| [#1651](https://github.com/zerocracy/pages-action/issues/1651) | An unused non-finite value drops an otherwise valid scalar QoS metric from the chart | closed |
+| [#1650](https://github.com/zerocracy/pages-action/pull/1650) | #1649 Rebuild a missing Docker image before running the build fixture | **merged** |
+| [#1649](https://github.com/zerocracy/pages-action/issues/1649) | make entry cannot recover after the locally built Docker image is pruned | closed |
+| [#1648](https://github.com/zerocracy/pages-action/pull/1648) | #1647 Validate the generated SVG without enabling HTTP connections | **merged** |
+| [#1647](https://github.com/zerocracy/pages-action/issues/1647) | The standalone SVG badge validation raises NameError before reading a valid local SVG | closed |
+| [#1646](https://github.com/zerocracy/pages-action/pull/1646) | #1645 Stop Vitals publication if a required browser asset cannot be read | **merged** |
+| [#1645](https://github.com/zerocracy/pages-action/issues/1645) | An unreadable stylesheet or JavaScript bundle is published as an empty inline asset | closed |
+| [#1644](https://github.com/zerocracy/pages-action/pull/1644) | #1643 Use one nonblank login from multi-valued identity names | **merged** |
+| [#1643](https://github.com/zerocracy/pages-action/issues/1643) | An identity with multiple name values yields a missing award login or a profile URL combining several handles | closed |
+| [#1642](https://github.com/zerocracy/pages-action/pull/1642) | #1641 Keep the existing bylaws fact when the policy HTML is unchanged | **merged** |
+| [#1641](https://github.com/zerocracy/pages-action/issues/1641) | Publishing unchanged bylaws records a deletion and insertion on every run | closed |
+| [#1640](https://github.com/zerocracy/pages-action/pull/1640) | #1639 Handle service-unavailable responses from the online HTML validator | open |
+| [#1639](https://github.com/zerocracy/pages-action/issues/1639) | The optional online HTML check fails the entire make job when the W3C service returns HTTP 503 | open |
+| [#1638](https://github.com/zerocracy/pages-action/pull/1638) | #1637 Rebuild the Vitals JavaScript bundle after a source file is removed | **merged** |
+| [#1637](https://github.com/zerocracy/pages-action/issues/1637) | Removing a browser script leaves its old code in target/js/main.js after make assets | closed |
+| [#1636](https://github.com/zerocracy/pages-action/pull/1636) | #1635 Include the extension-only factbase in automatic discovery | **merged** |
+| [#1635](https://github.com/zerocracy/pages-action/issues/1635) | Auto-detection misses a factbase named .fb and silently selects a different file if both exist | closed |
+| [#1634](https://github.com/zerocracy/pages-action/pull/1634) | #1633 Check only artifacts produced by the current Docker fixture run | **merged** |
+| [#1633](https://github.com/zerocracy/pages-action/issues/1633) | make verify accepts a badge left by an earlier Docker run when the current run omits it | closed |
+| [#1632](https://github.com/zerocracy/pages-action/pull/1632) | #1631 Keep entry scripts from consuming the discovery stream | open |
+| [#1631](https://github.com/zerocracy/pages-action/issues/1631) | An entry that reads standard input consumes later test paths and leaves make entries green | open |
+| [#1621](https://github.com/zerocracy/pages-action/pull/1621) | #1613 Include the average reward in the Vitals badge text alternative | **merged** |
+| [#1620](https://github.com/zerocracy/pages-action/pull/1620) | #1612 Expose the open and closed state of award details | **merged** |
+| [#1619](https://github.com/zerocracy/pages-action/pull/1619) | #1611 Normalize the configured day count before building the awards window | open |
+| [#1618](https://github.com/zerocracy/pages-action/pull/1618) | #1610 Sort weekly payout entries by their recorded instants | open |
+| [#1617](https://github.com/zerocracy/pages-action/pull/1617) | #1608 Check the denominator used by each earned-value index | open |
+| [#1616](https://github.com/zerocracy/pages-action/pull/1616) | #1607 Check for a source factbase collision before generating reports | **merged** |
+| [#1615](https://github.com/zerocracy/pages-action/pull/1615) | #1603 Separate the report from existing Markdown in the step summary | open |
+| [#1614](https://github.com/zerocracy/pages-action/pull/1614) | #1601 Use the public Pages URL fallback only for GitHub.com repositories | open |
+| [#1613](https://github.com/zerocracy/pages-action/issues/1613) | The Vitals discipline badge hides the average reward from its text alternative | closed |
+| [#1612](https://github.com/zerocracy/pages-action/issues/1612) | The award-details link does not expose whether its rows are expanded | closed |
+| [#1611](https://github.com/zerocracy/pages-action/issues/1611) | Whitespace in days_of_running_balance prevents the awards window from rendering | open |
+| [#1610](https://github.com/zerocracy/pages-action/issues/1610) | Multiple payouts in a weekly cell appear in import order instead of transaction order | open |
+| [#1609](https://github.com/zerocracy/pages-action/pull/1609) | #1599 Drop cached repositories after their last source reference disappears | open |
+| [#1608](https://github.com/zerocracy/pages-action/issues/1608) | A zero in a later cost or planned-value entry hides a valid earned-value chart index | open |
+| [#1607](https://github.com/zerocracy/pages-action/issues/1607) | Publishing to the source directory can replace the input factbase with its XML dump | closed |
+| [#1606](https://github.com/zerocracy/pages-action/pull/1606) | #1598 Identify award recipients by account ID when their login is unavailable | **merged** |
+| [#1605](https://github.com/zerocracy/pages-action/pull/1605) | #1597 Select the first nonblank text value of an assessment | open |
+| [#1604](https://github.com/zerocracy/pages-action/pull/1604) | #1596 Check the truth value of report fixture XPath assertions | open |
+| [#1603](https://github.com/zerocracy/pages-action/issues/1603) | Appending a report to an unterminated summary line can leave its figures inside a code fence | open |
+| [#1602](https://github.com/zerocracy/pages-action/pull/1602) | #1595 Require nonempty generated artifacts in Docker verification | **merged** |
+| [#1601](https://github.com/zerocracy/pages-action/issues/1601) | Reports from an enterprise GitHub host advertise an unrelated github.io publication URL | open |
+| [#1600](https://github.com/zerocracy/pages-action/pull/1600) | #1594 Propagate HTML Tidy execution failures while allowing warnings | **merged** |
+| [#1599](https://github.com/zerocracy/pages-action/issues/1599) | A removed repository stays in the report because its cached details reference themselves | open |
+| [#1598](https://github.com/zerocracy/pages-action/issues/1598) | An award with only a contributor ID links to the GitHub home page | closed |
+| [#1597](https://github.com/zerocracy/pages-action/issues/1597) | A blank first text value hides a later nonblank assessment in the same fact | open |
+| [#1596](https://github.com/zerocracy/pages-action/issues/1596) | A false boolean XPath in a report fixture passes make validation | open |
+| [#1595](https://github.com/zerocracy/pages-action/issues/1595) | make verify accepts a zero-byte SVG badge as a complete Docker output | closed |
+| [#1594](https://github.com/zerocracy/pages-action/issues/1594) | Make treats an unavailable HTML validator as a successful check | closed |
+| [#1587](https://github.com/zerocracy/pages-action/pull/1587) | #1586 Add keyboard controls for chart-line visibility in Vitals | **merged** |
+| [#1586](https://github.com/zerocracy/pages-action/issues/1586) | Keyboard users cannot show a hidden series in the Quantity of Deliverables chart | closed |
+| [#1585](https://github.com/zerocracy/pages-action/pull/1585) | #1584 Run CSS validation without the renderer JARs | **merged** |
+| [#1584](https://github.com/zerocracy/pages-action/issues/1584) | CSS validation stops before compiling stylesheets when XML Resolver is unavailable | closed |
+| [#1583](https://github.com/zerocracy/pages-action/pull/1583) | #1581 Keep an unchanged normalized sample when its average is unusable | **merged** |
+| [#1582](https://github.com/zerocracy/pages-action/pull/1582) | #1580 Check the source of each repository counter in the vitals report | **merged** |
+| [#1581](https://github.com/zerocracy/pages-action/issues/1581) | normalize-metrics rewrites an unchanged raw-sample fact when its average is unusable | closed |
+| [#1580](https://github.com/zerocracy/pages-action/issues/1580) | Repository rendering tests accept the open-issue count under the fork label | closed |
+| [#1579](https://github.com/zerocracy/pages-action/pull/1579) | #1578: publish reports from read-only factbases | open |
+| [#1578](https://github.com/zerocracy/pages-action/issues/1578) | Publishing a read-only factbase fails during enrichment and leaves the output empty | open |
+| [#1572](https://github.com/zerocracy/pages-action/issues/1572) | Changing the Actions summary writer leaves the local Docker image marked up to date | closed |
+| [#1569](https://github.com/zerocracy/pages-action/pull/1569) | #1568: Scope GitHub repository lookups and links to their source | open |
+| [#1568](https://github.com/zerocracy/pages-action/issues/1568) | GitHub repository IDs are looked up without checking the fact's source | open |
+| [#1566](https://github.com/zerocracy/pages-action/pull/1566) | #1565: Show the observation date of each weekly chart point | open |
+| [#1565](https://github.com/zerocracy/pages-action/issues/1565) | Hovering an earlier weekly metric shows the date of a different observation | open |
+| [#1564](https://github.com/zerocracy/pages-action/pull/1564) | #1563: Include every repository ID referenced by a fact | **merged** |
+| [#1563](https://github.com/zerocracy/pages-action/issues/1563) | The repository list drops all but the first repository referenced by a fact | closed |
+| [#1562](https://github.com/zerocracy/pages-action/pull/1562) | #1561: Select the most recent recorded login when identity facts are absent | **merged** |
+| [#1561](https://github.com/zerocracy/pages-action/issues/1561) | Out-of-order awards link to a contributor’s old GitHub login | closed |
+| [#1560](https://github.com/zerocracy/pages-action/pull/1560) | #1559: Keep rendering bylaws when an award formula has incomplete syntax | open |
+| [#1559](https://github.com/zerocracy/pages-action/issues/1559) | An incomplete award formula stops Vitals from publishing the other bylaws | open |
+| [#1558](https://github.com/zerocracy/pages-action/pull/1558) | #1557: Expand details for the selected contributor identity | **merged** |
+| [#1557](https://github.com/zerocracy/pages-action/issues/1557) | Award details from two contributors with the same login expand together | closed |
+| [#1556](https://github.com/zerocracy/pages-action/pull/1556) | #1555: Use raw QoS samples when their reported average is unusable | **merged** |
+| [#1555](https://github.com/zerocracy/pages-action/issues/1555) | An unusable reported average hides valid raw QoS samples | closed |
+| [#1554](https://github.com/zerocracy/pages-action/pull/1554) | #1553: Render indented award policies in bylaws | **merged** |
+| [#1553](https://github.com/zerocracy/pages-action/issues/1553) | Valid indented award policies are missing from the generated bylaws | closed |
+| [#1552](https://github.com/zerocracy/pages-action/pull/1552) | #1551: Count named contributors without IDs in Vitals descriptions | **merged** |
+| [#1551](https://github.com/zerocracy/pages-action/issues/1551) | Vitals descriptions omit named contributors whose award records have no account ID | closed |
+| [#1541](https://github.com/zerocracy/pages-action/pull/1541) | #1537 Keep a known login when a later identity has no name | **merged** |
+| [#1540](https://github.com/zerocracy/pages-action/pull/1540) | #1536 Count complete UTC months independently of the viewer time zone | **merged** |
+| [#1539](https://github.com/zerocracy/pages-action/pull/1539) | #1535 Record the image ID during the build that tags pages-action | **merged** |
+| [#1538](https://github.com/zerocracy/pages-action/pull/1538) | #1530 Trim newline whitespace around comma-separated dump columns | **merged** |
+| [#1537](https://github.com/zerocracy/pages-action/issues/1537) | A nameless identity record erases a known contributor login in the awards table | closed |
+| [#1536](https://github.com/zerocracy/pages-action/issues/1536) | The month-end relative-time example from #969 still miscounts west of UTC | closed |
+| [#1535](https://github.com/zerocracy/pages-action/issues/1535) | The Docker recipe builds the image twice just to record the image ID | closed |
+| [#1534](https://github.com/zerocracy/pages-action/pull/1534) | #1529 Check publication destinations before replacing the previous report | **merged** |
+| [#1533](https://github.com/zerocracy/pages-action/pull/1533) | #1528 Verify all six documented Docker outputs | **merged** |
+| [#1532](https://github.com/zerocracy/pages-action/pull/1532) | #1526 Omit unavailable repository figures from the vitals list | **merged** |
+| [#1531](https://github.com/zerocracy/pages-action/pull/1531) | #1522 Keep equal instants in one weekly chart bucket | open |
+| [#1530](https://github.com/zerocracy/pages-action/issues/1530) | A multiline comma-separated columns list passes a newline as part of a property name | closed |
+| [#1529](https://github.com/zerocracy/pages-action/issues/1529) | A directory in place of an output file leaves a partially replaced report | closed |
+| [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | closed |
+| [#1527](https://github.com/zerocracy/pages-action/pull/1527) | Handle overflow when computing earned-value ratios | **merged** |
+| [#1526](https://github.com/zerocracy/pages-action/issues/1526) | Repositories with partial metadata show empty star, fork and issue counts | closed |
+| [#1525](https://github.com/zerocracy/pages-action/pull/1525) | Keep valid timestamps when a fact has an invalid when value | open |
+| [#1524](https://github.com/zerocracy/pages-action/pull/1524) | #909 Track Saxon-HE as a Maven dependency in Renovate | open |
+| [#1523](https://github.com/zerocracy/pages-action/pull/1523) | #700 Keep the awards week headers visible on scroll | open |
+| [#1522](https://github.com/zerocracy/pages-action/issues/1522) | The QoS chart puts equal instants into different weeks when their offsets differ | open |
+| [#1521](https://github.com/zerocracy/pages-action/issues/1521) | Finite earned-value amounts can overflow the CPI or SPI and abort vitals rendering | closed |
+| [#1520](https://github.com/zerocracy/pages-action/issues/1520) | A mixed valid and malformed when property aborts the vitals transform | open |
+| [#1477](https://github.com/zerocracy/pages-action/pull/1477) | fix(#1178): track pinned npm build tools with Renovate | open |
+| [#1476](https://github.com/zerocracy/pages-action/pull/1476) | Append the published vitals figures to the Actions summary | **merged** |
+| [#1475](https://github.com/zerocracy/pages-action/pull/1475) | Publish the vitals figures as a JSON summary | open |
+| [#1474](https://github.com/zerocracy/pages-action/pull/1474) | Use the published vitals report as its canonical URL | **merged** |
+| [#1473](https://github.com/zerocracy/pages-action/pull/1473) | Use the project logo for adless social previews | **merged** |
+| [#1472](https://github.com/zerocracy/pages-action/pull/1472) | Limit contributor-name writes to awards and reconciliations | **merged** |
+| [#1471](https://github.com/zerocracy/pages-action/pull/1471) | Test bylaws selection with a non-HR PMP before HR | **merged** |
+| [#1462](https://github.com/zerocracy/pages-action/pull/1462) | #1433: invalidate the Docker image when a source is deleted | open |
+| [#1361](https://github.com/zerocracy/pages-action/pull/1361) | #1356: round decimal halves away from zero | **merged** |
+
+## Chain-Love/chain-love
+
+| | Title | State |
+| --- | --- | --- |
+| [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
+| [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
+| [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
+| [#5876](https://github.com/Chain-Love/chain-love/pull/5876) | data(fuse): list the ConnectKit wallet connection library | open |
+| [#5874](https://github.com/Chain-Love/chain-love/pull/5874) | data(filecoin): add the Rust SIMD piece commitment library | open |
+| [#5873](https://github.com/Chain-Love/chain-love/pull/5873) | data(filecoin): add the go-libipni storage-provider discovery library | open |
+| [#5872](https://github.com/Chain-Love/chain-love/pull/5872) | data(fuse): add the LayerZero Solidity SDK and its mainnet deployment | open |
+| [#5871](https://github.com/Chain-Love/chain-love/pull/5871) | data(sdks): list RainbowKit for Filecoin EVM and Fuse | open |
+| [#5870](https://github.com/Chain-Love/chain-love/pull/5870) | data(sdks): add Safe-eth-py for Filecoin and Fuse | open |
+| [#5869](https://github.com/Chain-Love/chain-love/pull/5869) | data(filecoin): list Fireblocks Wallets-as-a-Service | open |
+| [#5868](https://github.com/Chain-Love/chain-love/pull/5868) | data(analytics): list Staking Rewards for Filecoin and Fuse | open |
+| [#5597](https://github.com/Chain-Love/chain-love/pull/5597) | docs: add two Before you submit checks, link the provider logo guide, refresh the PR template | open |
+| [#5596](https://github.com/Chain-Love/chain-love/pull/5596) | feat(validate-csv): require a unique website, X and LinkedIn per provider | open |
+| [#5588](https://github.com/Chain-Love/chain-love/pull/5588) | fix(sdks): write only the npm username to sdks.maintainer | open |
+| [#5587](https://github.com/Chain-Love/chain-love/pull/5587) | data(starknet): remove discontinued Lava public RPC listing (endpoint 410 Gone) | open |
+| [#5580](https://github.com/Chain-Love/chain-love/pull/5580) | data(zcash): remove Zecwallet Lite, sunset by its developer | open |
+| [#5579](https://github.com/Chain-Love/chain-love/pull/5579) | feat(csv-to-json): skip all-networks EVM API rows on non-EVM networks | closed unmerged |
+| [#5577](https://github.com/Chain-Love/chain-love/pull/5577) | data(platforms): remove THX Network, shut down on 1 February 2025 | open |
+| [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
+| [#5443](https://github.com/Chain-Love/chain-love/pull/5443) | Reuse successful schema checks across network listings | open |
+| [#5429](https://github.com/Chain-Love/chain-love/pull/5429) | data(ton): remove OpenMask, unmaintained and its domain has lapsed | open |
+| [#5428](https://github.com/Chain-Love/chain-love/pull/5428) | data(storages): remove Tableland, now redirecting to the Recall Labs wind-down notice | open |
+| [#5427](https://github.com/Chain-Love/chain-love/pull/5427) | data(sui): correct BlockVision's Sui rows to gRPC and drop plans that lack the service | open |
+| [#5426](https://github.com/Chain-Love/chain-love/pull/5426) | data(providers): clear dead Discord invites for Fireblocks and Rainbow | open |
+| [#5425](https://github.com/Chain-Love/chain-love/pull/5425) | data(bsc): remove duplicate Binance Wallet listing | open |
+| [#5423](https://github.com/Chain-Love/chain-love/pull/5423) | data(ramps): point Alix Pay docs at its public developer portal | open |
+| [#5422](https://github.com/Chain-Love/chain-love/pull/5422) | data(security): add Contact Sales to Dedaub Security Suite Team and Enterprise | open |
+| [#5420](https://github.com/Chain-Love/chain-love/pull/5420) | data(security): add Quantstamp Penetration Testing for all-networks | open |
+| [#5419](https://github.com/Chain-Love/chain-love/pull/5419) | data(services): add Fireblocks Wallets-as-a-Service for Algorand | open |
+| [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
+| [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
+| [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
+| [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
+| [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
+| [#5273](https://github.com/Chain-Love/chain-love/pull/5273) | data(services): correct AlgoKit LocalNet access to Public | open |
+| [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
+| [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
+| [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
+| [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
+| [#5067](https://github.com/Chain-Love/chain-love/pull/5067) | data(security): add Revoke.cash for Fuse | open |
+| [#5063](https://github.com/Chain-Love/chain-love/pull/5063) | data(analytics): add CoinMarketCap Keyless Public API for Filecoin | open |
+| [#5060](https://github.com/Chain-Love/chain-love/pull/5060) | data(platforms): add Privy Core tier for all networks | open |
+| [#5056](https://github.com/Chain-Love/chain-love/pull/5056) | data(mcpservers): add UluCoreMCP for Algorand | open |
+| [#5052](https://github.com/Chain-Love/chain-love/pull/5052) | assets: add missing DataCurve provider logo | open |
+| [#5051](https://github.com/Chain-Love/chain-love/pull/5051) | assets: add missing Nodies provider logo | open |
+| [#5050](https://github.com/Chain-Love/chain-love/pull/5050) | assets: add missing Tally (now Cactus) provider logo | open |
+| [#5049](https://github.com/Chain-Love/chain-love/pull/5049) | data(mcpservers): add GoPlausible Algorand Remote MCP for Algorand | open |
+| [#5047](https://github.com/Chain-Love/chain-love/pull/5047) | assets: add missing Sentry by Aleno provider logo | open |
+| [#5046](https://github.com/Chain-Love/chain-love/pull/5046) | assets: add missing Sprintcheckout provider logo | open |
+| [#5045](https://github.com/Chain-Love/chain-love/pull/5045) | assets: add missing WatchData provider logo | open |
+| [#5044](https://github.com/Chain-Love/chain-love/pull/5044) | assets: add missing Rivet provider logo | open |
+| [#5043](https://github.com/Chain-Love/chain-love/pull/5043) | assets: add missing Uniblock provider logo | open |
+| [#5042](https://github.com/Chain-Love/chain-love/pull/5042) | assets: add missing Multicall3 provider logo | open |
+| [#5015](https://github.com/Chain-Love/chain-love/pull/5015) | data(security): add Sherlock Bug Bounties for all-networks | open |
+| [#5010](https://github.com/Chain-Love/chain-love/pull/5010) | data(security): add Immunefi Audit Competitions for all-networks | open |
+| [#5007](https://github.com/Chain-Love/chain-love/pull/5007) | data(security): add Solodit for all-networks | open |
+| [#5001](https://github.com/Chain-Love/chain-love/pull/5001) | data(services): add CertiK Skylens for Avalanche | open |
+| [#5000](https://github.com/Chain-Love/chain-love/pull/5000) | data(platforms): add AvaCloud Testnet Starter for Avalanche | open |
+| [#4999](https://github.com/Chain-Love/chain-love/pull/4999) | data(platforms): add AvaCloud Testnet Pro for Avalanche | open |
+| [#4998](https://github.com/Chain-Love/chain-love/pull/4998) | data(platforms): add AvaCloud Mainnet Starter for Avalanche | open |
+| [#4996](https://github.com/Chain-Love/chain-love/pull/4996) | data(platforms): add AvaCloud Mainnet Pro for Avalanche | open |
+| [#4980](https://github.com/Chain-Love/chain-love/pull/4980) | data(security): add Cyfrin smart contract audits for Avalanche | open |
+| [#4966](https://github.com/Chain-Love/chain-love/pull/4966) | data(services): add Everstake Staking for Somnia | open |
+| [#4965](https://github.com/Chain-Love/chain-love/pull/4965) | data(services): add Nodely AVAIL for Algorand | open |
+| [#4964](https://github.com/Chain-Love/chain-love/pull/4964) | data(services): add Nodely Archival Snapshots for Algorand | open |
+| [#4963](https://github.com/Chain-Love/chain-love/pull/4963) | data(storages): add Lumera Cascade for all-networks | open |
+| [#4962](https://github.com/Chain-Love/chain-love/pull/4962) | data(analytics): add CryptoSlam for Avalanche | open |
+| [#4961](https://github.com/Chain-Love/chain-love/pull/4961) | data(analytics): add Google Cloud Blockchain Analytics for Avalanche | open |
+| [#4960](https://github.com/Chain-Love/chain-love/pull/4960) | data(services): add Superfluid for Avalanche | open |
+| [#4959](https://github.com/Chain-Love/chain-love/pull/4959) | data(mcpservers): add Arkham MCP for Avalanche | open |
+| [#4958](https://github.com/Chain-Love/chain-love/pull/4958) | data(mcpservers): add SQD Portal MCP for Avalanche | open |
+| [#4957](https://github.com/Chain-Love/chain-love/pull/4957) | data(services): add Kiln Validators for Avalanche | open |
+| [#4956](https://github.com/Chain-Love/chain-love/pull/4956) | data(services): add Chorus One Public Nodes for Avalanche | open |
+| [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
+| [#4936](https://github.com/Chain-Love/chain-love/pull/4936) | data(gnosis): correct the GetBlock rows and remove shared archive plans | open |
+| [#4935](https://github.com/Chain-Love/chain-love/pull/4935) | data(storages): add Autonomi for all-networks | open |
+| [#4934](https://github.com/Chain-Love/chain-love/pull/4934) | data(storages): add Autonomys Auto Drive for all-networks | open |
+| [#4933](https://github.com/Chain-Love/chain-love/pull/4933) | data(faucets): add Chainlink CCIP Test Tokens for Avalanche Fuji | open |
+| [#4932](https://github.com/Chain-Love/chain-love/pull/4932) | data(services): add Chainlink CRE CLI for Avalanche | open |
+| [#4931](https://github.com/Chain-Love/chain-love/pull/4931) | data(services): add CreateX for Avalanche | open |
+| [#4824](https://github.com/Chain-Love/chain-love/pull/4824) | docs(contributing): fix the dead pipx installation link | open |
+| [#4821](https://github.com/Chain-Love/chain-love/pull/4821) | data(filecoin): retire the ChainSafe Calibration DataCap faucet (FIP-0118) | open |
+| [#4820](https://github.com/Chain-Love/chain-love/pull/4820) | data(kaia): correct availableApis and inherited values on the GetBlock free plan | open |
+| [#4819](https://github.com/Chain-Love/chain-love/pull/4819) | data(algorand): correct availableApis on the Blockdaemon dedicated plans | open |
+| [#4818](https://github.com/Chain-Love/chain-love/pull/4818) | data(avalanche): correct availableApis on the NOWNodes free plan | open |
+| [#4817](https://github.com/Chain-Love/chain-love/pull/4817) | data(filecoin): correct tokensSupport and staking on the Atomic and MetaMask wallets | open |
+| [#4816](https://github.com/Chain-Love/chain-love/pull/4816) | data(somnia): correct tokensSupport on the MetaMask wallet | open |
+| [#4788](https://github.com/Chain-Love/chain-love/pull/4788) | data(xrpl): add the public XRPL servers listed on xrpl.org (Ripple, InFTF, Honeycluster, XRPL Labs) | closed unmerged |
+| [#4764](https://github.com/Chain-Love/chain-love/pull/4764) | data(ramps): add Bitnovo Ramp on Avalanche | open |
+| [#4763](https://github.com/Chain-Love/chain-love/pull/4763) | data(analytics): add Formo with Growth, Scale and Enterprise plans listed on Avalanche C-Chain and Fuji | open |
+| [#4762](https://github.com/Chain-Love/chain-love/pull/4762) | data(security): list MetaSleuth for Avalanche | open |
+| [#4761](https://github.com/Chain-Love/chain-love/pull/4761) | data(avalanche): list GeckoTerminal for Avalanche | open |
+| [#4760](https://github.com/Chain-Love/chain-love/pull/4760) | data(avalanche): add the Ultravioleta DAO x402 facilitator | open |
+| [#4759](https://github.com/Chain-Love/chain-love/pull/4759) | data(avalanche): add the Aave MCP server | open |
+| [#4758](https://github.com/Chain-Love/chain-love/pull/4758) | data(avalanche): add the KyberSwap MCP server | open |
+| [#4757](https://github.com/Chain-Love/chain-love/pull/4757) | data(storages): add ArDrive and its Turbo upload service | open |
+| [#4756](https://github.com/Chain-Love/chain-love/pull/4756) | data(storages): add the Lighthouse IPFS Walrus plans | open |
+| [#4755](https://github.com/Chain-Love/chain-love/pull/4755) | data(security): add MistTrack Premium plans for Avalanche | open |
+| [#4754](https://github.com/Chain-Love/chain-love/pull/4754) | data(avalanche): add Octav portfolio analytics with its five plans | open |
+| [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
+| [#4740](https://github.com/Chain-Love/chain-love/pull/4740) | data(security): drop source-language tokens from executionEnvironment (#3825) and set Public on Chimera | open |
+| [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
+| [#4520](https://github.com/Chain-Love/chain-love/pull/4520) | data(platforms): list Goldsky Compose on Avalanche and add Cogitus by Zeeve | open |
+| [#4519](https://github.com/Chain-Love/chain-love/pull/4519) | data(storages): add AIOZ Storage and AIOZ Pin from AIOZ Network to all-networks | open |
+| [#4518](https://github.com/Chain-Love/chain-love/pull/4518) | data(platforms): add Para embedded wallet plans on Avalanche | open |
+| [#4517](https://github.com/Chain-Love/chain-love/pull/4517) | data(storages): add Pinner IPFS pinning and hosting plans to all-networks | open |
+| [#4516](https://github.com/Chain-Love/chain-love/pull/4516) | data(analytics): add Cielo wallet tracker and Cielo API plans listed on Avalanche C-Chain | open |
+| [#4515](https://github.com/Chain-Love/chain-love/pull/4515) | data(analytics): add Birdeye with 11 Birdeye Data API plans listed on Avalanche C-Chain | open |
+| [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
+| [#4485](https://github.com/Chain-Love/chain-love/pull/4485) | Add registry rows for the mcpHQ and Optimism outreach PRs | **merged** |
+| [#4435](https://github.com/Chain-Love/chain-love/pull/4435) | Add registry rows for Harun's handed-over outreach and toolsdk-ai | **merged** |
+| [#4430](https://github.com/Chain-Love/chain-love/pull/4430) | data(wallets): native=FALSE on 7 multichain wallet offers, evm=TRUE on Coinomi and Zypto (per #3042, #3064) | open |
+| [#4429](https://github.com/Chain-Love/chain-love/pull/4429) | data(mcpservers): set planType to Public for 23 docs MCP servers that need no registration (2/2) | open |
+| [#4428](https://github.com/Chain-Love/chain-love/pull/4428) | data(mcpservers): set planType to Public for 20 docs MCP servers that need no registration (1/2) | open |
+| [#4422](https://github.com/Chain-Love/chain-love/pull/4422) | data(sdks): add Trust Wallet Core Swift, Android and WebAssembly libraries on Algorand, Filecoin and Avalanche | open |
+| [#4421](https://github.com/Chain-Love/chain-love/pull/4421) | data(mcpservers): add official Etherscan keyless, Chainbase Tops and CryptoQuant MCP servers | open |
+| [#4420](https://github.com/Chain-Love/chain-love/pull/4420) | data(wallets): add imKey Pro, Arculus, Hex Safe and Safeheron MPC Self-Custody | open |
+| [#4419](https://github.com/Chain-Love/chain-love/pull/4419) | data(mcpservers): add official Binance, Gate, Bybit and Kraken MCP servers | open |
+| [#4418](https://github.com/Chain-Love/chain-love/pull/4418) | data(sdks): add Envio HyperSync Node.js, Python and Rust clients on Somnia and Avalanche | open |
+| [#4416](https://github.com/Chain-Love/chain-love/pull/4416) | data(bridges): add Frax Mesh (Frax Finance) with Somnia and Avalanche listings | open |
+| [#4379](https://github.com/Chain-Love/chain-love/pull/4379) | fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow | **merged** |
+| [#4377](https://github.com/Chain-Love/chain-love/pull/4377) | data(providers): add 11 missing provider logos for Avalanche-listed providers | open |
+| [#4376](https://github.com/Chain-Love/chain-love/pull/4376) | data(avalanche): list Avalanche Explorer and Routescan on Fuji testnet | open |
+| [#4375](https://github.com/Chain-Love/chain-love/pull/4375) | data(avalanche): list 8 security offers from 6 maintained EVM tools on Avalanche C-Chain | open |
+| [#4374](https://github.com/Chain-Love/chain-love/pull/4374) | data(avalanche): add the UMA oracle listing on Avalanche C-Chain | open |
+| [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
+| [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
+| [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
+| [#3980](https://github.com/Chain-Love/chain-love/issues/3980) | Ramp Network is listed on Algorand and Mercuryo on Filecoin, but neither sells that network's asset | closed |
+| [#3979](https://github.com/Chain-Love/chain-love/issues/3979) | [DBIP] explorers mixes eight kinds of product with no field to tell them apart: 120 of 410 listings are not block explorers | open |
+| [#3978](https://github.com/Chain-Love/chain-love/pull/3978) | data(faucets): remove the LearnWeb3 faucet, suspended since August | **merged** |
+| [#3858](https://github.com/Chain-Love/chain-love/pull/3858) | data(algorand): add Folks Finance TestNet faucet | **merged** |
+| [#3857](https://github.com/Chain-Love/chain-love/pull/3857) | data(filecoin): list RedStone FIL/USD push feeds on mainnet and Calibration | **merged** |
+| [#3856](https://github.com/Chain-Love/chain-love/pull/3856) | data(explorers): remove tokenterminal-explorer, already listed under analytics | **merged** |
+| [#3852](https://github.com/Chain-Love/chain-love/issues/3852) | 18 provider rows carry a Discord invite that no longer resolves | open |
+| [#3851](https://github.com/Chain-Love/chain-love/pull/3851) | fix(hooks): look for the venv interpreter where Windows puts it | **merged** |
+| [#3850](https://github.com/Chain-Love/chain-love/pull/3850) | data(providers): repair two dead Discord invites and normalise eleven link values | **merged** |
+| [#3577](https://github.com/Chain-Love/chain-love/pull/3577) | data(providers): fill 6 missing github organisations, matched by website domain (batch 1 of 1) | **merged** |
+| [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
+| [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
+| [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
+| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
+| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
+| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
+| [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
+| [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
+| [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
+| [#3303](https://github.com/Chain-Love/chain-love/issues/3303) | [DBIP] Clean 36 genuine duplicate JSON-list cells; preserve two positional QuickNode values | closed |
+| [#3302](https://github.com/Chain-Love/chain-love/issues/3302) | [DBIP] `historicalData` holds a word from the row's own slug in 20 rows, and the same file shows where that concept belongs | open |
+| [#3301](https://github.com/Chain-Love/chain-love/issues/3301) | [DBIP] References-Syntax says writing `null` prevents inheritance; the converter treats it exactly like a blank | closed |
+| [#3300](https://github.com/Chain-Love/chain-love/issues/3300) | [DBIP] Six category pages teach a `chain` column that does not exist in the offer masters, shifting every field after it | closed |
+| [#3299](https://github.com/Chain-Love/chain-love/issues/3299) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 7 tagged offers out of 804 | closed |
+| [#3293](https://github.com/Chain-Love/chain-love/issues/3293) | [DBIP] References-Syntax states that writing `null` blocks inheritance; running csv_to_json.py shows it inherits exactly like a blank, and the same paragraph says "provider" three times where it means "offer" | open |
+| [#3292](https://github.com/Chain-Love/chain-love/issues/3292) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 4 tagged offers out of 802 | closed |
+| [#3291](https://github.com/Chain-Love/chain-love/issues/3291) | [DBIP] The worked example on 13 of 14 category pages is shifted one column: 12 share a single cause, and SDKs currently teaches `starred = TBD` | closed |
+| [#3254](https://github.com/Chain-Love/chain-love/issues/3254) | [DBIP] Storage columns for `storages` (answering RFDBIP #433): it is the only category besides `services` with no columns of its own, and `toolType` reads `Storage` in all 41 rows | open |
+| [#3240](https://github.com/Chain-Love/chain-love/issues/3240) | [DBIP] `planType` asks contributors to open a DBIP before adding a value; 13 arrived without one, and the undocumented spelling of `Pay-As-You-Go` now outnumbers the documented one 51 to 16 | open |
+| [#3239](https://github.com/Chain-Love/chain-love/issues/3239) | [DBIP] The classification guide defines 13 of 14 categories; the missing one is `services`, which Services.md calls the purgatory the guide is supposed to route t | closed |
+| [#3234](https://github.com/Chain-Love/chain-love/issues/3234) | [DBIP] `offer` is documented Blank: No but is empty in 1,228 of 1,460 canonical rows, leaving 138 providers with several unnamed offers | closed |
+| [#3212](https://github.com/Chain-Love/chain-love/issues/3212) | [DBIP] #584 was closed as completed in February; none of its four changes are in the tree | closed |
+| [#3156](https://github.com/Chain-Love/chain-love/issues/3156) | [DBIP] oracles and ramps are the only categories with no price column at all | closed |
+| [#3152](https://github.com/Chain-Love/chain-love/pull/3152) | data(filecoin): add Forest Explorer USDFC faucet | **merged** |
+| [#3136](https://github.com/Chain-Love/chain-love/pull/3136) | data(providers): fill 14 verified contact and social fields on 12 providers | **merged** |
+| [#2995](https://github.com/Chain-Love/chain-love/pull/2995) | data(solana): correct `technology` on 18 rows that declare EVM on a non-EVM chain | **merged** |
+| [#2685](https://github.com/Chain-Love/chain-love/issues/2685) | [DBIP] starred sits after pricing in 6 explorers.csv listings and after additionalFeatures in the master and the other 72 | closed |
+| [#2684](https://github.com/Chain-Love/chain-love/issues/2684) | [DBIP] 36 of 42 services.csv network listings order planName before planType, against the master and the byte-identical storages schema | closed |
+| [#2683](https://github.com/Chain-Love/chain-love/issues/2683) | [DBIP] Normalize literal NULL/null sentinels in APIs, bridges and faucets | open |
+| [#2682](https://github.com/Chain-Love/chain-love/issues/2682) | [DBIP] wallets names its audit column `audit`; the three other audit-carrying categories name it `auditsPerformed` | open |
+| [#2681](https://github.com/Chain-Love/chain-love/issues/2681) | [DBIP] economicalSecurity/economicalSecurityNote misspell "economic security" in all 219 bridge and oracle files | open |
+| [#2554](https://github.com/Chain-Love/chain-love/issues/2554) | [DBIP] toolType is used as a closed vocabulary but never documented as one - 119 of 126 services cells sit outside its examples | open |
+| [#2553](https://github.com/Chain-Love/chain-love/issues/2553) | [Documentation] planType is a closed vocabulary that is missing the value #233 approved, and 93 cells sit outside it | closed |
+| [#2551](https://github.com/Chain-Love/chain-love/issues/2551) | [DBIP] The six columns #584 decided to remove are all still in the database, five months on | open |
+| [#2550](https://github.com/Chain-Love/chain-love/issues/2550) | [Documentation] providers.csv is the root table of the model and the only one with no Column Definitions page | open |
+| [#2482](https://github.com/Chain-Love/chain-love/issues/2482) | [Documentation] The schema.json published in the wiki is 6 definitions and 22 columns behind the one the CI validates against | closed |
+| [#2481](https://github.com/Chain-Love/chain-love/issues/2481) | [DBIP] explorers is the only category that names the common price column `pricing` | open |
+| [#2480](https://github.com/Chain-Love/chain-love/issues/2480) | [DBIP] Three columns documented as never-blank are missing entirely from up to 9 of the 14 categories | closed |
+| [#2460](https://github.com/Chain-Love/chain-love/issues/2460) | [DBIP] The `github` column holds two different kinds of value | closed |
+| [#2458](https://github.com/Chain-Love/chain-love/pull/2458) | Add 9 missing provider logos; fix lunarcrush filename case | **merged** |
+| [#2453](https://github.com/Chain-Love/chain-love/pull/2453) | Add Sia and Walrus decentralized storage networks | **merged** |
+| [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
+| [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
+| [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
+| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
+| [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
+| [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
+| [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
+| [#2443](https://github.com/Chain-Love/chain-love/pull/2443) | Remove Dapp Pocket: domain lapsed and now redirects to unrelated content | **merged** |
+| [#1989](https://github.com/Chain-Love/chain-love/pull/1989) | Fix OMNIA website links | **merged** |
+| [#1988](https://github.com/Chain-Love/chain-love/pull/1988) | Remove sunset Blocknative API listings | **merged** |
+| [#1987](https://github.com/Chain-Love/chain-love/pull/1987) | Fix Altitude links | **merged** |
+| [#1986](https://github.com/Chain-Love/chain-love/pull/1986) | Fix Umbria bridge links | **merged** |
+| [#1985](https://github.com/Chain-Love/chain-love/pull/1985) | Fix Gate Web3 wallet links | **merged** |
+| [#1984](https://github.com/Chain-Love/chain-love/pull/1984) | Fix Uniblock JSON-RPC docs links | **merged** |
+| [#1983](https://github.com/Chain-Love/chain-love/pull/1983) | Update Chainbase Chain RPC links | **merged** |
+| [#1982](https://github.com/Chain-Love/chain-love/pull/1982) | Remove unavailable Cookbook MCP listing | **merged** |
+| [#1981](https://github.com/Chain-Love/chain-love/pull/1981) | Remove unsupported Banxa MCP listing | **merged** |
+| [#1979](https://github.com/Chain-Love/chain-love/pull/1979) | Fix LlamaNodes premium links | **merged** |
+| [#1978](https://github.com/Chain-Love/chain-love/pull/1978) | Remove decommissioned Hashport bridge listings | **merged** |
+| [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
+| [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
+| [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
+| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
+| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
+| [#1866](https://github.com/Chain-Love/chain-love/pull/1866) | Fix stale Meld, Moralis, and LunarCrush links | **merged** |
+
+## zerocracy/pgtk
+
+| | Title | State |
+| --- | --- | --- |
+| [#175](https://github.com/zerocracy/pgtk/pull/175) | #174 Expire cached reads when PostgreSQL drops their schema | open |
+| [#174](https://github.com/zerocracy/pgtk/issues/174) | Stash still returns rows from a table removed by DROP SCHEMA CASCADE | open |
+| [#173](https://github.com/zerocracy/pgtk/pull/173) | #170 Validate the PostgreSQL connection file destination before resetting the cluster | open |
+| [#172](https://github.com/zerocracy/pgtk/pull/172) | #171 Preserve active Liquibase input files when exporting the schema | open |
+| [#171](https://github.com/zerocracy/pgtk/issues/171) | Liquibase can silently replace the active changelog or connection YAML with SQL | open |
+| [#170](https://github.com/zerocracy/pgtk/issues/170) | PgsqlTask replaces the previous data directory before rejecting a directory as the YAML output | open |
+| [#169](https://github.com/zerocracy/pgtk/pull/169) | #167 Export schema from literal PostgreSQL database names | open |
+| [#168](https://github.com/zerocracy/pgtk/pull/168) | #163 Resolve Liquibase changelogs inside directories containing commas | open |
+| [#167](https://github.com/zerocracy/pgtk/issues/167) | Schema dumps fail when a PostgreSQL database name contains an equals sign | open |
+| [#166](https://github.com/zerocracy/pgtk/pull/166) | #164 Match changeset context suffixes at the end of the ID | open |
+| [#165](https://github.com/zerocracy/pgtk/pull/165) | #162 Validate the Stash cache capacity at construction | open |
+| [#164](https://github.com/zerocracy/pgtk/issues/164) | Liquicheck accepts a prefix as the required context suffix in a changeset ID | open |
+| [#163](https://github.com/zerocracy/pgtk/issues/163) | Liquibase cannot find a master changelog stored in a directory containing a comma | open |
+| [#162](https://github.com/zerocracy/pgtk/issues/162) | Stash accepts a cache capacity that an empty cache can never meet | open |
+| [#161](https://github.com/zerocracy/pgtk/pull/161) | #155 Refresh foreign-key dependencies after table schema changes | open |
+| [#160](https://github.com/zerocracy/pgtk/pull/160) | #159 Validate the root namespace in Liquibase changelogs | open |
+| [#159](https://github.com/zerocracy/pgtk/issues/159) | Liquicheck accepts a changelog with the wrong XML namespace | open |
+| [#158](https://github.com/zerocracy/pgtk/pull/158) | #157 Clean previous coverage when the Rake tests run | open |
+| [#157](https://github.com/zerocracy/pgtk/issues/157) | Listing Rake tasks erases the last PGTK coverage report | open |
+| [#156](https://github.com/zerocracy/pgtk/pull/156) | #154 Document the PostgreSQL deadline for transaction setup | open |
+| [#155](https://github.com/zerocracy/pgtk/issues/155) | Stash serves deleted child rows after adding a cascading foreign key at runtime | open |
+| [#154](https://github.com/zerocracy/pgtk/issues/154) | The timeout guide leaves transaction setup without a PostgreSQL statement deadline | open |
+| [#153](https://github.com/zerocracy/pgtk/pull/153) | #152 Execute PostgreSQL session settings on the current backend | open |
+| [#152](https://github.com/zerocracy/pgtk/issues/152) | Stash replays old PostgreSQL settings and skips session configuration changes | open |
+| [#151](https://github.com/zerocracy/pgtk/pull/151) | #149 Connect through PostgreSQL URLs with failover endpoints | open |
+| [#150](https://github.com/zerocracy/pgtk/pull/150) | #140 Install the PostgreSQL server tools on Ubuntu 24.04 LTS | open |
+| [#149](https://github.com/zerocracy/pgtk/issues/149) | The environment wire rejects PostgreSQL failover URLs with multiple hosts | open |
+| [#148](https://github.com/zerocracy/pgtk/pull/148) | #145 Expire child rows after PostgreSQL cascades across schemas | open |
+| [#147](https://github.com/zerocracy/pgtk/pull/147) | #146 Verify the PostgreSQL log opened by the Rake task | open |
+| [#146](https://github.com/zerocracy/pgtk/issues/146) | The PostgreSQL logging integration test silently skips its logging assertions | open |
+| [#145](https://github.com/zerocracy/pgtk/issues/145) | Stash serves deleted rows after a foreign-key cascade between different schemas | open |
+| [#144](https://github.com/zerocracy/pgtk/pull/144) | #139 Coordinate automatic PostgreSQL ports between concurrent Rake processes | open |
+| [#143](https://github.com/zerocracy/pgtk/pull/143) | #142 Create local PostgreSQL databases whose names start with a dash | open |
+| [#142](https://github.com/zerocracy/pgtk/issues/142) | A local Rake task cannot create a PostgreSQL database whose name starts with a dash | open |
+| [#141](https://github.com/zerocracy/pgtk/pull/141) | #137 Preserve sequence state after a lost SELECT reply | open |
+| [#140](https://github.com/zerocracy/pgtk/issues/140) | The Ubuntu setup commands cannot install PostgreSQL on 24.04 LTS | open |
+| [#139](https://github.com/zerocracy/pgtk/issues/139) | Concurrent local Rake processes can connect to the same PostgreSQL test server | open |
+| [#138](https://github.com/zerocracy/pgtk/pull/138) | #136 Start local PostgreSQL in deeply nested data directories | open |
+| [#137](https://github.com/zerocracy/pgtk/issues/137) | Retrying a SELECT that resets a PostgreSQL sequence can allocate the same value twice | open |
+| [#136](https://github.com/zerocracy/pgtk/issues/136) | Local PostgreSQL fails to start in a deeply nested data directory | open |
+| [#135](https://github.com/zerocracy/pgtk/pull/135) | #134 Read the Liquibase migration number before the descriptive filename suffix | open |
+| [#134](https://github.com/zerocracy/pgtk/issues/134) | Liquicheck counts digits in the descriptive part of a numbered migration filename | open |
+| [#133](https://github.com/zerocracy/pgtk/pull/133) | #132 Search for Liquibase migrations inside the literal configured directory | open |
+| [#132](https://github.com/zerocracy/pgtk/issues/132) | Liquicheck scans a different migration directory when the configured path contains brackets | open |
+| [#131](https://github.com/zerocracy/pgtk/pull/131) | #130 Bound diagnostics test concurrency to the four-slot pool | open |
+| [#130](https://github.com/zerocracy/pgtk/issues/130) | The pool diagnostics test fails on higher-core hosts by exhausting its four connection slots | open |
+| [#129](https://github.com/zerocracy/pgtk/pull/129) | #128 Package the runtime files and dependencies for PGTK Rake tasks | open |
+| [#128](https://github.com/zerocracy/pgtk/issues/128) | Fresh gem consumers cannot load the three public PGTK Rake tasks | open |
+| [#127](https://github.com/zerocracy/pgtk/pull/127) | #125 Validate Liquibase configuration mappings before migration | open |
+| [#126](https://github.com/zerocracy/pgtk/pull/126) | #118 Expire cached PostgreSQL rows after MERGE writes | open |
+| [#124](https://github.com/zerocracy/pgtk/pull/124) | #120 Preserve healthy PostgreSQL sessions after application errors | open |
+| [#125](https://github.com/zerocracy/pgtk/issues/125) | Liquibase accepts a scalar PostgreSQL configuration and starts migration with its substrings | open |
+| [#123](https://github.com/zerocracy/pgtk/pull/123) | #119 Reject whitespace-only Liquibase changeset authors | open |
+| [#122](https://github.com/zerocracy/pgtk/pull/122) | #117 Release the reserved port after PostgreSQL initialization fails | open |
+| [#121](https://github.com/zerocracy/pgtk/pull/121) | #116 Retry plain reads preceded by PostgreSQL comments | open |
+| [#120](https://github.com/zerocracy/pgtk/issues/120) | A Ruby callback exception discards a healthy PostgreSQL session and its temporary tables | open |
+| [#119](https://github.com/zerocracy/pgtk/issues/119) | Liquicheck accepts a changeset whose author consists only of spaces | open |
+| [#118](https://github.com/zerocracy/pgtk/issues/118) | A successful MERGE leaves cached reads of its target stale | open |
+| [#117](https://github.com/zerocracy/pgtk/issues/117) | Failed PostgreSQL initialization leaves a random port reserved in the Rake process | open |
+| [#116](https://github.com/zerocracy/pgtk/issues/116) | A leading SQL comment disables retries for an ordinary SELECT | open |
+| [#115](https://github.com/zerocracy/pgtk/pull/115) | Draw PostgreSQL table samples on each Stash read | open |
+| [#114](https://github.com/zerocracy/pgtk/pull/114) | Expire cached PostgreSQL materialized views after a successful refresh | open |
+| [#113](https://github.com/zerocracy/pgtk/pull/113) | Distinguish real SQL writes from commands quoted inside plain PostgreSQL reads | open |
+| [#112](https://github.com/zerocracy/pgtk/pull/112) | Run Liquibase migrations and pg_dump from DATABASE_URL without a YAML configuration | open |
+| [#111](https://github.com/zerocracy/pgtk/pull/111) | Validate changeset IDs under inherited Liquibase contexts and contextFilter | open |
+| [#110](https://github.com/zerocracy/pgtk/pull/110) | Invalidate cached ordinary views when their PostgreSQL source rows change | open |
+| [#109](https://github.com/zerocracy/pgtk/pull/109) | Preserve original PostgreSQL parameter values for background cache refills | open |
+| [#108](https://github.com/zerocracy/pgtk/pull/108) | Expire cached reads after PostgreSQL truncates foreign-key dependents | open |
+| [#107](https://github.com/zerocracy/pgtk/pull/107) | Scan regular Liquibase changelogs and close each file after parsing | open |
+| [#106](https://github.com/zerocracy/pgtk/pull/106) | Expire cached source and destination rows when SELECT INTO creates a table | open |
+| [#105](https://github.com/zerocracy/pgtk/pull/105) | Read PostgreSQL session functions directly without taking cache write locks | open |
+| [#104](https://github.com/zerocracy/pgtk/pull/104) | Retry self-contained read-only common table expressions after transient PostgreSQL errors | open |
+| [#103](https://github.com/zerocracy/pgtk/pull/103) | Report executed PostgreSQL transaction boundaries to every Spy observer | open |
+| [#102](https://github.com/zerocracy/pgtk/pull/102) | Offer independent mutable copies of cached PostgreSQL results | open |
+| [#101](https://github.com/zerocracy/pgtk/pull/101) | Execute locking SELECT statements on PostgreSQL for every row lock | open |
+| [#100](https://github.com/zerocracy/pgtk/pull/100) | Scope CI tokens to read access and verify lint tools before execution | open |
+| [#99](https://github.com/zerocracy/pgtk/pull/99) | Resolve the schema dump destination from the Liquibase JDBC URL | open |
+| [#98](https://github.com/zerocracy/pgtk/pull/98) | Invalidate each explicitly truncated table in single statements and SQL batches | open |
+| [#97](https://github.com/zerocracy/pgtk/pull/97) | Track qualified table names across cached PostgreSQL reads and writes | open |
+| [#96](https://github.com/zerocracy/pgtk/pull/96) | Return a renewed PostgreSQL connection to its own pool slot | open |
+| [#95](https://github.com/zerocracy/pgtk/pull/95) | Report byte lengths of cached PostgreSQL result strings in Stash dumps | open |
+| [#94](https://github.com/zerocracy/pgtk/pull/94) | Apply optional timeouts to excluded SQL on one PostgreSQL session | open |
+| [#93](https://github.com/zerocracy/pgtk/pull/93) | Bypass the query cache for externally updated tables | open |
+| [#92](https://github.com/zerocracy/pgtk/pull/92) | Inspect the PostgreSQL pool without borrowing a connection | open |
+| [#91](https://github.com/zerocracy/pgtk/pull/91) | Keep SELECT batches and table creation out of query retries | open |
+| [#90](https://github.com/zerocracy/pgtk/pull/90) | Detect intervening table writes even when the clock does not advance | open |
+| [#89](https://github.com/zerocracy/pgtk/pull/89) | Report failed cache maintenance and background refills | open |
+| [#88](https://github.com/zerocracy/pgtk/pull/88) | Evaluate PostgreSQL clock and random functions on each stash read | open |
+| [#87](https://github.com/zerocracy/pgtk/pull/87) | Translate PostgreSQL query cancellations inside transactions | open |
+| [#86](https://github.com/zerocracy/pgtk/pull/86) | Preserve live query result blocks through the PostgreSQL decorators | open |
+| [#85](https://github.com/zerocracy/pgtk/pull/85) | Report the missing database URL variable by name | open |
+| [#84](https://github.com/zerocracy/pgtk/pull/84) | Run Liquibase and pg_dump without changing the Ruby process directory | open |
+| [#83](https://github.com/zerocracy/pgtk/pull/83) | Check schema dump tool availability before applying a Liquibase migration | open |
+| [#82](https://github.com/zerocracy/pgtk/pull/82) | Track PostgreSQL parent-table reads in the stash cache | open |
+| [#81](https://github.com/zerocracy/pgtk/pull/81) | Keep transactional reads and writes outside the shared query cache | open |
+| [#80](https://github.com/zerocracy/pgtk/pull/80) | Validate pool checkout deadlines at construction | open |
+| [#79](https://github.com/zerocracy/pgtk/pull/79) | Record cache hits on the entry that served the read | open |
+| [#78](https://github.com/zerocracy/pgtk/pull/78) | Invalidate cached reads for each relation in DROP TABLE | open |
+| [#77](https://github.com/zerocracy/pgtk/pull/77) | Distinguish text and binary results in the query cache | open |
+| [#76](https://github.com/zerocracy/pgtk/pull/76) | Execute PostgreSQL sequence reads on every stash call | open |
+| [#75](https://github.com/zerocracy/pgtk/pull/75) | Synchronize concurrent initialization of a PostgreSQL pool | open |
+| [#74](https://github.com/zerocracy/pgtk/pull/74) | Read the negotiated PostgreSQL version from the checked-out connection | open |
+| [#73](https://github.com/zerocracy/pgtk/pull/73) | Forward supported PostgreSQL connection options from YAML | open |
+| [#72](https://github.com/zerocracy/pgtk/pull/72) | Make the documented Rake and cache configuration examples runnable | open |
+| [#71](https://github.com/zerocracy/pgtk/pull/71) | Retry pool checkout when no connection was available to dispatch a write | open |
+| [#70](https://github.com/zerocracy/pgtk/pull/70) | Distinguish cached statements from their parameterized results in the stash report | open |
+| [#69](https://github.com/zerocracy/pgtk/pull/69) | Create the parent directories for the generated PostgreSQL configuration | open |
+| [#68](https://github.com/zerocracy/pgtk/pull/68) | Reject unusable pool sizes when constructing a PostgreSQL pool | open |
+| [#67](https://github.com/zerocracy/pgtk/pull/67) | Report XML parser errors when validating Liquibase changelogs | open |
+| [#65](https://github.com/zerocracy/pgtk/pull/65) | #64 Propagate deterministic PostgreSQL errors without retrying the SELECT | open |
+| [#64](https://github.com/zerocracy/pgtk/issues/64) | Retry replaces deterministic SELECT errors with Exhausted after repeating the query | open |
+| [#63](https://github.com/zerocracy/pgtk/pull/63) | #62 Backport PostgreSQL connection URL parsing for the Zerocracy fork | open |
+| [#62](https://github.com/zerocracy/pgtk/issues/62) | Backport PostgreSQL URL component parsing from upstream PGTK | open |
+| [#61](https://github.com/zerocracy/pgtk/pull/61) | #60 Invalidate cached reads across PostgreSQL partition hierarchies | open |
+| [#60](https://github.com/zerocracy/pgtk/issues/60) | A write to a partition leaves cached reads of its parent stale | open |
+| [#59](https://github.com/zerocracy/pgtk/pull/59) | #58 Support standalone PostgreSQL TABLE reads in the query cache | open |
+| [#58](https://github.com/zerocracy/pgtk/issues/58) | Stash rejects a PostgreSQL TABLE read on an existing table | open |
+| [#57](https://github.com/zerocracy/pgtk/pull/57) | #56 Require a whole number of query retry attempts | open |
+| [#56](https://github.com/zerocracy/pgtk/issues/56) | Retry accepts fractional and nonfinite attempt limits | open |
+| [#55](https://github.com/zerocracy/pgtk/pull/55) | #54 Reuse the stash maintenance scheduler on repeated startup | open |
+| [#54](https://github.com/zerocracy/pgtk/issues/54) | Starting a stash twice registers the same maintenance timers again | open |
+| [#53](https://github.com/zerocracy/pgtk/pull/53) | #52 Backport binary result formats for parameterless queries | open |
+| [#52](https://github.com/zerocracy/pgtk/issues/52) | Backport the upstream fix for parameterless binary queries to the Zerocracy fork | open |
+| [#51](https://github.com/zerocracy/pgtk/pull/51) | #50 Backport the query duration fix for Spy | open |
+| [#50](https://github.com/zerocracy/pgtk/issues/50) | Backport the upstream Spy duration fix to the Zerocracy fork | open |
+| [#49](https://github.com/zerocracy/pgtk/pull/49) | Invalidate cached rows after PostgreSQL writes qualified with ONLY | open |
+| [#48](https://github.com/zerocracy/pgtk/pull/48) | Skip directories when selecting a Liquibase YAML configuration file | open |
+| [#47](https://github.com/zerocracy/pgtk/pull/47) | Create nested output directories for the Liquibase schema dump | open |
+| [#46](https://github.com/zerocracy/pgtk/pull/46) | Use the initial postgres database when starting the local test server | open |
+| [#45](https://github.com/zerocracy/pgtk/pull/45) | Count bound SQL parameters in query timeout reports | open |
+| [#44](https://github.com/zerocracy/pgtk/pull/44) | Surface a rolled-back COMMIT to transaction callers | open |
+| [#43](https://github.com/zerocracy/pgtk/pull/43) | Track a cached subquery’s last table before its closing parenthesis | open |
+| [#42](https://github.com/zerocracy/pgtk/pull/42) | Invalidate cached child rows after foreign key SET actions | open |
+| [#41](https://github.com/zerocracy/pgtk/pull/41) | Detect repeated Liquibase changeSet identifiers within a changelog | open |
+| [#40](https://github.com/zerocracy/pgtk/pull/40) | Return the same started PostgreSQL pool from the Minitest helper | open |
+| [#39](https://github.com/zerocracy/pgtk/pull/39) | Query the application table in the README examples | open |
+| [#38](https://github.com/zerocracy/pgtk/pull/38) | #37 Check every executable used by the local PostgreSQL task | open |
+| [#37](https://github.com/zerocracy/pgtk/issues/37) | PgsqlTask selects a partial PostgreSQL installation in automatic mode | open |
+| [#35](https://github.com/zerocracy/pgtk/pull/35) | #34 Forward Rake arguments to task configuration blocks | open |
+| [#34](https://github.com/zerocracy/pgtk/issues/34) | Optional configuration block parameters lose the arguments supplied to a Rake task | open |
+| [#33](https://github.com/zerocracy/pgtk/pull/33) | #30 Document the exception raised after retries are exhausted | open |
+| [#32](https://github.com/zerocracy/pgtk/pull/32) | Report non-mapping YAML connection configurations with their file and node | open |
+| [#31](https://github.com/zerocracy/pgtk/issues/31) | Wire::Yaml reports unrelated errors when the YAML document or connection node is not a mapping | open |
+| [#30](https://github.com/zerocracy/pgtk/issues/30) | Retry documentation gives the wrong exception to rescue when a connection keeps failing | open |
+| [#29](https://github.com/zerocracy/pgtk/pull/29) | Evict the least recently used stash entries across query groups | open |
+| [#28](https://github.com/zerocracy/pgtk/pull/28) | #26 Validate Liquibase migrations in absolute directories | open |
+| [#27](https://github.com/zerocracy/pgtk/issues/27) | The stash evicts every cached result when three distinct queries exceed a cap of two | open |
+| [#26](https://github.com/zerocracy/pgtk/issues/26) | Liquicheck skips migration files when its directory is an absolute path | open |
+| [#14](https://github.com/zerocracy/pgtk/pull/14) | #13 Validate the selected local backend before preparing PostgreSQL | open |
+| [#13](https://github.com/zerocracy/pgtk/issues/13) | Disabling Docker passes preflight when only Docker is available | open |
+
 ## zerocracy/fbe
 
 | | Title | State |
 | --- | --- | --- |
+| [#2252](https://github.com/zerocracy/fbe/pull/2252) | #2251 Return the simulated quota for either supported rate_limit path | open |
+| [#2251](https://github.com/zerocracy/fbe/issues/2251) | The offline client loses the quota when a judge uses the relative rate_limit path | open |
+| [#2250](https://github.com/zerocracy/fbe/pull/2250) | #2249 List jobs of simulated workflow run attempts | open |
+| [#2249](https://github.com/zerocracy/fbe/issues/2249) | Offline workflow runs cannot provide job timing after the usage endpoint is retired | open |
+| [#2248](https://github.com/zerocracy/fbe/pull/2248) | #2247 Respect creation windows in offline issue searches | open |
+| [#2247](https://github.com/zerocracy/fbe/issues/2247) | Offline creation-range searches count issues before they exist in the QoS backlog | open |
+| [#2246](https://github.com/zerocracy/fbe/pull/2246) | #2245 Follow manual commit pages in the offline GitHub client | open |
+| [#2245](https://github.com/zerocracy/fbe/issues/2245) | Manual commit pages repeat every commit and omit the last-page link used by github-events | open |
+| [#2244](https://github.com/zerocracy/fbe/pull/2244) | #2243 Keep posted issue comments in the offline GitHub client | open |
+| [#2243](https://github.com/zerocracy/fbe/issues/2243) | Issue comments posted by the offline GitHub client disappear from the issue | open |
+| [#2242](https://github.com/zerocracy/fbe/issues/2242) | The offline GitHub client returns open milestones when a judge requests closed ones | closed |
+| [#2241](https://github.com/zerocracy/fbe/pull/2241) | #2236 Validate in-place property additions before writing to a fact | open |
+| [#2240](https://github.com/zerocracy/fbe/pull/2240) | #2239 Isolate open SQLite stores across cache versions | open |
+| [#2239](https://github.com/zerocracy/fbe/issues/2239) | An open SQLite cache can read, replace and delete entries from a different version | open |
+| [#2238](https://github.com/zerocracy/fbe/pull/2238) | #2237 Load packaged bylaws and Factbase rules from literal installation paths | open |
+| [#2237](https://github.com/zerocracy/fbe/issues/2237) | FBE cannot load its packaged bylaws and fact rules from an installation path containing brackets | open |
+| [#2236](https://github.com/zerocracy/fbe/issues/2236) | Rejected in-place overwrites leave values behind and prevent a corrected retry | open |
+| [#2235](https://github.com/zerocracy/fbe/pull/2235) | #2234 Resolve child directory SHAs in the offline Git tree | open |
+| [#2234](https://github.com/zerocracy/fbe/issues/2234) | Following a directory SHA in the offline Git tree returns the root again | open |
+| [#2233](https://github.com/zerocracy/fbe/pull/2233) | #2232 Preserve intervening fact edits when an earlier reference is reused | open |
+| [#2232](https://github.com/zerocracy/fbe/issues/2232) | Reusing a fact reference for a second edit can undo a change to another property | open |
+| [#2231](https://github.com/zerocracy/fbe/pull/2231) | #2 Migrate the Renovate preset and manager names | open |
+| [#2230](https://github.com/zerocracy/fbe/pull/2230) | Look up simulated pull requests by their associated commit SHA | open |
+| [#2229](https://github.com/zerocracy/fbe/pull/2229) | Report merged pull requests as closed in simulated GitHub searches | open |
+| [#2228](https://github.com/zerocracy/fbe/pull/2228) | Page repository releases and contributors in the offline GitHub client | open |
+| [#2227](https://github.com/zerocracy/fbe/pull/2227) | Remove accepted repository invitations from the offline client | open |
+| [#2226](https://github.com/zerocracy/fbe/pull/2226) | Return an identical comparison when an offline judge compares the same revision | open |
+| [#2225](https://github.com/zerocracy/fbe/pull/2225) | Respect author-day comparisons in offline commit searches | open |
+| [#2224](https://github.com/zerocracy/fbe/pull/2224) | Filter offline organization memberships by the requested state | open |
+| [#2223](https://github.com/zerocracy/fbe/pull/2223) | Restore the Rake build by aligning the quota trace rescue clause | open |
 | [#2215](https://github.com/zerocracy/fbe/pull/2215) | #2214 Expose Octokit link relations on offline fake resources | open |
 | [#2214](https://github.com/zerocracy/fbe/issues/2214) | Fake GitHub resources lose the link relations Octokit exposes for the same URL fields | open |
 | [#2213](https://github.com/zerocracy/fbe/pull/2213) | #2212 Stop expired judges before contacting the GitHub quota endpoint | open |
@@ -762,6 +959,31 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#753](https://github.com/zerocracy/baza.rb/pull/753) | #752 Package runtime files when building Baza from a source archive | open |
+| [#752](https://github.com/zerocracy/baza.rb/issues/752) | Building the gem from a release source tarball drops the Ruby client and the Pact | open |
+| [#751](https://github.com/zerocracy/baza.rb/pull/751) | #750 Accept empty acknowledgements for successful Pact uploads | open |
+| [#750](https://github.com/zerocracy/baza.rb/issues/750) | The upload Pacts reject empty acknowledgements accepted by the Ruby client | open |
+| [#749](https://github.com/zerocracy/baza.rb/pull/749) | #748 Report completed durable saves from the upload size | open |
+| [#748](https://github.com/zerocracy/baza.rb/issues/748) | durable_save raises after a successful upload if the local source has moved | open |
+| [#747](https://github.com/zerocracy/baza.rb/pull/747) | #746 Match plain-text response media types case-insensitively | open |
+| [#746](https://github.com/zerocracy/baza.rb/issues/746) | Provider verification rejects valid capitalization of the text/plain response media type | open |
+| [#745](https://github.com/zerocracy/baza.rb/pull/745) | #744 Accept arbitrary file contents in durable upload Pacts | open |
+| [#744](https://github.com/zerocracy/baza.rb/issues/744) | The durable upload Pact rejects recognizable file contents sent as application/octet-stream | open |
+| [#743](https://github.com/zerocracy/baza.rb/pull/743) | #742 Require HTTP 200 for complete download Pact examples | open |
+| [#742](https://github.com/zerocracy/baza.rb/issues/742) | Download Pacts accept success statuses rejected by the Ruby client | open |
+| [#741](https://github.com/zerocracy/baza.rb/pull/741) | #740 Accept supported durable filenames and valve badges in lookup Pacts | open |
+| [#740](https://github.com/zerocracy/baza.rb/issues/740) | Lookup Pacts reject supported durable filenames and valve badges | open |
+| [#739](https://github.com/zerocracy/baza.rb/pull/739) | #737 Accept multiline and empty job output in provider Pacts | open |
+| [#738](https://github.com/zerocracy/baza.rb/pull/738) | #736 Verify the configured product and durable in lookup Pacts | open |
+| [#737](https://github.com/zerocracy/baza.rb/issues/737) | Job-output Pacts reject valid multiline and empty text responses | open |
+| [#736](https://github.com/zerocracy/baza.rb/issues/736) | Lookup Pacts accept results that contradict the configured product and durable states | open |
+| [#735](https://github.com/zerocracy/baza.rb/pull/735) | #734 Share the retry limit across HTTP and transport failures | open |
+| [#734](https://github.com/zerocracy/baza.rb/issues/734) | Alternating HTTP failures and transport timeouts exceed the configured retry count | open |
+| [#733](https://github.com/zerocracy/baza.rb/pull/733) | #732 Decode x-gzip durable downloads using the gzip decoder | open |
+| [#732](https://github.com/zerocracy/baza.rb/issues/732) | Durable downloads write compressed bytes when the server uses the x-gzip content coding | open |
+| [#731](https://github.com/zerocracy/baza.rb/pull/731) | #730 Accept supported numeric balance bodies in the provider Pact | open |
+| [#730](https://github.com/zerocracy/baza.rb/issues/730) | The published balance Pact rejects numeric bodies accepted by the client | open |
+| [#729](https://github.com/zerocracy/baza.rb/pull/729) | Download empty durables when the initial byte range is unsatisfiable | open |
 | [#723](https://github.com/zerocracy/baza.rb/pull/723) | #722 Retry interrupted GET responses even after successful HTTP headers | open |
 | [#722](https://github.com/zerocracy/baza.rb/issues/722) | A GET interrupted after HTTP 200 headers can return a truncated factbase as a success | open |
 | [#721](https://github.com/zerocracy/baza.rb/pull/721) | #720 Finalize the consumer Pact only when an interaction was requested | open |
@@ -835,6 +1057,8 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2111](https://github.com/yegor256/factbase/pull/2111) | Reject overflowing offset minutes in query timestamps | open |
+| [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
 | [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | open |
 | [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | open |
 | [#2100](https://github.com/yegor256/factbase/pull/2100) | #2099: Resolve symbol property names in export sorters | open |
@@ -891,96 +1115,22 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#1965](https://github.com/yegor256/factbase/pull/1965) | #894: document how to read YAML timestamps safely | **merged** |
 | [#1667](https://github.com/yegor256/factbase/pull/1667) | #1647: validate imported fact properties before appending | open |
 
-## zerocracy/pgtk
-
-| | Title | State |
-| --- | --- | --- |
-| [#65](https://github.com/zerocracy/pgtk/pull/65) | #64 Propagate deterministic PostgreSQL errors without retrying the SELECT | open |
-| [#64](https://github.com/zerocracy/pgtk/issues/64) | Retry replaces deterministic SELECT errors with Exhausted after repeating the query | open |
-| [#63](https://github.com/zerocracy/pgtk/pull/63) | #62 Backport PostgreSQL connection URL parsing for the Zerocracy fork | open |
-| [#62](https://github.com/zerocracy/pgtk/issues/62) | Backport PostgreSQL URL component parsing from upstream PGTK | open |
-| [#61](https://github.com/zerocracy/pgtk/pull/61) | #60 Invalidate cached reads across PostgreSQL partition hierarchies | open |
-| [#60](https://github.com/zerocracy/pgtk/issues/60) | A write to a partition leaves cached reads of its parent stale | open |
-| [#59](https://github.com/zerocracy/pgtk/pull/59) | #58 Support standalone PostgreSQL TABLE reads in the query cache | open |
-| [#58](https://github.com/zerocracy/pgtk/issues/58) | Stash rejects a PostgreSQL TABLE read on an existing table | open |
-| [#57](https://github.com/zerocracy/pgtk/pull/57) | #56 Require a whole number of query retry attempts | open |
-| [#56](https://github.com/zerocracy/pgtk/issues/56) | Retry accepts fractional and nonfinite attempt limits | open |
-| [#55](https://github.com/zerocracy/pgtk/pull/55) | #54 Reuse the stash maintenance scheduler on repeated startup | open |
-| [#54](https://github.com/zerocracy/pgtk/issues/54) | Starting a stash twice registers the same maintenance timers again | open |
-| [#53](https://github.com/zerocracy/pgtk/pull/53) | #52 Backport binary result formats for parameterless queries | open |
-| [#52](https://github.com/zerocracy/pgtk/issues/52) | Backport the upstream fix for parameterless binary queries to the Zerocracy fork | open |
-| [#51](https://github.com/zerocracy/pgtk/pull/51) | #50 Backport the query duration fix for Spy | open |
-| [#50](https://github.com/zerocracy/pgtk/issues/50) | Backport the upstream Spy duration fix to the Zerocracy fork | open |
-| [#49](https://github.com/zerocracy/pgtk/pull/49) | Invalidate cached rows after PostgreSQL writes qualified with ONLY | open |
-| [#48](https://github.com/zerocracy/pgtk/pull/48) | Skip directories when selecting a Liquibase YAML configuration file | open |
-| [#47](https://github.com/zerocracy/pgtk/pull/47) | Create nested output directories for the Liquibase schema dump | open |
-| [#46](https://github.com/zerocracy/pgtk/pull/46) | Use the initial postgres database when starting the local test server | open |
-| [#45](https://github.com/zerocracy/pgtk/pull/45) | Count bound SQL parameters in query timeout reports | open |
-| [#44](https://github.com/zerocracy/pgtk/pull/44) | Surface a rolled-back COMMIT to transaction callers | open |
-| [#43](https://github.com/zerocracy/pgtk/pull/43) | Track a cached subquery’s last table before its closing parenthesis | open |
-| [#42](https://github.com/zerocracy/pgtk/pull/42) | Invalidate cached child rows after foreign key SET actions | open |
-| [#41](https://github.com/zerocracy/pgtk/pull/41) | Detect repeated Liquibase changeSet identifiers within a changelog | open |
-| [#40](https://github.com/zerocracy/pgtk/pull/40) | Return the same started PostgreSQL pool from the Minitest helper | open |
-| [#39](https://github.com/zerocracy/pgtk/pull/39) | Query the application table in the README examples | open |
-| [#38](https://github.com/zerocracy/pgtk/pull/38) | #37 Check every executable used by the local PostgreSQL task | open |
-| [#37](https://github.com/zerocracy/pgtk/issues/37) | PgsqlTask selects a partial PostgreSQL installation in automatic mode | open |
-| [#35](https://github.com/zerocracy/pgtk/pull/35) | #34 Forward Rake arguments to task configuration blocks | open |
-| [#34](https://github.com/zerocracy/pgtk/issues/34) | Optional configuration block parameters lose the arguments supplied to a Rake task | open |
-| [#33](https://github.com/zerocracy/pgtk/pull/33) | #30 Document the exception raised after retries are exhausted | open |
-| [#32](https://github.com/zerocracy/pgtk/pull/32) | Report non-mapping YAML connection configurations with their file and node | open |
-| [#31](https://github.com/zerocracy/pgtk/issues/31) | Wire::Yaml reports unrelated errors when the YAML document or connection node is not a mapping | open |
-| [#30](https://github.com/zerocracy/pgtk/issues/30) | Retry documentation gives the wrong exception to rescue when a connection keeps failing | open |
-| [#29](https://github.com/zerocracy/pgtk/pull/29) | Evict the least recently used stash entries across query groups | open |
-| [#28](https://github.com/zerocracy/pgtk/pull/28) | #26 Validate Liquibase migrations in absolute directories | open |
-| [#27](https://github.com/zerocracy/pgtk/issues/27) | The stash evicts every cached result when three distinct queries exceed a cap of two | open |
-| [#26](https://github.com/zerocracy/pgtk/issues/26) | Liquicheck skips migration files when its directory is an absolute path | open |
-| [#14](https://github.com/zerocracy/pgtk/pull/14) | #13 Validate the selected local backend before preparing PostgreSQL | open |
-| [#13](https://github.com/zerocracy/pgtk/issues/13) | Disabling Docker passes preflight when only Docker is available | open |
-
-## tenstorrent/tt-metal
-
-| | Title | State |
-| --- | --- | --- |
-| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | open |
-| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
-| [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
-| [#64803](https://github.com/tenstorrent/tt-metal/pull/64803) | [Bug fix] ttnn graph capture: label ND-sharded buffers ND_SHARDED instead of UNKNOWN | open |
-| [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
-| [#62397](https://github.com/tenstorrent/tt-metal/pull/62397) | [skip ci] Document the supported input range of ttnn.sin, ttnn.cos and their backward ops | open |
-| [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
-| [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
-| [#60357](https://github.com/tenstorrent/tt-metal/pull/60357) | [Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies | **merged** |
-| [#59763](https://github.com/tenstorrent/tt-metal/pull/59763) | [Bug fix] pow/rpow (fp32): error no longer grows with \|y·log2 x\| (362 → 4 ULP) | **merged** |
-| [#59761](https://github.com/tenstorrent/tt-metal/issues/59761) | [ops]: fp32 ttnn.pow / ttnn.rpow error grows with \|y * log2 x\| (362 ULP on a random sweep) | closed |
-| [#57245](https://github.com/tenstorrent/tt-metal/pull/57245) | fix(quasar): step one ULP in nextafter instead of a fixed epsilon | closed unmerged |
-| [#55813](https://github.com/tenstorrent/tt-metal/pull/55813) | fix(sfpu): compute softplus bf16 tail so softplus(t) is nonzero for t < -5 (#51866) | closed unmerged |
-| [#55288](https://github.com/tenstorrent/tt-metal/pull/55288) | [ttnn] logaddexp2: overflow-safe fused SFPU implementation | closed unmerged |
-| [#52856](https://github.com/tenstorrent/tt-metal/pull/52856) | [ttnn] logaddexp: overflow-safe fused SFPU implementation | **merged** |
-| [#52668](https://github.com/tenstorrent/tt-metal/pull/52668) | fix(eltwise): step one ULP toward the target in nextafter, not a fixed epsilon away from it | closed unmerged |
-| [#52615](https://github.com/tenstorrent/tt-metal/pull/52615) | fix(eltwise): rescale before squaring in std_hw, var_hw and normalize_hw | closed unmerged |
-| [#52614](https://github.com/tenstorrent/tt-metal/issues/52614) | normalize_hw / std_hw / var_hw: the variance composite returns an exact 0 below \|x-mean\| ~1e-19 and saturates above ~1.8e19 | open |
-| [#52613](https://github.com/tenstorrent/tt-metal/pull/52613) | fix(eltwise): drop the stale input-domain guard from sinh_bw and cosh_bw (6 and 8 fewer ops per call) | **merged** |
-| [#52612](https://github.com/tenstorrent/tt-metal/issues/52612) | [ttnn]: sinh_bw / cosh_bw pay for a redundant input-domain guard that also returns inf where the forward op is finite | closed |
-| [#52611](https://github.com/tenstorrent/tt-metal/pull/52611) | fix(eltwise): invert the divisor instead of its square in three backward composites (same op count) | **merged** |
-| [#52376](https://github.com/tenstorrent/tt-metal/issues/52376) | [ttnn]: backward composites invert the divisor's square, losing the gradient for \|x\| < 1.08e-19 and again for \|x\| > 2^63 | closed |
-| [#52375](https://github.com/tenstorrent/tt-metal/pull/52375) | fix(ttnn): softplus golden drops beta and threshold | closed unmerged |
-| [#52326](https://github.com/tenstorrent/tt-metal/pull/52326) | [Bug fix] fix(data_movement): pad packs a float32 pad value as two bfloat16 halves | open |
-| [#52145](https://github.com/tenstorrent/tt-metal/pull/52145) | [Bug fix] tril/triu: float32 returns NaN in the masked triangle for non-finite inputs | open |
-| [#52144](https://github.com/tenstorrent/tt-metal/pull/52144) | [Bug fix] fix(eltwise): rpow_bw differentiates x**e instead of e**x | **merged** |
-| [#52131](https://github.com/tenstorrent/tt-metal/issues/52131) | The four tickets that blocked numeric_stable in #27995 are all closed; two of the four excepted softmax entry points still default to false and return all zeros above \|x\| ~85 | open |
-| [#52124](https://github.com/tenstorrent/tt-metal/pull/52124) | [kernels] Clamp sin/cos results to [-1, 1] | closed unmerged |
-| [#52094](https://github.com/tenstorrent/tt-metal/issues/52094) | ttnn.div returns 0 for large denominators — a/a is 0 instead of 1 | open |
-| [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
-| [#52037](https://github.com/tenstorrent/tt-metal/issues/52037) | [Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation | closed |
-| [#52036](https://github.com/tenstorrent/tt-metal/issues/52036) | [kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89 | open |
-| [#51976](https://github.com/tenstorrent/tt-metal/issues/51976) | [kernels]: lgamma (fp32) returns one identical value for all 167,773 floats in [0.5, 0.51], then jumps 0.071 | open |
-| [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
-| [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
-
 ## zerocracy/zerocracy-mcp-server
 
 | | Title | State |
 | --- | --- | --- |
+| [#242](https://github.com/zerocracy/zerocracy-mcp-server/pull/242) | #241 Verify the advice body through an MCP client and HTTP provider | open |
+| [#241](https://github.com/zerocracy/zerocracy-mcp-server/issues/241) | The HTTP adapter tests stay green when the management concern is dropped from the PUT body | open |
+| [#240](https://github.com/zerocracy/zerocracy-mcp-server/pull/240) | #239 Document jq for the MCP Inspector integration test | open |
+| [#239](https://github.com/zerocracy/zerocracy-mcp-server/issues/239) | The documented contributor build fails at the Inspector check when jq is missing | open |
+| [#238](https://github.com/zerocracy/zerocracy-mcp-server/pull/238) | #237 Declare the Node.js runtime required by the installed MCP server | open |
+| [#237](https://github.com/zerocracy/zerocracy-mcp-server/issues/237) | Fresh production installs reject Node 18 despite the package runtime declaration | open |
+| [#236](https://github.com/zerocracy/zerocracy-mcp-server/pull/236) | #235 Document Git in the Claude Desktop installation prerequisites | open |
+| [#235](https://github.com/zerocracy/zerocracy-mcp-server/issues/235) | Claude Desktop setup omits Git, which npx uses to fetch the configured server | open |
+| [#234](https://github.com/zerocracy/zerocracy-mcp-server/pull/234) | #233 Resolve npm from PATH in the Windows package check | open |
+| [#233](https://github.com/zerocracy/zerocracy-mcp-server/issues/233) | The Windows package check assumes npm is installed beside node.exe | open |
+| [#232](https://github.com/zerocracy/zerocracy-mcp-server/pull/232) | Release the Baza response stream after reporting an HTTP error | open |
+| [#230](https://github.com/zerocracy/zerocracy-mcp-server/pull/230) | Isolate the MCP Inspector response for each integration run | open |
 | [#228](https://github.com/zerocracy/zerocracy-mcp-server/pull/228) | #227 Report the installed release version in the MCP handshake | open |
 | [#227](https://github.com/zerocracy/zerocracy-mcp-server/issues/227) | MCP initialization reports version 0.0.0 even for a release-stamped package | open |
 | [#223](https://github.com/zerocracy/zerocracy-mcp-server/pull/223) | #222 Run the complete recommended TypeScript ESLint preset | open |
@@ -1018,6 +1168,7 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
 | [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | open |
 | [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | open |
 | [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
@@ -1035,8 +1186,8 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
 | [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | open |
 | [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | open |
-| [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | open |
-| [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | open |
+| [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
+| [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | closed |
 | [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | open |
 | [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | open |
 | [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | open |
@@ -1050,6 +1201,41 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#1367](https://github.com/yegor256/judges/pull/1367) | #1366: Protect the options file when writing churn | open |
 | [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
 | [#1300](https://github.com/yegor256/judges/pull/1300) | #196: Exercise printed reports in headless Chromium | open |
+
+## zerocracy/sales-deck
+
+| | Title | State |
+| --- | --- | --- |
+| [#79](https://github.com/zerocracy/sales-deck/pull/79) | #78 Regenerate the tracked founder pitch and check its text against the source | open |
+| [#78](https://github.com/zerocracy/sales-deck/issues/78) | The tracked founder-pitch PDF still shows the cover sentence corrected in June | open |
+| [#77](https://github.com/zerocracy/sales-deck/pull/77) | #76 Date the development figures in the sales deck | open |
+| [#76](https://github.com/zerocracy/sales-deck/issues/76) | Slide 5 presents November 2025 figures as a rolling 12-month period | open |
+| [#75](https://github.com/zerocracy/sales-deck/pull/75) | #74 Explain when the first repository scan runs | open |
+| [#74](https://github.com/zerocracy/sales-deck/issues/74) | Slide 2 promises a scan on installation that the example workflow never triggers | open |
+| [#73](https://github.com/zerocracy/sales-deck/pull/73) | #72 Keep payment labels clear of the arrows on slide 4 | open |
+| [#72](https://github.com/zerocracy/sales-deck/issues/72) | Payment arrows overlap the currency labels on slide 4 | open |
+| [#71](https://github.com/zerocracy/sales-deck/pull/71) | Preserve local project notes during make clean | open |
+| [#70](https://github.com/zerocracy/sales-deck/pull/70) | Explain how funded projects reward contributions in the founder pitch | open |
+| [#69](https://github.com/zerocracy/sales-deck/pull/69) | #68 Retry the PDF build after a failed LaTeX run | open |
+| [#68](https://github.com/zerocracy/sales-deck/issues/68) | Make reuses an incomplete PDF after latexmk exits with an error | open |
+| [#67](https://github.com/zerocracy/sales-deck/pull/67) | Use the same unit on both sides of the development cost comparison | open |
+| [#66](https://github.com/zerocracy/sales-deck/pull/66) | #65 Convert CSS hex colors to six-digit xcolor definitions | open |
+| [#65](https://github.com/zerocracy/sales-deck/issues/65) | The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors | open |
+| [#64](https://github.com/zerocracy/sales-deck/pull/64) | Restore the shared sans-serif body font for both pitch documents | open |
+| [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | open |
+| [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | open |
+| [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | open |
+| [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
+| [#59](https://github.com/zerocracy/sales-deck/issues/59) | GNU Make 3.81 loses the temporary filename while refreshing deck assets | open |
+| [#57](https://github.com/zerocracy/sales-deck/pull/57) | #55 Include the build and SVG tools in the Linux setup command | open |
+| [#56](https://github.com/zerocracy/sales-deck/pull/56) | #53 Keep the cached asset when a successful download is empty | open |
+| [#55](https://github.com/zerocracy/sales-deck/issues/55) | Linux installation instructions omit four commands used to build the decks | open |
+| [#54](https://github.com/zerocracy/sales-deck/pull/54) | #52 Rebuild both decks when the latexmk configuration changes | open |
+| [#53](https://github.com/zerocracy/sales-deck/issues/53) | An empty successful asset download replaces the cached logo or palette | open |
+| [#52](https://github.com/zerocracy/sales-deck/issues/52) | Both PDFs remain stale after the latexmk engine configuration changes | open |
+| [#48](https://github.com/zerocracy/sales-deck/pull/48) | Refresh shared logo and palette before building the pitch PDFs | **merged** |
+| [#47](https://github.com/zerocracy/sales-deck/pull/47) | #39 Rebuild both pitch documents when the shared class changes | open |
+| [#46](https://github.com/zerocracy/sales-deck/pull/46) | Remove both generated PDFs during make clean | **merged** |
 
 ## objectionary/eo-lsp-server
 
@@ -1086,80 +1272,87 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
 | [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
 
-## zerocracy/sales-deck
+## tenstorrent/tt-metal
 
 | | Title | State |
 | --- | --- | --- |
-| [#70](https://github.com/zerocracy/sales-deck/pull/70) | Explain how funded projects reward contributions in the founder pitch | open |
-| [#69](https://github.com/zerocracy/sales-deck/pull/69) | #68 Retry the PDF build after a failed LaTeX run | open |
-| [#68](https://github.com/zerocracy/sales-deck/issues/68) | Make reuses an incomplete PDF after latexmk exits with an error | open |
-| [#67](https://github.com/zerocracy/sales-deck/pull/67) | Use the same unit on both sides of the development cost comparison | open |
-| [#66](https://github.com/zerocracy/sales-deck/pull/66) | #65 Convert CSS hex colors to six-digit xcolor definitions | open |
-| [#65](https://github.com/zerocracy/sales-deck/issues/65) | The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors | open |
-| [#64](https://github.com/zerocracy/sales-deck/pull/64) | Restore the shared sans-serif body font for both pitch documents | open |
-| [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | open |
-| [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | open |
-| [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | open |
-| [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
-| [#59](https://github.com/zerocracy/sales-deck/issues/59) | GNU Make 3.81 loses the temporary filename while refreshing deck assets | open |
-| [#57](https://github.com/zerocracy/sales-deck/pull/57) | #55 Include the build and SVG tools in the Linux setup command | open |
-| [#56](https://github.com/zerocracy/sales-deck/pull/56) | #53 Keep the cached asset when a successful download is empty | open |
-| [#55](https://github.com/zerocracy/sales-deck/issues/55) | Linux installation instructions omit four commands used to build the decks | open |
-| [#54](https://github.com/zerocracy/sales-deck/pull/54) | #52 Rebuild both decks when the latexmk configuration changes | open |
-| [#53](https://github.com/zerocracy/sales-deck/issues/53) | An empty successful asset download replaces the cached logo or palette | open |
-| [#52](https://github.com/zerocracy/sales-deck/issues/52) | Both PDFs remain stale after the latexmk engine configuration changes | open |
-| [#48](https://github.com/zerocracy/sales-deck/pull/48) | Refresh shared logo and palette before building the pitch PDFs | **merged** |
-| [#47](https://github.com/zerocracy/sales-deck/pull/47) | #39 Rebuild both pitch documents when the shared class changes | open |
-| [#46](https://github.com/zerocracy/sales-deck/pull/46) | Remove both generated PDFs during make clean | **merged** |
+| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | open |
+| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
+| [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
+| [#64803](https://github.com/tenstorrent/tt-metal/pull/64803) | [Bug fix] ttnn graph capture: label ND-sharded buffers ND_SHARDED instead of UNKNOWN | open |
+| [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
+| [#62397](https://github.com/tenstorrent/tt-metal/pull/62397) | [skip ci] Document the supported input range of ttnn.sin, ttnn.cos and their backward ops | open |
+| [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
+| [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
+| [#60357](https://github.com/tenstorrent/tt-metal/pull/60357) | [Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies | **merged** |
+| [#59763](https://github.com/tenstorrent/tt-metal/pull/59763) | [Bug fix] pow/rpow (fp32): error no longer grows with \|y·log2 x\| (362 → 4 ULP) | **merged** |
+| [#59761](https://github.com/tenstorrent/tt-metal/issues/59761) | [ops]: fp32 ttnn.pow / ttnn.rpow error grows with \|y * log2 x\| (362 ULP on a random sweep) | closed |
+| [#52856](https://github.com/tenstorrent/tt-metal/pull/52856) | [ttnn] logaddexp: overflow-safe fused SFPU implementation | **merged** |
+| [#52614](https://github.com/tenstorrent/tt-metal/issues/52614) | normalize_hw / std_hw / var_hw: the variance composite returns an exact 0 below \|x-mean\| ~1e-19 and saturates above ~1.8e19 | open |
+| [#52613](https://github.com/tenstorrent/tt-metal/pull/52613) | fix(eltwise): drop the stale input-domain guard from sinh_bw and cosh_bw (6 and 8 fewer ops per call) | **merged** |
+| [#52612](https://github.com/tenstorrent/tt-metal/issues/52612) | [ttnn]: sinh_bw / cosh_bw pay for a redundant input-domain guard that also returns inf where the forward op is finite | closed |
+| [#52611](https://github.com/tenstorrent/tt-metal/pull/52611) | fix(eltwise): invert the divisor instead of its square in three backward composites (same op count) | **merged** |
+| [#52376](https://github.com/tenstorrent/tt-metal/issues/52376) | [ttnn]: backward composites invert the divisor's square, losing the gradient for \|x\| < 1.08e-19 and again for \|x\| > 2^63 | closed |
+| [#52144](https://github.com/tenstorrent/tt-metal/pull/52144) | [Bug fix] fix(eltwise): rpow_bw differentiates x**e instead of e**x | **merged** |
+| [#52131](https://github.com/tenstorrent/tt-metal/issues/52131) | The four tickets that blocked numeric_stable in #27995 are all closed; two of the four excepted softmax entry points still default to false and return all zeros above \|x\| ~85 | open |
+| [#52094](https://github.com/tenstorrent/tt-metal/issues/52094) | ttnn.div returns 0 for large denominators — a/a is 0 instead of 1 | open |
+| [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
+| [#52037](https://github.com/tenstorrent/tt-metal/issues/52037) | [Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation | closed |
+| [#52036](https://github.com/tenstorrent/tt-metal/issues/52036) | [kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89 | open |
+| [#51976](https://github.com/tenstorrent/tt-metal/issues/51976) | [kernels]: lgamma (fp32) returns one identical value for all 167,773 floats in [0.5, 0.51], then jumps 0.071 | open |
+| [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
+| [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
 
-## Hazyshades/Sendly-Test-Repo
-
-| | Title | State |
-| --- | --- | --- |
-| [#157](https://github.com/Hazyshades/Sendly-Test-Repo/pull/157) | fix: add guarded keyboard form submission for uploads | **merged** |
-| [#156](https://github.com/Hazyshades/Sendly-Test-Repo/pull/156) | feat: validate drag-and-drop uploads through shared path | **merged** |
-| [#155](https://github.com/Hazyshades/Sendly-Test-Repo/pull/155) | fix: label file inputs and link upload feedback | **merged** |
-| [#154](https://github.com/Hazyshades/Sendly-Test-Repo/pull/154) | fix: safely normalize invalid maxSizeMB values | **merged** |
-| [#153](https://github.com/Hazyshades/Sendly-Test-Repo/pull/153) | fix: show friendly upload transport errors | **merged** |
-| [#152](https://github.com/Hazyshades/Sendly-Test-Repo/pull/152) | build(types): add strict TypeScript checking | **merged** |
-| [#151](https://github.com/Hazyshades/Sendly-Test-Repo/pull/151) | refactor: centralize uploads in useFileUpload | **merged** |
-| [#150](https://github.com/Hazyshades/Sendly-Test-Repo/pull/150) | fix(upload): enforce accepted MIME and extension rules | **merged** |
-| [#149](https://github.com/Hazyshades/Sendly-Test-Repo/pull/149) | fix: remove individual files without stale previews | **merged** |
-| [#148](https://github.com/Hazyshades/Sendly-Test-Repo/pull/148) | fix(upload): consolidate duplicate implementation | **merged** |
-| [#147](https://github.com/Hazyshades/Sendly-Test-Repo/pull/147) | fix: reject oversized files in Login before upload | **merged** |
-| [#146](https://github.com/Hazyshades/Sendly-Test-Repo/pull/146) | fix(login): make upload endpoint configurable | **merged** |
-| [#145](https://github.com/Hazyshades/Sendly-Test-Repo/pull/145) | docs: update bounty claims for ARC Testnet | **merged** |
-| [#144](https://github.com/Hazyshades/Sendly-Test-Repo/pull/144) | fix: make issue reference CLI argument-driven | **merged** |
-| [#143](https://github.com/Hazyshades/Sendly-Test-Repo/pull/143) | fix(test): unify FileUpload validation contract | **merged** |
-| [#142](https://github.com/Hazyshades/Sendly-Test-Repo/pull/142) | fix: prevent synchronous duplicate upload submissions | **merged** |
-| [#141](https://github.com/Hazyshades/Sendly-Test-Repo/pull/141) | ci: run tests and optional typecheck on pushes and PRs | **merged** |
-| [#140](https://github.com/Hazyshades/Sendly-Test-Repo/pull/140) | fix(test): discover all Node test files automatically | closed unmerged |
-| [#139](https://github.com/Hazyshades/Sendly-Test-Repo/pull/139) | fix: abort uploads safely on unmount | **merged** |
-| [#138](https://github.com/Hazyshades/Sendly-Test-Repo/pull/138) | fix(test): repair and deduplicate file upload suite | **merged** |
-
-## gonka-ai/gonka
+## zerocracy/swarm-template
 
 | | Title | State |
 | --- | --- | --- |
-| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
-| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
-| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
-| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
-| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
-| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
-| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
-| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
-| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
-| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
-| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
-| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
-| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
-| [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
-| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | open |
-| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | open |
-| [#2222](https://github.com/gonka-ai/gonka/pull/2222) | fix(poc): bound validation_sample_size by the proof request limit | open |
-| [#1969](https://github.com/gonka-ai/gonka/pull/1969) | fix(admin): fail setup report when cold funds cannot cover epoch fees | open |
-| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
+| [#367](https://github.com/zerocracy/swarm-template/pull/367) | #366 Identify the workflow badge when adopting the swarm template | open |
+| [#366](https://github.com/zerocracy/swarm-template/issues/366) | The build badge in an adopted swarm reports CI status for the upstream template | open |
+| [#365](https://github.com/zerocracy/swarm-template/pull/365) | #364 Document the Alpine native gem platform in the Quick Start | open |
+| [#364](https://github.com/zerocracy/swarm-template/issues/364) | Quick Start cannot resolve the locked native gems on x86-64 Alpine Linux | open |
+| [#363](https://github.com/zerocracy/swarm-template/pull/363) | #362 Explain convergence when judges change existing facts | open |
+| [#362](https://github.com/zerocracy/swarm-template/issues/362) | The judge introduction describes convergence by counting new facts instead of all changes | open |
+| [#361](https://github.com/zerocracy/swarm-template/pull/361) | #360 Explain how to configure review ownership in an adopted swarm | open |
+| [#360](https://github.com/zerocracy/swarm-template/issues/360) | The template leaves adopted repositories without a valid code owner for review requests | open |
+| [#359](https://github.com/zerocracy/swarm-template/pull/359) | #358 Measure PR size from the diff against its target branch | open |
+| [#358](https://github.com/zerocracy/swarm-template/issues/358) | The contribution checklist includes base branch history in the PR size check | open |
+| [#356](https://github.com/zerocracy/swarm-template/pull/356) | #355 Run the template’s checks on the adopting repository’s default branch | open |
+| [#355](https://github.com/zerocracy/swarm-template/issues/355) | Eight template workflows skip pull requests targeting a default branch named main | open |
+| [#354](https://github.com/zerocracy/swarm-template/pull/354) | Show how to run the sample swarm on a local factbase | open |
+| [#353](https://github.com/zerocracy/swarm-template/issues/353) | Quick Start does not show how to run the shipped swarm on local data | open |
+| [#352](https://github.com/zerocracy/swarm-template/pull/352) | Give the tutorial judge its own observable business rule | open |
+| [#351](https://github.com/zerocracy/swarm-template/issues/351) | The tutorial judge repeats the existing say-hello rule and makes no distinguishable change | open |
+| [#348](https://github.com/zerocracy/swarm-template/pull/348) | #347: Cover mixed fact eligibility in the say-hello judge | open |
+| [#347](https://github.com/zerocracy/swarm-template/issues/347) | The say-hello tests stay green when the judge greets facts without hi | open |
+| [#346](https://github.com/zerocracy/swarm-template/pull/346) | Check .bash scripts in the Bashate workflow | open |
+| [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
+| [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | open |
+| [#321](https://github.com/zerocracy/swarm-template/pull/321) | #295: pass an explicit summary mode to judges update | open |
+
+## zerocracy/words
+
+| | Title | State |
+| --- | --- | --- |
+| [#58](https://github.com/zerocracy/words/pull/58) | #57 Explain the ticket-number branch convention before the first pull request | open |
+| [#57](https://github.com/zerocracy/words/issues/57) | The earning guide omits the ticket-number branch step for a first pull request | open |
+| [#56](https://github.com/zerocracy/words/pull/56) | #55 Use a branch-name penalty to explain the anger setting | open |
+| [#55](https://github.com/zerocracy/words/issues/55) | The L.A.P. guide describes an anger penalty for lengthy code reviews that the rules do not apply | open |
+| [#54](https://github.com/zerocracy/words/pull/54) | #53 Expose FAQ questions as navigable headings | open |
+| [#53](https://github.com/zerocracy/words/issues/53) | The FAQ questions are missing from heading navigation | open |
+| [#52](https://github.com/zerocracy/words/pull/52) | Answer the FAQ about commission on contributor payments | open |
+| [#51](https://github.com/zerocracy/words/pull/51) | #50 Answer the contributor FAQ about oversized tasks and work outside code changes | open |
+| [#50](https://github.com/zerocracy/words/issues/50) | Two planned contributor questions are hidden in the published FAQ | open |
+| [#49](https://github.com/zerocracy/words/pull/49) | Describe repository permissions and the metadata used by the judges | open |
+| [#48](https://github.com/zerocracy/words/pull/48) | Show the GitHub sign-in step before opening the project form | open |
+| [#47](https://github.com/zerocracy/words/pull/47) | Link the reward screenshot to the GitHub comment it shows | open |
+| [#46](https://github.com/zerocracy/words/pull/46) | Identify the default LAP levels and their project settings | open |
+| [#45](https://github.com/zerocracy/words/pull/45) | Answer the FAQ about tracking development progress | open |
+| [#44](https://github.com/zerocracy/words/pull/44) | Explain how and when a submitted pull request review is recognized | open |
+| [#43](https://github.com/zerocracy/words/pull/43) | #42 Describe contributor earnings as a credit to their account | open |
+| [#42](https://github.com/zerocracy/words/issues/42) | The earning guide describes an incoming contributor payment as a debit | open |
+| [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
+| [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
 
 ## objectionary/eo-graphs
 
@@ -1185,6 +1378,76 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
 | [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
 
+## Hazyshades/Sendly-Test-Repo
+
+| | Title | State |
+| --- | --- | --- |
+| [#157](https://github.com/Hazyshades/Sendly-Test-Repo/pull/157) | fix: add guarded keyboard form submission for uploads | **merged** |
+| [#156](https://github.com/Hazyshades/Sendly-Test-Repo/pull/156) | feat: validate drag-and-drop uploads through shared path | **merged** |
+| [#155](https://github.com/Hazyshades/Sendly-Test-Repo/pull/155) | fix: label file inputs and link upload feedback | **merged** |
+| [#154](https://github.com/Hazyshades/Sendly-Test-Repo/pull/154) | fix: safely normalize invalid maxSizeMB values | **merged** |
+| [#153](https://github.com/Hazyshades/Sendly-Test-Repo/pull/153) | fix: show friendly upload transport errors | **merged** |
+| [#152](https://github.com/Hazyshades/Sendly-Test-Repo/pull/152) | build(types): add strict TypeScript checking | **merged** |
+| [#151](https://github.com/Hazyshades/Sendly-Test-Repo/pull/151) | refactor: centralize uploads in useFileUpload | **merged** |
+| [#150](https://github.com/Hazyshades/Sendly-Test-Repo/pull/150) | fix(upload): enforce accepted MIME and extension rules | **merged** |
+| [#149](https://github.com/Hazyshades/Sendly-Test-Repo/pull/149) | fix: remove individual files without stale previews | **merged** |
+| [#148](https://github.com/Hazyshades/Sendly-Test-Repo/pull/148) | fix(upload): consolidate duplicate implementation | **merged** |
+| [#147](https://github.com/Hazyshades/Sendly-Test-Repo/pull/147) | fix: reject oversized files in Login before upload | **merged** |
+| [#146](https://github.com/Hazyshades/Sendly-Test-Repo/pull/146) | fix(login): make upload endpoint configurable | **merged** |
+| [#145](https://github.com/Hazyshades/Sendly-Test-Repo/pull/145) | docs: update bounty claims for ARC Testnet | **merged** |
+| [#144](https://github.com/Hazyshades/Sendly-Test-Repo/pull/144) | fix: make issue reference CLI argument-driven | **merged** |
+| [#143](https://github.com/Hazyshades/Sendly-Test-Repo/pull/143) | fix(test): unify FileUpload validation contract | **merged** |
+| [#142](https://github.com/Hazyshades/Sendly-Test-Repo/pull/142) | fix: prevent synchronous duplicate upload submissions | **merged** |
+| [#141](https://github.com/Hazyshades/Sendly-Test-Repo/pull/141) | ci: run tests and optional typecheck on pushes and PRs | **merged** |
+| [#139](https://github.com/Hazyshades/Sendly-Test-Repo/pull/139) | fix: abort uploads safely on unmount | **merged** |
+| [#138](https://github.com/Hazyshades/Sendly-Test-Repo/pull/138) | fix(test): repair and deduplicate file upload suite | **merged** |
+
+## zerocracy/brand-book
+
+| | Title | State |
+| --- | --- | --- |
+| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
+| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
+| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
+| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
+| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
+| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
+| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
+| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
+| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
+| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
+| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | open |
+| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | open |
+| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | open |
+| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | open |
+| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | open |
+| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
+| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
+| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
+
+## gonka-ai/gonka
+
+| | Title | State |
+| --- | --- | --- |
+| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
+| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
+| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
+| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
+| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
+| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
+| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
+| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
+| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
+| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
+| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
+| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
+| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
+| [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
+| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | open |
+| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | open |
+| [#2222](https://github.com/gonka-ai/gonka/pull/2222) | fix(poc): bound validation_sample_size by the proof request limit | open |
+| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
+
 ## objectionary/eo
 
 | | Title | State |
@@ -1207,59 +1470,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#9923](https://github.com/objectionary/eo/pull/9923) | fix(#9914): document the message argument of fallback callbacks | **merged** |
 | [#9922](https://github.com/objectionary/eo/pull/9922) | fix(#9913): preserve exact dividends in zero-division diagnostics | **merged** |
 
-## zerocracy/brand-book
-
-| | Title | State |
-| --- | --- | --- |
-| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
-| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
-| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
-| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
-| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
-| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
-| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | open |
-| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | open |
-| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | open |
-| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | open |
-| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | open |
-| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
-| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
-| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
-
-## zerocracy/words
-
-| | Title | State |
-| --- | --- | --- |
-| [#51](https://github.com/zerocracy/words/pull/51) | #50 Answer the contributor FAQ about oversized tasks and work outside code changes | open |
-| [#50](https://github.com/zerocracy/words/issues/50) | Two planned contributor questions are hidden in the published FAQ | open |
-| [#49](https://github.com/zerocracy/words/pull/49) | Describe repository permissions and the metadata used by the judges | open |
-| [#48](https://github.com/zerocracy/words/pull/48) | Show the GitHub sign-in step before opening the project form | open |
-| [#47](https://github.com/zerocracy/words/pull/47) | Link the reward screenshot to the GitHub comment it shows | open |
-| [#46](https://github.com/zerocracy/words/pull/46) | Identify the default LAP levels and their project settings | open |
-| [#45](https://github.com/zerocracy/words/pull/45) | Answer the FAQ about tracking development progress | open |
-| [#44](https://github.com/zerocracy/words/pull/44) | Explain how and when a submitted pull request review is recognized | open |
-| [#43](https://github.com/zerocracy/words/pull/43) | #42 Describe contributor earnings as a credit to their account | open |
-| [#42](https://github.com/zerocracy/words/issues/42) | The earning guide describes an incoming contributor payment as a debit | open |
-| [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
-| [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
-
-## zerocracy/swarm-template
-
-| | Title | State |
-| --- | --- | --- |
-| [#356](https://github.com/zerocracy/swarm-template/pull/356) | #355 Run the template’s checks on the adopting repository’s default branch | open |
-| [#355](https://github.com/zerocracy/swarm-template/issues/355) | Eight template workflows skip pull requests targeting a default branch named main | open |
-| [#354](https://github.com/zerocracy/swarm-template/pull/354) | Show how to run the sample swarm on a local factbase | open |
-| [#353](https://github.com/zerocracy/swarm-template/issues/353) | Quick Start does not show how to run the shipped swarm on local data | open |
-| [#352](https://github.com/zerocracy/swarm-template/pull/352) | Give the tutorial judge its own observable business rule | open |
-| [#351](https://github.com/zerocracy/swarm-template/issues/351) | The tutorial judge repeats the existing say-hello rule and makes no distinguishable change | open |
-| [#348](https://github.com/zerocracy/swarm-template/pull/348) | #347: Cover mixed fact eligibility in the say-hello judge | open |
-| [#347](https://github.com/zerocracy/swarm-template/issues/347) | The say-hello tests stay green when the judge greets facts without hi | open |
-| [#346](https://github.com/zerocracy/swarm-template/pull/346) | Check .bash scripts in the Bashate workflow | open |
-| [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
-| [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | open |
-| [#321](https://github.com/zerocracy/swarm-template/pull/321) | #295: pass an explicit summary mode to judges update | open |
-
 ## APN-Network/bugs
 
 | | Title | State |
@@ -1275,21 +1485,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#195](https://github.com/APN-Network/bugs/issues/195) | Homepage password field has no accessible name: placeholder is its only label | closed |
 | [#144](https://github.com/APN-Network/bugs/issues/144) | Public bug page uses bug@apn.tech while reward docs use bugs@apn.tech | closed |
 | [#143](https://github.com/APN-Network/bugs/issues/143) | README tells testers to sign in even though APN advertises no signup/no email | open |
-
-## Disciplr-Org/Disciplr-backend
-
-| | Title | State |
-| --- | --- | --- |
-| [#798](https://github.com/Disciplr-Org/Disciplr-backend/pull/798) | test: organization service lifecycle and uniqueness | closed unmerged |
-| [#797](https://github.com/Disciplr-Org/Disciplr-backend/pull/797) | feat: add verification idempotency keys | closed unmerged |
-| [#796](https://github.com/Disciplr-Org/Disciplr-backend/pull/796) | feat: add job queue depth and stuck-job sweeper | closed unmerged |
-| [#795](https://github.com/Disciplr-Org/Disciplr-backend/pull/795) | test: cover accountability vault partial payout boundaries | closed unmerged |
-| [#794](https://github.com/Disciplr-Org/Disciplr-backend/pull/794) | feat: validate webhook event filters | closed unmerged |
-| [#793](https://github.com/Disciplr-Org/Disciplr-backend/pull/793) | test: transaction repository cursor stability | closed unmerged |
-| [#792](https://github.com/Disciplr-Org/Disciplr-backend/pull/792) | test: ETL batch exactly-once guards | closed unmerged |
-| [#791](https://github.com/Disciplr-Org/Disciplr-backend/pull/791) | test: milestone repository soft-delete and verifier queries | closed unmerged |
-| [#790](https://github.com/Disciplr-Org/Disciplr-backend/pull/790) | test: WebAuthn counter rollback | closed unmerged |
-| [#789](https://github.com/Disciplr-Org/Disciplr-backend/pull/789) | test: step-up action binding | closed unmerged |
 
 ## objectionary/eolang.sty
 
@@ -1341,18 +1536,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#1481](https://github.com/objectionary/eoc/pull/1481) | #1244: keep progress output out of redirected stdout | **merged** |
 | [#1480](https://github.com/objectionary/eoc/issues/1480) | generate_comments uses an OpenAI base URL without /v1 by default | closed |
 | [#1479](https://github.com/objectionary/eoc/pull/1479) | #1417: cache parser availability checks per process | **merged** |
-
-## sourcey/startup-credits
-
-| | Title | State |
-| --- | --- | --- |
-| [#51](https://github.com/sourcey/startup-credits/pull/51) | catalog: add Braintrust for Startups | **merged** |
-| [#50](https://github.com/sourcey/startup-credits/pull/50) | catalog: add Braintrust for Startups | closed unmerged |
-| [#49](https://github.com/sourcey/startup-credits/pull/49) | catalog: add Laioutr Startup Program | **merged** |
-| [#48](https://github.com/sourcey/startup-credits/pull/48) | catalog: add HelpLook Startup Program | **merged** |
-| [#47](https://github.com/sourcey/startup-credits/pull/47) | catalog: add Kiro Startup Credits Program | closed unmerged |
-| [#41](https://github.com/sourcey/startup-credits/pull/41) | catalog: add Trigger.dev current YC deal | closed unmerged |
-| [#40](https://github.com/sourcey/startup-credits/pull/40) | catalog: add GitBook Startups Program | **merged** |
 
 ## jcabi/jcabi-urn
 
@@ -1436,6 +1619,15 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#1583](https://github.com/ScrollPrize/villa/issues/1583) | get_ink_metrics.py: the fork guard is dead code, and on Windows every fold dies after the expensive prep | closed |
 | [#1581](https://github.com/ScrollPrize/villa/pull/1581) | Scroll 3 is catalogued under 54 keV but its only volume is the 53 keV… | **merged** |
 
+## sourcey/startup-credits
+
+| | Title | State |
+| --- | --- | --- |
+| [#51](https://github.com/sourcey/startup-credits/pull/51) | catalog: add Braintrust for Startups | **merged** |
+| [#49](https://github.com/sourcey/startup-credits/pull/49) | catalog: add Laioutr Startup Program | **merged** |
+| [#48](https://github.com/sourcey/startup-credits/pull/48) | catalog: add HelpLook Startup Program | **merged** |
+| [#40](https://github.com/sourcey/startup-credits/pull/40) | catalog: add GitBook Startups Program | **merged** |
+
 ## CALLE-AI/call-e-integrations
 
 | | Title | State |
@@ -1444,15 +1636,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#72](https://github.com/CALLE-AI/call-e-integrations/pull/72) | fix(core): stop an unreadable token expiry meaning "never expires" | **merged** |
 | [#71](https://github.com/CALLE-AI/call-e-integrations/pull/71) | fix(cli): stop cmd.exe mangling the OAuth URL on Windows (auth login silently fails) | **merged** |
 | [#70](https://github.com/CALLE-AI/call-e-integrations/pull/70) | fix: make the plugin/skill validators work on Windows (6 failing tests -> 0) | **merged** |
-
-## datahub-project/datahub
-
-| | Title | State |
-| --- | --- | --- |
-| [#18821](https://github.com/datahub-project/datahub/pull/18821) | fix(cli): package the datapack resources so the bundled files ship in the wheel | closed unmerged |
-| [#18820](https://github.com/datahub-project/datahub/issues/18820) | testIntegrationBatch1 segfaults on master after tests pass; exit 139 is reported as a test failure | open |
-| [#18819](https://github.com/datahub-project/datahub/issues/18819) | Three sources disagree on whether Python 3.12 is supported; python_requires has no upper bound so new Pythons fail opaquely | open |
-| [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
 
 ## jcabi/jcabi-immutable
 
@@ -1487,14 +1670,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#149](https://github.com/jcabi/jcabi-manifests/issues/149) | A null thread context class loader makes the first use of `Manifests` fail permanently for that defining class loader | closed |
 | [#148](https://github.com/jcabi/jcabi-manifests/issues/148) | `Manifests.append()` leaves later streams open when an earlier manifest cannot be parsed | closed |
 
-## scipy/xsf
-
-| | Title | State |
-| --- | --- | --- |
-| [#236](https://github.com/scipy/xsf/pull/236) | TST: kelvin: add a Wronskian identity test | **merged** |
-| [#233](https://github.com/scipy/xsf/pull/233) | BUG(kelvin): ker/kei: fix across the whole subnormal range | open |
-| [#232](https://github.com/scipy/xsf/issues/232) | BUG: kelvin: the shared `\|x\| < 10` branch point costs `ber/bei/berp/beip` ~6 digits, and `ker/kei` return NaN at the domain edges | open |
-
 ## Mudlet/Mudlet
 
 | | Title | State |
@@ -1503,13 +1678,13 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#9614](https://github.com/Mudlet/Mudlet/pull/9614) | fix: compare() no longer rejects tables that hold false | **merged** |
 | [#9613](https://github.com/Mudlet/Mudlet/pull/9613) | fix: stop table.union modifying a table it was given | **merged** |
 
-## Paritok-official/paritok-4b-v1
+## datahub-project/datahub
 
 | | Title | State |
 | --- | --- | --- |
-| [#17](https://github.com/Paritok-official/paritok-4b-v1/pull/17) | fix(compress): key the result cache on intent, not content alone (query and level are silently ignored) | closed unmerged |
-| [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
-| [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
+| [#18820](https://github.com/datahub-project/datahub/issues/18820) | testIntegrationBatch1 segfaults on master after tests pass; exit 139 is reported as a test failure | open |
+| [#18819](https://github.com/datahub-project/datahub/issues/18819) | Three sources disagree on whether Python 3.12 is supported; python_requires has no upper bound so new Pythons fail opaquely | open |
+| [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
 
 ## zerocracy/.github
 
@@ -1546,6 +1721,13 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#5521](https://github.com/tenstorrent/tt-inference-server/pull/5521) | fix(forge): use resolved local weights when constructing the engine | open |
 | [#5520](https://github.com/tenstorrent/tt-inference-server/pull/5520) | fix(benchmarks): reject HTTP-200 streaming errors in the vLLM client | open |
 
+## rsksmart/devportal
+
+| | Title | State |
+| --- | --- | --- |
+| [#606](https://github.com/rsksmart/devportal/issues/606) | Listing request: Chain.Love Rootstock API directory | open |
+| [#589](https://github.com/rsksmart/devportal/pull/589) | Docs: Add Chain.Love API directory to RPC Node Providers | open |
+
 ## woocommerce/woocommerce
 
 | | Title | State |
@@ -1553,25 +1735,25 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | [#69947](https://github.com/woocommerce/woocommerce/pull/69947) | Fix automatic mapping of exported product GTIN columns | **merged** |
 | [#69887](https://github.com/woocommerce/woocommerce/pull/69887) | Fix keyboard focus in Product Filters overlays | closed unmerged |
 
-## iv-org/invidious
+## scipy/xsf
 
 | | Title | State |
 | --- | --- | --- |
-| [#5869](https://github.com/iv-org/invidious/pull/5869) | channels: support the carouselHeaderRenderer channel header | open |
-| [#5868](https://github.com/iv-org/invidious/issues/5868) | [Bug] Auto-generated channels using carouselHeaderRenderer are unsupported (e.g. YouTube Sports) | open |
+| [#236](https://github.com/scipy/xsf/pull/236) | TST: kelvin: add a Wronskian identity test | **merged** |
+| [#232](https://github.com/scipy/xsf/issues/232) | BUG: kelvin: the shared `\|x\| < 10` branch point costs `ber/bei/berp/beip` ~6 digits, and `ker/kei` return NaN at the domain edges | open |
 
-## sendaifun/solana-new
+## Paritok-official/paritok-4b-v1
 
 | | Title | State |
 | --- | --- | --- |
-| [#61](https://github.com/sendaifun/solana-new/pull/61) | fix(setup): honour CLAUDE_CONFIG_DIR so the skills land where Claude looks | open |
-| [#60](https://github.com/sendaifun/solana-new/pull/60) | fix(apply-grant): export the right session with CLAUDE_CONFIG_DIR and on Windows | open |
+| [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
+| [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
 
 ## eliza-research/thenetwork
 
 | | Title | State |
 | --- | --- | --- |
-| [#1911](https://github.com/eliza-research/thenetwork/pull/1911) | Expire date-only Eventbrite recommendations at local midnight | open |
+| [#1911](https://github.com/eliza-research/thenetwork/pull/1911) | Expire date-only Eventbrite recommendations at local midnight | **merged** |
 
 ## Hugo0/swarmmemo
 
@@ -1753,12 +1935,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#3755](https://github.com/limitlessprojects/Go-Hybrid/pull/3755) | fix(job): watch heavy workflow runs by default | **merged** |
 
-## rsksmart/devportal
-
-| | Title | State |
-| --- | --- | --- |
-| [#589](https://github.com/rsksmart/devportal/pull/589) | Docs: Add Chain.Love API directory to RPC Node Providers | open |
-
 ## jcabi/jcabi-http
 
 | | Title | State |
@@ -1801,18 +1977,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#829](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/829) | Add Chain.Love remote MCP gateway | **merged** |
 
-## EazyHood/Lyrio
-
-| | Title | State |
-| --- | --- | --- |
-| [#1](https://github.com/EazyHood/Lyrio/pull/1) | Fix lyric timing, romaji, automatic updates, and native AI crashes | open |
-
-## tscircuit/props
-
-| | Title | State |
-| --- | --- | --- |
-| [#899](https://github.com/tscircuit/props/pull/899) | Trim resistor tolerance strings before parsing percentages | closed unmerged |
-
 ## CALLE-AI/awesome-phone-call-agents
 
 | | Title | State |
@@ -1831,12 +1995,6 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#412285](https://github.com/microsoft/winget-pkgs/pull/412285) | New package: EazyHood.AppCloner version 4.0.0 | **merged** |
 
-## tscircuit/core
-
-| | Title | State |
-| --- | --- | --- |
-| [#2982](https://github.com/tscircuit/core/pull/2982) | fix: normalize bounds Y axis when checking pcb primitive overlap | closed unmerged |
-
 ## Metaculus/metac-bot-template
 
 | | Title | State |
@@ -1848,4 +2006,10 @@ Generated automatically on 2026-12-11. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#1599](https://github.com/worknenjoy/gitpay/issues/1599) | [Bug]: Organization task sorting is ignored before pagination | closed |
+
+## iv-org/invidious
+
+| | Title | State |
+| --- | --- | --- |
+| [#5868](https://github.com/iv-org/invidious/issues/5868) | [Bug] Auto-generated channels using carouselHeaderRenderer are unsupported (e.g. YouTube Sports) | open |
 
