@@ -1,11 +1,11 @@
 {
   "totals": {
-    "generatedAt": "2026-12-12",
+    "generatedAt": "2026-12-13",
     "prsOpened": 1291,
-    "prsMerged": 370,
+    "prsMerged": 369,
     "issuesOpened": 453,
     "issuesClosed": 147,
-    "organizations": 52,
+    "organizations": 51,
     "truncated": true
   },
   "items": [
@@ -12320,16 +12320,6 @@
       "createdAt": "2026-11-05T13:59:47Z"
     },
     {
-      "repo": "limitlessprojects/Go-Hybrid",
-      "number": 3755,
-      "title": "fix(job): watch heavy workflow runs by default",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/3755",
-      "state": "closed",
-      "merged": true,
-      "isPullRequest": true,
-      "createdAt": "2026-11-05T13:59:41Z"
-    },
-    {
       "repo": "Chain-Love/chain-love",
       "number": 5068,
       "title": "Mark the Optimism outreach PR as rejected in the registry",
@@ -12558,16 +12548,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-10-31T20:10:30Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4999,
-      "title": "data(platforms): add AvaCloud Testnet Pro for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4999",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-31T20:10:22Z"
     },
     {
       "repo": "Chain-Love/chain-love",
@@ -13848,6 +13828,16 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-10-11T13:05:33Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 4373,
+      "title": "data(avalanche): add AvaCloud Starter and Pro plans by Ava Labs",
+      "url": "https://github.com/Chain-Love/chain-love/pull/4373",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-10-11T13:05:31Z"
     },
     {
       "repo": "gonka-ai/gonka",

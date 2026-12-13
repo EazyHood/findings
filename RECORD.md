@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-12. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -504,7 +504,6 @@ Generated automatically on 2026-12-12. Do not edit by hand: `scripts/update.mjs`
 | [#5007](https://github.com/Chain-Love/chain-love/pull/5007) | data(security): add Solodit for all-networks | open |
 | [#5001](https://github.com/Chain-Love/chain-love/pull/5001) | data(services): add CertiK Skylens for Avalanche | open |
 | [#5000](https://github.com/Chain-Love/chain-love/pull/5000) | data(platforms): add AvaCloud Testnet Starter for Avalanche | open |
-| [#4999](https://github.com/Chain-Love/chain-love/pull/4999) | data(platforms): add AvaCloud Testnet Pro for Avalanche | open |
 | [#4998](https://github.com/Chain-Love/chain-love/pull/4998) | data(platforms): add AvaCloud Mainnet Starter for Avalanche | open |
 | [#4996](https://github.com/Chain-Love/chain-love/pull/4996) | data(platforms): add AvaCloud Mainnet Pro for Avalanche | open |
 | [#4980](https://github.com/Chain-Love/chain-love/pull/4980) | data(security): add Cyfrin smart contract audits for Avalanche | open |
@@ -571,6 +570,7 @@ Generated automatically on 2026-12-12. Do not edit by hand: `scripts/update.mjs`
 | [#4376](https://github.com/Chain-Love/chain-love/pull/4376) | data(avalanche): list Avalanche Explorer and Routescan on Fuji testnet | open |
 | [#4375](https://github.com/Chain-Love/chain-love/pull/4375) | data(avalanche): list 8 security offers from 6 maintained EVM tools on Avalanche C-Chain | open |
 | [#4374](https://github.com/Chain-Love/chain-love/pull/4374) | data(avalanche): add the UMA oracle listing on Avalanche C-Chain | open |
+| [#4373](https://github.com/Chain-Love/chain-love/pull/4373) | data(avalanche): add AvaCloud Starter and Pro plans by Ava Labs | closed unmerged |
 | [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
 | [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
 | [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
@@ -1928,12 +1928,6 @@ Generated automatically on 2026-12-12. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#337](https://github.com/MagneticResonanceImaging/MRIReco.jl/pull/337) | Fix oneLine2dDensity allocation in MRIBase | **merged** |
-
-## limitlessprojects/Go-Hybrid
-
-| | Title | State |
-| --- | --- | --- |
-| [#3755](https://github.com/limitlessprojects/Go-Hybrid/pull/3755) | fix(job): watch heavy workflow runs by default | **merged** |
 
 ## jcabi/jcabi-http
 
