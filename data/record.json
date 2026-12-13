@@ -1,14 +1,2094 @@
 {
   "totals": {
     "generatedAt": "2026-12-13",
-    "prsOpened": 1291,
-    "prsMerged": 369,
-    "issuesOpened": 453,
-    "issuesClosed": 147,
-    "organizations": 51,
+    "prsOpened": 1394,
+    "prsMerged": 379,
+    "issuesOpened": 557,
+    "issuesClosed": 152,
+    "organizations": 48,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "yegor256/judges",
+      "number": 1478,
+      "title": "#1477 Restore the working directory after each judge invoked by test",
+      "url": "https://github.com/yegor256/judges/pull/1478",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:26:43Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1477,
+      "title": "A test prerequisite that changes directory prevents the next judge from loading",
+      "url": "https://github.com/yegor256/judges/issues/1477",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:26:27Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 189,
+      "title": "#188 Preserve exact millisecond timeouts in Impatient",
+      "url": "https://github.com/zerocracy/pgtk/pull/189",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:25:16Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 188,
+      "title": "Impatient sends 1000 ms to PostgreSQL for a 1.001 second timeout",
+      "url": "https://github.com/zerocracy/pgtk/issues/188",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:24:56Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 187,
+      "title": "#186 Avoid a lock upgrade when counting cached query results",
+      "url": "https://github.com/zerocracy/pgtk/pull/187",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:24:34Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 186,
+      "title": "Two concurrent Stash diagnostics can block each other indefinitely",
+      "url": "https://github.com/zerocracy/pgtk/issues/186",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:24:16Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3484,
+      "title": "#3483 Use the review submission time for approval events",
+      "url": "https://github.com/zerocracy/judges-action/pull/3484",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:23:48Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3483,
+      "title": "Pull approval facts use the event creation time even when the submission time is present",
+      "url": "https://github.com/zerocracy/judges-action/issues/3483",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:23:35Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3482,
+      "title": "#3481 Propagate stale GitHub identities with two transaction queries",
+      "url": "https://github.com/zerocracy/judges-action/pull/3482",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:23:25Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3481,
+      "title": "Propagating a stale user marker runs a separate factbase query per user",
+      "url": "https://github.com/zerocracy/judges-action/issues/3481",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:23:09Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3480,
+      "title": "#3479 Reuse each pull's review-comment total during a backfill",
+      "url": "https://github.com/zerocracy/judges-action/pull/3480",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:22:57Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3479,
+      "title": "Backfilling review comments refetches the same pull for each historical fact",
+      "url": "https://github.com/zerocracy/judges-action/issues/3479",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:22:40Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3478,
+      "title": "#3477 Defer release collection when the predecessor tag lookup is forbidden",
+      "url": "https://github.com/zerocracy/judges-action/pull/3478",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:22:30Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3477,
+      "title": "An unavailable predecessor tag makes an existing release look like the first one",
+      "url": "https://github.com/zerocracy/judges-action/issues/3477",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:22:15Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2152,
+      "title": "#2151 Detach converted strings and times from the original query parameters",
+      "url": "https://github.com/yegor256/factbase/pull/2152",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:21:43Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2151,
+      "title": "Changing the result of a conversion can modify the original query parameters",
+      "url": "https://github.com/yegor256/factbase/issues/2151",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:21:28Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2287,
+      "title": "#2286 Report the latest matching collection in the statistics skip message",
+      "url": "https://github.com/zerocracy/fbe/pull/2287",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:21:16Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3476,
+      "title": "#3475 Walk the gaps between known issues and reuse one tombstone lookup",
+      "url": "https://github.com/zerocracy/judges-action/pull/3476",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:21:10Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2286,
+      "title": "The statistics skip message can report an earlier run instead of the last collection",
+      "url": "https://github.com/zerocracy/fbe/issues/2286",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:20:57Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3475,
+      "title": "`find-missing-issues` looks up the same tombstone for every number in a gap",
+      "url": "https://github.com/zerocracy/judges-action/issues/3475",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:20:56Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3474,
+      "title": "#3473 Deduplicate pull comments before deriving metrics and fetching reactions",
+      "url": "https://github.com/zerocracy/judges-action/pull/3474",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:20:45Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3473,
+      "title": "Repeating an inline or conversation comment inflates several pull metrics",
+      "url": "https://github.com/zerocracy/judges-action/issues/3473",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:20:30Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2285,
+      "title": "#2284 Use projected values for sorted iteration and its progress marker",
+      "url": "https://github.com/zerocracy/fbe/pull/2285",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:20:03Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2284,
+      "title": "Sorted iteration records the stored value instead of the cursor projected with as",
+      "url": "https://github.com/zerocracy/fbe/issues/2284",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:19:46Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2283,
+      "title": "#2282 Duplicate mutable values when copying from one fact to another",
+      "url": "https://github.com/zerocracy/fbe/pull/2283",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:19:36Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2282,
+      "title": "Editing a copied text or timestamp can change the source fact",
+      "url": "https://github.com/zerocracy/fbe/issues/2282",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:19:17Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2281,
+      "title": "#2280 Skip null entries in GitHub review results",
+      "url": "https://github.com/zerocracy/fbe/pull/2281",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:19:07Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1799,
+      "title": "#1798 Keep obsolete XML Resolver releases off the renderer classpath",
+      "url": "https://github.com/zerocracy/pages-action/pull/1799",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:18:50Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2280,
+      "title": "A null review entry can break a batch or mark an unreviewed pull as reviewed",
+      "url": "https://github.com/zerocracy/fbe/issues/2280",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:18:49Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2279,
+      "title": "#2278 Copy each followed property once without trimming its observations",
+      "url": "https://github.com/zerocracy/fbe/pull/2279",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:18:38Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1798,
+      "title": "An incremental Saxon build can load a different XML Resolver version from the one in the Makefile",
+      "url": "https://github.com/zerocracy/pages-action/issues/1798",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:18:33Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1797,
+      "title": "#1796 Read the release tag only after a successful complete response",
+      "url": "https://github.com/zerocracy/pages-action/pull/1797",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:18:22Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2278,
+      "title": "Repeating a name in follow duplicates every observation in the derived fact",
+      "url": "https://github.com/zerocracy/fbe/issues/2278",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:18:20Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2277,
+      "title": "#2276 Reject iterator labels incompatible with integer progress markers",
+      "url": "https://github.com/zerocracy/fbe/pull/2277",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:18:07Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1796,
+      "title": "A failed release transfer can still produce an update banner",
+      "url": "https://github.com/zerocracy/pages-action/issues/1796",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:18:02Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2276,
+      "title": "An iterator can run its block before discovering that the marker cannot store its cursor",
+      "url": "https://github.com/zerocracy/fbe/issues/2276",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:17:51Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1795,
+      "title": "#1794 Validate the factbase and badge XML documents in make verify",
+      "url": "https://github.com/zerocracy/pages-action/pull/1795",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:17:50Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1794,
+      "title": "The Docker verification accepts truncated XML and a badge outside the SVG namespace",
+      "url": "https://github.com/zerocracy/pages-action/issues/1794",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:17:36Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1793,
+      "title": "#1792 Resolve a relative judges wrapper before changing workspaces",
+      "url": "https://github.com/zerocracy/pages-action/pull/1793",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:17:22Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1792,
+      "title": "A relative JUDGES wrapper with arguments stops working after the version check",
+      "url": "https://github.com/zerocracy/pages-action/issues/1792",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:17:05Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1791,
+      "title": "#1790 Drop removed stylesheets when rebuilding local report assets",
+      "url": "https://github.com/zerocracy/pages-action/pull/1791",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:16:51Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2150,
+      "title": "#2149 Recheck duplicate predicates after an intervening write",
+      "url": "https://github.com/yegor256/factbase/pull/2150",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:16:25Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1790,
+      "title": "Incremental builds keep removed XSL includes available to Saxon",
+      "url": "https://github.com/zerocracy/pages-action/issues/1790",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:16:22Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2149,
+      "title": "Simplification drops a repeated predicate even when an intervening assignment changes its result",
+      "url": "https://github.com/yegor256/factbase/issues/2149",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:16:02Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 760,
+      "title": "#759 Keep live polling within the test deadline and report elapsed time",
+      "url": "https://github.com/zerocracy/baza.rb/pull/760",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:15:52Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 759,
+      "title": "The test deadline interrupts the live job poll before it can report which job is pending",
+      "url": "https://github.com/zerocracy/baza.rb/issues/759",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:15:38Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 185,
+      "title": "#184 Check fixed PostgreSQL ports before a fresh cluster reset",
+      "url": "https://github.com/zerocracy/pgtk/pull/185",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:07:33Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 184,
+      "title": "An invalid fixed PostgreSQL port reaches cluster reset before it is rejected",
+      "url": "https://github.com/zerocracy/pgtk/issues/184",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:07:20Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2148,
+      "title": "#2147 Validate transaction maps changed through `Rules#each`",
+      "url": "https://github.com/yegor256/factbase/pull/2148",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:07:07Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2147,
+      "title": "`Rules#txn` commits a second value for a single-valued property edited through `each`",
+      "url": "https://github.com/yegor256/factbase/issues/2147",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:06:52Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2146,
+      "title": "#2145 Preserve terminating subnanosecond fractions in ISO 8601 exports",
+      "url": "https://github.com/yegor256/factbase/pull/2146",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:03:52Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2145,
+      "title": "JSON, XML and single-fact YAML print two distinct subnanosecond times as one instant",
+      "url": "https://github.com/yegor256/factbase/issues/2145",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:03:32Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2144,
+      "title": "#2143 Delay rounding large integer operands in mixed arithmetic",
+      "url": "https://github.com/yegor256/factbase/pull/2144",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:03:20Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2143,
+      "title": "Subtracting a Float from a larger integer can turn a positive balance into zero",
+      "url": "https://github.com/yegor256/factbase/issues/2143",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:02:55Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2142,
+      "title": "#2141 Treat missing keys as absent when normalizing maps with defaults",
+      "url": "https://github.com/yegor256/factbase/pull/2142",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:02:41Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2141,
+      "title": "A Hash default makes a write to one property match unrelated missing properties",
+      "url": "https://github.com/yegor256/factbase/issues/2141",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:02:23Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2140,
+      "title": "#2139 Give imported rows and property arrays independent storage",
+      "url": "https://github.com/yegor256/factbase/pull/2140",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:02:10Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2139,
+      "title": "Imported rows can disappear together when a transaction deletes only one",
+      "url": "https://github.com/yegor256/factbase/issues/2139",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T16:01:04Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 257,
+      "title": "#256 Serialize overlapping exchanges in the MCP test helper",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/257",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:00:24Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1476,
+      "title": "#1475 Reject empty expected failure patterns in judge test packs",
+      "url": "https://github.com/yegor256/judges/pull/1476",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T16:00:18Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 256,
+      "title": "Concurrent calls to the once helper can lose the first MCP response",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/256",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:59:55Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1475,
+      "title": "An empty item in expected_failure makes any exception pass a judge test",
+      "url": "https://github.com/yegor256/judges/issues/1475",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:59:53Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 255,
+      "title": "#254 Reject HTML pages returned by the product catalog",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/255",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:59:44Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1474,
+      "title": "#1473 Reject false XPath passes after XML recovery in judge tests",
+      "url": "https://github.com/yegor256/judges/pull/1474",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:59:41Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 254,
+      "title": "An HTML maintenance page becomes a list of product resources",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/254",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:59:24Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1473,
+      "title": "XPath expectations can pass on a value changed by XML error recovery",
+      "url": "https://github.com/yegor256/judges/issues/1473",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:59:17Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 253,
+      "title": "#252 Report blank management advice as a tool error",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/253",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:59:13Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1472,
+      "title": "#1471 Sort large integers exactly alongside floats in HTML reports",
+      "url": "https://github.com/yegor256/judges/pull/1472",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:59:08Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 252,
+      "title": "Blank Baza advice is reported as a successful tool result",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/252",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:59:00Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1471,
+      "title": "A decimal value breaks the ordering of large integers in an HTML report",
+      "url": "https://github.com/yegor256/judges/issues/1471",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:58:55Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 183,
+      "title": "#182 Reject a directory as the Liquibase master changelog before migration",
+      "url": "https://github.com/zerocracy/pgtk/pull/183",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:58:48Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1470,
+      "title": "#1469 Preserve lazy logger messages in ASCII mode",
+      "url": "https://github.com/yegor256/judges/pull/1470",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:58:45Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 182,
+      "title": "A directory passes the Liquibase master changelog check and reaches the migration step",
+      "url": "https://github.com/zerocracy/pgtk/issues/182",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:58:38Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1469,
+      "title": "ASCII logging rejects lazy messages and discards blocks with a program name",
+      "url": "https://github.com/yegor256/judges/issues/1469",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:58:34Z"
+    },
+    {
+      "repo": "zerocracy/swarm-template",
+      "number": 370,
+      "title": "#369 Reject blank job identifiers before invoking judges",
+      "url": "https://github.com/zerocracy/swarm-template/pull/370",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:57:21Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3472,
+      "title": "#3471 Use the merge time when a pull lacks a closure timestamp",
+      "url": "https://github.com/zerocracy/judges-action/pull/3472",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:57:14Z"
+    },
+    {
+      "repo": "zerocracy/swarm-template",
+      "number": 369,
+      "title": "Whitespace-only job IDs reach judges as empty IDs",
+      "url": "https://github.com/zerocracy/swarm-template/issues/369",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:57:10Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3471,
+      "title": "Missing closed_at dates a confirmed merge at scan time and admits a later approval",
+      "url": "https://github.com/zerocracy/judges-action/issues/3471",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:57:01Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3470,
+      "title": "#3469 Ignore suggestion fences inside HTML comment blocks",
+      "url": "https://github.com/zerocracy/judges-action/pull/3470",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:48:01Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3469,
+      "title": "Review suggestions hidden inside HTML comment blocks count as visible changes",
+      "url": "https://github.com/zerocracy/judges-action/issues/3469",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:47:50Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3468,
+      "title": "#3467 Skip pull requests when recovering issue closures",
+      "url": "https://github.com/zerocracy/judges-action/pull/3468",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:47:38Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3467,
+      "title": "The issue closure judge records a closed pull request as an ordinary issue",
+      "url": "https://github.com/zerocracy/judges-action/issues/3467",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:47:27Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3466,
+      "title": "#3465 Defer Search when the rate-limit response cannot be parsed",
+      "url": "https://github.com/zerocracy/judges-action/pull/3466",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:47:17Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3465,
+      "title": "Unreadable rate-limit JSON aborts Search instead of deferring the query",
+      "url": "https://github.com/zerocracy/judges-action/issues/3465",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:47:06Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3464,
+      "title": "#3463 Fall back to attempt jobs for unusable workflow timings",
+      "url": "https://github.com/zerocracy/judges-action/pull/3464",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:46:55Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1789,
+      "title": "#1788 Preserve integer amounts until the EVA summary computes the ratios",
+      "url": "https://github.com/zerocracy/pages-action/pull/1789",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:46:40Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3463,
+      "title": "An invalid timing value can produce a negative build duration or stop the QoS judge",
+      "url": "https://github.com/zerocracy/judges-action/issues/3463",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:46:39Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3462,
+      "title": "#3461 Count each submitted review ID once across GraphQL pages",
+      "url": "https://github.com/zerocracy/judges-action/pull/3462",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:46:29Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1788,
+      "title": "The EVA summary reports missing data for integer amounts with valid performance indices",
+      "url": "https://github.com/zerocracy/pages-action/issues/1788",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:46:24Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3461,
+      "title": "Overlapping review pages inflate the submitted review count",
+      "url": "https://github.com/zerocracy/judges-action/issues/3461",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:46:18Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1787,
+      "title": "#1786 Sum integer awards exactly before computing balances and averages",
+      "url": "https://github.com/zerocracy/pages-action/pull/1787",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:46:14Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1786,
+      "title": "Offsetting integer awards lose a point in the running balance, Pay and badge",
+      "url": "https://github.com/zerocracy/pages-action/issues/1786",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:46:02Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1785,
+      "title": "#1784 Use integral day counts from floating-point policies in the awards duration",
+      "url": "https://github.com/zerocracy/pages-action/pull/1785",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:45:51Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1784,
+      "title": "A policy exported as 7.0 days prevents the awards report from opening",
+      "url": "https://github.com/zerocracy/pages-action/issues/1784",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:45:36Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1783,
+      "title": "#1782 Match each declared policy area when choosing the awards window",
+      "url": "https://github.com/zerocracy/pages-action/pull/1783",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:45:25Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1782,
+      "title": "An HR policy shared with another area is skipped when calculating the running balance",
+      "url": "https://github.com/zerocracy/pages-action/issues/1782",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:45:13Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1781,
+      "title": "#1780 Read a single human flag when counting awards and balances",
+      "url": "https://github.com/zerocracy/pages-action/pull/1781",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:45:02Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1780,
+      "title": "A repeated is_human flag stops Vitals from rendering an award",
+      "url": "https://github.com/zerocracy/pages-action/issues/1780",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:44:44Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 758,
+      "title": "#757 Require a body matcher for numeric Pact responses",
+      "url": "https://github.com/zerocracy/baza.rb/pull/758",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:43:12Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 757,
+      "title": "A header matcher lets a hard-coded numeric response pass the Pact release check",
+      "url": "https://github.com/zerocracy/baza.rb/issues/757",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:43:00Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2138,
+      "title": "#2137 Recheck dependent facts after inserts in transactions with a UID",
+      "url": "https://github.com/yegor256/factbase/pull/2138",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:41:22Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2137,
+      "title": "A transaction with `uid` can insert a fact that breaks a rule on an existing row",
+      "url": "https://github.com/yegor256/factbase/issues/2137",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:41:08Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2136,
+      "title": "#2135 Validate each incoming fact's UID before importing a batch",
+      "url": "https://github.com/yegor256/factbase/pull/2136",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:40:58Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2135,
+      "title": "`Rules#import` accepts two values for the configured UID on one fact",
+      "url": "https://github.com/yegor256/factbase/issues/2135",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:40:44Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2134,
+      "title": "#2133 Render wide query parameters as UTF-8 in `Logged`",
+      "url": "https://github.com/yegor256/factbase/pull/2134",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:40:34Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2133,
+      "title": "Logging a scalar UTF-16 parameter raises after a successful query",
+      "url": "https://github.com/yegor256/factbase/issues/2133",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:40:21Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2132,
+      "title": "#2131 Snapshot strings assigned through query results",
+      "url": "https://github.com/yegor256/factbase/pull/2132",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:40:11Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2131,
+      "title": "Editing an assigned string changes the getter on a query result but leaves the stored value intact",
+      "url": "https://github.com/yegor256/factbase/issues/2131",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:39:59Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2130,
+      "title": "#2129 Defer unsupported equality parameters to ordinary evaluation",
+      "url": "https://github.com/yegor256/factbase/pull/2130",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:39:48Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2129,
+      "title": "An equality index miss hides an invalid query parameter",
+      "url": "https://github.com/yegor256/factbase/issues/2129",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:39:36Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2275,
+      "title": "#2274 Count closure as the last update of two offline issue records",
+      "url": "https://github.com/zerocracy/fbe/pull/2275",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:32:02Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2274,
+      "title": "The offline client puts the last update of an issue and a pull request before closure",
+      "url": "https://github.com/zerocracy/fbe/issues/2274",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:31:51Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2273,
+      "title": "#2272 Use the requested base repository in offline pull request listings",
+      "url": "https://github.com/zerocracy/fbe/pull/2273",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:31:41Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2272,
+      "title": "The offline pull request list points to a different base repository than the detail view",
+      "url": "https://github.com/zerocracy/fbe/issues/2272",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:31:28Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2271,
+      "title": "#2270 Read the simulated label change from the issue event list",
+      "url": "https://github.com/zerocracy/fbe/pull/2271",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:31:17Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2270,
+      "title": "Offline issue events and the timeline credit different people for the same label",
+      "url": "https://github.com/zerocracy/fbe/issues/2270",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:31:06Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2269,
+      "title": "#2268 Filter offline search results by the requested closure interval",
+      "url": "https://github.com/zerocracy/fbe/pull/2269",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:30:56Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2128,
+      "title": "#2127 Keep static terms fresh when a caller edits a query subset",
+      "url": "https://github.com/yegor256/factbase/pull/2128",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:30:48Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2268,
+      "title": "Offline searches count pull requests closed before the reporting period",
+      "url": "https://github.com/zerocracy/fbe/issues/2268",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:30:43Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2127,
+      "title": "`CachedFactbase` keeps a stale count after the supplied query subset changes",
+      "url": "https://github.com/yegor256/factbase/issues/2127",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:30:35Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2267,
+      "title": "#2266 Report nonfinite award points before rounding a bill",
+      "url": "https://github.com/zerocracy/fbe/pull/2267",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:30:32Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2126,
+      "title": "#2125 Deduplicate range matches by input position",
+      "url": "https://github.com/yegor256/factbase/pull/2126",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:30:24Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2266,
+      "title": "Award bills accept an infinite point value and fail later during rounding",
+      "url": "https://github.com/zerocracy/fbe/issues/2266",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:30:19Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2125,
+      "title": "Range indexes omit a matching row when a map occupies two input positions",
+      "url": "https://github.com/yegor256/factbase/issues/2125",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:30:12Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2265,
+      "title": "#2264 Check for ambiguous identifiers before deleting batches in Fbe.kill_if",
+      "url": "https://github.com/zerocracy/fbe/pull/2265",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:30:10Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2124,
+      "title": "#2123 Report decimal underflow in `to_float`",
+      "url": "https://github.com/yegor256/factbase/pull/2124",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:30:01Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2264,
+      "title": "Fbe.kill_if deletes a fact rejected by its filter when two facts share an ID",
+      "url": "https://github.com/zerocracy/fbe/issues/2264",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:29:54Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2123,
+      "title": "`to_float` silently matches a nonzero decimal string as zero",
+      "url": "https://github.com/yegor256/factbase/issues/2123",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:29:49Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2122,
+      "title": "#2121 Preserve finite fractions when `div` receives very large integers",
+      "url": "https://github.com/yegor256/factbase/pull/2122",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:29:38Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2121,
+      "title": "`div` returns NaN for a finite fraction of two large integers",
+      "url": "https://github.com/yegor256/factbase/issues/2121",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:29:23Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1779,
+      "title": "#1778 Break weekly terrain measurement ties by numeric fact ID",
+      "url": "https://github.com/zerocracy/pages-action/pull/1779",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:27:26Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1778,
+      "title": "The DoT table picks different weekly values from the same tied measurements in a different XML order",
+      "url": "https://github.com/zerocracy/pages-action/issues/1778",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:27:12Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1777,
+      "title": "#1776 Identify incomplete repository records without linking to the GitHub home page",
+      "url": "https://github.com/zerocracy/pages-action/pull/1777",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:26:58Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1776,
+      "title": "Repository details without a name create empty links to the GitHub home page",
+      "url": "https://github.com/zerocracy/pages-action/issues/1776",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:26:43Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1775,
+      "title": "#1774 Keep the latest nonblank terrain measurement for each week",
+      "url": "https://github.com/zerocracy/pages-action/pull/1775",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:26:32Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1774,
+      "title": "A later blank terrain measurement hides a recorded value for the same week",
+      "url": "https://github.com/zerocracy/pages-action/issues/1774",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:26:17Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3460,
+      "title": "#3459 Explain how to check the Judges step without a Zerocracy account",
+      "url": "https://github.com/zerocracy/judges-action/pull/3460",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:26:09Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3459,
+      "title": "The configuration guide still requires a Zerocracy token for the dry run",
+      "url": "https://github.com/zerocracy/judges-action/issues/3459",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:25:54Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3458,
+      "title": "#3457 Keep the last known release when the final version check fails",
+      "url": "https://github.com/zerocracy/judges-action/pull/3458",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:25:41Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3457,
+      "title": "A failed release refresh makes the summary contradict the upgrade warning",
+      "url": "https://github.com/zerocracy/judges-action/issues/3457",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:25:29Z"
+    },
+    {
+      "repo": "zerocracy/words",
+      "number": 60,
+      "title": "#59 Explain how to enable automatic issue creation for puzzles",
+      "url": "https://github.com/zerocracy/words/pull/60",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:19:36Z"
+    },
+    {
+      "repo": "zerocracy/words",
+      "number": 59,
+      "title": "The FAQ omits the setup needed to turn new puzzles into GitHub issues",
+      "url": "https://github.com/zerocracy/words/issues/59",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:19:13Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3456,
+      "title": "#3455 Complete the default-branch sample when GitHub truncates workflow runs",
+      "url": "https://github.com/zerocracy/judges-action/pull/3456",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:19:03Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3455,
+      "title": "A busy repository can hide default-branch builds from the success rate",
+      "url": "https://github.com/zerocracy/judges-action/issues/3455",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:18:38Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1773,
+      "title": "#1772 Skip invalid repository IDs before looking up report metadata",
+      "url": "https://github.com/zerocracy/pages-action/pull/1773",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:18:02Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1772,
+      "title": "An imported repository name stops Vitals from refreshing later repositories",
+      "url": "https://github.com/zerocracy/pages-action/issues/1772",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:17:35Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1466,
+      "title": "#1465 Load only regular Ruby files from the judge library directory",
+      "url": "https://github.com/yegor256/judges/pull/1466",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:17:27Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1465,
+      "title": "A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers",
+      "url": "https://github.com/yegor256/judges/issues/1465",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:17:11Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1464,
+      "title": "#1463 Keep edits to returned option hashes and strings local to the caller",
+      "url": "https://github.com/yegor256/judges/pull/1464",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:16:55Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1463,
+      "title": "Editing an options hash or string changes the settings seen by later judges",
+      "url": "https://github.com/yegor256/judges/issues/1463",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:16:33Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1462,
+      "title": "#1461 Advance a large whole-number ID counter with integer arithmetic in `join`",
+      "url": "https://github.com/yegor256/judges/pull/1462",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:16:11Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1461,
+      "title": "`judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float",
+      "url": "https://github.com/yegor256/judges/issues/1461",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:15:47Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1460,
+      "title": "#1459 Honor quoted `false` when deciding whether to check every test run",
+      "url": "https://github.com/yegor256/judges/pull/1460",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:15:35Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1459,
+      "title": "Quoted `assert_once: \"false\"` lets a failing intermediate run pass",
+      "url": "https://github.com/yegor256/judges/issues/1459",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:15:11Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1458,
+      "title": "#1457 Recheck the churn destination after exporting a new factbase",
+      "url": "https://github.com/yegor256/judges/pull/1458",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:14:59Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1457,
+      "title": "A dangling `--churn` symlink can overwrite a newly created factbase",
+      "url": "https://github.com/yegor256/judges/issues/1457",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:14:35Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1456,
+      "title": "#1455 Remove only the rows selected by `trim` even without unique IDs",
+      "url": "https://github.com/yegor256/judges/pull/1456",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:14:23Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1455,
+      "title": "`judges trim` removes unselected rows when `_id` is missing or shared",
+      "url": "https://github.com/yegor256/judges/issues/1455",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:13:55Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2263,
+      "title": "#2262 Calculate simulated workflow usage from the run times",
+      "url": "https://github.com/zerocracy/fbe/pull/2263",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:13:20Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2262,
+      "title": "Offline usage reports 53 seconds for a workflow with a 933-second job",
+      "url": "https://github.com/zerocracy/fbe/issues/2262",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:12:53Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2261,
+      "title": "#2260 Validate each repository tuple before counting commits in a batch",
+      "url": "https://github.com/zerocracy/fbe/pull/2261",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:12:42Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2260,
+      "title": "A batched commit count accepts a missing branch and sends an empty Git ref",
+      "url": "https://github.com/zerocracy/fbe/issues/2260",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:12:25Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2259,
+      "title": "#2258 Use the requested repository in offline commit search results",
+      "url": "https://github.com/zerocracy/fbe/pull/2259",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:12:14Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2258,
+      "title": "An offline commit search scoped to FBE attributes all three commits to judges-action",
+      "url": "https://github.com/zerocracy/fbe/issues/2258",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:11:58Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2257,
+      "title": "#2256 Give offline comment reactions stable IDs per comment",
+      "url": "https://github.com/zerocracy/fbe/pull/2257",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:11:45Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2256,
+      "title": "Four reactions on different simulated comments collapse into a single reaction ID",
+      "url": "https://github.com/zerocracy/fbe/issues/2256",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:11:27Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 251,
+      "title": "#250 Disconnect the test transport before reporting a response timeout",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/251",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:11:18Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3454,
+      "title": "#3453 Stop counting review threads when a page repeats",
+      "url": "https://github.com/zerocracy/judges-action/pull/3454",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:11:17Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 250,
+      "title": "The once test helper leaves the server connected after a response timeout",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/250",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:11:06Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3453,
+      "title": "Alternating review thread cursors keep comments_info requesting the same two pages",
+      "url": "https://github.com/zerocracy/judges-action/issues/3453",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:11:04Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 249,
+      "title": "#248 Use the server’s own tsconfig when launching the local CLI",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/249",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:10:56Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2255,
+      "title": "#2254 Keep offline issue type changes consistent across REST and GraphQL",
+      "url": "https://github.com/zerocracy/fbe/pull/2255",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:10:51Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 248,
+      "title": "Launching cli.cjs from a TypeScript project can load the caller’s path aliases instead of the server’s dependencies",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/248",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:10:37Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1771,
+      "title": "#1770 Reject empty Maven artifacts when preparing the renderer",
+      "url": "https://github.com/zerocracy/pages-action/pull/1771",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:10:35Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 247,
+      "title": "#246 Reject a Baza base URL that would hide the requested endpoint",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/247",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:10:26Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2254,
+      "title": "The same issue type change has different dates in the offline timeline and GraphQL",
+      "url": "https://github.com/zerocracy/fbe/issues/2254",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:10:25Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1770,
+      "title": "Make installs a zero-byte renderer JAR and then treats it as up to date",
+      "url": "https://github.com/zerocracy/pages-action/issues/1770",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:09:36Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3452,
+      "title": "#3451 Keep builds with missing start times out of recovery pairs",
+      "url": "https://github.com/zerocracy/judges-action/pull/3452",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:09:23Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 246,
+      "title": "A query or fragment in ZEROCRACY_HOST can turn an unrelated HTTP response into the product list",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/246",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:09:21Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3451,
+      "title": "An omitted workflow start time aborts the entire build sample even when usage is available",
+      "url": "https://github.com/zerocracy/judges-action/issues/3451",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:08:51Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2120,
+      "title": "#2119 Keep operand-count errors visible when an index predicts no matches",
+      "url": "https://github.com/yegor256/factbase/pull/2120",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:01:13Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2119,
+      "title": "Indexed queries can hide an extra operand by predicting an empty result",
+      "url": "https://github.com/yegor256/factbase/issues/2119",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:01:00Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2118,
+      "title": "#2117 Reject overflowing offset minutes in strings converted by `to_time`",
+      "url": "https://github.com/yegor256/factbase/pull/2118",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:00:50Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2117,
+      "title": "`to_time` interprets a string ending in `+01:60` as an instant at `+02:00`",
+      "url": "https://github.com/yegor256/factbase/issues/2117",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:00:36Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2116,
+      "title": "#2115 Detach mutable `min` and `max` results from imported facts",
+      "url": "https://github.com/yegor256/factbase/pull/2116",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T15:00:26Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2115,
+      "title": "Editing a string returned by `min` or `max` rewrites an imported fact",
+      "url": "https://github.com/yegor256/factbase/issues/2115",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T15:00:03Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1769,
+      "title": "#1768 Fail the entry check when no shell tests are found",
+      "url": "https://github.com/zerocracy/pages-action/pull/1769",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:59:05Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1768,
+      "title": "The entry test runner returns success when discovery finds no shell tests",
+      "url": "https://github.com/zerocracy/pages-action/issues/1768",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:58:51Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 181,
+      "title": "#180 Release Stash write reservations on nonlocal exits",
+      "url": "https://github.com/zerocracy/pgtk/pull/181",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:58:41Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 180,
+      "title": "Stash can keep serving pre-insert rows when a pool decorator exits with throw",
+      "url": "https://github.com/zerocracy/pgtk/issues/180",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:58:27Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1767,
+      "title": "#1766 Resolve the input workspace from the invocation directory",
+      "url": "https://github.com/zerocracy/pages-action/pull/1767",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:58:16Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1766,
+      "title": "A relative GITHUB_WORKSPACE can select a different factbase through CDPATH",
+      "url": "https://github.com/zerocracy/pages-action/issues/1766",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:58:03Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 179,
+      "title": "#178 Reject schema output directories before running Liquibase",
+      "url": "https://github.com/zerocracy/pgtk/pull/179",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:57:54Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 178,
+      "title": "Liquibase applies the migration before rejecting a directory as the schema output",
+      "url": "https://github.com/zerocracy/pgtk/issues/178",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:57:37Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1765,
+      "title": "#1764 Verify all six generated files before publishing the report",
+      "url": "https://github.com/zerocracy/pages-action/pull/1765",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:57:24Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1764,
+      "title": "A successful print command that omits a dump leaves a mixed report in the output directory",
+      "url": "https://github.com/zerocracy/pages-action/issues/1764",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:56:59Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 177,
+      "title": "#176 Use monotonic time to validate idle PostgreSQL connections",
+      "url": "https://github.com/zerocracy/pgtk/pull/177",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:56:48Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1454,
+      "title": "#1453 Check YAML property names for duplicates within each imported fact",
+      "url": "https://github.com/yegor256/judges/pull/1454",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:56:46Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 176,
+      "title": "A backward wall-clock adjustment skips the PostgreSQL idle check",
+      "url": "https://github.com/zerocracy/pgtk/issues/176",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:56:34Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1453,
+      "title": "`judges import` silently discards the first value of a repeated property within a YAML fact",
+      "url": "https://github.com/yegor256/judges/issues/1453",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:56:31Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1763,
+      "title": "#1762 Preserve the last saved bylaws on a failed replacement",
+      "url": "https://github.com/zerocracy/pages-action/pull/1763",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:56:24Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1452,
+      "title": "#1451 Reject a `print` cache sidecar that points to the report",
+      "url": "https://github.com/yegor256/judges/pull/1452",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:56:21Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1762,
+      "title": "A failed write in add-bylaws-html removes the last published policy",
+      "url": "https://github.com/zerocracy/pages-action/issues/1762",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:56:12Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1451,
+      "title": "`judges print` can replace a JSON report with its own cache digest",
+      "url": "https://github.com/yegor256/judges/issues/1451",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:56:09Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1450,
+      "title": "#1449 Restore the working directory before exporting a factbase in `eval`",
+      "url": "https://github.com/yegor256/judges/pull/1450",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:55:59Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1449,
+      "title": "An expression that changes directory redirects the export of `judges eval`",
+      "url": "https://github.com/yegor256/judges/issues/1449",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:55:44Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 756,
+      "title": "#755 Check each upload chunk against the original file size",
+      "url": "https://github.com/zerocracy/baza.rb/pull/756",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-13T14:55:33Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 755,
+      "title": "A durable upload can report success after the source is truncated in place",
+      "url": "https://github.com/zerocracy/baza.rb/issues/755",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-13T14:55:16Z"
+    },
     {
       "repo": "zerocracy/pages-action",
       "number": 1761,
@@ -3254,8 +5334,8 @@
       "number": 1716,
       "title": "#1715 Select the most recent finite observation per metric and week",
       "url": "https://github.com/zerocracy/pages-action/pull/1716",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-08T00:23:46Z"
     },
@@ -3264,7 +5344,7 @@
       "number": 1715,
       "title": "A late non-finite sample removes an earlier usable measurement from the weekly chart",
       "url": "https://github.com/zerocracy/pages-action/issues/1715",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:23:40Z"
@@ -4974,8 +7054,8 @@
       "number": 1425,
       "title": "Skip XML serialization when a judge pack has no XPath expectations",
       "url": "https://github.com/yegor256/judges/pull/1425",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:38:00Z"
     },
@@ -4994,8 +7074,8 @@
       "number": 1423,
       "title": "Reject fractional repeat counts in judge packs",
       "url": "https://github.com/yegor256/judges/pull/1423",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:37:38Z"
     },
@@ -6084,8 +8164,8 @@
       "number": 1632,
       "title": "#1631 Keep entry scripts from consuming the discovery stream",
       "url": "https://github.com/zerocracy/pages-action/pull/1632",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T18:42:15Z"
     },
@@ -6094,7 +8174,7 @@
       "number": 1631,
       "title": "An entry that reads standard input consumes later test paths and leaves make entries green",
       "url": "https://github.com/zerocracy/pages-action/issues/1631",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-07T18:42:02Z"
@@ -6354,8 +8434,8 @@
       "number": 1618,
       "title": "#1610 Sort weekly payout entries by their recorded instants",
       "url": "https://github.com/zerocracy/pages-action/pull/1618",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-06T00:39:05Z"
     },
@@ -6364,8 +8444,8 @@
       "number": 1617,
       "title": "#1608 Check the denominator used by each earned-value index",
       "url": "https://github.com/zerocracy/pages-action/pull/1617",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-06T00:38:57Z"
     },
@@ -6774,7 +8854,7 @@
       "number": 1610,
       "title": "Multiple payouts in a weekly cell appear in import order instead of transaction order",
       "url": "https://github.com/zerocracy/pages-action/issues/1610",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:30:00Z"
@@ -6824,7 +8904,7 @@
       "number": 1608,
       "title": "A zero in a later cost or planned-value entry hides a valid earned-value chart index",
       "url": "https://github.com/zerocracy/pages-action/issues/1608",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:28:39Z"
@@ -8554,8 +10634,8 @@
       "number": 10112,
       "title": "#8819: Share the top-level marker scan with inline phi",
       "url": "https://github.com/objectionary/eo/pull/10112",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T04:23:40Z"
     },
@@ -8574,8 +10654,8 @@
       "number": 10111,
       "title": "#8818: Inspect only-phi openness without advancing the emission reader",
       "url": "https://github.com/objectionary/eo/pull/10111",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T04:23:31Z"
     },
@@ -8594,8 +10674,8 @@
       "number": 10110,
       "title": "#8716: Remove the unused XSL byte-to-string decoder",
       "url": "https://github.com/objectionary/eo/pull/10110",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T04:23:21Z"
     },
@@ -8604,8 +10684,8 @@
       "number": 10109,
       "title": "#8614: Remove ParseError round-trip tests and clarify underline failures",
       "url": "https://github.com/objectionary/eo/pull/10109",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T04:23:11Z"
     },
@@ -12521,176 +14601,6 @@
     },
     {
       "repo": "Chain-Love/chain-love",
-      "number": 5007,
-      "title": "data(security): add Solodit for all-networks",
-      "url": "https://github.com/Chain-Love/chain-love/pull/5007",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-01T00:50:19Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 5001,
-      "title": "data(services): add CertiK Skylens for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/5001",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-31T21:24:51Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 5000,
-      "title": "data(platforms): add AvaCloud Testnet Starter for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/5000",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-31T20:10:30Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4998,
-      "title": "data(platforms): add AvaCloud Mainnet Starter for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4998",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-31T20:10:11Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4996,
-      "title": "data(platforms): add AvaCloud Mainnet Pro for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4996",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-31T18:48:10Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4980,
-      "title": "data(security): add Cyfrin smart contract audits for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4980",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-31T04:49:41Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4966,
-      "title": "data(services): add Everstake Staking for Somnia",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4966",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:50:22Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4965,
-      "title": "data(services): add Nodely AVAIL for Algorand",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4965",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:36Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4964,
-      "title": "data(services): add Nodely Archival Snapshots for Algorand",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4964",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:33Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4963,
-      "title": "data(storages): add Lumera Cascade for all-networks",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4963",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:29Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4962,
-      "title": "data(analytics): add CryptoSlam for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4962",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:25Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4961,
-      "title": "data(analytics): add Google Cloud Blockchain Analytics for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4961",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:21Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4960,
-      "title": "data(services): add Superfluid for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4960",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:16Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4959,
-      "title": "data(mcpservers): add Arkham MCP for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4959",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:12Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4958,
-      "title": "data(mcpservers): add SQD Portal MCP for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4958",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:08Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4957,
-      "title": "data(services): add Kiln Validators for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4957",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:04Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4956,
-      "title": "data(services): add Chorus One Public Nodes for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4956",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-30T02:02:00Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
       "number": 4948,
       "title": "Add the registry row for the Rootstock outreach PR",
       "url": "https://github.com/Chain-Love/chain-love/pull/4948",
@@ -12698,76 +14608,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-29T19:07:46Z"
-    },
-    {
-      "repo": "rsksmart/devportal",
-      "number": 589,
-      "title": "Docs: Add Chain.Love API directory to RPC Node Providers",
-      "url": "https://github.com/rsksmart/devportal/pull/589",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T19:05:26Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4936,
-      "title": "data(gnosis): correct the GetBlock rows and remove shared archive plans",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4936",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T05:04:48Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4935,
-      "title": "data(storages): add Autonomi for all-networks",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4935",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T04:22:56Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4934,
-      "title": "data(storages): add Autonomys Auto Drive for all-networks",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4934",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T04:20:07Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4933,
-      "title": "data(faucets): add Chainlink CCIP Test Tokens for Avalanche Fuji",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4933",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T04:19:52Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4932,
-      "title": "data(services): add Chainlink CRE CLI for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4932",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T04:19:48Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4931,
-      "title": "data(services): add CreateX for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4931",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-29T04:19:44Z"
     },
     {
       "repo": "objectionary/eo-vscode",
@@ -12798,16 +14638,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-28T19:45:00Z"
-    },
-    {
-      "repo": "objectionary/eo-vscode",
-      "number": 211,
-      "title": "#208: match the minimum VS Code version to the language client",
-      "url": "https://github.com/objectionary/eo-vscode/pull/211",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-28T19:43:12Z"
     },
     {
       "repo": "objectionary/eo-vscode",
@@ -12868,16 +14698,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-28T18:50:03Z"
-    },
-    {
-      "repo": "jcabi/jcabi-http",
-      "number": 640,
-      "title": "Preserve multipart filenames and unblock dependency checks on fork PRs",
-      "url": "https://github.com/jcabi/jcabi-http/pull/640",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-28T18:40:28Z"
     },
     {
       "repo": "cqfn/aibolit",
@@ -13220,96 +15040,6 @@
       "createdAt": "2026-10-26T17:05:22Z"
     },
     {
-      "repo": "Chain-Love/chain-love",
-      "number": 4824,
-      "title": "docs(contributing): fix the dead pipx installation link",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4824",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T17:46:48Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4821,
-      "title": "data(filecoin): retire the ChainSafe Calibration DataCap faucet (FIP-0118)",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4821",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T17:08:56Z"
-    },
-    {
-      "repo": "tenstorrent/tt-metal",
-      "number": 62397,
-      "title": "[skip ci] Document the supported input range of ttnn.sin, ttnn.cos and their backward ops",
-      "url": "https://github.com/tenstorrent/tt-metal/pull/62397",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T16:37:51Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4820,
-      "title": "data(kaia): correct availableApis and inherited values on the GetBlock free plan",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4820",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T16:34:09Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4819,
-      "title": "data(algorand): correct availableApis on the Blockdaemon dedicated plans",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4819",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T16:10:20Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4818,
-      "title": "data(avalanche): correct availableApis on the NOWNodes free plan",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4818",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T16:10:17Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4817,
-      "title": "data(filecoin): correct tokensSupport and staking on the Atomic and MetaMask wallets",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4817",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T16:10:15Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4816,
-      "title": "data(somnia): correct tokensSupport on the MetaMask wallet",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4816",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-24T16:10:12Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4788,
-      "title": "data(xrpl): add the public XRPL servers listed on xrpl.org (Ripple, InFTF, Honeycluster, XRPL Labs)",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4788",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-23T23:36:23Z"
-    },
-    {
       "repo": "tenstorrent/tt-metal",
       "number": 62227,
       "title": "[Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac)",
@@ -13318,116 +15048,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-23T09:22:19Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4764,
-      "title": "data(ramps): add Bitnovo Ramp on Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4764",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:54:24Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4763,
-      "title": "data(analytics): add Formo with Growth, Scale and Enterprise plans listed on Avalanche C-Chain and Fuji",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4763",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:54:22Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4762,
-      "title": "data(security): list MetaSleuth for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4762",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:48:07Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4761,
-      "title": "data(avalanche): list GeckoTerminal for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4761",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:48:00Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4760,
-      "title": "data(avalanche): add the Ultravioleta DAO x402 facilitator",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4760",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:49Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4759,
-      "title": "data(avalanche): add the Aave MCP server",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4759",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:41Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4758,
-      "title": "data(avalanche): add the KyberSwap MCP server",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4758",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:34Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4757,
-      "title": "data(storages): add ArDrive and its Turbo upload service",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4757",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:27Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4756,
-      "title": "data(storages): add the Lighthouse IPFS Walrus plans",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4756",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:18Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4755,
-      "title": "data(security): add MistTrack Premium plans for Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4755",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:11Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4754,
-      "title": "data(avalanche): add Octav portfolio analytics with its five plans",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4754",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-22T22:47:04Z"
     },
     {
       "repo": "Chain-Love/chain-love",
@@ -13451,16 +15071,6 @@
     },
     {
       "repo": "Chain-Love/chain-love",
-      "number": 4740,
-      "title": "data(security): drop source-language tokens from executionEnvironment (#3825) and set Public on Chimera",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4740",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-21T21:25:11Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
       "number": 4633,
       "title": "data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans",
       "url": "https://github.com/Chain-Love/chain-love/pull/4633",
@@ -13468,16 +15078,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-19T02:15:45Z"
-    },
-    {
-      "repo": "zerocracy/fbe",
-      "number": 1621,
-      "title": "#1567: use the tracked quota when serving cached GitHub pages",
-      "url": "https://github.com/zerocracy/fbe/pull/1621",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-18T16:25:01Z"
     },
     {
       "repo": "objectionary/jeo-maven-plugin",
@@ -13490,86 +15090,6 @@
       "createdAt": "2026-10-18T15:16:03Z"
     },
     {
-      "repo": "zerocracy/fbe",
-      "number": 1611,
-      "title": "#1566: retry GET requests after connection and SSL failures",
-      "url": "https://github.com/zerocracy/fbe/pull/1611",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-18T15:09:49Z"
-    },
-    {
-      "repo": "yegor256/factbase",
-      "number": 1667,
-      "title": "#1647: validate imported fact properties before appending",
-      "url": "https://github.com/yegor256/factbase/pull/1667",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-18T15:09:23Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4520,
-      "title": "data(platforms): list Goldsky Compose on Avalanche and add Cogitus by Zeeve",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4520",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-17T04:51:37Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4519,
-      "title": "data(storages): add AIOZ Storage and AIOZ Pin from AIOZ Network to all-networks",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4519",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-17T04:51:34Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4518,
-      "title": "data(platforms): add Para embedded wallet plans on Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4518",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-17T04:51:30Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4517,
-      "title": "data(storages): add Pinner IPFS pinning and hosting plans to all-networks",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4517",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-17T04:51:27Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4516,
-      "title": "data(analytics): add Cielo wallet tracker and Cielo API plans listed on Avalanche C-Chain",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4516",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-17T04:51:24Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4515,
-      "title": "data(analytics): add Birdeye with 11 Birdeye Data API plans listed on Avalanche C-Chain",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4515",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-17T04:51:21Z"
-    },
-    {
       "repo": "woocommerce/woocommerce",
       "number": 69947,
       "title": "Fix automatic mapping of exported product GTIN columns",
@@ -13578,36 +15098,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-16T16:21:33Z"
-    },
-    {
-      "repo": "dagster-io/dagster",
-      "number": 34316,
-      "title": "Fix retries omitting unstarted dynamic steps",
-      "url": "https://github.com/dagster-io/dagster/pull/34316",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-16T05:12:53Z"
-    },
-    {
-      "repo": "gristlabs/grist-core",
-      "number": 2660,
-      "title": "Fix renaming tables with two-way self-references",
-      "url": "https://github.com/gristlabs/grist-core/pull/2660",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-16T04:36:06Z"
-    },
-    {
-      "repo": "woocommerce/woocommerce",
-      "number": 69887,
-      "title": "Fix keyboard focus in Product Filters overlays",
-      "url": "https://github.com/woocommerce/woocommerce/pull/69887",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-16T04:06:42Z"
     },
     {
       "repo": "Chain-Love/chain-love",
@@ -13628,16 +15118,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-16T00:00:17Z"
-    },
-    {
-      "repo": "ethereum-optimism/optimism",
-      "number": 23458,
-      "title": "docs: link the Chain.Love directory from the RPC providers page",
-      "url": "https://github.com/ethereum-optimism/optimism/pull/23458",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-15T19:30:55Z"
     },
     {
       "repo": "mcpHQ/awesome-mcp-servers",
@@ -13680,86 +15160,6 @@
       "createdAt": "2026-10-13T15:28:59Z"
     },
     {
-      "repo": "Chain-Love/chain-love",
-      "number": 4430,
-      "title": "data(wallets): native=FALSE on 7 multichain wallet offers, evm=TRUE on Coinomi and Zypto (per #3042, #3064)",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4430",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T12:55:13Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4429,
-      "title": "data(mcpservers): set planType to Public for 23 docs MCP servers that need no registration (2/2)",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4429",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T12:53:52Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4428,
-      "title": "data(mcpservers): set planType to Public for 20 docs MCP servers that need no registration (1/2)",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4428",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T12:53:48Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4422,
-      "title": "data(sdks): add Trust Wallet Core Swift, Android and WebAssembly libraries on Algorand, Filecoin and Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4422",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T03:58:39Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4421,
-      "title": "data(mcpservers): add official Etherscan keyless, Chainbase Tops and CryptoQuant MCP servers",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4421",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T03:58:36Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4420,
-      "title": "data(wallets): add imKey Pro, Arculus, Hex Safe and Safeheron MPC Self-Custody",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4420",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T03:58:32Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4419,
-      "title": "data(mcpservers): add official Binance, Gate, Bybit and Kraken MCP servers",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4419",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T03:58:30Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4418,
-      "title": "data(sdks): add Envio HyperSync Node.js, Python and Rust clients on Somnia and Avalanche",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4418",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T03:58:27Z"
-    },
-    {
       "repo": "tenstorrent/tt-metal",
       "number": 60357,
       "title": "[Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies",
@@ -13771,16 +15171,6 @@
     },
     {
       "repo": "Chain-Love/chain-love",
-      "number": 4416,
-      "title": "data(bridges): add Frax Mesh (Frax Finance) with Somnia and Avalanche listings",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4416",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-13T01:04:11Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
       "number": 4379,
       "title": "fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow",
       "url": "https://github.com/Chain-Love/chain-love/pull/4379",
@@ -13788,56 +15178,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-11T13:33:05Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4377,
-      "title": "data(providers): add 11 missing provider logos for Avalanche-listed providers",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4377",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-11T13:05:43Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4376,
-      "title": "data(avalanche): list Avalanche Explorer and Routescan on Fuji testnet",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4376",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-11T13:05:40Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4375,
-      "title": "data(avalanche): list 8 security offers from 6 maintained EVM tools on Avalanche C-Chain",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4375",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-11T13:05:37Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4374,
-      "title": "data(avalanche): add the UMA oracle listing on Avalanche C-Chain",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4374",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-11T13:05:33Z"
-    },
-    {
-      "repo": "Chain-Love/chain-love",
-      "number": 4373,
-      "title": "data(avalanche): add AvaCloud Starter and Pro plans by Ava Labs",
-      "url": "https://github.com/Chain-Love/chain-love/pull/4373",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-10-11T13:05:31Z"
     },
     {
       "repo": "gonka-ai/gonka",
