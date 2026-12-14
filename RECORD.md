@@ -2,12 +2,32 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#3505](https://github.com/zerocracy/judges-action/pull/3505) | #3504 Honor GitHub boolean spellings when selecting dry runs and flags | open |
+| [#3504](https://github.com/zerocracy/judges-action/issues/3504) | A quoted dry-run value of True or TRUE selects a live update | open |
+| [#3503](https://github.com/zerocracy/judges-action/pull/3503) | #3502 Stop a delayed GitHub search at the judge deadline | open |
+| [#3502](https://github.com/zerocracy/judges-action/issues/3502) | A delayed GitHub search can start after the judge has run out of time | open |
+| [#3501](https://github.com/zerocracy/judges-action/pull/3501) | #3500 Retry both release metrics after a comparison conflict | open |
+| [#3500](https://github.com/zerocracy/judges-action/issues/3500) | A 409 while comparing releases interrupts the quality-of-service judge | open |
+| [#3499](https://github.com/zerocracy/judges-action/pull/3499) | #3498 Verify request counts for shared subtrees in the file metric | open |
+| [#3498](https://github.com/zerocracy/judges-action/issues/3498) | The large-tree tests miss repeated requests for the same subtree SHA | open |
+| [#3497](https://github.com/zerocracy/judges-action/pull/3497) | #3496 Check distinct attempt jobs before measuring build duration | open |
+| [#3496](https://github.com/zerocracy/judges-action/issues/3496) | Repeated job IDs can hide a missing job in the build duration fallback | open |
+| [#3495](https://github.com/zerocracy/judges-action/pull/3495) | #3494 Preserve window endpoints when building search and workflow queries | open |
+| [#3494](https://github.com/zerocracy/judges-action/issues/3494) | Metric queries modify the supplied window and fail on frozen offset timestamps | open |
+| [#3493](https://github.com/zerocracy/judges-action/pull/3493) | #3492 Count available review threads around null GraphQL nodes | open |
+| [#3492](https://github.com/zerocracy/judges-action/issues/3492) | A null review thread interrupts comment collection for the whole pull | open |
+| [#3491](https://github.com/zerocracy/judges-action/pull/3491) | #3490 Skip pauses that would put the next metric past the collection deadline | open |
+| [#3490](https://github.com/zerocracy/judges-action/issues/3490) | The pause between metrics can outlast the judge's collection window | open |
+| [#3489](https://github.com/zerocracy/judges-action/pull/3489) | #3488 Count each review and code comment once per pull in service metrics | open |
+| [#3488](https://github.com/zerocracy/judges-action/issues/3488) | Overlapping REST pages inflate review and code comment samples in quality of service | open |
+| [#3487](https://github.com/zerocracy/judges-action/pull/3487) | #3486 Use the issue closure timestamp for closed GitHub events | open |
+| [#3486](https://github.com/zerocracy/judges-action/issues/3486) | Closed issue events record the delivery timestamp instead of the issue closure time | open |
 | [#3484](https://github.com/zerocracy/judges-action/pull/3484) | #3483 Use the review submission time for approval events | open |
 | [#3483](https://github.com/zerocracy/judges-action/issues/3483) | Pull approval facts use the event creation time even when the submission time is present | open |
 | [#3482](https://github.com/zerocracy/judges-action/pull/3482) | #3481 Propagate stale GitHub identities with two transaction queries | open |
@@ -45,11 +65,11 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#3449](https://github.com/zerocracy/judges-action/pull/3449) | #3448 Record same-second removals of issue assignees | open |
 | [#3448](https://github.com/zerocracy/judges-action/issues/3448) | A same-second removal leaves an issue assignment active | open |
 | [#3447](https://github.com/zerocracy/judges-action/issues/3447) | Overlapping workflow runs across a quality window can yield a negative repair time | closed |
-| [#3446](https://github.com/zerocracy/judges-action/pull/3446) | #2929 Keep pull measurements pending when repository lookup times out | open |
-| [#3445](https://github.com/zerocracy/judges-action/pull/3445) | #3443 Reconcile repeated active pull closures into one merge | open |
-| [#3444](https://github.com/zerocracy/judges-action/pull/3444) | #3442 Give deferred quality collectors a turn within the per-fact budget | open |
-| [#3443](https://github.com/zerocracy/judges-action/issues/3443) | Two active closures of the same pull request become two merge facts during repair | open |
-| [#3442](https://github.com/zerocracy/judges-action/issues/3442) | An unavailable quality metric consumes every cycle when the per-fact budget is one | open |
+| [#3446](https://github.com/zerocracy/judges-action/pull/3446) | #2929 Keep pull measurements pending when repository lookup times out | **merged** |
+| [#3445](https://github.com/zerocracy/judges-action/pull/3445) | #3443 Reconcile repeated active pull closures into one merge | **merged** |
+| [#3444](https://github.com/zerocracy/judges-action/pull/3444) | #3442 Give deferred quality collectors a turn within the per-fact budget | **merged** |
+| [#3443](https://github.com/zerocracy/judges-action/issues/3443) | Two active closures of the same pull request become two merge facts during repair | closed |
+| [#3442](https://github.com/zerocracy/judges-action/issues/3442) | An unavailable quality metric consumes every cycle when the per-fact budget is one | closed |
 | [#3441](https://github.com/zerocracy/judges-action/pull/3441) | #3440 Separate the run heading from earlier step summary text | open |
 | [#3440](https://github.com/zerocracy/judges-action/issues/3440) | A run heading joins the previous text in a step summary without a trailing newline | open |
 | [#3439](https://github.com/zerocracy/judges-action/pull/3439) | #3437 Defer historical service and deliverable metrics until each coverage window closes | open |
@@ -58,10 +78,10 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#3436](https://github.com/zerocracy/judges-action/issues/3436) | Coverage scheduling leaves an incomplete window when the observation time has a frozen offset | open |
 | [#3435](https://github.com/zerocracy/judges-action/pull/3435) | #3432 Count release changes once across consecutive windows | open |
 | [#3434](https://github.com/zerocracy/judges-action/pull/3434) | #2924 Count workflow runs once across adjacent sampling windows | open |
-| [#3433](https://github.com/zerocracy/judges-action/pull/3433) | #3430 Exclude workflow successes completed before the failure | open |
+| [#3433](https://github.com/zerocracy/judges-action/pull/3433) | #3430 Exclude workflow successes completed before the failure | **merged** |
 | [#3432](https://github.com/zerocracy/judges-action/issues/3432) | A release published at a shared QoS window boundary contributes its size twice | open |
 | [#3431](https://github.com/zerocracy/judges-action/pull/3431) | #3429 Measure the first qualifying issue triage label | open |
-| [#3430](https://github.com/zerocracy/judges-action/issues/3430) | Concurrent runs can give a failed workflow a negative time to repair | open |
+| [#3430](https://github.com/zerocracy/judges-action/issues/3430) | Concurrent runs can give a failed workflow a negative time to repair | closed |
 | [#3429](https://github.com/zerocracy/judges-action/issues/3429) | An early label hides a later qualifying issue triage in the QoS sample | open |
 | [#3428](https://github.com/zerocracy/judges-action/pull/3428) | #2435 Compute the build success rate on each repository default branch | **merged** |
 | [#3427](https://github.com/zerocracy/judges-action/pull/3427) | #2437 Count pushed commits when GitHub reports zero repository size | **merged** |
@@ -70,8 +90,8 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#3424](https://github.com/zerocracy/judges-action/pull/3424) | Exercise quality-of-service metrics and rate decisions over GitHub HTTP | open |
 | [#3423](https://github.com/zerocracy/judges-action/pull/3423) | Exercise GitHub event collection over HTTP and respect the configured release endpoint | open |
 | [#3422](https://github.com/zerocracy/judges-action/pull/3422) | Exercise terrain metrics and GitHub quota handling over HTTP | open |
-| [#3421](https://github.com/zerocracy/judges-action/pull/3421) | Exercise merged pull request decisions through the GitHub HTTP interface | open |
-| [#3420](https://github.com/zerocracy/judges-action/pull/3420) | Exercise review recording and transport failures through the loopback GitHub server | open |
+| [#3421](https://github.com/zerocracy/judges-action/pull/3421) | Exercise merged pull request decisions through the GitHub HTTP interface | **merged** |
+| [#3420](https://github.com/zerocracy/judges-action/pull/3420) | Exercise review recording and transport failures through the loopback GitHub server | **merged** |
 | [#3419](https://github.com/zerocracy/judges-action/pull/3419) | Exercise deliverables metric requests through the loopback GitHub server | open |
 | [#3418](https://github.com/zerocracy/judges-action/pull/3418) | Exercise pull request metrics through the loopback GitHub server | open |
 | [#3417](https://github.com/zerocracy/judges-action/pull/3417) | Exercise issue backfill searches through the loopback GitHub server | open |
@@ -87,17 +107,17 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#3407](https://github.com/zerocracy/judges-action/pull/3407) | Exercise label attachment timelines through the local GitHub server | open |
 | [#3406](https://github.com/zerocracy/judges-action/pull/3406) | Verify which issue timelines the unassignment judge polls | open |
 | [#3405](https://github.com/zerocracy/judges-action/pull/3405) | Exercise pull closure corrections and transport timeouts over HTTP | open |
-| [#3404](https://github.com/zerocracy/judges-action/pull/3404) | Verify missing and forbidden user lookups through HTTP | open |
-| [#3403](https://github.com/zerocracy/judges-action/pull/3403) | Verify latest issue discovery and cursor updates through HTTP | open |
-| [#3402](https://github.com/zerocracy/judges-action/pull/3402) | Verify earliest issue discovery through the local GitHub server | open |
-| [#3401](https://github.com/zerocracy/judges-action/pull/3401) | Exercise repository cleanup decisions through the local GitHub server | open |
-| [#3400](https://github.com/zerocracy/judges-action/pull/3400) | Verify revival retry schedules through the local GitHub server | open |
-| [#3399](https://github.com/zerocracy/judges-action/pull/3399) | Exercise pull-opening lookup failures through the local GitHub server | open |
-| [#3398](https://github.com/zerocracy/judges-action/pull/3398) | Verify closed pull review counts through the local GitHub server | open |
-| [#3397](https://github.com/zerocracy/judges-action/pull/3397) | Verify the milestone judge handles a missing repository over HTTP | open |
+| [#3404](https://github.com/zerocracy/judges-action/pull/3404) | Verify missing and forbidden user lookups through HTTP | **merged** |
+| [#3403](https://github.com/zerocracy/judges-action/pull/3403) | Verify latest issue discovery and cursor updates through HTTP | **merged** |
+| [#3402](https://github.com/zerocracy/judges-action/pull/3402) | Verify earliest issue discovery through the local GitHub server | **merged** |
+| [#3401](https://github.com/zerocracy/judges-action/pull/3401) | Exercise repository cleanup decisions through the local GitHub server | **merged** |
+| [#3400](https://github.com/zerocracy/judges-action/pull/3400) | Verify revival retry schedules through the local GitHub server | **merged** |
+| [#3399](https://github.com/zerocracy/judges-action/pull/3399) | Exercise pull-opening lookup failures through the local GitHub server | **merged** |
+| [#3398](https://github.com/zerocracy/judges-action/pull/3398) | Verify closed pull review counts through the local GitHub server | **merged** |
+| [#3397](https://github.com/zerocracy/judges-action/pull/3397) | Verify the milestone judge handles a missing repository over HTTP | **merged** |
 | [#3396](https://github.com/zerocracy/judges-action/pull/3396) | Exercise repeated scans of a missing repository through FakeGithub | open |
-| [#3395](https://github.com/zerocracy/judges-action/pull/3395) | Exercise release authorship with the local GitHub server | open |
-| [#3394](https://github.com/zerocracy/judges-action/pull/3394) | Verify user classification after a repository disappears over local HTTP | open |
+| [#3395](https://github.com/zerocracy/judges-action/pull/3395) | Exercise release authorship with the local GitHub server | **merged** |
+| [#3394](https://github.com/zerocracy/judges-action/pull/3394) | Verify user classification after a repository disappears over local HTTP | **merged** |
 | [#3393](https://github.com/zerocracy/judges-action/pull/3393) | Exercise duplicate issue closure on the local GitHub server | open |
 | [#3392](https://github.com/zerocracy/judges-action/pull/3392) | Validate action time limits before requesting or modifying the factbase | open |
 | [#3387](https://github.com/zerocracy/judges-action/pull/3387) | #3386 Avoid rescanning every saved QoS window for each gap | **merged** |
@@ -148,7 +168,7 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#3341](https://github.com/zerocracy/judges-action/pull/3341) | #3340 Preserve the workflow run ID in the initial Zerocracy run name | open |
 | [#3340](https://github.com/zerocracy/judges-action/issues/3340) | An unquoted YAML comment removes the run ID from the Zerocracy workflow title | open |
 | [#3339](https://github.com/zerocracy/judges-action/pull/3339) | #3089 Cover partial GitHub scan failures in the three judges named in #3089 | **merged** |
-| [#3338](https://github.com/zerocracy/judges-action/pull/3338) | Exercise release intervals across paginated GitHub responses | open |
+| [#3338](https://github.com/zerocracy/judges-action/pull/3338) | Exercise release intervals across paginated GitHub responses | **merged** |
 | [#3337](https://github.com/zerocracy/judges-action/pull/3337) | Distinguish unreadable factbases from empty ones in the run summary | open |
 | [#3336](https://github.com/zerocracy/judges-action/pull/3336) | Let contributors run their first measurement on demand | **merged** |
 | [#3335](https://github.com/zerocracy/judges-action/pull/3335) | Show contributors how to run a single judge's local test packs | open |
@@ -263,6 +283,14 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1808](https://github.com/zerocracy/pages-action/pull/1808) | #1807 Check the NodeSource download before running the setup script | open |
+| [#1807](https://github.com/zerocracy/pages-action/issues/1807) | The image build accepts HTTP error responses as the NodeSource setup script | open |
+| [#1806](https://github.com/zerocracy/pages-action/pull/1806) | #1805 Use the login fallback for blank award account IDs | open |
+| [#1805](https://github.com/zerocracy/pages-action/issues/1805) | Blank account IDs drop named awards and hide their payable balances | open |
+| [#1804](https://github.com/zerocracy/pages-action/pull/1804) | #1803 Resolve contributor profile names at the report cutoff | open |
+| [#1803](https://github.com/zerocracy/pages-action/issues/1803) | A historical awards report uses GitHub logins learned after its cutoff | open |
+| [#1802](https://github.com/zerocracy/pages-action/pull/1802) | #1801 Select the same reconciliation balance after a change in fact order | open |
+| [#1801](https://github.com/zerocracy/pages-action/issues/1801) | Reordering simultaneous reconciliations in XML changes the Pay column | open |
 | [#1799](https://github.com/zerocracy/pages-action/pull/1799) | #1798 Keep obsolete XML Resolver releases off the renderer classpath | open |
 | [#1798](https://github.com/zerocracy/pages-action/issues/1798) | An incremental Saxon build can load a different XML Resolver version from the one in the Makefile | open |
 | [#1797](https://github.com/zerocracy/pages-action/pull/1797) | #1796 Read the release tag only after a successful complete response | open |
@@ -316,11 +344,11 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#1747](https://github.com/zerocracy/pages-action/issues/1747) | Opening the QoS chart table shows a hidden series instead of the only plotted line | open |
 | [#1746](https://github.com/zerocracy/pages-action/issues/1746) | A QoS metric loses its baseline when a later week switches between a recorded average and raw samples | open |
 | [#1745](https://github.com/zerocracy/pages-action/pull/1745) | #1743 Match the EVA summary to the chart when observations are tied | open |
-| [#1744](https://github.com/zerocracy/pages-action/pull/1744) | #1742 Identify normalized changes in QoS and QoD chart values | open |
+| [#1744](https://github.com/zerocracy/pages-action/pull/1744) | #1742 Identify normalized changes in QoS and QoD chart values | **merged** |
 | [#1743](https://github.com/zerocracy/pages-action/issues/1743) | The EVA summary and chart report different indices for observations tied at the latest timestamp | open |
-| [#1742](https://github.com/zerocracy/pages-action/issues/1742) | Vitals presents normalized QoS and QoD changes as raw metric values | open |
-| [#1741](https://github.com/zerocracy/pages-action/pull/1741) | #1740 Preserve observed values in Vitals chart tooltips | open |
-| [#1740](https://github.com/zerocracy/pages-action/issues/1740) | Vitals chart tooltips round distinct nonzero changes to zero | open |
+| [#1742](https://github.com/zerocracy/pages-action/issues/1742) | Vitals presents normalized QoS and QoD changes as raw metric values | closed |
+| [#1741](https://github.com/zerocracy/pages-action/pull/1741) | #1740 Preserve observed values in Vitals chart tooltips | **merged** |
+| [#1740](https://github.com/zerocracy/pages-action/issues/1740) | Vitals chart tooltips round distinct nonzero changes to zero | closed |
 | [#1739](https://github.com/zerocracy/pages-action/pull/1739) | #1738 Warn about large Vitals downloads using each exported file size | open |
 | [#1738](https://github.com/zerocracy/pages-action/issues/1738) | Vitals checks the binary Factbase size when warning about large XML and HTML downloads | open |
 | [#1737](https://github.com/zerocracy/pages-action/pull/1737) | #1736 Identify local Vitals builds without a release link | open |
@@ -518,6 +546,22 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2303](https://github.com/zerocracy/fbe/pull/2303) | #2302 Require forward progress when paging review threads and comments | open |
+| [#2302](https://github.com/zerocracy/fbe/issues/2302) | A stalled review cursor can repeat the same conversation query indefinitely | open |
+| [#2301](https://github.com/zerocracy/fbe/pull/2301) | #2300 Count changes once per commit across history pages | open |
+| [#2300](https://github.com/zerocracy/fbe/issues/2300) | Overlapping commit history pages inflate the reported lines of change | open |
+| [#2299](https://github.com/zerocracy/fbe/pull/2299) | #2298 Ignore null entries when reading commit and release metrics | open |
+| [#2298](https://github.com/zerocracy/fbe/issues/2298) | A null commit or release in a GitHub page aborts the entire metric | open |
+| [#2297](https://github.com/zerocracy/fbe/pull/2297) | #2296 Resolve the repository once for each simulated issue timeline | open |
+| [#2296](https://github.com/zerocracy/fbe/issues/2296) | Issue timeline events from different repositories all point to yegor256/judges | open |
+| [#2295](https://github.com/zerocracy/fbe/pull/2295) | #2294 Match author and committer logins in offline commit searches | open |
+| [#2294](https://github.com/zerocracy/fbe/issues/2294) | An offline search for commits by one author returns commits from two other accounts | open |
+| [#2293](https://github.com/zerocracy/fbe/pull/2293) | #2292 Keep the location and identity of simulated commit comments | open |
+| [#2292](https://github.com/zerocracy/fbe/issues/2292) | Whole-commit comments in the fake client appear on line 1 of something.txt | open |
+| [#2291](https://github.com/zerocracy/fbe/pull/2291) | #2290 Apply the requested start time to simulated commit history | open |
+| [#2290](https://github.com/zerocracy/fbe/issues/2290) | The offline commits_since method returns both commits for a future window | open |
+| [#2289](https://github.com/zerocracy/fbe/pull/2289) | #2288 Remember the current user's organization changes in the offline client | open |
+| [#2288](https://github.com/zerocracy/fbe/issues/2288) | Removing a membership in the offline client leaves the organization in the next listing | open |
 | [#2287](https://github.com/zerocracy/fbe/pull/2287) | #2286 Report the latest matching collection in the statistics skip message | open |
 | [#2286](https://github.com/zerocracy/fbe/issues/2286) | The statistics skip message can report an earlier run instead of the last collection | open |
 | [#2285](https://github.com/zerocracy/fbe/pull/2285) | #2284 Use projected values for sorted iteration and its progress marker | open |
@@ -699,6 +743,22 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#205](https://github.com/zerocracy/pgtk/pull/205) | #204 Avoid replaying PostgreSQL notifications and session advisory locks | open |
+| [#204](https://github.com/zerocracy/pgtk/issues/204) | Retry repeats PostgreSQL notifications and session locks after a lost SELECT reply | open |
+| [#203](https://github.com/zerocracy/pgtk/pull/203) | #202 Check Liquibase identities across migration directories | open |
+| [#202](https://github.com/zerocracy/pgtk/issues/202) | Liquicheck accepts the same Liquibase identity in two migration directories | open |
+| [#201](https://github.com/zerocracy/pgtk/pull/201) | #200 Reject a fresh PostgreSQL reset of the working directory or its ancestors | open |
+| [#200](https://github.com/zerocracy/pgtk/issues/200) | An empty PostgreSQL data directory setting selects the Rake working directory for a fresh reset | open |
+| [#199](https://github.com/zerocracy/pgtk/pull/199) | #198 Release the pool queue mutex before inspecting connections | open |
+| [#198](https://github.com/zerocracy/pgtk/issues/198) | Inspecting pool slots holds the checkout mutex while running the inspection | open |
+| [#197](https://github.com/zerocracy/pgtk/pull/197) | #196 Expire cached PostgreSQL reads after procedures and anonymous blocks | open |
+| [#196](https://github.com/zerocracy/pgtk/issues/196) | Stash reports a successful PostgreSQL CALL as an error and keeps rows changed by procedures | open |
+| [#195](https://github.com/zerocracy/pgtk/pull/195) | #194 Expire temporary transaction handles before the connection returns to the pool | open |
+| [#194](https://github.com/zerocracy/pgtk/issues/194) | A transaction handle can modify a later transaction after its block has ended | open |
+| [#193](https://github.com/zerocracy/pgtk/pull/193) | #192 Coalesce pending PostgreSQL cache refills by query and parameter key | open |
+| [#192](https://github.com/zerocracy/pgtk/issues/192) | Repeated Stash timer ticks queue duplicate reads for the same stale cache entry | open |
+| [#191](https://github.com/zerocracy/pgtk/pull/191) | #190 Expire cached rows when a PostgreSQL write loses its reply | open |
+| [#190](https://github.com/zerocracy/pgtk/issues/190) | A lost write reply leaves old rows in the Stash cache | open |
 | [#189](https://github.com/zerocracy/pgtk/pull/189) | #188 Preserve exact millisecond timeouts in Impatient | open |
 | [#188](https://github.com/zerocracy/pgtk/issues/188) | Impatient sends 1000 ms to PostgreSQL for a 1.001 second timeout | open |
 | [#187](https://github.com/zerocracy/pgtk/pull/187) | #186 Avoid a lock upgrade when counting cached query results | open |
@@ -907,22 +967,6 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
 | [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
 | [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
-| [#5067](https://github.com/Chain-Love/chain-love/pull/5067) | data(security): add Revoke.cash for Fuse | open |
-| [#5063](https://github.com/Chain-Love/chain-love/pull/5063) | data(analytics): add CoinMarketCap Keyless Public API for Filecoin | open |
-| [#5060](https://github.com/Chain-Love/chain-love/pull/5060) | data(platforms): add Privy Core tier for all networks | open |
-| [#5056](https://github.com/Chain-Love/chain-love/pull/5056) | data(mcpservers): add UluCoreMCP for Algorand | open |
-| [#5052](https://github.com/Chain-Love/chain-love/pull/5052) | assets: add missing DataCurve provider logo | open |
-| [#5051](https://github.com/Chain-Love/chain-love/pull/5051) | assets: add missing Nodies provider logo | open |
-| [#5050](https://github.com/Chain-Love/chain-love/pull/5050) | assets: add missing Tally (now Cactus) provider logo | open |
-| [#5049](https://github.com/Chain-Love/chain-love/pull/5049) | data(mcpservers): add GoPlausible Algorand Remote MCP for Algorand | open |
-| [#5047](https://github.com/Chain-Love/chain-love/pull/5047) | assets: add missing Sentry by Aleno provider logo | open |
-| [#5046](https://github.com/Chain-Love/chain-love/pull/5046) | assets: add missing Sprintcheckout provider logo | open |
-| [#5045](https://github.com/Chain-Love/chain-love/pull/5045) | assets: add missing WatchData provider logo | open |
-| [#5044](https://github.com/Chain-Love/chain-love/pull/5044) | assets: add missing Rivet provider logo | open |
-| [#5043](https://github.com/Chain-Love/chain-love/pull/5043) | assets: add missing Uniblock provider logo | open |
-| [#5042](https://github.com/Chain-Love/chain-love/pull/5042) | assets: add missing Multicall3 provider logo | open |
-| [#5015](https://github.com/Chain-Love/chain-love/pull/5015) | data(security): add Sherlock Bug Bounties for all-networks | open |
-| [#5010](https://github.com/Chain-Love/chain-love/pull/5010) | data(security): add Immunefi Audit Competitions for all-networks | open |
 | [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
 | [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
 | [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
@@ -1014,6 +1058,12 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#766](https://github.com/zerocracy/baza.rb/pull/766) | #765 Check HTTP timeout values when constructing the Baza client | open |
+| [#765](https://github.com/zerocracy/baza.rb/issues/765) | Invalid HTTP timeouts are accepted until the client makes its first request | open |
+| [#764](https://github.com/zerocracy/baza.rb/pull/764) | #763 Finish an unknown-length download when the final range confirms its size | open |
+| [#763](https://github.com/zerocracy/baza.rb/issues/763) | A complete download with an initially unknown size fails at the final range request | open |
+| [#762](https://github.com/zerocracy/baza.rb/pull/762) | #761 Keep the chunk recovery loop from replaying unrelated upload failures | open |
+| [#761](https://github.com/zerocracy/baza.rb/issues/761) | A chunk hint can replay an unchunked push or restart exhausted HTTP retries | open |
 | [#760](https://github.com/zerocracy/baza.rb/pull/760) | #759 Keep live polling within the test deadline and report elapsed time | open |
 | [#759](https://github.com/zerocracy/baza.rb/issues/759) | The test deadline interrupts the live job poll before it can report which job is pending | open |
 | [#758](https://github.com/zerocracy/baza.rb/pull/758) | #757 Require a body matcher for numeric Pact responses | open |
@@ -1029,6 +1079,7 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#747](https://github.com/zerocracy/baza.rb/pull/747) | #746 Match plain-text response media types case-insensitively | open |
 | [#746](https://github.com/zerocracy/baza.rb/issues/746) | Provider verification rejects valid capitalization of the text/plain response media type | open |
 | [#745](https://github.com/zerocracy/baza.rb/pull/745) | #744 Accept arbitrary file contents in durable upload Pacts | open |
+| [#744](https://github.com/zerocracy/baza.rb/issues/744) | The durable upload Pact rejects recognizable file contents sent as application/octet-stream | open |
 | [#744](https://github.com/zerocracy/baza.rb/issues/744) | The durable upload Pact rejects recognizable file contents sent as application/octet-stream | open |
 | [#743](https://github.com/zerocracy/baza.rb/pull/743) | #742 Require HTTP 200 for complete download Pact examples | open |
 | [#742](https://github.com/zerocracy/baza.rb/issues/742) | Download Pacts accept success statuses rejected by the Ruby client | open |
@@ -1217,6 +1268,8 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
+| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
 | [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
 | [#1477](https://github.com/yegor256/judges/issues/1477) | A test prerequisite that changes directory prevents the next judge from loading | open |
 | [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | open |
@@ -1243,14 +1296,14 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | open |
 | [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | open |
 | [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | open |
-| [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | open |
-| [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | open |
+| [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
+| [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
 | [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
-| [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | open |
-| [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | open |
+| [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
+| [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
 | [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
 | [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
-| [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | open |
+| [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
 | [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
 | [#1426](https://github.com/yegor256/judges/pull/1426) | Avoid an extra filter pass when printing the whole factbase | open |
 | [#1425](https://github.com/yegor256/judges/pull/1425) | Skip XML serialization when a judge pack has no XPath expectations | **merged** |
@@ -1283,6 +1336,8 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#261](https://github.com/zerocracy/zerocracy-mcp-server/pull/261) | #260 Report missing product resources with their MCP error code and URI | open |
+| [#260](https://github.com/zerocracy/zerocracy-mcp-server/issues/260) | Reading a missing product returns an internal error instead of the MCP resource error | open |
 | [#257](https://github.com/zerocracy/zerocracy-mcp-server/pull/257) | #256 Serialize overlapping exchanges in the MCP test helper | open |
 | [#256](https://github.com/zerocracy/zerocracy-mcp-server/issues/256) | Concurrent calls to the once helper can lose the first MCP response | open |
 | [#255](https://github.com/zerocracy/zerocracy-mcp-server/pull/255) | #254 Reject HTML pages returned by the product catalog | open |
@@ -1332,13 +1387,9 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
 | [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
 | [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
-| [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | open |
+| [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | **merged** |
 | [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
 | [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
-| [#166](https://github.com/zerocracy/zerocracy-mcp-server/pull/166) | #132: deduplicate product resources after normalizing names | open |
-| [#165](https://github.com/zerocracy/zerocracy-mcp-server/pull/165) | #130, #152: Bound Baza requests by deadlines and MCP cancellation | open |
-| [#164](https://github.com/zerocracy/zerocracy-mcp-server/pull/164) | #128: accept a trailing slash in ZEROCRACY_HOST | open |
-| [#163](https://github.com/zerocracy/zerocracy-mcp-server/pull/163) | #127: make the example MCP configuration valid JSON | open |
 
 ## zerocracy/sales-deck
 
@@ -1586,7 +1637,6 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
 | [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | open |
 | [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | open |
-| [#2222](https://github.com/gonka-ai/gonka/pull/2222) | fix(poc): bound validation_sample_size by the proof request limit | open |
 | [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## objectionary/eo
@@ -1854,13 +1904,6 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | [#94](https://github.com/objectionary/game-of-life/pull/94) | Accept slow CLI arguments without the optional batch flag | **merged** |
 | [#93](https://github.com/objectionary/game-of-life/pull/93) | Return failure for invalid fast CLI arguments | **merged** |
 
-## tenstorrent/tt-inference-server
-
-| | Title | State |
-| --- | --- | --- |
-| [#5521](https://github.com/tenstorrent/tt-inference-server/pull/5521) | fix(forge): use resolved local weights when constructing the engine | open |
-| [#5520](https://github.com/tenstorrent/tt-inference-server/pull/5520) | fix(benchmarks): reject HTTP-200 streaming errors in the vLLM client | open |
-
 ## scipy/xsf
 
 | | Title | State |
@@ -2025,12 +2068,6 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#469](https://github.com/objectionary/home/pull/469) | Use correct runtime versions when selecting library releases | **merged** |
 
-## AlexMili/Awesome-MCP
-
-| | Title | State |
-| --- | --- | --- |
-| [#392](https://github.com/AlexMili/Awesome-MCP/pull/392) | Add Chain.Love MCP to Finance & Crypto | closed unmerged |
-
 ## yjjnls/awesome-blockchain
 
 | | Title | State |
@@ -2042,12 +2079,6 @@ Generated automatically on 2026-12-13. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#321](https://github.com/Sagargupta16/awesome-mcp-servers/pull/321) | Add Chain.Love MCP to Developer Tools | **merged** |
-
-## VoltAgent/official-mcp-servers
-
-| | Title | State |
-| --- | --- | --- |
-| [#81](https://github.com/VoltAgent/official-mcp-servers/pull/81) | Add server: Chain.Love | closed unmerged |
 
 ## MagneticResonanceImaging/MRIReco.jl
 
