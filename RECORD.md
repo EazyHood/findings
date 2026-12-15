@@ -2,12 +2,36 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#3529](https://github.com/zerocracy/judges-action/pull/3529) | #3528 Skip issue facts missing their repository during user classification | open |
+| [#3528](https://github.com/zerocracy/judges-action/issues/3528) | An issue number without a repository stops classification for other users | open |
+| [#3527](https://github.com/zerocracy/judges-action/pull/3527) | #3526 Count a simultaneous build recovery in either listing order | open |
+| [#3526](https://github.com/zerocracy/judges-action/issues/3526) | The same two build results can produce different repair times when they finish together | open |
+| [#3525](https://github.com/zerocracy/judges-action/pull/3525) | #3524 Retry the QoS sample when GitHub supplies neither pull change count | open |
+| [#3524](https://github.com/zerocracy/judges-action/issues/3524) | A merged pull with no diff statistics contributes a false zero to the QoS sample | open |
+| [#3523](https://github.com/zerocracy/judges-action/pull/3523) | #3522 Check fact identity before updating user and repository revival status | open |
+| [#3522](https://github.com/zerocracy/judges-action/issues/3522) | Reviving a user or repository can remove another fact with the same ID | open |
+| [#3521](https://github.com/zerocracy/judges-action/pull/3521) | #3520 Keep the full Vitals URL in the Actions summary | open |
+| [#3520](https://github.com/zerocracy/judges-action/issues/3520) | A closing parenthesis cuts off the Vitals link in the step summary | open |
+| [#3519](https://github.com/zerocracy/judges-action/pull/3519) | #3518 Select live metric facts for coverage and collection | open |
+| [#3518](https://github.com/zerocracy/judges-action/issues/3518) | Stale and tombstoned metric facts can block today's measurements | open |
+| [#3517](https://github.com/zerocracy/judges-action/pull/3517) | #3516 Skip work outside the configured QoS collection limits | open |
+| [#3516](https://github.com/zerocracy/judges-action/issues/3516) | Negative QoS limits can start a collector or abort the backlog scan | open |
+| [#3515](https://github.com/zerocracy/judges-action/pull/3515) | #3514 Leave the file count pending when no repository returns a listing | open |
+| [#3514](https://github.com/zerocracy/judges-action/issues/3514) | A missing Git tree can turn an unmeasured repository into a zero-file project | open |
+| [#3513](https://github.com/zerocracy/judges-action/pull/3513) | #3512 Attribute a first release to commit authors reachable at its tag | open |
+| [#3512](https://github.com/zerocracy/judges-action/issues/3512) | A first release can credit contributors who joined after its tag | open |
+| [#3511](https://github.com/zerocracy/judges-action/pull/3511) | #3510 Preserve regular issues when recovering pull openings | open |
+| [#3510](https://github.com/zerocracy/judges-action/issues/3510) | A pull opening lookup can retire an existing ordinary issue | open |
+| [#3509](https://github.com/zerocracy/judges-action/pull/3509) | #3508 Load FBE overwrite before stubbing closure conversion | open |
+| [#3508](https://github.com/zerocracy/judges-action/issues/3508) | The closure rollback test fails in isolation with seed 34531 | open |
+| [#3507](https://github.com/zerocracy/judges-action/pull/3507) | #3506 Discard incomplete workflow snapshots when measuring recovery time | open |
+| [#3506](https://github.com/zerocracy/judges-action/issues/3506) | A changing workflow count can hide the earliest build recovery | open |
 | [#3505](https://github.com/zerocracy/judges-action/pull/3505) | #3504 Honor GitHub boolean spellings when selecting dry runs and flags | open |
 | [#3504](https://github.com/zerocracy/judges-action/issues/3504) | A quoted dry-run value of True or TRUE selects a live update | open |
 | [#3503](https://github.com/zerocracy/judges-action/pull/3503) | #3502 Stop a delayed GitHub search at the judge deadline | open |
@@ -270,19 +294,37 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#3175](https://github.com/zerocracy/judges-action/pull/3175) | #2738: Cache user classifications within each judge run | **merged** |
 | [#3174](https://github.com/zerocracy/judges-action/pull/3174) | #2492: Cover label event filtering and attachment time | **merged** |
 | [#3173](https://github.com/zerocracy/judges-action/pull/3173) | #2349: pin the reusable workflow example to a release commit | **merged** |
-| [#3138](https://github.com/zerocracy/judges-action/pull/3138) | #2845: leave terrain metrics pending after server errors | open |
-| [#3137](https://github.com/zerocracy/judges-action/pull/3137) | #2860: retry incomplete QoS metrics after forbidden lookups | open |
-| [#3136](https://github.com/zerocracy/judges-action/pull/3136) | #2853: treat the shared ghost account as a missing author | open |
-| [#3135](https://github.com/zerocracy/judges-action/pull/3135) | #2852: verify the identity returned for a missing issue | open |
-| [#3134](https://github.com/zerocracy/judges-action/pull/3134) | #2934: verify processed pulls do not trigger another lookup | open |
-| [#3133](https://github.com/zerocracy/judges-action/pull/3133) | #2923: exercise the token trace in the masking regression | open |
-| [#3132](https://github.com/zerocracy/judges-action/pull/3132) | #3080: order parallel Make consumers before cleanup | open |
-| [#3130](https://github.com/zerocracy/judges-action/pull/3130) | Populate the default project name for valve operations | open |
 
 ## zerocracy/pages-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#1834](https://github.com/zerocracy/pages-action/pull/1834) | #1833 Isolate renderer JAR transfers across overlapping Make runs | open |
+| [#1833](https://github.com/zerocracy/pages-action/issues/1833) | Overlapping Make runs can remove a renderer JAR that finished downloading | open |
+| [#1832](https://github.com/zerocracy/pages-action/pull/1832) | #1831 Retry an unfinished local report render on the next Make run | open |
+| [#1831](https://github.com/zerocracy/pages-action/issues/1831) | Make can report success on a retry while keeping the previous Vitals page | open |
+| [#1830](https://github.com/zerocracy/pages-action/pull/1830) | #1829 Read unzoned fact timestamps as UTC before comparing observations | open |
+| [#1829](https://github.com/zerocracy/pages-action/issues/1829) | The same badge reports different averages depending on the renderer time zone | open |
+| [#1828](https://github.com/zerocracy/pages-action/pull/1828) | #1827 Keep generated test fixtures out of the CI step summary | open |
+| [#1827](https://github.com/zerocracy/pages-action/issues/1827) | Make adds test fixture statistics to the GitHub Actions step summary | open |
+| [#1826](https://github.com/zerocracy/pages-action/pull/1826) | #1825 Withdraw a cached EVA index when its denominator becomes zero | open |
+| [#1825](https://github.com/zerocracy/pages-action/issues/1825) | An earned-value chart keeps the old index after a denominator becomes zero | open |
+| [#1824](https://github.com/zerocracy/pages-action/pull/1824) | #1823 Limit the README release edit to numeric Zerocracy action references | open |
+| [#1823](https://github.com/zerocracy/pages-action/issues/1823) | The release workflow rewrites unrelated README examples and drops inline notes | open |
+| [#1822](https://github.com/zerocracy/pages-action/pull/1822) | #1821 Report badge copy failures that happen before a promise is returned | open |
+| [#1821](https://github.com/zerocracy/pages-action/issues/1821) | The badge copy button can fail silently before a clipboard promise exists | open |
+| [#1820](https://github.com/zerocracy/pages-action/pull/1820) | #1819 Validate cached repository update dates before rendering relative times | open |
+| [#1819](https://github.com/zerocracy/pages-action/issues/1819) | An invalid repository update date can turn February 30 into a March timestamp | open |
+| [#1818](https://github.com/zerocracy/pages-action/pull/1818) | #1817 Scale the score and label together when resizing an SVG badge | open |
+| [#1817](https://github.com/zerocracy/pages-action/issues/1817) | Resizing the inline SVG badge can cut off the score | open |
+| [#1816](https://github.com/zerocracy/pages-action/pull/1816) | #1815 Respect repository retirement markers during refresh and rendering | open |
+| [#1815](https://github.com/zerocracy/pages-action/issues/1815) | Vitals refreshes and displays repositories already marked stale | open |
+| [#1814](https://github.com/zerocracy/pages-action/pull/1814) | #1813 Stabilize weekly QoS and QoD chart values when observation times tie | open |
+| [#1813](https://github.com/zerocracy/pages-action/issues/1813) | Reordering simultaneous QoS measurements changes the weekly chart | open |
+| [#1812](https://github.com/zerocracy/pages-action/pull/1812) | #1811 Replace the normalized sample and its average in one Factbase write | open |
+| [#1811](https://github.com/zerocracy/pages-action/issues/1811) | A rejected switch to an average leaves the stored QoS measurements changed | open |
+| [#1810](https://github.com/zerocracy/pages-action/pull/1810) | #1809 Include commented award formulas in the published bylaws | open |
+| [#1809](https://github.com/zerocracy/pages-action/issues/1809) | Vitals omits active award formulas that start with Factbase comments | open |
 | [#1808](https://github.com/zerocracy/pages-action/pull/1808) | #1807 Check the NodeSource download before running the setup script | open |
 | [#1807](https://github.com/zerocracy/pages-action/issues/1807) | The image build accepts HTTP error responses as the NodeSource setup script | open |
 | [#1806](https://github.com/zerocracy/pages-action/pull/1806) | #1805 Use the login fallback for blank award account IDs | open |
@@ -534,18 +576,42 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#1520](https://github.com/zerocracy/pages-action/issues/1520) | A mixed valid and malformed when property aborts the vitals transform | open |
 | [#1477](https://github.com/zerocracy/pages-action/pull/1477) | fix(#1178): track pinned npm build tools with Renovate | open |
 | [#1476](https://github.com/zerocracy/pages-action/pull/1476) | Append the published vitals figures to the Actions summary | **merged** |
-| [#1475](https://github.com/zerocracy/pages-action/pull/1475) | Publish the vitals figures as a JSON summary | open |
 | [#1474](https://github.com/zerocracy/pages-action/pull/1474) | Use the published vitals report as its canonical URL | **merged** |
 | [#1473](https://github.com/zerocracy/pages-action/pull/1473) | Use the project logo for adless social previews | **merged** |
 | [#1472](https://github.com/zerocracy/pages-action/pull/1472) | Limit contributor-name writes to awards and reconciliations | **merged** |
 | [#1471](https://github.com/zerocracy/pages-action/pull/1471) | Test bylaws selection with a non-HR PMP before HR | **merged** |
-| [#1462](https://github.com/zerocracy/pages-action/pull/1462) | #1433: invalidate the Docker image when a source is deleted | open |
 | [#1361](https://github.com/zerocracy/pages-action/pull/1361) | #1356: round decimal halves away from zero | **merged** |
 
 ## zerocracy/fbe
 
 | | Title | State |
 | --- | --- | --- |
+| [#2329](https://github.com/zerocracy/fbe/pull/2329) | #2328 Report missing conclusion blocks before querying facts | open |
+| [#2328](https://github.com/zerocracy/fbe/issues/2328) | A missing conclusion callback can pass silently until a fact matches | open |
+| [#2327](https://github.com/zerocracy/fbe/pull/2327) | #2326 List each issue once across overlapping tombstone ranges | open |
+| [#2326](https://github.com/zerocracy/fbe/issues/2326) | Overlapping ranges make Tombstone list the same issue repeatedly | open |
+| [#2325](https://github.com/zerocracy/fbe/pull/2325) | #2324 Show where a conditional operand ends in award formulas | open |
+| [#2324](https://github.com/zerocracy/fbe/issues/2324) | The bylaw hides whether a bonus applies to both branches of an if | open |
+| [#2323](https://github.com/zerocracy/fbe/pull/2323) | #2322 Reject the issue range property as a tombstone identifier | open |
+| [#2322](https://github.com/zerocracy/fbe/issues/2322) | Setting the tombstone identifier to issues leaves an unreadable record | open |
+| [#2321](https://github.com/zerocracy/fbe/pull/2321) | #2320 Check numeric types when matching candidate facts | open |
+| [#2320](https://github.com/zerocracy/fbe/issues/2320) | An integer can satisfy a request for a floating-point property in just_one | open |
+| [#2319](https://github.com/zerocracy/fbe/pull/2319) | #2318 Keep an absent creation job absent when replacing facts | open |
+| [#2318](https://github.com/zerocracy/fbe/issues/2318) | Editing an older fact can wrongly attribute its creation to the current job | open |
+| [#2317](https://github.com/zerocracy/fbe/pull/2317) | #2316 Update the iterator marker that supplied the current label | open |
+| [#2316](https://github.com/zerocracy/fbe/issues/2316) | Iteration can save progress on a different marker from the one it read | open |
+| [#2315](https://github.com/zerocracy/fbe/pull/2315) | #2314 Isolate followed values before handing a derived fact to draw | open |
+| [#2314](https://github.com/zerocracy/fbe/issues/2314) | A draw block can change the source fact through a followed property | open |
+| [#2313](https://github.com/zerocracy/fbe/pull/2313) | #2312 Validate the job ID before caching a factbase or inserting its first row | open |
+| [#2312](https://github.com/zerocracy/fbe/issues/2312) | An invalid job ID leaves an incomplete fact after insert raises | open |
+| [#2311](https://github.com/zerocracy/fbe/pull/2311) | #2310 Reject an incomplete commit scan when its history disappears | open |
+| [#2310](https://github.com/zerocracy/fbe/issues/2310) | Losing the default branch between history pages produces zero commits with positive changes | open |
+| [#2309](https://github.com/zerocracy/fbe/pull/2309) | #2308 Reject unusable names returned by GitHub ID lookups | open |
+| [#2308](https://github.com/zerocracy/fbe/issues/2308) | A successful lookup without a usable GitHub name escapes the FBE error handler | open |
+| [#2307](https://github.com/zerocracy/fbe/pull/2307) | #2306 Preserve the first occurrence of each review comment across pages | open |
+| [#2306](https://github.com/zerocracy/fbe/issues/2306) | An overlapping review thread page returns the same comment twice | open |
+| [#2305](https://github.com/zerocracy/fbe/pull/2305) | #2304 Share the query retry budget with HTTP 408 responses | open |
+| [#2304](https://github.com/zerocracy/fbe/issues/2304) | A GraphQL read stops on an HTTP 408 even when another attempt would succeed | open |
 | [#2303](https://github.com/zerocracy/fbe/pull/2303) | #2302 Require forward progress when paging review threads and comments | open |
 | [#2302](https://github.com/zerocracy/fbe/issues/2302) | A stalled review cursor can repeat the same conversation query indefinitely | open |
 | [#2301](https://github.com/zerocracy/fbe/pull/2301) | #2300 Count changes once per commit across history pages | open |
@@ -743,6 +809,24 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#223](https://github.com/zerocracy/pgtk/pull/223) | #222 Run prepared statement commands outside the Stash read cache | open |
+| [#222](https://github.com/zerocracy/pgtk/issues/222) | Stash reports a failure after a prepared PostgreSQL write has already run | open |
+| [#221](https://github.com/zerocracy/pgtk/pull/221) | #220 Validate the PostgreSQL timeout range when constructing Impatient | open |
+| [#220](https://github.com/zerocracy/pgtk/issues/220) | Impatient accepts deadlines that PostgreSQL cannot apply | open |
+| [#219](https://github.com/zerocracy/pgtk/pull/219) | #218 Preserve transaction exits when the PostgreSQL connection closes | open |
+| [#218](https://github.com/zerocracy/pgtk/issues/218) | Rollback inspection masks the original exit after a connection closes | open |
+| [#217](https://github.com/zerocracy/pgtk/pull/217) | #216 Expose server metadata through decorated transaction sessions | open |
+| [#216](https://github.com/zerocracy/pgtk/issues/216) | Spy and Stash cannot report the PostgreSQL version or diagnostics inside a transaction | open |
+| [#215](https://github.com/zerocracy/pgtk/pull/215) | #214 Run PostgreSQL cursor and notification commands on the current session | open |
+| [#214](https://github.com/zerocracy/pgtk/issues/214) | Stash replays a cursor row and reports successful session commands as missing-table errors | open |
+| [#213](https://github.com/zerocracy/pgtk/pull/213) | #212 Validate the PostgreSQL idle check interval before opening connections | open |
+| [#212](https://github.com/zerocracy/pgtk/issues/212) | An invalid idle check interval fails after Pool opens a PostgreSQL connection | open |
+| [#211](https://github.com/zerocracy/pgtk/pull/211) | #210 Read PostgreSQL table functions outside the relation cache | open |
+| [#210](https://github.com/zerocracy/pgtk/issues/210) | Stash misses dependencies hidden inside PostgreSQL table functions | open |
+| [#209](https://github.com/zerocracy/pgtk/pull/209) | #208 Preserve SQL clauses after PostgreSQL line comments | open |
+| [#208](https://github.com/zerocracy/pgtk/issues/208) | Stash can turn a filtered UPDATE into an update of every row after a line comment | open |
+| [#207](https://github.com/zerocracy/pgtk/pull/207) | #206 Run EXPLAIN on PostgreSQL every time a plan is requested | open |
+| [#206](https://github.com/zerocracy/pgtk/issues/206) | Stash can skip the second execution of EXPLAIN ANALYZE | open |
 | [#205](https://github.com/zerocracy/pgtk/pull/205) | #204 Avoid replaying PostgreSQL notifications and session advisory locks | open |
 | [#204](https://github.com/zerocracy/pgtk/issues/204) | Retry repeats PostgreSQL notifications and session locks after a lost SELECT reply | open |
 | [#203](https://github.com/zerocracy/pgtk/pull/203) | #202 Check Liquibase identities across migration directories | open |
@@ -962,7 +1046,6 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
 | [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
 | [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
-| [#5273](https://github.com/Chain-Love/chain-love/pull/5273) | data(services): correct AlgoKit LocalNet access to Public | open |
 | [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
 | [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
 | [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
@@ -1058,6 +1141,20 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#780](https://github.com/zerocracy/baza.rb/pull/780) | #779 Include job metadata in the push Pact | open |
+| [#779](https://github.com/zerocracy/baza.rb/issues/779) | The push Pact omits the metadata header used for job creation | open |
+| [#778](https://github.com/zerocracy/baza.rb/pull/778) | #777 Check the value of the Codecov upload failure flag | open |
+| [#777](https://github.com/zerocracy/baza.rb/issues/777) | The coverage workflow test accepts a quoted false upload flag | open |
+| [#776](https://github.com/zerocracy/baza.rb/pull/776) | #775 Check the documented product lock conflict in the consumer Pact | open |
+| [#775](https://github.com/zerocracy/baza.rb/issues/775) | The product lock Pact passes when a conflict becomes a server error | open |
+| [#774](https://github.com/zerocracy/baza.rb/pull/774) | #773 Require a completed job in the finished check Pact | open |
+| [#773](https://github.com/zerocracy/baza.rb/issues/773) | The finished job Pact also accepts an in-progress response | open |
+| [#772](https://github.com/zerocracy/baza.rb/pull/772) | #771 Bound the Sinatra fixture startup wait and check its greeting | open |
+| [#771](https://github.com/zerocracy/baza.rb/issues/771) | The Sinatra readiness loop can consume the entire durable test deadline | open |
+| [#770](https://github.com/zerocracy/baza.rb/pull/770) | #769 Measure the local HTTP fixture bodies in bytes | open |
+| [#769](https://github.com/zerocracy/baza.rb/issues/769) | The local HTTP fixture truncates multibyte responses | open |
+| [#768](https://github.com/zerocracy/baza.rb/pull/768) | #767 Release the live test's durable lock after failures | open |
+| [#767](https://github.com/zerocracy/baza.rb/issues/767) | A failed live durable round trip leaves its lock held | open |
 | [#766](https://github.com/zerocracy/baza.rb/pull/766) | #765 Check HTTP timeout values when constructing the Baza client | open |
 | [#765](https://github.com/zerocracy/baza.rb/issues/765) | Invalid HTTP timeouts are accepted until the client makes its first request | open |
 | [#764](https://github.com/zerocracy/baza.rb/pull/764) | #763 Finish an unknown-length download when the final range confirms its size | open |
@@ -1079,7 +1176,6 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#747](https://github.com/zerocracy/baza.rb/pull/747) | #746 Match plain-text response media types case-insensitively | open |
 | [#746](https://github.com/zerocracy/baza.rb/issues/746) | Provider verification rejects valid capitalization of the text/plain response media type | open |
 | [#745](https://github.com/zerocracy/baza.rb/pull/745) | #744 Accept arbitrary file contents in durable upload Pacts | open |
-| [#744](https://github.com/zerocracy/baza.rb/issues/744) | The durable upload Pact rejects recognizable file contents sent as application/octet-stream | open |
 | [#744](https://github.com/zerocracy/baza.rb/issues/744) | The durable upload Pact rejects recognizable file contents sent as application/octet-stream | open |
 | [#743](https://github.com/zerocracy/baza.rb/pull/743) | #742 Require HTTP 200 for complete download Pact examples | open |
 | [#742](https://github.com/zerocracy/baza.rb/issues/742) | Download Pacts accept success statuses rejected by the Ruby client | open |
@@ -1153,16 +1249,13 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#639](https://github.com/zerocracy/baza.rb/issues/639) | HTTP retries ignore the server's Retry-After cooldown | open |
 | [#638](https://github.com/zerocracy/baza.rb/issues/638) | Chunk recovery rejects the valid terminator after the server has accepted the last data chunk | open |
 | [#637](https://github.com/zerocracy/baza.rb/issues/637) | Downloads still advertise gzip when the client is configured with compress: false | open |
-| [#606](https://github.com/zerocracy/baza.rb/pull/606) | Reject fake payments below the supported decimal precision | open |
-| [#605](https://github.com/zerocracy/baza.rb/pull/605) | Reject upload hints that skip unattempted chunks | open |
-| [#604](https://github.com/zerocracy/baza.rb/pull/604) | Validate upload chunk sizes in the fake client | open |
-| [#603](https://github.com/zerocracy/baza.rb/pull/603) | Create parent directories for fake durable downloads | open |
-| [#585](https://github.com/zerocracy/baza.rb/pull/585) | Reject non-regular files before durable_save uploads | open |
-| [#584](https://github.com/zerocracy/baza.rb/pull/584) | Assemble encoded download ranges before decompressing gzip | open |
-| [#583](https://github.com/zerocracy/baza.rb/pull/583) | Validate partial download ranges before appending bytes | open |
+| [#606](https://github.com/zerocracy/baza.rb/pull/606) | Reject fake payments below the supported decimal precision | **merged** |
+| [#605](https://github.com/zerocracy/baza.rb/pull/605) | Reject upload hints that skip unattempted chunks | **merged** |
+| [#604](https://github.com/zerocracy/baza.rb/pull/604) | Validate upload chunk sizes in the fake client | **merged** |
+| [#603](https://github.com/zerocracy/baza.rb/pull/603) | Create parent directories for fake durable downloads | **merged** |
 | [#582](https://github.com/zerocracy/baza.rb/pull/582) | Replace partial downloads when the server returns a complete response | **merged** |
 | [#581](https://github.com/zerocracy/baza.rb/pull/581) | Truncate payment amounts consistently before sending them | **merged** |
-| [#580](https://github.com/zerocracy/baza.rb/pull/580) | Validate durable placement response identifiers | open |
+| [#580](https://github.com/zerocracy/baza.rb/pull/580) | Validate durable placement response identifiers | **merged** |
 | [#579](https://github.com/zerocracy/baza.rb/pull/579) | Reject malformed recent job IDs and exit-code responses | **merged** |
 
 ## yegor256/factbase
@@ -1250,13 +1343,6 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | open |
 | [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
 | [#2037](https://github.com/yegor256/factbase/pull/2037) | Resolve transaction journal entries with one lookup | open |
-| [#2036](https://github.com/yegor256/factbase/pull/2036) | Bound cached complements across distinct query literals | open |
-| [#2035](https://github.com/yegor256/factbase/pull/2035) | Explain index selection and invalidation in the architecture guide | open |
-| [#2034](https://github.com/yegor256/factbase/pull/2034) | Check imported invariants without running an always query | open |
-| [#2033](https://github.com/yegor256/factbase/pull/2033) | Document repeated property values and append semantics | open |
-| [#2032](https://github.com/yegor256/factbase/pull/2032) | Build query tokens without copying each prefix | open |
-| [#2031](https://github.com/yegor256/factbase/pull/2031) | Check reserved property names without enumerating methods | open |
-| [#2030](https://github.com/yegor256/factbase/pull/2030) | Document query literals and executable parameter examples | open |
 | [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
 | [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
 | [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
@@ -1336,6 +1422,12 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#267](https://github.com/zerocracy/zerocracy-mcp-server/pull/267) | #266 Check the installed CLI's tool, prompt and resource template | open |
+| [#266](https://github.com/zerocracy/zerocracy-mcp-server/issues/266) | The installed package check still passes if the entry point stops loading prompts or resources | open |
+| [#265](https://github.com/zerocracy/zerocracy-mcp-server/pull/265) | #264 Propagate HTTP listener failures from FakeBaza startup | open |
+| [#264](https://github.com/zerocracy/zerocracy-mcp-server/issues/264) | FakeBaza startup leaves the test waiting after the HTTP listener reports a bind error | open |
+| [#263](https://github.com/zerocracy/zerocracy-mcp-server/pull/263) | #262 Match MCP test responses by JSON-RPC request ID | open |
+| [#262](https://github.com/zerocracy/zerocracy-mcp-server/issues/262) | The once helper can return a resource notification instead of the requested list | open |
 | [#261](https://github.com/zerocracy/zerocracy-mcp-server/pull/261) | #260 Report missing product resources with their MCP error code and URI | open |
 | [#260](https://github.com/zerocracy/zerocracy-mcp-server/issues/260) | Reading a missing product returns an internal error instead of the MCP resource error | open |
 | [#257](https://github.com/zerocracy/zerocracy-mcp-server/pull/257) | #256 Serialize overlapping exchanges in the MCP test helper | open |
@@ -1395,6 +1487,14 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#87](https://github.com/zerocracy/sales-deck/pull/87) | #86 Complete the Homebrew setup for building and testing both decks | open |
+| [#86](https://github.com/zerocracy/sales-deck/issues/86) | The macOS setup skips the tools and fonts needed to build both decks | open |
+| [#85](https://github.com/zerocracy/sales-deck/pull/85) | #84 Identify each pitch and its language in the generated PDFs | open |
+| [#84](https://github.com/zerocracy/sales-deck/issues/84) | The generated pitch PDFs have no document title or language | open |
+| [#83](https://github.com/zerocracy/sales-deck/pull/83) | #82 Isolate the Inkscape logo exports for parallel deck builds | open |
+| [#82](https://github.com/zerocracy/sales-deck/issues/82) | Both pitch builds export the same logo files under make -j2 | open |
+| [#81](https://github.com/zerocracy/sales-deck/pull/81) | #80 Check the downloaded palette before replacing cached CSS | open |
+| [#80](https://github.com/zerocracy/sales-deck/issues/80) | An invalid palette response replaces the last usable CSS before conversion fails | open |
 | [#79](https://github.com/zerocracy/sales-deck/pull/79) | #78 Regenerate the tracked founder pitch and check its text against the source | open |
 | [#78](https://github.com/zerocracy/sales-deck/issues/78) | The tracked founder-pitch PDF still shows the cover sentence corrected in June | open |
 | [#77](https://github.com/zerocracy/sales-deck/pull/77) | #76 Date the development figures in the sales deck | open |
@@ -1423,7 +1523,6 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#53](https://github.com/zerocracy/sales-deck/issues/53) | An empty successful asset download replaces the cached logo or palette | open |
 | [#52](https://github.com/zerocracy/sales-deck/issues/52) | Both PDFs remain stale after the latexmk engine configuration changes | open |
 | [#48](https://github.com/zerocracy/sales-deck/pull/48) | Refresh shared logo and palette before building the pitch PDFs | **merged** |
-| [#47](https://github.com/zerocracy/sales-deck/pull/47) | #39 Rebuild both pitch documents when the shared class changes | open |
 | [#46](https://github.com/zerocracy/sales-deck/pull/46) | Remove both generated PDFs during make clean | **merged** |
 
 ## objectionary/eo-lsp-server
@@ -1461,40 +1560,44 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
 | [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
 
-## tenstorrent/tt-metal
+## zerocracy/words
 
 | | Title | State |
 | --- | --- | --- |
-| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | open |
-| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
-| [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
-| [#64803](https://github.com/tenstorrent/tt-metal/pull/64803) | [Bug fix] ttnn graph capture: label ND-sharded buffers ND_SHARDED instead of UNKNOWN | open |
-| [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
-| [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
-| [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
-| [#60357](https://github.com/tenstorrent/tt-metal/pull/60357) | [Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies | **merged** |
-| [#59763](https://github.com/tenstorrent/tt-metal/pull/59763) | [Bug fix] pow/rpow (fp32): error no longer grows with \|y·log2 x\| (362 → 4 ULP) | **merged** |
-| [#59761](https://github.com/tenstorrent/tt-metal/issues/59761) | [ops]: fp32 ttnn.pow / ttnn.rpow error grows with \|y * log2 x\| (362 ULP on a random sweep) | closed |
-| [#52856](https://github.com/tenstorrent/tt-metal/pull/52856) | [ttnn] logaddexp: overflow-safe fused SFPU implementation | **merged** |
-| [#52614](https://github.com/tenstorrent/tt-metal/issues/52614) | normalize_hw / std_hw / var_hw: the variance composite returns an exact 0 below \|x-mean\| ~1e-19 and saturates above ~1.8e19 | open |
-| [#52613](https://github.com/tenstorrent/tt-metal/pull/52613) | fix(eltwise): drop the stale input-domain guard from sinh_bw and cosh_bw (6 and 8 fewer ops per call) | **merged** |
-| [#52612](https://github.com/tenstorrent/tt-metal/issues/52612) | [ttnn]: sinh_bw / cosh_bw pay for a redundant input-domain guard that also returns inf where the forward op is finite | closed |
-| [#52611](https://github.com/tenstorrent/tt-metal/pull/52611) | fix(eltwise): invert the divisor instead of its square in three backward composites (same op count) | **merged** |
-| [#52376](https://github.com/tenstorrent/tt-metal/issues/52376) | [ttnn]: backward composites invert the divisor's square, losing the gradient for \|x\| < 1.08e-19 and again for \|x\| > 2^63 | closed |
-| [#52144](https://github.com/tenstorrent/tt-metal/pull/52144) | [Bug fix] fix(eltwise): rpow_bw differentiates x**e instead of e**x | **merged** |
-| [#52131](https://github.com/tenstorrent/tt-metal/issues/52131) | The four tickets that blocked numeric_stable in #27995 are all closed; two of the four excepted softmax entry points still default to false and return all zeros above \|x\| ~85 | open |
-| [#52094](https://github.com/tenstorrent/tt-metal/issues/52094) | ttnn.div returns 0 for large denominators — a/a is 0 instead of 1 | open |
-| [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
-| [#52037](https://github.com/tenstorrent/tt-metal/issues/52037) | [Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation | closed |
-| [#52036](https://github.com/tenstorrent/tt-metal/issues/52036) | [kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89 | open |
-| [#51976](https://github.com/tenstorrent/tt-metal/issues/51976) | [kernels]: lgamma (fp32) returns one identical value for all 167,773 floats in [0.5, 0.51], then jumps 0.071 | open |
-| [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
-| [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
+| [#66](https://github.com/zerocracy/words/pull/66) | #65 Explain how paranoia affects small and large code changes | open |
+| [#65](https://github.com/zerocracy/words/issues/65) | The L.A.P. guide misses the size penalty on small changes | open |
+| [#64](https://github.com/zerocracy/words/pull/64) | #63 Show how the sample workflow publishes a team report | open |
+| [#63](https://github.com/zerocracy/words/issues/63) | How It Works leaves out the steps that turn a scan into a published report | open |
+| [#62](https://github.com/zerocracy/words/pull/62) | #61 Explain how accepted and rejected reports affect a contributor's points | open |
+| [#61](https://github.com/zerocracy/words/issues/61) | How to Earn describes the reward for accepted reports but omits the rejection rule | open |
+| [#60](https://github.com/zerocracy/words/pull/60) | #59 Explain how to enable automatic issue creation for puzzles | open |
+| [#59](https://github.com/zerocracy/words/issues/59) | The FAQ omits the setup needed to turn new puzzles into GitHub issues | open |
+| [#58](https://github.com/zerocracy/words/pull/58) | #57 Explain the ticket-number branch convention before the first pull request | open |
+| [#57](https://github.com/zerocracy/words/issues/57) | The earning guide omits the ticket-number branch step for a first pull request | open |
+| [#56](https://github.com/zerocracy/words/pull/56) | #55 Use a branch-name penalty to explain the anger setting | open |
+| [#55](https://github.com/zerocracy/words/issues/55) | The L.A.P. guide describes an anger penalty for lengthy code reviews that the rules do not apply | open |
+| [#54](https://github.com/zerocracy/words/pull/54) | #53 Expose FAQ questions as navigable headings | open |
+| [#53](https://github.com/zerocracy/words/issues/53) | The FAQ questions are missing from heading navigation | open |
+| [#52](https://github.com/zerocracy/words/pull/52) | Answer the FAQ about commission on contributor payments | open |
+| [#51](https://github.com/zerocracy/words/pull/51) | #50 Answer the contributor FAQ about oversized tasks and work outside code changes | open |
+| [#50](https://github.com/zerocracy/words/issues/50) | Two planned contributor questions are hidden in the published FAQ | open |
+| [#49](https://github.com/zerocracy/words/pull/49) | Describe repository permissions and the metadata used by the judges | open |
+| [#48](https://github.com/zerocracy/words/pull/48) | Show the GitHub sign-in step before opening the project form | open |
+| [#47](https://github.com/zerocracy/words/pull/47) | Link the reward screenshot to the GitHub comment it shows | open |
+| [#46](https://github.com/zerocracy/words/pull/46) | Identify the default LAP levels and their project settings | open |
+| [#45](https://github.com/zerocracy/words/pull/45) | Answer the FAQ about tracking development progress | open |
+| [#44](https://github.com/zerocracy/words/pull/44) | Explain how and when a submitted pull request review is recognized | open |
+| [#43](https://github.com/zerocracy/words/pull/43) | #42 Describe contributor earnings as a credit to their account | open |
+| [#42](https://github.com/zerocracy/words/issues/42) | The earning guide describes an incoming contributor payment as a debit | open |
+| [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
+| [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
 
 ## zerocracy/swarm-template
 
 | | Title | State |
 | --- | --- | --- |
+| [#373](https://github.com/zerocracy/swarm-template/pull/373) | #372 Check for a YAML test in every judge directory | open |
+| [#372](https://github.com/zerocracy/swarm-template/issues/372) | The full build passes when a new judge has no YAML test | open |
 | [#370](https://github.com/zerocracy/swarm-template/pull/370) | #369 Reject blank job identifiers before invoking judges | open |
 | [#369](https://github.com/zerocracy/swarm-template/issues/369) | Whitespace-only job IDs reach judges as empty IDs | open |
 | [#367](https://github.com/zerocracy/swarm-template/pull/367) | #366 Identify the workflow badge when adopting the swarm template | open |
@@ -1517,34 +1620,65 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#347](https://github.com/zerocracy/swarm-template/issues/347) | The say-hello tests stay green when the judge greets facts without hi | open |
 | [#346](https://github.com/zerocracy/swarm-template/pull/346) | Check .bash scripts in the Bashate workflow | open |
 | [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
-| [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | open |
-| [#321](https://github.com/zerocracy/swarm-template/pull/321) | #295: pass an explicit summary mode to judges update | open |
+| [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | **merged** |
 
-## zerocracy/words
+## zerocracy/brand-book
 
 | | Title | State |
 | --- | --- | --- |
-| [#60](https://github.com/zerocracy/words/pull/60) | #59 Explain how to enable automatic issue creation for puzzles | open |
-| [#59](https://github.com/zerocracy/words/issues/59) | The FAQ omits the setup needed to turn new puzzles into GitHub issues | open |
-| [#58](https://github.com/zerocracy/words/pull/58) | #57 Explain the ticket-number branch convention before the first pull request | open |
-| [#57](https://github.com/zerocracy/words/issues/57) | The earning guide omits the ticket-number branch step for a first pull request | open |
-| [#56](https://github.com/zerocracy/words/pull/56) | #55 Use a branch-name penalty to explain the anger setting | open |
-| [#55](https://github.com/zerocracy/words/issues/55) | The L.A.P. guide describes an anger penalty for lengthy code reviews that the rules do not apply | open |
-| [#54](https://github.com/zerocracy/words/pull/54) | #53 Expose FAQ questions as navigable headings | open |
-| [#53](https://github.com/zerocracy/words/issues/53) | The FAQ questions are missing from heading navigation | open |
-| [#52](https://github.com/zerocracy/words/pull/52) | Answer the FAQ about commission on contributor payments | open |
-| [#51](https://github.com/zerocracy/words/pull/51) | #50 Answer the contributor FAQ about oversized tasks and work outside code changes | open |
-| [#50](https://github.com/zerocracy/words/issues/50) | Two planned contributor questions are hidden in the published FAQ | open |
-| [#49](https://github.com/zerocracy/words/pull/49) | Describe repository permissions and the metadata used by the judges | open |
-| [#48](https://github.com/zerocracy/words/pull/48) | Show the GitHub sign-in step before opening the project form | open |
-| [#47](https://github.com/zerocracy/words/pull/47) | Link the reward screenshot to the GitHub comment it shows | open |
-| [#46](https://github.com/zerocracy/words/pull/46) | Identify the default LAP levels and their project settings | open |
-| [#45](https://github.com/zerocracy/words/pull/45) | Answer the FAQ about tracking development progress | open |
-| [#44](https://github.com/zerocracy/words/pull/44) | Explain how and when a submitted pull request review is recognized | open |
-| [#43](https://github.com/zerocracy/words/pull/43) | #42 Describe contributor earnings as a credit to their account | open |
-| [#42](https://github.com/zerocracy/words/issues/42) | The earning guide describes an incoming contributor payment as a debit | open |
-| [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
-| [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
+| [#116](https://github.com/zerocracy/brand-book/pull/116) | #115 Document the four missing neutral colors and the page background | open |
+| [#115](https://github.com/zerocracy/brand-book/issues/115) | The Colors page leaves out the background used throughout the brand book | open |
+| [#114](https://github.com/zerocracy/brand-book/pull/114) | #113 Convert CSS shorthand and full palette colors to six-digit HTML values | open |
+| [#113](https://github.com/zerocracy/brand-book/issues/113) | The palette converter turns valid CSS shorthand into a three-digit xcolor HTML value | open |
+| [#112](https://github.com/zerocracy/brand-book/pull/112) | #111 Restrict cleanup to generated brand book files | open |
+| [#111](https://github.com/zerocracy/brand-book/issues/111) | Running make clean removes local fonts, archives and IDE settings | open |
+| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
+| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
+| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
+| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
+| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
+| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
+| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
+| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
+| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
+| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
+| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | open |
+| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | open |
+| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | open |
+| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | open |
+| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | **merged** |
+| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
+| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
+| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
+
+## tenstorrent/tt-metal
+
+| | Title | State |
+| --- | --- | --- |
+| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | open |
+| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
+| [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
+| [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
+| [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
+| [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
+| [#60357](https://github.com/tenstorrent/tt-metal/pull/60357) | [Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies | **merged** |
+| [#59763](https://github.com/tenstorrent/tt-metal/pull/59763) | [Bug fix] pow/rpow (fp32): error no longer grows with \|y·log2 x\| (362 → 4 ULP) | **merged** |
+| [#59761](https://github.com/tenstorrent/tt-metal/issues/59761) | [ops]: fp32 ttnn.pow / ttnn.rpow error grows with \|y * log2 x\| (362 ULP on a random sweep) | closed |
+| [#52856](https://github.com/tenstorrent/tt-metal/pull/52856) | [ttnn] logaddexp: overflow-safe fused SFPU implementation | **merged** |
+| [#52614](https://github.com/tenstorrent/tt-metal/issues/52614) | normalize_hw / std_hw / var_hw: the variance composite returns an exact 0 below \|x-mean\| ~1e-19 and saturates above ~1.8e19 | open |
+| [#52613](https://github.com/tenstorrent/tt-metal/pull/52613) | fix(eltwise): drop the stale input-domain guard from sinh_bw and cosh_bw (6 and 8 fewer ops per call) | **merged** |
+| [#52612](https://github.com/tenstorrent/tt-metal/issues/52612) | [ttnn]: sinh_bw / cosh_bw pay for a redundant input-domain guard that also returns inf where the forward op is finite | closed |
+| [#52611](https://github.com/tenstorrent/tt-metal/pull/52611) | fix(eltwise): invert the divisor instead of its square in three backward composites (same op count) | **merged** |
+| [#52376](https://github.com/tenstorrent/tt-metal/issues/52376) | [ttnn]: backward composites invert the divisor's square, losing the gradient for \|x\| < 1.08e-19 and again for \|x\| > 2^63 | closed |
+| [#52144](https://github.com/tenstorrent/tt-metal/pull/52144) | [Bug fix] fix(eltwise): rpow_bw differentiates x**e instead of e**x | **merged** |
+| [#52131](https://github.com/tenstorrent/tt-metal/issues/52131) | The four tickets that blocked numeric_stable in #27995 are all closed; two of the four excepted softmax entry points still default to false and return all zeros above \|x\| ~85 | open |
+| [#52094](https://github.com/tenstorrent/tt-metal/issues/52094) | ttnn.div returns 0 for large denominators — a/a is 0 instead of 1 | open |
+| [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
+| [#52037](https://github.com/tenstorrent/tt-metal/issues/52037) | [Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation | closed |
+| [#52036](https://github.com/tenstorrent/tt-metal/issues/52036) | [kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89 | open |
+| [#51976](https://github.com/tenstorrent/tt-metal/issues/51976) | [kernels]: lgamma (fp32) returns one identical value for all 167,773 floats in [0.5, 0.51], then jumps 0.071 | open |
+| [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
+| [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
 
 ## objectionary/eo-graphs
 
@@ -1593,29 +1727,6 @@ Generated automatically on 2026-12-14. Do not edit by hand: `scripts/update.mjs`
 | [#141](https://github.com/Hazyshades/Sendly-Test-Repo/pull/141) | ci: run tests and optional typecheck on pushes and PRs | **merged** |
 | [#139](https://github.com/Hazyshades/Sendly-Test-Repo/pull/139) | fix: abort uploads safely on unmount | **merged** |
 | [#138](https://github.com/Hazyshades/Sendly-Test-Repo/pull/138) | fix(test): repair and deduplicate file upload suite | **merged** |
-
-## zerocracy/brand-book
-
-| | Title | State |
-| --- | --- | --- |
-| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
-| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
-| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
-| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
-| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
-| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
-| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
-| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
-| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
-| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
-| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | open |
-| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | open |
-| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | open |
-| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | open |
-| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | open |
-| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
-| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
-| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
 
 ## gonka-ai/gonka
 
