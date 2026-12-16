@@ -413,11 +413,11 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 | [#1736](https://github.com/zerocracy/pages-action/issues/1736) | The default local Vitals build links its version to a nonexistent release | open |
 | [#1735](https://github.com/zerocracy/pages-action/pull/1735) | #1734 Wrap long project and repository names in Vitals | open |
 | [#1734](https://github.com/zerocracy/pages-action/issues/1734) | Long project and repository names widen Vitals beyond a phone viewport | open |
-| [#1733](https://github.com/zerocracy/pages-action/pull/1733) | #1730 Preserve an existing product report when output filenames collide | open |
+| [#1733](https://github.com/zerocracy/pages-action/pull/1733) | #1730 Preserve an existing product report when output filenames collide | **merged** |
 | [#1732](https://github.com/zerocracy/pages-action/pull/1732) | #1731 Report unavailable Fbe version metadata in Vitals | open |
 | [#1731](https://github.com/zerocracy/pages-action/issues/1731) | Vitals displays an empty Fbe version when package metadata is unavailable | open |
-| [#1730](https://github.com/zerocracy/pages-action/issues/1730) | Publishing foo-vitals.fb overwrites the Vitals page generated from foo.fb | open |
-| [#1729](https://github.com/zerocracy/pages-action/pull/1729) | #2 Migrate the Renovate base preset to config:recommended | open |
+| [#1730](https://github.com/zerocracy/pages-action/issues/1730) | Publishing foo-vitals.fb overwrites the Vitals page generated from foo.fb | closed |
+| [#1729](https://github.com/zerocracy/pages-action/pull/1729) | #2 Migrate the Renovate base preset to config:recommended | **merged** |
 | [#1728](https://github.com/zerocracy/pages-action/pull/1728) | Distinguish downloadable facts from facts added while generating Vitals | open |
 | [#1727](https://github.com/zerocracy/pages-action/pull/1727) | Keep award balances and contributor counts together across GitHub login casing | open |
 | [#1726](https://github.com/zerocracy/pages-action/pull/1726) | Resolve historical award logins to one recipient in Vitals | open |
@@ -1027,6 +1027,9 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | open |
+| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | open |
+| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | open |
 | [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
 | [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
 | [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
@@ -1359,7 +1362,9 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 | [#2044](https://github.com/yegor256/factbase/pull/2044) | #1356: show effective fact values in rule failure diagnostics | open |
 | [#2043](https://github.com/yegor256/factbase/pull/2043) | #1350: log failed transactions and queries while preserving their exceptions | open |
 | [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
+| [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | **merged** |
 | [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
+| [#2033](https://github.com/yegor256/factbase/pull/2033) | Document repeated property values and append semantics | **merged** |
 | [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
 | [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
 | [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
@@ -1707,30 +1712,6 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 | [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
 | [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
 
-## objectionary/eo-graphs
-
-| | Title | State |
-| --- | --- | --- |
-| [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | open |
-| [#133](https://github.com/objectionary/eo-graphs/pull/133) | #41: spell Ford-Fulkerson consistently in Java and C++ | open |
-| [#132](https://github.com/objectionary/eo-graphs/pull/132) | #60: pin the EO CLI used by the make workflow | open |
-| [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
-| [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
-| [#122](https://github.com/objectionary/eo-graphs/pull/122) | Report invalid vertex IDs in the Java graph commands | open |
-| [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
-| [#120](https://github.com/objectionary/eo-graphs/pull/120) | Reject negative edge weights before running Dijkstra | open |
-| [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
-| [#118](https://github.com/objectionary/eo-graphs/pull/118) | Keep Dijkstra distances in a wide integer type | open |
-| [#117](https://github.com/objectionary/eo-graphs/pull/117) | Normalize sparse vertex labels in Java spanning trees | open |
-| [#116](https://github.com/objectionary/eo-graphs/pull/116) | Normalize sparse vertex labels in C++ spanning trees | open |
-| [#115](https://github.com/objectionary/eo-graphs/pull/115) | Save algorithm output from every run fixture | open |
-| [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
-| [#113](https://github.com/objectionary/eo-graphs/pull/113) | Reject invalid GraphGenerator command-line arguments | open |
-| [#112](https://github.com/objectionary/eo-graphs/pull/112) | Report an unrepresentable Prim spanning-tree weight | open |
-| [#111](https://github.com/objectionary/eo-graphs/pull/111) | Compare Kruskal edge weights without subtraction overflow | open |
-| [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
-| [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
-
 ## Hazyshades/Sendly-Test-Repo
 
 | | Title | State |
@@ -1799,6 +1780,27 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 | [#9924](https://github.com/objectionary/eo/pull/9924) | fix(#9912): terminate invalid chunk slot operations | **merged** |
 | [#9923](https://github.com/objectionary/eo/pull/9923) | fix(#9914): document the message argument of fallback callbacks | **merged** |
 | [#9922](https://github.com/objectionary/eo/pull/9922) | fix(#9913): preserve exact dividends in zero-division diagnostics | **merged** |
+
+## objectionary/eo-graphs
+
+| | Title | State |
+| --- | --- | --- |
+| [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | open |
+| [#133](https://github.com/objectionary/eo-graphs/pull/133) | #41: spell Ford-Fulkerson consistently in Java and C++ | open |
+| [#132](https://github.com/objectionary/eo-graphs/pull/132) | #60: pin the EO CLI used by the make workflow | open |
+| [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
+| [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
+| [#122](https://github.com/objectionary/eo-graphs/pull/122) | Report invalid vertex IDs in the Java graph commands | open |
+| [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
+| [#120](https://github.com/objectionary/eo-graphs/pull/120) | Reject negative edge weights before running Dijkstra | open |
+| [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
+| [#118](https://github.com/objectionary/eo-graphs/pull/118) | Keep Dijkstra distances in a wide integer type | open |
+| [#117](https://github.com/objectionary/eo-graphs/pull/117) | Normalize sparse vertex labels in Java spanning trees | open |
+| [#116](https://github.com/objectionary/eo-graphs/pull/116) | Normalize sparse vertex labels in C++ spanning trees | open |
+| [#115](https://github.com/objectionary/eo-graphs/pull/115) | Save algorithm output from every run fixture | open |
+| [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
+| [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
+| [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
 
 ## APN-Network/bugs
 
@@ -2057,6 +2059,24 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 | [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
 | [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
 
+## bugcrowd/adama
+
+| | Title | State |
+| --- | --- | --- |
+| [#15](https://github.com/bugcrowd/adama/pull/15) | Fix the validation and error examples in the README | open |
+
+## iamismile/web-dev-resources
+
+| | Title | State |
+| --- | --- | --- |
+| [#122](https://github.com/iamismile/web-dev-resources/pull/122) | Add Chain.Love to the APIs section | open |
+
+## ai-for-developers/awesome-ai-coding-tools
+
+| | Title | State |
+| --- | --- | --- |
+| [#1830](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1830) | Add Chain.Love to MCP Servers and Directories | open |
+
 ## EazyHood/gonka
 
 | | Title | State |
@@ -2242,6 +2262,12 @@ Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#69947](https://github.com/woocommerce/woocommerce/pull/69947) | Fix automatic mapping of exported product GTIN columns | **merged** |
+
+## dagster-io/dagster
+
+| | Title | State |
+| --- | --- | --- |
+| [#34316](https://github.com/dagster-io/dagster/pull/34316) | Fix retries omitting unstarted dynamic steps | **merged** |
 
 ## mcpHQ/awesome-mcp-servers
 

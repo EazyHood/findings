@@ -1,14 +1,74 @@
 {
   "totals": {
     "generatedAt": "2026-12-16",
-    "prsOpened": 1517,
-    "prsMerged": 414,
+    "prsOpened": 1523,
+    "prsMerged": 419,
     "issuesOpened": 680,
-    "issuesClosed": 160,
-    "organizations": 46,
+    "issuesClosed": 161,
+    "organizations": 50,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "bugcrowd/adama",
+      "number": 15,
+      "title": "Fix the validation and error examples in the README",
+      "url": "https://github.com/bugcrowd/adama/pull/15",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-16T18:05:18Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6507,
+      "title": "Link the Rootstock listing request and refresh the Public APIs registry note",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6507",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-16T16:53:15Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6505,
+      "title": "Add the outreach registry row for iamismile/web-dev-resources",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6505",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-16T16:52:22Z"
+    },
+    {
+      "repo": "iamismile/web-dev-resources",
+      "number": 122,
+      "title": "Add Chain.Love to the APIs section",
+      "url": "https://github.com/iamismile/web-dev-resources/pull/122",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-16T16:51:42Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6503,
+      "title": "Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6503",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-16T16:50:45Z"
+    },
+    {
+      "repo": "ai-for-developers/awesome-ai-coding-tools",
+      "number": 1830,
+      "title": "Add Chain.Love to MCP Servers and Directories",
+      "url": "https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1830",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-16T16:49:43Z"
+    },
     {
       "repo": "gonka-ai/gonka",
       "number": 2459,
@@ -6174,8 +6234,8 @@
       "number": 1733,
       "title": "#1730 Preserve an existing product report when output filenames collide",
       "url": "https://github.com/zerocracy/pages-action/pull/1733",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:26:41Z"
     },
@@ -6264,7 +6324,7 @@
       "number": 1730,
       "title": "Publishing foo-vitals.fb overwrites the Vitals page generated from foo.fb",
       "url": "https://github.com/zerocracy/pages-action/issues/1730",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T03:13:05Z"
@@ -6494,8 +6554,8 @@
       "number": 1729,
       "title": "#2 Migrate the Renovate base preset to config:recommended",
       "url": "https://github.com/zerocracy/pages-action/pull/1729",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T02:45:18Z"
     },
@@ -15791,36 +15851,6 @@
     },
     {
       "repo": "objectionary/eo-graphs",
-      "number": 113,
-      "title": "Reject invalid GraphGenerator command-line arguments",
-      "url": "https://github.com/objectionary/eo-graphs/pull/113",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-12T16:54:40Z"
-    },
-    {
-      "repo": "objectionary/eo-graphs",
-      "number": 112,
-      "title": "Report an unrepresentable Prim spanning-tree weight",
-      "url": "https://github.com/objectionary/eo-graphs/pull/112",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-12T16:54:32Z"
-    },
-    {
-      "repo": "objectionary/eo-graphs",
-      "number": 111,
-      "title": "Compare Kruskal edge weights without subtraction overflow",
-      "url": "https://github.com/objectionary/eo-graphs/pull/111",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-12T16:54:21Z"
-    },
-    {
-      "repo": "objectionary/eo-graphs",
       "number": 110,
       "title": "Preserve parallel capacities and large maximum flows",
       "url": "https://github.com/objectionary/eo-graphs/pull/110",
@@ -15888,6 +15918,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T16:42:20Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2039,
+      "title": "Test computed operands in inclusive range indexes",
+      "url": "https://github.com/yegor256/factbase/pull/2039",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:42:01Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -15998,6 +16038,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T15:51:05Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2033,
+      "title": "Document repeated property values and append semantics",
+      "url": "https://github.com/yegor256/factbase/pull/2033",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T15:45:24Z"
     },
     {
       "repo": "objectionary/eolang.sty",
@@ -16958,6 +17008,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-10-16T16:21:33Z"
+    },
+    {
+      "repo": "dagster-io/dagster",
+      "number": 34316,
+      "title": "Fix retries omitting unstarted dynamic steps",
+      "url": "https://github.com/dagster-io/dagster/pull/34316",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-10-16T05:12:53Z"
     },
     {
       "repo": "Chain-Love/chain-love",
