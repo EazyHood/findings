@@ -2,12 +2,20 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-16. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#3537](https://github.com/zerocracy/judges-action/pull/3537) | #3536 Count distinct suggestion comments across overlapping reviews | open |
+| [#3536](https://github.com/zerocracy/judges-action/issues/3536) | Overlapping reviews and comments multiply the number of suggested changes | open |
+| [#3535](https://github.com/zerocracy/judges-action/pull/3535) | #3534 Count each REST release once per repository in terrain and quality metrics | open |
+| [#3534](https://github.com/zerocracy/judges-action/issues/3534) | A repeated release inflates the terrain count and adds a comparison against its own tag | open |
+| [#3533](https://github.com/zerocracy/judges-action/pull/3533) | #3532 Track assignments made after a previous closure | open |
+| [#3532](https://github.com/zerocracy/judges-action/issues/3532) | A closure from before a new assignment stops its unassignment scan | open |
+| [#3531](https://github.com/zerocracy/judges-action/pull/3531) | #3530 Queue each pull once before paging its reviews | open |
+| [#3530](https://github.com/zerocracy/judges-action/issues/3530) | An overlapping pull listing can discard a repository's entire review count | open |
 | [#3529](https://github.com/zerocracy/judges-action/pull/3529) | #3528 Skip issue facts missing their repository during user classification | open |
 | [#3528](https://github.com/zerocracy/judges-action/issues/3528) | An issue number without a repository stops classification for other users | open |
 | [#3527](https://github.com/zerocracy/judges-action/pull/3527) | #3526 Count a simultaneous build recovery in either listing order | open |
@@ -299,6 +307,14 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1843](https://github.com/zerocracy/pages-action/pull/1843) | #1842 Keep factbase discovery and publication independent of inherited Bash glob settings | open |
+| [#1842](https://github.com/zerocracy/pages-action/issues/1842) | An inherited Bash option can leave the output directory empty after a successful render | open |
+| [#1841](https://github.com/zerocracy/pages-action/pull/1841) | #1840 Honor GitHub boolean spellings for adless and verbose reports | open |
+| [#1840](https://github.com/zerocracy/pages-action/issues/1840) | Using adless with the quoted value True still publishes the Zerocracy logo | open |
+| [#1839](https://github.com/zerocracy/pages-action/pull/1839) | #1838 Recalculate Vitals from active measurements when the baseline changes | open |
+| [#1838](https://github.com/zerocracy/pages-action/issues/1838) | Retiring the first QoS measurement leaves Vitals reporting +650% instead of +50% | open |
+| [#1837](https://github.com/zerocracy/pages-action/pull/1837) | #1836 Roll back an assessment refresh that would remove other facts | open |
+| [#1836](https://github.com/zerocracy/pages-action/issues/1836) | Refreshing the assessment summary removes a source fact with a shared ID | open |
 | [#1834](https://github.com/zerocracy/pages-action/pull/1834) | #1833 Isolate renderer JAR transfers across overlapping Make runs | open |
 | [#1833](https://github.com/zerocracy/pages-action/issues/1833) | Overlapping Make runs can remove a renderer JAR that finished downloading | open |
 | [#1832](https://github.com/zerocracy/pages-action/pull/1832) | #1831 Retry an unfinished local report render on the next Make run | open |
@@ -574,7 +590,6 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#1522](https://github.com/zerocracy/pages-action/issues/1522) | The QoS chart puts equal instants into different weeks when their offsets differ | open |
 | [#1521](https://github.com/zerocracy/pages-action/issues/1521) | Finite earned-value amounts can overflow the CPI or SPI and abort vitals rendering | closed |
 | [#1520](https://github.com/zerocracy/pages-action/issues/1520) | A mixed valid and malformed when property aborts the vitals transform | open |
-| [#1477](https://github.com/zerocracy/pages-action/pull/1477) | fix(#1178): track pinned npm build tools with Renovate | open |
 | [#1476](https://github.com/zerocracy/pages-action/pull/1476) | Append the published vitals figures to the Actions summary | **merged** |
 | [#1474](https://github.com/zerocracy/pages-action/pull/1474) | Use the published vitals report as its canonical URL | **merged** |
 | [#1473](https://github.com/zerocracy/pages-action/pull/1473) | Use the project logo for adless social previews | **merged** |
@@ -586,6 +601,10 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2333](https://github.com/zerocracy/fbe/pull/2333) | #2332 Validate the iteration and over blocks before scanning repositories | open |
+| [#2332](https://github.com/zerocracy/fbe/issues/2332) | An iterator without an over block can pass silently until data arrives | open |
+| [#2331](https://github.com/zerocracy/fbe/pull/2331) | #2330 Count published releases by GraphQL node ID across pages | open |
+| [#2330](https://github.com/zerocracy/fbe/issues/2330) | Overlapping GraphQL pages inflate the published release count | open |
 | [#2329](https://github.com/zerocracy/fbe/pull/2329) | #2328 Report missing conclusion blocks before querying facts | open |
 | [#2328](https://github.com/zerocracy/fbe/issues/2328) | A missing conclusion callback can pass silently until a fact matches | open |
 | [#2327](https://github.com/zerocracy/fbe/pull/2327) | #2326 List each issue once across overlapping tombstone ranges | open |
@@ -795,12 +814,6 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#2069](https://github.com/zerocracy/fbe/pull/2069) | #1729 Exercise iteration stops and duplicate progress markers across passes | open |
 | [#2068](https://github.com/zerocracy/fbe/pull/2068) | #1725 Cover float PMP values and properties of XML-defined areas | open |
 | [#2067](https://github.com/zerocracy/fbe/pull/2067) | #896 Make copy return nil after mutating its target | open |
-| [#2038](https://github.com/zerocracy/fbe/pull/2038) | #1818: Cover Octokit quota diagnostics and repository failures | open |
-| [#2037](https://github.com/zerocracy/fbe/pull/2037) | #1731: Cover partial GitHub review-thread responses | open |
-| [#2036](https://github.com/zerocracy/fbe/pull/2036) | #1874: Cover default repository discovery budgets | open |
-| [#2035](https://github.com/zerocracy/fbe/pull/2035) | #1744: Cover award diagnostics and remaining rendering operators | open |
-| [#2034](https://github.com/zerocracy/fbe/pull/2034) | #1785: Cover periodic execution defaults and boundary conditions | open |
-| [#2033](https://github.com/zerocracy/fbe/pull/2033) | #1854: Cover GraphQL factory caching and option interpretation | open |
 | [#2013](https://github.com/zerocracy/fbe/pull/2013) | #1556: Retry transient GraphQL query failures without replaying mutations | **merged** |
 | [#2012](https://github.com/zerocracy/fbe/pull/2012) | #1380: expose review authors and states | **merged** |
 | [#2009](https://github.com/zerocracy/fbe/pull/2009) | #1912: validate the project name before entering a valve | **merged** |
@@ -809,6 +822,8 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#225](https://github.com/zerocracy/pgtk/pull/225) | #224 Evaluate current_schema and current_schemas on the PostgreSQL session | open |
+| [#224](https://github.com/zerocracy/pgtk/issues/224) | Stash reports the previous current_schema after a search path change | open |
 | [#223](https://github.com/zerocracy/pgtk/pull/223) | #222 Run prepared statement commands outside the Stash read cache | open |
 | [#222](https://github.com/zerocracy/pgtk/issues/222) | Stash reports a failure after a prepared PostgreSQL write has already run | open |
 | [#221](https://github.com/zerocracy/pgtk/pull/221) | #220 Validate the PostgreSQL timeout range when constructing Impatient | open |
@@ -1141,6 +1156,12 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#786](https://github.com/zerocracy/baza.rb/pull/786) | #785 Release the local HTTP fixture’s sockets and worker on exceptional exits | open |
+| [#785](https://github.com/zerocracy/baza.rb/issues/785) | The local HTTP test fixture keeps listening after a test fails before connecting | open |
+| [#784](https://github.com/zerocracy/baza.rb/pull/784) | #783 Read cached plain-text valve results as UTF-8 when valid | open |
+| [#783](https://github.com/zerocracy/baza.rb/issues/783) | A cached UTF-8 valve result compares unequal to the original text | open |
+| [#782](https://github.com/zerocracy/baza.rb/pull/782) | #781 Preserve the explicit HTTPS port when building the API URI | open |
+| [#781](https://github.com/zerocracy/baza.rb/issues/781) | HTTPS requests ignore an explicitly configured TCP port of 80 | open |
 | [#780](https://github.com/zerocracy/baza.rb/pull/780) | #779 Include job metadata in the push Pact | open |
 | [#779](https://github.com/zerocracy/baza.rb/issues/779) | The push Pact omits the metadata header used for job creation | open |
 | [#778](https://github.com/zerocracy/baza.rb/pull/778) | #777 Check the value of the Codecov upload failure flag | open |
@@ -1337,12 +1358,8 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | open |
 | [#2044](https://github.com/yegor256/factbase/pull/2044) | #1356: show effective fact values in rule failure diagnostics | open |
 | [#2043](https://github.com/yegor256/factbase/pull/2043) | #1350: log failed transactions and queries while preserving their exceptions | open |
-| [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | open |
 | [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
-| [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | open |
-| [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | open |
 | [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
-| [#2037](https://github.com/yegor256/factbase/pull/2037) | Resolve transaction journal entries with one lookup | open |
 | [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
 | [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
 | [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
@@ -1350,10 +1367,85 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#1966](https://github.com/yegor256/factbase/issues/1966) | Benchmark workflow tries to publish maintenance pull requests from contributor forks | closed |
 | [#1965](https://github.com/yegor256/factbase/pull/1965) | #894: document how to read YAML timestamps safely | **merged** |
 
+## zerocracy/zerocracy-mcp-server
+
+| | Title | State |
+| --- | --- | --- |
+| [#276](https://github.com/zerocracy/zerocracy-mcp-server/pull/276) | #275 Run the installed Windows launcher in the package test | open |
+| [#275](https://github.com/zerocracy/zerocracy-mcp-server/issues/275) | The Windows package check passes when npm installs no executable | open |
+| [#274](https://github.com/zerocracy/zerocracy-mcp-server/pull/274) | #273 Bound CLI shutdown after the MCP client closes stdin | open |
+| [#273](https://github.com/zerocracy/zerocracy-mcp-server/issues/273) | The CLI stays alive after stdin closes while Baza is sending the product list | open |
+| [#272](https://github.com/zerocracy/zerocracy-mcp-server/pull/272) | #271 Preserve Baza flash messages and failure marks in HTTP errors | open |
+| [#271](https://github.com/zerocracy/zerocracy-mcp-server/issues/271) | Baza's explanation and failure mark can disappear from MCP tool errors | open |
+| [#270](https://github.com/zerocracy/zerocracy-mcp-server/pull/270) | #269 Expose the advice tool's nonblank requirement in its JSON Schema | open |
+| [#269](https://github.com/zerocracy/zerocracy-mcp-server/issues/269) | The schema in tools/list approves advice arguments that tools/call rejects | open |
+| [#267](https://github.com/zerocracy/zerocracy-mcp-server/pull/267) | #266 Check the installed CLI's tool, prompt and resource template | open |
+| [#266](https://github.com/zerocracy/zerocracy-mcp-server/issues/266) | The installed package check still passes if the entry point stops loading prompts or resources | open |
+| [#265](https://github.com/zerocracy/zerocracy-mcp-server/pull/265) | #264 Propagate HTTP listener failures from FakeBaza startup | open |
+| [#264](https://github.com/zerocracy/zerocracy-mcp-server/issues/264) | FakeBaza startup leaves the test waiting after the HTTP listener reports a bind error | open |
+| [#263](https://github.com/zerocracy/zerocracy-mcp-server/pull/263) | #262 Match MCP test responses by JSON-RPC request ID | open |
+| [#262](https://github.com/zerocracy/zerocracy-mcp-server/issues/262) | The once helper can return a resource notification instead of the requested list | open |
+| [#261](https://github.com/zerocracy/zerocracy-mcp-server/pull/261) | #260 Report missing product resources with their MCP error code and URI | open |
+| [#260](https://github.com/zerocracy/zerocracy-mcp-server/issues/260) | Reading a missing product returns an internal error instead of the MCP resource error | open |
+| [#257](https://github.com/zerocracy/zerocracy-mcp-server/pull/257) | #256 Serialize overlapping exchanges in the MCP test helper | open |
+| [#256](https://github.com/zerocracy/zerocracy-mcp-server/issues/256) | Concurrent calls to the once helper can lose the first MCP response | open |
+| [#255](https://github.com/zerocracy/zerocracy-mcp-server/pull/255) | #254 Reject HTML pages returned by the product catalog | open |
+| [#254](https://github.com/zerocracy/zerocracy-mcp-server/issues/254) | An HTML maintenance page becomes a list of product resources | open |
+| [#253](https://github.com/zerocracy/zerocracy-mcp-server/pull/253) | #252 Report blank management advice as a tool error | open |
+| [#252](https://github.com/zerocracy/zerocracy-mcp-server/issues/252) | Blank Baza advice is reported as a successful tool result | open |
+| [#251](https://github.com/zerocracy/zerocracy-mcp-server/pull/251) | #250 Disconnect the test transport before reporting a response timeout | open |
+| [#250](https://github.com/zerocracy/zerocracy-mcp-server/issues/250) | The once test helper leaves the server connected after a response timeout | open |
+| [#249](https://github.com/zerocracy/zerocracy-mcp-server/pull/249) | #248 Use the server’s own tsconfig when launching the local CLI | open |
+| [#248](https://github.com/zerocracy/zerocracy-mcp-server/issues/248) | Launching cli.cjs from a TypeScript project can load the caller’s path aliases instead of the server’s dependencies | open |
+| [#247](https://github.com/zerocracy/zerocracy-mcp-server/pull/247) | #246 Reject a Baza base URL that would hide the requested endpoint | open |
+| [#246](https://github.com/zerocracy/zerocracy-mcp-server/issues/246) | A query or fragment in ZEROCRACY_HOST can turn an unrelated HTTP response into the product list | open |
+| [#242](https://github.com/zerocracy/zerocracy-mcp-server/pull/242) | #241 Verify the advice body through an MCP client and HTTP provider | open |
+| [#241](https://github.com/zerocracy/zerocracy-mcp-server/issues/241) | The HTTP adapter tests stay green when the management concern is dropped from the PUT body | open |
+| [#240](https://github.com/zerocracy/zerocracy-mcp-server/pull/240) | #239 Document jq for the MCP Inspector integration test | open |
+| [#239](https://github.com/zerocracy/zerocracy-mcp-server/issues/239) | The documented contributor build fails at the Inspector check when jq is missing | open |
+| [#238](https://github.com/zerocracy/zerocracy-mcp-server/pull/238) | #237 Declare the Node.js runtime required by the installed MCP server | open |
+| [#237](https://github.com/zerocracy/zerocracy-mcp-server/issues/237) | Fresh production installs reject Node 18 despite the package runtime declaration | open |
+| [#236](https://github.com/zerocracy/zerocracy-mcp-server/pull/236) | #235 Document Git in the Claude Desktop installation prerequisites | open |
+| [#235](https://github.com/zerocracy/zerocracy-mcp-server/issues/235) | Claude Desktop setup omits Git, which npx uses to fetch the configured server | open |
+| [#234](https://github.com/zerocracy/zerocracy-mcp-server/pull/234) | #233 Resolve npm from PATH in the Windows package check | open |
+| [#233](https://github.com/zerocracy/zerocracy-mcp-server/issues/233) | The Windows package check assumes npm is installed beside node.exe | open |
+| [#232](https://github.com/zerocracy/zerocracy-mcp-server/pull/232) | Release the Baza response stream after reporting an HTTP error | open |
+| [#230](https://github.com/zerocracy/zerocracy-mcp-server/pull/230) | Isolate the MCP Inspector response for each integration run | open |
+| [#228](https://github.com/zerocracy/zerocracy-mcp-server/pull/228) | #227 Report the installed release version in the MCP handshake | open |
+| [#227](https://github.com/zerocracy/zerocracy-mcp-server/issues/227) | MCP initialization reports version 0.0.0 even for a release-stamped package | open |
+| [#223](https://github.com/zerocracy/zerocracy-mcp-server/pull/223) | #222 Run the complete recommended TypeScript ESLint preset | open |
+| [#222](https://github.com/zerocracy/zerocracy-mcp-server/issues/222) | The lint config loads only the first entry of the recommended TypeScript preset | open |
+| [#221](https://github.com/zerocracy/zerocracy-mcp-server/pull/221) | Complete product names in the productivity prompt and resource template | open |
+| [#220](https://github.com/zerocracy/zerocracy-mcp-server/pull/220) | Show how to select a Zerocracy product for management advice | open |
+| [#219](https://github.com/zerocracy/zerocracy-mcp-server/pull/219) | Exercise the management advice handler with a valid tools/call request | open |
+| [#218](https://github.com/zerocracy/zerocracy-mcp-server/pull/218) | #217 Keep local build output out of the npm tarball | open |
+| [#217](https://github.com/zerocracy/zerocracy-mcp-server/issues/217) | The npm package includes generated coverage and build output | open |
+| [#216](https://github.com/zerocracy/zerocracy-mcp-server/pull/216) | #214 Require the advertised management advice tool in the inspector check | open |
+| [#215](https://github.com/zerocracy/zerocracy-mcp-server/pull/215) | #213 Launch the inspector fixture with Node on Windows and Unix | open |
+| [#214](https://github.com/zerocracy/zerocracy-mcp-server/issues/214) | The integration test passes when the Inspector lists no management advice tool | open |
+| [#213](https://github.com/zerocracy/zerocracy-mcp-server/issues/213) | The integration fixture cannot launch the server through stdio on Windows | open |
+| [#212](https://github.com/zerocracy/zerocracy-mcp-server/pull/212) | #211 Point setup instructions to the Claude Desktop configuration file | open |
+| [#211](https://github.com/zerocracy/zerocracy-mcp-server/issues/211) | Setup instructions name a different file from Claude Desktop’s MCP configuration | open |
+| [#210](https://github.com/zerocracy/zerocracy-mcp-server/pull/210) | #209 Set the release version without changing dependency ranges | open |
+| [#209](https://github.com/zerocracy/zerocracy-mcp-server/issues/209) | Stamping a release tag also rewrites Jest and ESLint dependency ranges | open |
+| [#208](https://github.com/zerocracy/zerocracy-mcp-server/pull/208) | #207 Check the speaker of the productivity prompt | open |
+| [#207](https://github.com/zerocracy/zerocracy-mcp-server/issues/207) | The prompts/get test accepts the productivity request as an assistant message | open |
+| [#206](https://github.com/zerocracy/zerocracy-mcp-server/pull/206) | Launch Jest through its JavaScript entry point on Windows | open |
+| [#205](https://github.com/zerocracy/zerocracy-mcp-server/issues/205) | The test target passes npm’s Windows shell shim to Node instead of Jest | open |
+| [#199](https://github.com/zerocracy/zerocracy-mcp-server/pull/199) | #196 Preserve the exact product name when building MCP text | open |
+| [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
+| [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
+| [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
+| [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | **merged** |
+| [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
+| [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
+
 ## yegor256/judges
 
 | | Title | State |
 | --- | --- | --- |
+| [#1484](https://github.com/yegor256/judges/pull/1484) | #1483 Trim property names in the HTML hidden and highlighted lists | open |
+| [#1483](https://github.com/yegor256/judges/issues/1483) | Allow spaces around property names in the hidden and highlighted lists of HTML reports | open |
 | [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
 | [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
 | [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
@@ -1418,71 +1510,6 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
 | [#1300](https://github.com/yegor256/judges/pull/1300) | #196: Exercise printed reports in headless Chromium | open |
 
-## zerocracy/zerocracy-mcp-server
-
-| | Title | State |
-| --- | --- | --- |
-| [#267](https://github.com/zerocracy/zerocracy-mcp-server/pull/267) | #266 Check the installed CLI's tool, prompt and resource template | open |
-| [#266](https://github.com/zerocracy/zerocracy-mcp-server/issues/266) | The installed package check still passes if the entry point stops loading prompts or resources | open |
-| [#265](https://github.com/zerocracy/zerocracy-mcp-server/pull/265) | #264 Propagate HTTP listener failures from FakeBaza startup | open |
-| [#264](https://github.com/zerocracy/zerocracy-mcp-server/issues/264) | FakeBaza startup leaves the test waiting after the HTTP listener reports a bind error | open |
-| [#263](https://github.com/zerocracy/zerocracy-mcp-server/pull/263) | #262 Match MCP test responses by JSON-RPC request ID | open |
-| [#262](https://github.com/zerocracy/zerocracy-mcp-server/issues/262) | The once helper can return a resource notification instead of the requested list | open |
-| [#261](https://github.com/zerocracy/zerocracy-mcp-server/pull/261) | #260 Report missing product resources with their MCP error code and URI | open |
-| [#260](https://github.com/zerocracy/zerocracy-mcp-server/issues/260) | Reading a missing product returns an internal error instead of the MCP resource error | open |
-| [#257](https://github.com/zerocracy/zerocracy-mcp-server/pull/257) | #256 Serialize overlapping exchanges in the MCP test helper | open |
-| [#256](https://github.com/zerocracy/zerocracy-mcp-server/issues/256) | Concurrent calls to the once helper can lose the first MCP response | open |
-| [#255](https://github.com/zerocracy/zerocracy-mcp-server/pull/255) | #254 Reject HTML pages returned by the product catalog | open |
-| [#254](https://github.com/zerocracy/zerocracy-mcp-server/issues/254) | An HTML maintenance page becomes a list of product resources | open |
-| [#253](https://github.com/zerocracy/zerocracy-mcp-server/pull/253) | #252 Report blank management advice as a tool error | open |
-| [#252](https://github.com/zerocracy/zerocracy-mcp-server/issues/252) | Blank Baza advice is reported as a successful tool result | open |
-| [#251](https://github.com/zerocracy/zerocracy-mcp-server/pull/251) | #250 Disconnect the test transport before reporting a response timeout | open |
-| [#250](https://github.com/zerocracy/zerocracy-mcp-server/issues/250) | The once test helper leaves the server connected after a response timeout | open |
-| [#249](https://github.com/zerocracy/zerocracy-mcp-server/pull/249) | #248 Use the server’s own tsconfig when launching the local CLI | open |
-| [#248](https://github.com/zerocracy/zerocracy-mcp-server/issues/248) | Launching cli.cjs from a TypeScript project can load the caller’s path aliases instead of the server’s dependencies | open |
-| [#247](https://github.com/zerocracy/zerocracy-mcp-server/pull/247) | #246 Reject a Baza base URL that would hide the requested endpoint | open |
-| [#246](https://github.com/zerocracy/zerocracy-mcp-server/issues/246) | A query or fragment in ZEROCRACY_HOST can turn an unrelated HTTP response into the product list | open |
-| [#242](https://github.com/zerocracy/zerocracy-mcp-server/pull/242) | #241 Verify the advice body through an MCP client and HTTP provider | open |
-| [#241](https://github.com/zerocracy/zerocracy-mcp-server/issues/241) | The HTTP adapter tests stay green when the management concern is dropped from the PUT body | open |
-| [#240](https://github.com/zerocracy/zerocracy-mcp-server/pull/240) | #239 Document jq for the MCP Inspector integration test | open |
-| [#239](https://github.com/zerocracy/zerocracy-mcp-server/issues/239) | The documented contributor build fails at the Inspector check when jq is missing | open |
-| [#238](https://github.com/zerocracy/zerocracy-mcp-server/pull/238) | #237 Declare the Node.js runtime required by the installed MCP server | open |
-| [#237](https://github.com/zerocracy/zerocracy-mcp-server/issues/237) | Fresh production installs reject Node 18 despite the package runtime declaration | open |
-| [#236](https://github.com/zerocracy/zerocracy-mcp-server/pull/236) | #235 Document Git in the Claude Desktop installation prerequisites | open |
-| [#235](https://github.com/zerocracy/zerocracy-mcp-server/issues/235) | Claude Desktop setup omits Git, which npx uses to fetch the configured server | open |
-| [#234](https://github.com/zerocracy/zerocracy-mcp-server/pull/234) | #233 Resolve npm from PATH in the Windows package check | open |
-| [#233](https://github.com/zerocracy/zerocracy-mcp-server/issues/233) | The Windows package check assumes npm is installed beside node.exe | open |
-| [#232](https://github.com/zerocracy/zerocracy-mcp-server/pull/232) | Release the Baza response stream after reporting an HTTP error | open |
-| [#230](https://github.com/zerocracy/zerocracy-mcp-server/pull/230) | Isolate the MCP Inspector response for each integration run | open |
-| [#228](https://github.com/zerocracy/zerocracy-mcp-server/pull/228) | #227 Report the installed release version in the MCP handshake | open |
-| [#227](https://github.com/zerocracy/zerocracy-mcp-server/issues/227) | MCP initialization reports version 0.0.0 even for a release-stamped package | open |
-| [#223](https://github.com/zerocracy/zerocracy-mcp-server/pull/223) | #222 Run the complete recommended TypeScript ESLint preset | open |
-| [#222](https://github.com/zerocracy/zerocracy-mcp-server/issues/222) | The lint config loads only the first entry of the recommended TypeScript preset | open |
-| [#221](https://github.com/zerocracy/zerocracy-mcp-server/pull/221) | Complete product names in the productivity prompt and resource template | open |
-| [#220](https://github.com/zerocracy/zerocracy-mcp-server/pull/220) | Show how to select a Zerocracy product for management advice | open |
-| [#219](https://github.com/zerocracy/zerocracy-mcp-server/pull/219) | Exercise the management advice handler with a valid tools/call request | open |
-| [#218](https://github.com/zerocracy/zerocracy-mcp-server/pull/218) | #217 Keep local build output out of the npm tarball | open |
-| [#217](https://github.com/zerocracy/zerocracy-mcp-server/issues/217) | The npm package includes generated coverage and build output | open |
-| [#216](https://github.com/zerocracy/zerocracy-mcp-server/pull/216) | #214 Require the advertised management advice tool in the inspector check | open |
-| [#215](https://github.com/zerocracy/zerocracy-mcp-server/pull/215) | #213 Launch the inspector fixture with Node on Windows and Unix | open |
-| [#214](https://github.com/zerocracy/zerocracy-mcp-server/issues/214) | The integration test passes when the Inspector lists no management advice tool | open |
-| [#213](https://github.com/zerocracy/zerocracy-mcp-server/issues/213) | The integration fixture cannot launch the server through stdio on Windows | open |
-| [#212](https://github.com/zerocracy/zerocracy-mcp-server/pull/212) | #211 Point setup instructions to the Claude Desktop configuration file | open |
-| [#211](https://github.com/zerocracy/zerocracy-mcp-server/issues/211) | Setup instructions name a different file from Claude Desktop’s MCP configuration | open |
-| [#210](https://github.com/zerocracy/zerocracy-mcp-server/pull/210) | #209 Set the release version without changing dependency ranges | open |
-| [#209](https://github.com/zerocracy/zerocracy-mcp-server/issues/209) | Stamping a release tag also rewrites Jest and ESLint dependency ranges | open |
-| [#208](https://github.com/zerocracy/zerocracy-mcp-server/pull/208) | #207 Check the speaker of the productivity prompt | open |
-| [#207](https://github.com/zerocracy/zerocracy-mcp-server/issues/207) | The prompts/get test accepts the productivity request as an assistant message | open |
-| [#206](https://github.com/zerocracy/zerocracy-mcp-server/pull/206) | Launch Jest through its JavaScript entry point on Windows | open |
-| [#205](https://github.com/zerocracy/zerocracy-mcp-server/issues/205) | The test target passes npm’s Windows shell shim to Node instead of Jest | open |
-| [#199](https://github.com/zerocracy/zerocracy-mcp-server/pull/199) | #196 Preserve the exact product name when building MCP text | open |
-| [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
-| [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
-| [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
-| [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | **merged** |
-| [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
-| [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
-
 ## zerocracy/sales-deck
 
 | | Title | State |
@@ -1495,8 +1522,8 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#82](https://github.com/zerocracy/sales-deck/issues/82) | Both pitch builds export the same logo files under make -j2 | open |
 | [#81](https://github.com/zerocracy/sales-deck/pull/81) | #80 Check the downloaded palette before replacing cached CSS | open |
 | [#80](https://github.com/zerocracy/sales-deck/issues/80) | An invalid palette response replaces the last usable CSS before conversion fails | open |
-| [#79](https://github.com/zerocracy/sales-deck/pull/79) | #78 Regenerate the tracked founder pitch and check its text against the source | open |
-| [#78](https://github.com/zerocracy/sales-deck/issues/78) | The tracked founder-pitch PDF still shows the cover sentence corrected in June | open |
+| [#79](https://github.com/zerocracy/sales-deck/pull/79) | #78 Regenerate the tracked founder pitch and check its text against the source | **merged** |
+| [#78](https://github.com/zerocracy/sales-deck/issues/78) | The tracked founder-pitch PDF still shows the cover sentence corrected in June | closed |
 | [#77](https://github.com/zerocracy/sales-deck/pull/77) | #76 Date the development figures in the sales deck | open |
 | [#76](https://github.com/zerocracy/sales-deck/issues/76) | Slide 5 presents November 2025 figures as a rolling 12-month period | open |
 | [#75](https://github.com/zerocracy/sales-deck/pull/75) | #74 Explain when the first repository scan runs | open |
@@ -1655,7 +1682,7 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | open |
+| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | **merged** |
 | [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
 | [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
 | [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
@@ -1732,6 +1759,7 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
 | [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
 | [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
 | [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
@@ -1746,16 +1774,16 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
 | [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
 | [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
-| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | open |
-| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | open |
+| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | closed unmerged |
+| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | closed unmerged |
 | [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## objectionary/eo
 
 | | Title | State |
 | --- | --- | --- |
-| [#10115](https://github.com/objectionary/eo/pull/10115) | #10114: Isolate XMIR schema overrides in parser tests | open |
-| [#10114](https://github.com/objectionary/eo/issues/10114) | Concurrent parser tests can validate XMIR against a deleted temporary schema | open |
+| [#10115](https://github.com/objectionary/eo/pull/10115) | #10114: Isolate XMIR schema overrides in parser tests | **merged** |
+| [#10114](https://github.com/objectionary/eo/issues/10114) | Concurrent parser tests can validate XMIR against a deleted temporary schema | closed |
 | [#10113](https://github.com/objectionary/eo/pull/10113) | #8709: Remove the retired timestamp-based cache footprint | open |
 | [#10112](https://github.com/objectionary/eo/pull/10112) | #8819: Share the top-level marker scan with inline phi | **merged** |
 | [#10111](https://github.com/objectionary/eo/pull/10111) | #8818: Inspect only-phi openness without advancing the emission reader | **merged** |
@@ -1992,7 +2020,7 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#2](https://github.com/zerocracy/.github/pull/2) | Offer a Zerocracy vitals starter in the organization's workflow gallery | open |
-| [#1](https://github.com/zerocracy/.github/pull/1) | Explain how the organization’s example report is rendered and published | open |
+| [#1](https://github.com/zerocracy/.github/pull/1) | Explain how the organization’s example report is rendered and published | **merged** |
 
 ## objectionary/reo
 
@@ -2028,6 +2056,12 @@ Generated automatically on 2026-12-15. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
 | [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
+
+## EazyHood/gonka
+
+| | Title | State |
+| --- | --- | --- |
+| [#1](https://github.com/EazyHood/gonka/pull/1) | CI check (fork only): gonka-ai/gonka#2222 rebased onto upgrade-v0.2.18 | closed unmerged |
 
 ## eliza-research/thenetwork
 
