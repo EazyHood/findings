@@ -1027,9 +1027,9 @@ Generated automatically on 2026-12-17. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | open |
-| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | open |
-| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | open |
+| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | **merged** |
+| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | **merged** |
+| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | **merged** |
 | [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
 | [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
 | [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |

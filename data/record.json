@@ -2,7 +2,7 @@
   "totals": {
     "generatedAt": "2026-12-17",
     "prsOpened": 1523,
-    "prsMerged": 419,
+    "prsMerged": 422,
     "issuesOpened": 680,
     "issuesClosed": 161,
     "organizations": 50,
@@ -24,8 +24,8 @@
       "number": 6507,
       "title": "Link the Rootstock listing request and refresh the Public APIs registry note",
       "url": "https://github.com/Chain-Love/chain-love/pull/6507",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-16T16:53:15Z"
     },
@@ -34,8 +34,8 @@
       "number": 6505,
       "title": "Add the outreach registry row for iamismile/web-dev-resources",
       "url": "https://github.com/Chain-Love/chain-love/pull/6505",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-16T16:52:22Z"
     },
@@ -54,8 +54,8 @@
       "number": 6503,
       "title": "Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools",
       "url": "https://github.com/Chain-Love/chain-love/pull/6503",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-16T16:50:45Z"
     },
