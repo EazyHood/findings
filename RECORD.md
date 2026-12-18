@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-17. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-18. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -1027,6 +1027,9 @@ Generated automatically on 2026-12-17. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#6666](https://github.com/Chain-Love/chain-love/pull/6666) | data(reya): document Stork price feeds through Reya oracle adapters | open |
+| [#6665](https://github.com/Chain-Love/chain-love/pull/6665) | data(avalanche): document Uniswap v2 and v3 pool oracles | open |
+| [#6664](https://github.com/Chain-Love/chain-love/pull/6664) | data(storages): add Octopin IPFS plans and its NFT checker on Avalanche | open |
 | [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | **merged** |
 | [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | **merged** |
 | [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | **merged** |

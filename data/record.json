@@ -1,7 +1,7 @@
 {
   "totals": {
-    "generatedAt": "2026-12-17",
-    "prsOpened": 1523,
+    "generatedAt": "2026-12-18",
+    "prsOpened": 1526,
     "prsMerged": 422,
     "issuesOpened": 680,
     "issuesClosed": 161,
@@ -9,6 +9,36 @@
     "truncated": true
   },
   "items": [
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6666,
+      "title": "data(reya): document Stork price feeds through Reya oracle adapters",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6666",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-18T04:31:16Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6665,
+      "title": "data(avalanche): document Uniswap v2 and v3 pool oracles",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6665",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-18T04:31:01Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 6664,
+      "title": "data(storages): add Octopin IPFS plans and its NFT checker on Avalanche",
+      "url": "https://github.com/Chain-Love/chain-love/pull/6664",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-18T04:30:46Z"
+    },
     {
       "repo": "bugcrowd/adama",
       "number": 15,
