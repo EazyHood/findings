@@ -8,6 +8,45 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3584](https://github.com/zerocracy/judges-action/pull/3584) | #3583 Keep build measurements when a recovery page lacks a completion time | open |
+| [#3583](https://github.com/zerocracy/judges-action/issues/3583) | An undated success on a later page aborts the build quality sample | open |
+| [#3582](https://github.com/zerocracy/judges-action/pull/3582) | #3581 Use the configured scan time for an undated issue closure | open |
+| [#3581](https://github.com/zerocracy/judges-action/issues/3581) | Replaying a closed issue with no closure date writes the wall clock into history | open |
+| [#3580](https://github.com/zerocracy/judges-action/pull/3580) | #3579 Preserve existing counters when repairing partial pull comment data | open |
+| [#3579](https://github.com/zerocracy/judges-action/issues/3579) | Repairing a missing comment total appends extra values to existing counters | open |
+| [#3578](https://github.com/zerocracy/judges-action/pull/3578) | #3577 Keep release commit data when a file lacks its change count | open |
+| [#3577](https://github.com/zerocracy/judges-action/issues/3577) | A file without a change count interrupts both release collectors | open |
+| [#3576](https://github.com/zerocracy/judges-action/pull/3576) | #3575 Skip undated assignment events before inserting facts | open |
+| [#3575](https://github.com/zerocracy/judges-action/issues/3575) | An undated assignment aborts collection before the next assignee is recorded | open |
+| [#3574](https://github.com/zerocracy/judges-action/pull/3574) | #3573 Exclude inverted timestamp pairs from QoS lifetimes | open |
+| [#3573](https://github.com/zerocracy/judges-action/issues/3573) | QoS accepts negative issue and pull request lifetimes | open |
+| [#3572](https://github.com/zerocracy/judges-action/pull/3572) | #3571 Reuse repository names within a GitHub event scan | open |
+| [#3571](https://github.com/zerocracy/judges-action/issues/3571) | Formatting three issue events performs ten repository name lookups for two IDs | open |
+| [#3570](https://github.com/zerocracy/judges-action/pull/3570) | #3569 Retry transient pull lookups without committing incomplete opening facts | open |
+| [#3569](https://github.com/zerocracy/judges-action/issues/3569) | A forbidden pull lookup leaves an incomplete opening that discovery cannot retry | open |
+| [#3568](https://github.com/zerocracy/judges-action/pull/3568) | #3567 Verify the target fact before refreshing names or clearing stale flags | open |
+| [#3567](https://github.com/zerocracy/judges-action/issues/3567) | Refreshing a GitHub login can erase an unrelated issue from the factbase | open |
+| [#3566](https://github.com/zerocracy/judges-action/pull/3566) | #3565 Deduplicate completed workflow runs before selecting build samples | open |
+| [#3565](https://github.com/zerocracy/judges-action/issues/3565) | A run repeated across pages changes both build duration and success samples | open |
+| [#3564](https://github.com/zerocracy/judges-action/pull/3564) | #3563 Exclude pending reviews from pull suggestion totals | open |
+| [#3563](https://github.com/zerocracy/judges-action/issues/3563) | The suggestion total includes drafted changes from pending reviews | open |
+| [#3562](https://github.com/zerocracy/judges-action/pull/3562) | #3561 Use downloaded line comments to count suggestions on closed pull events | open |
+| [#3561](https://github.com/zerocracy/judges-action/issues/3561) | A closed pull event loses a suggestion already present in the downloaded comment list | open |
+| [#3560](https://github.com/zerocracy/judges-action/pull/3560) | #3559 Preserve the supervised failure when writing its diagnostic log fails | open |
+| [#3559](https://github.com/zerocracy/judges-action/issues/3559) | A closed log stream changes the exception propagated from a supervised judge | open |
+| [#3558](https://github.com/zerocracy/judges-action/pull/3558) | #3557 Count each identified comment once per listing in code review facts | open |
+| [#3557](https://github.com/zerocracy/judges-action/issues/3557) | Repeated page boundaries inflate both comment totals on code review facts | open |
+| [#3556](https://github.com/zerocracy/judges-action/pull/3556) | #3555 Keep available build counts when a workflow listing omits the total | open |
+| [#3555](https://github.com/zerocracy/judges-action/issues/3555) | A workflow listing without a total aborts build counting for the remaining repositories | open |
+| [#3554](https://github.com/zerocracy/judges-action/pull/3554) | #3553 Date lost issue markers with the configured scan time | open |
+| [#3553](https://github.com/zerocracy/judges-action/issues/3553) | A newly discovered missing issue gets a future date during historical replays | open |
+| [#3552](https://github.com/zerocracy/judges-action/pull/3552) | #3551 Follow next links for issue and review comment reactions | open |
+| [#3551](https://github.com/zerocracy/judges-action/issues/3551) | Positive reactions beyond the first page disappear from the appreciation count | open |
+| [#3550](https://github.com/zerocracy/judges-action/pull/3550) | #3549 Recognize repeated copies of the same closure in paginated issue history | open |
+| [#3549](https://github.com/zerocracy/judges-action/issues/3549) | A repeated event on the next history page prevents the original closer from being restored | open |
+| [#3548](https://github.com/zerocracy/judges-action/pull/3548) | #3547 Check the assignment identity before looking up removal events | open |
+| [#3547](https://github.com/zerocracy/judges-action/issues/3547) | An assignment without a repository or issue stops checks for other assignees | open |
+| [#3546](https://github.com/zerocracy/judges-action/pull/3546) | #3545 Serve bodyless responses correctly in the local GitHub fixture | open |
 | [#3545](https://github.com/zerocracy/judges-action/issues/3545) | FakeGithub sends a JSON body and Content-Length on HTTP 204 responses | open |
 | [#3544](https://github.com/zerocracy/judges-action/pull/3544) | #3543 Read the issue event history once per scan for multiple assignees | open |
 | [#3543](https://github.com/zerocracy/judges-action/issues/3543) | Each assignee downloads and sorts the same issue history again during unassignment checks | open |
@@ -314,6 +353,36 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1880](https://github.com/zerocracy/pages-action/pull/1880) | #1879 Prepare the step summary from the staged Vitals report | open |
+| [#1879](https://github.com/zerocracy/pages-action/issues/1879) | A completed run can announce the figures from a later publication | open |
+| [#1878](https://github.com/zerocracy/pages-action/pull/1878) | #1877 Run entry fixtures independently of caller-supplied action inputs | open |
+| [#1877](https://github.com/zerocracy/pages-action/issues/1877) | An exported factbase input changes what the entry fixtures exercise | open |
+| [#1876](https://github.com/zerocracy/pages-action/pull/1876) | #1875 Compare imported assessment dates as instants at the report cutoff | open |
+| [#1875](https://github.com/zerocracy/pages-action/issues/1875) | A quoted assessment timestamp aborts enrichment at the report cutoff | open |
+| [#1874](https://github.com/zerocracy/pages-action/pull/1874) | #1873 Keep the first occurrence of each nonempty dump column | open |
+| [#1873](https://github.com/zerocracy/pages-action/issues/1873) | Combined property lists add blank and repeated columns to the HTML dump | open |
+| [#1872](https://github.com/zerocracy/pages-action/pull/1872) | #1871 Assign terrain observations to their week in one pass | open |
+| [#1871](https://github.com/zerocracy/pages-action/issues/1871) | Building the terrain table repeats the full date filter for every weekly column | open |
+| [#1870](https://github.com/zerocracy/pages-action/pull/1870) | #1869 Group measurements by name after ordering each chart week once | open |
+| [#1869](https://github.com/zerocracy/pages-action/issues/1869) | Preparing each weekly chart series scans the other metrics again | open |
+| [#1868](https://github.com/zerocracy/pages-action/pull/1868) | #1867 Reuse the reconciliation and award selections across weekly columns | open |
+| [#1867](https://github.com/zerocracy/pages-action/issues/1867) | Rendering weekly awards repeatedly scans the entire report for payouts | open |
+| [#1866](https://github.com/zerocracy/pages-action/pull/1866) | #1865 Keep judge coverage within the source file when wrapping a lambda | open |
+| [#1865](https://github.com/zerocracy/pages-action/issues/1865) | Compiling a judge reports coverage beyond the end of the file | open |
+| [#1864](https://github.com/zerocracy/pages-action/pull/1864) | #1863 Check the JSON and YAML snapshots against each other during Docker verification | open |
+| [#1863](https://github.com/zerocracy/pages-action/issues/1863) | Docker verification accepts contradictory JSON and YAML snapshots | open |
+| [#1862](https://github.com/zerocracy/pages-action/pull/1862) | #1861 Handle cancellation while the Judges executable reports its version | open |
+| [#1861](https://github.com/zerocracy/pages-action/issues/1861) | Cancelling the first Judges invocation leaves the version command running | open |
+| [#1860](https://github.com/zerocracy/pages-action/pull/1860) | #1859 Keep source facts when bylaws and repository details share their IDs | open |
+| [#1859](https://github.com/zerocracy/pages-action/issues/1859) | Regenerating bylaws and repository details can remove the source facts | open |
+| [#1858](https://github.com/zerocracy/pages-action/pull/1858) | #1857 Order imported account names by instant alongside native Factbase times | open |
+| [#1857](https://github.com/zerocracy/pages-action/issues/1857) | A login history with both ISO strings and native times stops copy-who-names | open |
+| [#1856](https://github.com/zerocracy/pages-action/pull/1856) | #1855 Escape URI delimiters in the Saxon test import path | open |
+| [#1855](https://github.com/zerocracy/pages-action/issues/1855) | Saxon treats the hash in a checkout path as an XSLT fragment | open |
+| [#1854](https://github.com/zerocracy/pages-action/pull/1854) | #1853 Use the report cutoff consistently for assessment selection | open |
+| [#1853](https://github.com/zerocracy/pages-action/issues/1853) | A second spelling of the today option brings future assessments into historical reports | open |
+| [#1852](https://github.com/zerocracy/pages-action/pull/1852) | #1851 Withdraw a cached ratio when its measurement becomes unusable | open |
+| [#1851](https://github.com/zerocracy/pages-action/issues/1851) | After an average becomes unavailable the QoS chart keeps both the old ratio and its replacement | open |
 | [#1850](https://github.com/zerocracy/pages-action/pull/1850) | #1849 Measure compiled judge coverage when running tests with --no-cov | open |
 | [#1849](https://github.com/zerocracy/pages-action/issues/1849) | The compiled judge regression crashes when running tests with --no-cov | open |
 | [#1848](https://github.com/zerocracy/pages-action/pull/1848) | #1847 Run the real publisher in the input collision tests | open |
@@ -612,6 +681,40 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2367](https://github.com/zerocracy/fbe/pull/2367) | #2366 Retry an HTTP 408 on a REST read within the existing GET budget | open |
+| [#2366](https://github.com/zerocracy/fbe/issues/2366) | An HTTP request timeout stops a REST lookup before the next attempt | open |
+| [#2365](https://github.com/zerocracy/fbe/pull/2365) | #2364 Validate both fact builders before inserting the first property | open |
+| [#2364](https://github.com/zerocracy/fbe/issues/2364) | A rejected property leaves a partial fact that can block a valid retry | open |
+| [#2363](https://github.com/zerocracy/fbe/pull/2363) | #2362 Support the current account lookup used by the GitHub events judge | open |
+| [#2362](https://github.com/zerocracy/fbe/issues/2362) | The offline client raises on the no-argument user lookup in github-events | open |
+| [#2361](https://github.com/zerocracy/fbe/pull/2361) | #2360 Return the existing closed issue fixtures when listing by state | open |
+| [#2360](https://github.com/zerocracy/fbe/issues/2360) | Offline issue listings return only open issues even when a judge asks for closed ones | open |
+| [#2359](https://github.com/zerocracy/fbe/pull/2359) | #2358 Find simulated check runs by the ID returned for their repository | open |
+| [#2358](https://github.com/zerocracy/fbe/issues/2358) | All seven checks disappear when the offline client looks up a ref by repository ID | open |
+| [#2357](https://github.com/zerocracy/fbe/pull/2357) | #2356 Expand each resolved review thread once across GraphQL pages | open |
+| [#2356](https://github.com/zerocracy/fbe/issues/2356) | An overlapping GraphQL review thread is returned twice and its extra comments are fetched twice | open |
+| [#2355](https://github.com/zerocracy/fbe/pull/2355) | #2354 Preserve subsecond ordering when the SQLite cache evicts old responses | open |
+| [#2354](https://github.com/zerocracy/fbe/issues/2354) | A recently read response can be evicted before older entries accessed in the same second | open |
+| [#2353](https://github.com/zerocracy/fbe/pull/2353) | #2352 Keep string comparisons literal in published award formulas | open |
+| [#2352](https://github.com/zerocracy/fbe/issues/2352) | An award condition can be billed correctly but turn into a missing placeholder in the bylaw | open |
+| [#2351](https://github.com/zerocracy/fbe/pull/2351) | #2350 Prevent late GitHub responses from restoring spent quota | open |
+| [#2350](https://github.com/zerocracy/fbe/issues/2350) | Two concurrent API responses arriving out of order can undo a zero quota reading | open |
+| [#2349](https://github.com/zerocracy/fbe/pull/2349) | #2348 Page issue and commit searches in the offline GitHub client | open |
+| [#2348](https://github.com/zerocracy/fbe/issues/2348) | Manual GitHub searches repeat the first results on every page in testing mode | open |
+| [#2347](https://github.com/zerocracy/fbe/pull/2347) | #2346 Filter offline pull requests by head owner, branch and target | open |
+| [#2346](https://github.com/zerocracy/fbe/issues/2346) | An offline pull request lookup returns unrelated source and target branches | open |
+| [#2345](https://github.com/zerocracy/fbe/pull/2345) | #2344 List the requested user’s offline repositories | open |
+| [#2344](https://github.com/zerocracy/fbe/issues/2344) | Looking up another user’s repositories offline still returns yegor256 projects | open |
+| [#2343](https://github.com/zerocracy/fbe/pull/2343) | #2342 Resolve numeric repository names in the offline event stream | open |
+| [#2342](https://github.com/zerocracy/fbe/issues/2342) | The offline event stream puts a numeric repository ID into the name and URL | open |
+| [#2341](https://github.com/zerocracy/fbe/pull/2341) | #2340 Create a fresh SQLite cache with its current columns and indexes | open |
+| [#2340](https://github.com/zerocracy/fbe/issues/2340) | Opening a new SQLite cache rebuilds the empty table twice | open |
+| [#2339](https://github.com/zerocracy/fbe/pull/2339) | #2338 Validate the optional job ID before entering a valve | open |
+| [#2338](https://github.com/zerocracy/fbe/issues/2338) | Invalid valve job IDs escape as different exceptions or run the block in testing mode | open |
+| [#2337](https://github.com/zerocracy/fbe/pull/2337) | #2336 Provide both branches on the offline pull request numbered 29 | open |
+| [#2336](https://github.com/zerocracy/fbe/issues/2336) | The offline pull request numbered 29 loses its head branch and base repository | open |
+| [#2335](https://github.com/zerocracy/fbe/pull/2335) | #2334 Scale SQLite eviction batches to the excess page count | open |
+| [#2334](https://github.com/zerocracy/fbe/issues/2334) | The SQLite cache discards all 12 responses when only one page needs to be freed | open |
 | [#2333](https://github.com/zerocracy/fbe/pull/2333) | #2332 Validate the iteration and over blocks before scanning repositories | open |
 | [#2332](https://github.com/zerocracy/fbe/issues/2332) | An iterator without an over block can pass silently until data arrives | open |
 | [#2331](https://github.com/zerocracy/fbe/pull/2331) | #2330 Count published releases by GraphQL node ID across pages | open |
@@ -833,6 +936,12 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#233](https://github.com/zerocracy/pgtk/pull/233) | #232 Track the altered table after IF EXISTS in Stash | open |
+| [#232](https://github.com/zerocracy/pgtk/issues/232) | An ALTER TABLE IF EXISTS leaves SELECT * cached with the old columns | open |
+| [#231](https://github.com/zerocracy/pgtk/pull/231) | #230 Reuse the result of a foreground read after a cache invalidation | open |
+| [#230](https://github.com/zerocracy/pgtk/issues/230) | After the first write Stash reads the same rows from PostgreSQL forever with refill disabled | open |
+| [#229](https://github.com/zerocracy/pgtk/pull/229) | #228 Avoid creating duplicate PostgreSQL large objects after a lost reply | open |
+| [#228](https://github.com/zerocracy/pgtk/issues/228) | Retry replays large object writes issued through SELECT | open |
 | [#227](https://github.com/zerocracy/pgtk/pull/227) | #226 Validate Stash timer intervals before pool startup | open |
 | [#226](https://github.com/zerocracy/pgtk/issues/226) | Stash starts its pool and maintenance workers before discovering an invalid timer interval | open |
 | [#225](https://github.com/zerocracy/pgtk/pull/225) | #224 Evaluate current_schema and current_schemas on the PostgreSQL session | open |
@@ -1036,146 +1145,163 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#14](https://github.com/zerocracy/pgtk/pull/14) | #13 Validate the selected local backend before preparing PostgreSQL | open |
 | [#13](https://github.com/zerocracy/pgtk/issues/13) | Disabling Docker passes preflight when only Docker is available | open |
 
-## Chain-Love/chain-love
+## yegor256/factbase
 
 | | Title | State |
 | --- | --- | --- |
-| [#6863](https://github.com/Chain-Love/chain-love/pull/6863) | fix(ci): keep link reports when LinkedIn returns HTTP 999 | open |
-| [#6666](https://github.com/Chain-Love/chain-love/pull/6666) | data(reya): document Stork price feeds through Reya oracle adapters | open |
-| [#6665](https://github.com/Chain-Love/chain-love/pull/6665) | data(avalanche): document Uniswap v2 and v3 pool oracles | open |
-| [#6664](https://github.com/Chain-Love/chain-love/pull/6664) | data(storages): add Octopin IPFS plans and its NFT checker on Avalanche | open |
-| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | **merged** |
-| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | **merged** |
-| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | **merged** |
-| [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
-| [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
-| [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
-| [#5876](https://github.com/Chain-Love/chain-love/pull/5876) | data(fuse): list the ConnectKit wallet connection library | open |
-| [#5874](https://github.com/Chain-Love/chain-love/pull/5874) | data(filecoin): add the Rust SIMD piece commitment library | open |
-| [#5873](https://github.com/Chain-Love/chain-love/pull/5873) | data(filecoin): add the go-libipni storage-provider discovery library | open |
-| [#5872](https://github.com/Chain-Love/chain-love/pull/5872) | data(fuse): add the LayerZero Solidity SDK and its mainnet deployment | open |
-| [#5871](https://github.com/Chain-Love/chain-love/pull/5871) | data(sdks): list RainbowKit for Filecoin EVM and Fuse | open |
-| [#5870](https://github.com/Chain-Love/chain-love/pull/5870) | data(sdks): add Safe-eth-py for Filecoin and Fuse | open |
-| [#5869](https://github.com/Chain-Love/chain-love/pull/5869) | data(filecoin): list Fireblocks Wallets-as-a-Service | closed unmerged |
-| [#5868](https://github.com/Chain-Love/chain-love/pull/5868) | data(analytics): list Staking Rewards for Filecoin and Fuse | open |
-| [#5597](https://github.com/Chain-Love/chain-love/pull/5597) | docs: add two Before you submit checks, link the provider logo guide, refresh the PR template | open |
-| [#5596](https://github.com/Chain-Love/chain-love/pull/5596) | feat(validate-csv): require a unique website, X and LinkedIn per provider | open |
-| [#5588](https://github.com/Chain-Love/chain-love/pull/5588) | fix(sdks): write only the npm username to sdks.maintainer | open |
-| [#5587](https://github.com/Chain-Love/chain-love/pull/5587) | data(starknet): remove discontinued Lava public RPC listing (endpoint 410 Gone) | open |
-| [#5580](https://github.com/Chain-Love/chain-love/pull/5580) | data(zcash): remove Zecwallet Lite, sunset by its developer | open |
-| [#5579](https://github.com/Chain-Love/chain-love/pull/5579) | feat(csv-to-json): skip all-networks EVM API rows on non-EVM networks | closed unmerged |
-| [#5577](https://github.com/Chain-Love/chain-love/pull/5577) | data(platforms): remove THX Network, shut down on 1 February 2025 | open |
-| [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
-| [#5443](https://github.com/Chain-Love/chain-love/pull/5443) | Reuse successful schema checks across network listings | open |
-| [#5429](https://github.com/Chain-Love/chain-love/pull/5429) | data(ton): remove OpenMask, unmaintained and its domain has lapsed | open |
-| [#5428](https://github.com/Chain-Love/chain-love/pull/5428) | data(storages): remove Tableland, now redirecting to the Recall Labs wind-down notice | open |
-| [#5427](https://github.com/Chain-Love/chain-love/pull/5427) | data(sui): correct BlockVision's Sui rows to gRPC and drop plans that lack the service | open |
-| [#5426](https://github.com/Chain-Love/chain-love/pull/5426) | data(providers): clear dead Discord invites for Fireblocks and Rainbow | open |
-| [#5425](https://github.com/Chain-Love/chain-love/pull/5425) | data(bsc): remove duplicate Binance Wallet listing | open |
-| [#5423](https://github.com/Chain-Love/chain-love/pull/5423) | data(ramps): point Alix Pay docs at its public developer portal | open |
-| [#5422](https://github.com/Chain-Love/chain-love/pull/5422) | data(security): add Contact Sales to Dedaub Security Suite Team and Enterprise | open |
-| [#5420](https://github.com/Chain-Love/chain-love/pull/5420) | data(security): add Quantstamp Penetration Testing for all-networks | open |
-| [#5419](https://github.com/Chain-Love/chain-love/pull/5419) | data(services): consolidate Fireblocks Wallets-as-a-Service in one global listing | open |
-| [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
-| [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
-| [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
-| [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
-| [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
-| [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
-| [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
-| [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
-| [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
-| [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
-| [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
-| [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
-| [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
-| [#4485](https://github.com/Chain-Love/chain-love/pull/4485) | Add registry rows for the mcpHQ and Optimism outreach PRs | **merged** |
-| [#4435](https://github.com/Chain-Love/chain-love/pull/4435) | Add registry rows for Harun's handed-over outreach and toolsdk-ai | **merged** |
-| [#4379](https://github.com/Chain-Love/chain-love/pull/4379) | fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow | **merged** |
-| [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
-| [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
-| [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
-| [#3980](https://github.com/Chain-Love/chain-love/issues/3980) | Ramp Network is listed on Algorand and Mercuryo on Filecoin, but neither sells that network's asset | closed |
-| [#3979](https://github.com/Chain-Love/chain-love/issues/3979) | [DBIP] explorers mixes eight kinds of product with no field to tell them apart: 120 of 410 listings are not block explorers | open |
-| [#3978](https://github.com/Chain-Love/chain-love/pull/3978) | data(faucets): remove the LearnWeb3 faucet, suspended since August | **merged** |
-| [#3858](https://github.com/Chain-Love/chain-love/pull/3858) | data(algorand): add Folks Finance TestNet faucet | **merged** |
-| [#3857](https://github.com/Chain-Love/chain-love/pull/3857) | data(filecoin): list RedStone FIL/USD push feeds on mainnet and Calibration | **merged** |
-| [#3856](https://github.com/Chain-Love/chain-love/pull/3856) | data(explorers): remove tokenterminal-explorer, already listed under analytics | **merged** |
-| [#3852](https://github.com/Chain-Love/chain-love/issues/3852) | 18 provider rows carry a Discord invite that no longer resolves | open |
-| [#3851](https://github.com/Chain-Love/chain-love/pull/3851) | fix(hooks): look for the venv interpreter where Windows puts it | **merged** |
-| [#3850](https://github.com/Chain-Love/chain-love/pull/3850) | data(providers): repair two dead Discord invites and normalise eleven link values | **merged** |
-| [#3577](https://github.com/Chain-Love/chain-love/pull/3577) | data(providers): fill 6 missing github organisations, matched by website domain (batch 1 of 1) | **merged** |
-| [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
-| [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
-| [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
-| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
-| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
-| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
-| [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
-| [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
-| [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
-| [#3303](https://github.com/Chain-Love/chain-love/issues/3303) | [DBIP] Clean 36 genuine duplicate JSON-list cells; preserve two positional QuickNode values | closed |
-| [#3302](https://github.com/Chain-Love/chain-love/issues/3302) | [DBIP] `historicalData` holds a word from the row's own slug in 20 rows, and the same file shows where that concept belongs | open |
-| [#3301](https://github.com/Chain-Love/chain-love/issues/3301) | [DBIP] References-Syntax says writing `null` prevents inheritance; the converter treats it exactly like a blank | closed |
-| [#3300](https://github.com/Chain-Love/chain-love/issues/3300) | [DBIP] Six category pages teach a `chain` column that does not exist in the offer masters, shifting every field after it | closed |
-| [#3299](https://github.com/Chain-Love/chain-love/issues/3299) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 7 tagged offers out of 804 | closed |
-| [#3293](https://github.com/Chain-Love/chain-love/issues/3293) | [DBIP] References-Syntax states that writing `null` blocks inheritance; running csv_to_json.py shows it inherits exactly like a blank, and the same paragraph says "provider" three times where it means "offer" | open |
-| [#3292](https://github.com/Chain-Love/chain-love/issues/3292) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 4 tagged offers out of 802 | closed |
-| [#3291](https://github.com/Chain-Love/chain-love/issues/3291) | [DBIP] The worked example on 13 of 14 category pages is shifted one column: 12 share a single cause, and SDKs currently teaches `starred = TBD` | closed |
-| [#3254](https://github.com/Chain-Love/chain-love/issues/3254) | [DBIP] Storage columns for `storages` (answering RFDBIP #433): it is the only category besides `services` with no columns of its own, and `toolType` reads `Storage` in all 41 rows | open |
-| [#3240](https://github.com/Chain-Love/chain-love/issues/3240) | [DBIP] `planType` asks contributors to open a DBIP before adding a value; 13 arrived without one, and the undocumented spelling of `Pay-As-You-Go` now outnumbers the documented one 51 to 16 | open |
-| [#3239](https://github.com/Chain-Love/chain-love/issues/3239) | [DBIP] The classification guide defines 13 of 14 categories; the missing one is `services`, which Services.md calls the purgatory the guide is supposed to route t | closed |
-| [#3234](https://github.com/Chain-Love/chain-love/issues/3234) | [DBIP] `offer` is documented Blank: No but is empty in 1,228 of 1,460 canonical rows, leaving 138 providers with several unnamed offers | closed |
-| [#3212](https://github.com/Chain-Love/chain-love/issues/3212) | [DBIP] #584 was closed as completed in February; none of its four changes are in the tree | closed |
-| [#3156](https://github.com/Chain-Love/chain-love/issues/3156) | [DBIP] oracles and ramps are the only categories with no price column at all | closed |
-| [#3152](https://github.com/Chain-Love/chain-love/pull/3152) | data(filecoin): add Forest Explorer USDFC faucet | **merged** |
-| [#3136](https://github.com/Chain-Love/chain-love/pull/3136) | data(providers): fill 14 verified contact and social fields on 12 providers | **merged** |
-| [#2995](https://github.com/Chain-Love/chain-love/pull/2995) | data(solana): correct `technology` on 18 rows that declare EVM on a non-EVM chain | **merged** |
-| [#2685](https://github.com/Chain-Love/chain-love/issues/2685) | [DBIP] starred sits after pricing in 6 explorers.csv listings and after additionalFeatures in the master and the other 72 | closed |
-| [#2684](https://github.com/Chain-Love/chain-love/issues/2684) | [DBIP] 36 of 42 services.csv network listings order planName before planType, against the master and the byte-identical storages schema | closed |
-| [#2683](https://github.com/Chain-Love/chain-love/issues/2683) | [DBIP] Normalize literal NULL/null sentinels in APIs, bridges and faucets | open |
-| [#2682](https://github.com/Chain-Love/chain-love/issues/2682) | [DBIP] wallets names its audit column `audit`; the three other audit-carrying categories name it `auditsPerformed` | open |
-| [#2681](https://github.com/Chain-Love/chain-love/issues/2681) | [DBIP] economicalSecurity/economicalSecurityNote misspell "economic security" in all 219 bridge and oracle files | open |
-| [#2554](https://github.com/Chain-Love/chain-love/issues/2554) | [DBIP] toolType is used as a closed vocabulary but never documented as one - 119 of 126 services cells sit outside its examples | open |
-| [#2553](https://github.com/Chain-Love/chain-love/issues/2553) | [Documentation] planType is a closed vocabulary that is missing the value #233 approved, and 93 cells sit outside it | closed |
-| [#2551](https://github.com/Chain-Love/chain-love/issues/2551) | [DBIP] The six columns #584 decided to remove are all still in the database, five months on | open |
-| [#2550](https://github.com/Chain-Love/chain-love/issues/2550) | [Documentation] providers.csv is the root table of the model and the only one with no Column Definitions page | open |
-| [#2482](https://github.com/Chain-Love/chain-love/issues/2482) | [Documentation] The schema.json published in the wiki is 6 definitions and 22 columns behind the one the CI validates against | closed |
-| [#2481](https://github.com/Chain-Love/chain-love/issues/2481) | [DBIP] explorers is the only category that names the common price column `pricing` | open |
-| [#2480](https://github.com/Chain-Love/chain-love/issues/2480) | [DBIP] Three columns documented as never-blank are missing entirely from up to 9 of the 14 categories | closed |
-| [#2460](https://github.com/Chain-Love/chain-love/issues/2460) | [DBIP] The `github` column holds two different kinds of value | closed |
-| [#2458](https://github.com/Chain-Love/chain-love/pull/2458) | Add 9 missing provider logos; fix lunarcrush filename case | **merged** |
-| [#2453](https://github.com/Chain-Love/chain-love/pull/2453) | Add Sia and Walrus decentralized storage networks | **merged** |
-| [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
-| [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
-| [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
-| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
-| [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
-| [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
-| [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
-| [#2443](https://github.com/Chain-Love/chain-love/pull/2443) | Remove Dapp Pocket: domain lapsed and now redirects to unrelated content | **merged** |
-| [#1989](https://github.com/Chain-Love/chain-love/pull/1989) | Fix OMNIA website links | **merged** |
-| [#1988](https://github.com/Chain-Love/chain-love/pull/1988) | Remove sunset Blocknative API listings | **merged** |
-| [#1987](https://github.com/Chain-Love/chain-love/pull/1987) | Fix Altitude links | **merged** |
-| [#1986](https://github.com/Chain-Love/chain-love/pull/1986) | Fix Umbria bridge links | **merged** |
-| [#1985](https://github.com/Chain-Love/chain-love/pull/1985) | Fix Gate Web3 wallet links | **merged** |
-| [#1984](https://github.com/Chain-Love/chain-love/pull/1984) | Fix Uniblock JSON-RPC docs links | **merged** |
-| [#1983](https://github.com/Chain-Love/chain-love/pull/1983) | Update Chainbase Chain RPC links | **merged** |
-| [#1982](https://github.com/Chain-Love/chain-love/pull/1982) | Remove unavailable Cookbook MCP listing | **merged** |
-| [#1981](https://github.com/Chain-Love/chain-love/pull/1981) | Remove unsupported Banxa MCP listing | **merged** |
-| [#1979](https://github.com/Chain-Love/chain-love/pull/1979) | Fix LlamaNodes premium links | **merged** |
-| [#1978](https://github.com/Chain-Love/chain-love/pull/1978) | Remove decommissioned Hashport bridge listings | **merged** |
-| [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
-| [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
-| [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
-| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
-| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
-| [#1866](https://github.com/Chain-Love/chain-love/pull/1866) | Fix stale Meld, Moralis, and LunarCrush links | **merged** |
+| [#2213](https://github.com/yegor256/factbase/pull/2213) | #2212 Run concrete selectors through the query lifecycle in join, empty and agg | open |
+| [#2212](https://github.com/yegor256/factbase/issues/2212) | Join accepts a concrete selector but the inner query still rejects it | open |
+| [#2211](https://github.com/yegor256/factbase/pull/2211) | #2210 Validate scalar query results with the same types as term operands | open |
+| [#2210](https://github.com/yegor256/factbase/issues/2210) | An at expression accepts a String subclass inside eq but fails when read through Query#one | open |
+| [#2209](https://github.com/yegor256/factbase/pull/2209) | #2208 Accept boolean operands in when the same way as in other logical terms | open |
+| [#2208](https://github.com/yegor256/factbase/issues/2208) | When rejects a boolean property even though its equivalent disjunction accepts it | open |
+| [#2207](https://github.com/yegor256/factbase/pull/2207) | #2206 Treat an individual timestamp as one value in aggregate scans | open |
+| [#2206](https://github.com/yegor256/factbase/issues/2206) | Min and max try to iterate a Time when the input mixes scalar values and lists | open |
+| [#2205](https://github.com/yegor256/factbase/pull/2205) | #2204 Decode wide query parameters before parsing numbers, timestamps and durations | open |
+| [#2204](https://github.com/yegor256/factbase/issues/2204) | Numeric and time conversions reject valid UTF-16 parameters before parsing the text | open |
+| [#2203](https://github.com/yegor256/factbase/pull/2203) | #2202 Resolve aggregate parameters when the selector reads them | open |
+| [#2202](https://github.com/yegor256/factbase/issues/2202) | An aggregate enumerates unused parameters even when the selector has no variables | open |
+| [#2201](https://github.com/yegor256/factbase/pull/2201) | #2200 Load arithmetic operators independently of the full query parser | open |
+| [#2200](https://github.com/yegor256/factbase/issues/2200) | Using Div directly requires an unrelated arithmetic operator to have loaded first | open |
+| [#2199](https://github.com/yegor256/factbase/pull/2199) | #2198 Detect duplicate query bindings when normalizing parameter names | open |
+| [#2198](https://github.com/yegor256/factbase/issues/2198) | Two equal parameter hashes can select different facts depending on key order | open |
+| [#2197](https://github.com/yegor256/factbase/pull/2197) | #2196 Remember parameter values at the time prev and unique see them | open |
+| [#2196](https://github.com/yegor256/factbase/issues/2196) | Editing a string between rows changes what prev remembers and which tuples unique has seen | open |
+| [#2195](https://github.com/yegor256/factbase/pull/2195) | #2194 Delete the selected position when a backing array repeats a fact | open |
+| [#2194](https://github.com/yegor256/factbase/issues/2194) | Deleting the last fact removes the first when both positions reuse one map | open |
+| [#2193](https://github.com/yegor256/factbase/pull/2193) | #2192 Detach selections returned by either and at from parameter arrays | open |
+| [#2192](https://github.com/yegor256/factbase/issues/2192) | Removing an item from an either result also removes it from later query inputs | open |
+| [#2191](https://github.com/yegor256/factbase/pull/2191) | #2190 Check for a stored selection before reading a caller-supplied cache | open |
+| [#2190](https://github.com/yegor256/factbase/issues/2190) | A Hash default can turn the first query on a populated cached factbase into an empty result | open |
+| [#2189](https://github.com/yegor256/factbase/pull/2189) | #2188 Report scope changes while a logged query yields its facts | open |
+| [#2188](https://github.com/yegor256/factbase/issues/2188) | Logged reports finding one fact out of zero if the consumer removes the last match | open |
+| [#2187](https://github.com/yegor256/factbase/pull/2187) | #2186 Discard rolled-back assignments on retained query results | open |
+| [#2186](https://github.com/yegor256/factbase/issues/2186) | A fact kept from a rolled-back transaction reports a value it no longer contains | open |
+| [#2185](https://github.com/yegor256/factbase/pull/2185) | #2184 Sort exported text by its characters across source encodings | open |
+| [#2184](https://github.com/yegor256/factbase/issues/2184) | Exporting the same names from UTF-16LE instead of UTF-8 changes their order | open |
+| [#2183](https://github.com/yegor256/factbase/pull/2183) | #2182 Resolve lazy equality parameters before merging index hits | open |
+| [#2182](https://github.com/yegor256/factbase/issues/2182) | An equality query with a lazy filter as a parameter fails only on the indexed factbase | open |
+| [#2181](https://github.com/yegor256/factbase/pull/2181) | #2180 Reevaluate queries that call user-defined predicates | open |
+| [#2180](https://github.com/yegor256/factbase/issues/2180) | A cached selection keeps matching the previous definition of a predicate | open |
+| [#2179](https://github.com/yegor256/factbase/pull/2179) | #2178 Validate postprocessor operands when evaluation skips prediction | open |
+| [#2178](https://github.com/yegor256/factbase/issues/2178) | Negative head limits and malformed sort expressions quietly return true through Query#one | open |
+| [#2177](https://github.com/yegor256/factbase/pull/2177) | #2176 Reject projected property names that shadow public result methods | open |
+| [#2176](https://github.com/yegor256/factbase/issues/2176) | An alias named class gives different answers through dot and bracket access | open |
+| [#2175](https://github.com/yegor256/factbase/pull/2175) | #2174 Normalize identity hashes before looking up property names | open |
+| [#2174](https://github.com/yegor256/factbase/issues/2174) | Properties from an identity hash appear in each but disappear from queries | open |
+| [#2173](https://github.com/yegor256/factbase/pull/2173) | #2172 Keep term declarations and removals in execution order during simplification | open |
+| [#2172](https://github.com/yegor256/factbase/issues/2172) | Repeating a definition after undef in one expression leaves the term undefined | open |
+| [#2171](https://github.com/yegor256/factbase/pull/2171) | #2170 Isolate editable strings in transactional snapshots | open |
+| [#2170](https://github.com/yegor256/factbase/issues/2170) | Rolling back an in-place change to imported text leaves the original fact changed | open |
+| [#2169](https://github.com/yegor256/factbase/pull/2169) | #2168 Preserve search history when an aggregate evaluates unique or prev | open |
+| [#2168](https://github.com/yegor256/factbase/issues/2168) | CachedFactbase changes which rows pass an aggregate containing unique or prev | open |
+| [#2167](https://github.com/yegor256/factbase/pull/2167) | #2166 Recheck existing facts against a nonempty import in Rules | open |
+| [#2166](https://github.com/yegor256/factbase/issues/2166) | An import can break a limit on an existing fact even when every incoming row passes its rule | open |
+| [#2165](https://github.com/yegor256/factbase/pull/2165) | #2164 Return a separate array for projected properties in query results | open |
+| [#2164](https://github.com/yegor256/factbase/issues/2164) | Changing an array returned by a projected row alters subsequent cached queries | open |
+| [#2163](https://github.com/yegor256/factbase/pull/2163) | #2162 Preserve group names in regexp backreferences and subexpression calls | open |
+| [#2162](https://github.com/yegor256/factbase/issues/2162) | Referencing a named group can disable the final whole-value anchor in matches | open |
+| [#2161](https://github.com/yegor256/factbase/pull/2161) | #2160 Decode valid UTF-8 byte strings in single-fact YAML | open |
+| [#2160](https://github.com/yegor256/factbase/issues/2160) | Single-fact YAML prints UTF-8 bytes as unrelated characters after a binary import | open |
+| [#2159](https://github.com/yegor256/factbase/pull/2159) | #2158 Reject text stuck to the opening quote of a multiline literal | open |
+| [#2158](https://github.com/yegor256/factbase/issues/2158) | A multiline string glued to a property can become a nonexistent property name | open |
+| [#2157](https://github.com/yegor256/factbase/pull/2157) | #2156 Merge equality index hits by input position | open |
+| [#2156](https://github.com/yegor256/factbase/issues/2156) | Combining equality buckets loses one occurrence of a repeated fact and changes the result order | open |
+| [#2155](https://github.com/yegor256/factbase/pull/2155) | #2154 Keep empty query parameter lists distinct from missing values | open |
+| [#2154](https://github.com/yegor256/factbase/issues/2154) | An empty department filter inside agg unexpectedly selects the department of each outer fact | open |
+| [#2152](https://github.com/yegor256/factbase/pull/2152) | #2151 Detach converted strings and times from the original query parameters | open |
+| [#2151](https://github.com/yegor256/factbase/issues/2151) | Changing the result of a conversion can modify the original query parameters | open |
+| [#2150](https://github.com/yegor256/factbase/pull/2150) | #2149 Recheck duplicate predicates after an intervening write | open |
+| [#2149](https://github.com/yegor256/factbase/issues/2149) | Simplification drops a repeated predicate even when an intervening assignment changes its result | open |
+| [#2148](https://github.com/yegor256/factbase/pull/2148) | #2147 Validate transaction maps changed through `Rules#each` | open |
+| [#2147](https://github.com/yegor256/factbase/issues/2147) | `Rules#txn` commits a second value for a single-valued property edited through `each` | open |
+| [#2146](https://github.com/yegor256/factbase/pull/2146) | #2145 Preserve terminating subnanosecond fractions in ISO 8601 exports | open |
+| [#2145](https://github.com/yegor256/factbase/issues/2145) | JSON, XML and single-fact YAML print two distinct subnanosecond times as one instant | open |
+| [#2144](https://github.com/yegor256/factbase/pull/2144) | #2143 Delay rounding large integer operands in mixed arithmetic | open |
+| [#2143](https://github.com/yegor256/factbase/issues/2143) | Subtracting a Float from a larger integer can turn a positive balance into zero | open |
+| [#2142](https://github.com/yegor256/factbase/pull/2142) | #2141 Treat missing keys as absent when normalizing maps with defaults | open |
+| [#2141](https://github.com/yegor256/factbase/issues/2141) | A Hash default makes a write to one property match unrelated missing properties | open |
+| [#2140](https://github.com/yegor256/factbase/pull/2140) | #2139 Give imported rows and property arrays independent storage | open |
+| [#2139](https://github.com/yegor256/factbase/issues/2139) | Imported rows can disappear together when a transaction deletes only one | open |
+| [#2138](https://github.com/yegor256/factbase/pull/2138) | #2137 Recheck dependent facts after inserts in transactions with a UID | open |
+| [#2137](https://github.com/yegor256/factbase/issues/2137) | A transaction with `uid` can insert a fact that breaks a rule on an existing row | open |
+| [#2136](https://github.com/yegor256/factbase/pull/2136) | #2135 Validate each incoming fact's UID before importing a batch | open |
+| [#2135](https://github.com/yegor256/factbase/issues/2135) | `Rules#import` accepts two values for the configured UID on one fact | open |
+| [#2134](https://github.com/yegor256/factbase/pull/2134) | #2133 Render wide query parameters as UTF-8 in `Logged` | open |
+| [#2133](https://github.com/yegor256/factbase/issues/2133) | Logging a scalar UTF-16 parameter raises after a successful query | open |
+| [#2132](https://github.com/yegor256/factbase/pull/2132) | #2131 Snapshot strings assigned through query results | open |
+| [#2131](https://github.com/yegor256/factbase/issues/2131) | Editing an assigned string changes the getter on a query result but leaves the stored value intact | open |
+| [#2130](https://github.com/yegor256/factbase/pull/2130) | #2129 Defer unsupported equality parameters to ordinary evaluation | open |
+| [#2129](https://github.com/yegor256/factbase/issues/2129) | An equality index miss hides an invalid query parameter | open |
+| [#2128](https://github.com/yegor256/factbase/pull/2128) | #2127 Keep static terms fresh when a caller edits a query subset | open |
+| [#2127](https://github.com/yegor256/factbase/issues/2127) | `CachedFactbase` keeps a stale count after the supplied query subset changes | open |
+| [#2126](https://github.com/yegor256/factbase/pull/2126) | #2125 Deduplicate range matches by input position | open |
+| [#2125](https://github.com/yegor256/factbase/issues/2125) | Range indexes omit a matching row when a map occupies two input positions | open |
+| [#2124](https://github.com/yegor256/factbase/pull/2124) | #2123 Report decimal underflow in `to_float` | open |
+| [#2123](https://github.com/yegor256/factbase/issues/2123) | `to_float` silently matches a nonzero decimal string as zero | open |
+| [#2122](https://github.com/yegor256/factbase/pull/2122) | #2121 Preserve finite fractions when `div` receives very large integers | open |
+| [#2121](https://github.com/yegor256/factbase/issues/2121) | `div` returns NaN for a finite fraction of two large integers | open |
+| [#2120](https://github.com/yegor256/factbase/pull/2120) | #2119 Keep operand-count errors visible when an index predicts no matches | open |
+| [#2119](https://github.com/yegor256/factbase/issues/2119) | Indexed queries can hide an extra operand by predicting an empty result | open |
+| [#2118](https://github.com/yegor256/factbase/pull/2118) | #2117 Reject overflowing offset minutes in strings converted by `to_time` | open |
+| [#2117](https://github.com/yegor256/factbase/issues/2117) | `to_time` interprets a string ending in `+01:60` as an instant at `+02:00` | open |
+| [#2116](https://github.com/yegor256/factbase/pull/2116) | #2115 Detach mutable `min` and `max` results from imported facts | open |
+| [#2115](https://github.com/yegor256/factbase/issues/2115) | Editing a string returned by `min` or `max` rewrites an imported fact | open |
+| [#2111](https://github.com/yegor256/factbase/pull/2111) | Reject overflowing offset minutes in query timestamps | open |
+| [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
+| [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | open |
+| [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | open |
+| [#2100](https://github.com/yegor256/factbase/pull/2100) | #2099: Resolve symbol property names in export sorters | open |
+| [#2099](https://github.com/yegor256/factbase/issues/2099) | Exporting with a symbol sorter silently leaves facts in insertion order | open |
+| [#2098](https://github.com/yegor256/factbase/pull/2098) | #2097: Preserve small contributions when summing floating point values | open |
+| [#2097](https://github.com/yegor256/factbase/issues/2097) | sum loses a representable residual when large positive and negative amounts cancel | open |
+| [#2096](https://github.com/yegor256/factbase/pull/2096) | #2095: Render repeated timestamps without YAML aliases | open |
+| [#2095](https://github.com/yegor256/factbase/issues/2095) | The documented ToYAML safe_load call raises on two facts sharing a Time | open |
+| [#2094](https://github.com/yegor256/factbase/pull/2094) | #2093: Preserve valid UTF-8 bytes when encoding facts as JSON | open |
+| [#2093](https://github.com/yegor256/factbase/issues/2093) | ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text | open |
+| [#2092](https://github.com/yegor256/factbase/pull/2092) | #2091: Evaluate scalar literals in size and type queries | open |
+| [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | open |
+| [#2090](https://github.com/yegor256/factbase/pull/2090) | #2089: Print an empty YAML mapping for an empty fact | open |
+| [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | open |
+| [#2088](https://github.com/yegor256/factbase/pull/2088) | #1494: Count plain tallied imports without decoding the batch twice | open |
+| [#2087](https://github.com/yegor256/factbase/pull/2087) | #1231: Move sorting, timing, diagnostics and fuzz generation to instance methods | open |
+| [#2086](https://github.com/yegor256/factbase/pull/2086) | #1220: Defer copying indexed selections until their first write | open |
+| [#2085](https://github.com/yegor256/factbase/pull/2085) | #1410: Invalidate scoped indexes when a fact is replaced at the same position | open |
+| [#2084](https://github.com/yegor256/factbase/pull/2084) | #1323: Migrate the coverage configuration without changing measured files | open |
+| [#2083](https://github.com/yegor256/factbase/pull/2083) | #1063: Reject an hour that silently advances a time literal to the next day | open |
+| [#2082](https://github.com/yegor256/factbase/pull/2082) | #1223: Share suffixes when tracking unique fact combinations | open |
+| [#2081](https://github.com/yegor256/factbase/pull/2081) | #1135: Avoid scanning the prediction for every fact during deletion | open |
+| [#2080](https://github.com/yegor256/factbase/pull/2080) | #1222: Reuse comparability and merge new values into warm range indexes | open |
+| [#2079](https://github.com/yegor256/factbase/pull/2079) | #1306: Log the number of facts added by successful imports | open |
+| [#2078](https://github.com/yegor256/factbase/pull/2078) | #1392: Delegate plain array imports without decoding the same stream twice | open |
+| [#2077](https://github.com/yegor256/factbase/pull/2077) | #1140: Document inclusive comparisons, time conversion and diagnostics | open |
+| [#2076](https://github.com/yegor256/factbase/pull/2076) | #1153: Verify an exhausted iteration budget before the next fetch | open |
+| [#2075](https://github.com/yegor256/factbase/pull/2075) | #1343: Cover a warm index after a property-only transaction | open |
+| [#2074](https://github.com/yegor256/factbase/pull/2074) | #1357: Protect head deletion when two facts have equal contents | open |
+| [#2073](https://github.com/yegor256/factbase/pull/2073) | #1150: Check commit-time validation of identified facts | open |
+| [#2072](https://github.com/yegor256/factbase/pull/2072) | #1344: Verify that indexed conjunctions yield a repeated property value once | open |
+| [#2071](https://github.com/yegor256/factbase/pull/2071) | #1397: Cover positional queries after updating existing facts in a transaction | open |
+| [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | open |
+| [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
+| [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
+| [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | **merged** |
+| [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
+| [#2033](https://github.com/yegor256/factbase/pull/2033) | Document repeated property values and append semantics | **merged** |
+| [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
+| [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
+| [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
+| [#1967](https://github.com/yegor256/factbase/pull/1967) | Publish benchmark results only from the canonical repository | **merged** |
+| [#1966](https://github.com/yegor256/factbase/issues/1966) | Benchmark workflow tries to publish maintenance pull requests from contributor forks | closed |
+| [#1965](https://github.com/yegor256/factbase/pull/1965) | #894: document how to read YAML timestamps safely | **merged** |
 
 ## zerocracy/baza.rb
 
 | | Title | State |
 | --- | --- | --- |
+| [#792](https://github.com/zerocracy/baza.rb/pull/792) | #791 Keep the valve computation outside the timing helper | open |
+| [#791](https://github.com/zerocracy/baza.rb/issues/791) | A missing catch in a valve block is mistaken for a successful computation | open |
+| [#790](https://github.com/zerocracy/baza.rb/pull/790) | #789 Keep a single known length across partial downloads | open |
+| [#789](https://github.com/zerocracy/baza.rb/issues/789) | Two valid partial responses with different totals are combined into a successful download | open |
 | [#786](https://github.com/zerocracy/baza.rb/pull/786) | #785 Release the local HTTP fixture’s sockets and worker on exceptional exits | open |
 | [#785](https://github.com/zerocracy/baza.rb/issues/785) | The local HTTP test fixture keeps listening after a test fails before connecting | open |
 | [#784](https://github.com/zerocracy/baza.rb/pull/784) | #783 Read cached plain-text valve results as UTF-8 when valid | open |
@@ -1299,101 +1425,210 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#580](https://github.com/zerocracy/baza.rb/pull/580) | Validate durable placement response identifiers | **merged** |
 | [#579](https://github.com/zerocracy/baza.rb/pull/579) | Reject malformed recent job IDs and exit-code responses | **merged** |
 
-## yegor256/factbase
+## Chain-Love/chain-love
 
 | | Title | State |
 | --- | --- | --- |
-| [#2152](https://github.com/yegor256/factbase/pull/2152) | #2151 Detach converted strings and times from the original query parameters | open |
-| [#2151](https://github.com/yegor256/factbase/issues/2151) | Changing the result of a conversion can modify the original query parameters | open |
-| [#2150](https://github.com/yegor256/factbase/pull/2150) | #2149 Recheck duplicate predicates after an intervening write | open |
-| [#2149](https://github.com/yegor256/factbase/issues/2149) | Simplification drops a repeated predicate even when an intervening assignment changes its result | open |
-| [#2148](https://github.com/yegor256/factbase/pull/2148) | #2147 Validate transaction maps changed through `Rules#each` | open |
-| [#2147](https://github.com/yegor256/factbase/issues/2147) | `Rules#txn` commits a second value for a single-valued property edited through `each` | open |
-| [#2146](https://github.com/yegor256/factbase/pull/2146) | #2145 Preserve terminating subnanosecond fractions in ISO 8601 exports | open |
-| [#2145](https://github.com/yegor256/factbase/issues/2145) | JSON, XML and single-fact YAML print two distinct subnanosecond times as one instant | open |
-| [#2144](https://github.com/yegor256/factbase/pull/2144) | #2143 Delay rounding large integer operands in mixed arithmetic | open |
-| [#2143](https://github.com/yegor256/factbase/issues/2143) | Subtracting a Float from a larger integer can turn a positive balance into zero | open |
-| [#2142](https://github.com/yegor256/factbase/pull/2142) | #2141 Treat missing keys as absent when normalizing maps with defaults | open |
-| [#2141](https://github.com/yegor256/factbase/issues/2141) | A Hash default makes a write to one property match unrelated missing properties | open |
-| [#2140](https://github.com/yegor256/factbase/pull/2140) | #2139 Give imported rows and property arrays independent storage | open |
-| [#2139](https://github.com/yegor256/factbase/issues/2139) | Imported rows can disappear together when a transaction deletes only one | open |
-| [#2138](https://github.com/yegor256/factbase/pull/2138) | #2137 Recheck dependent facts after inserts in transactions with a UID | open |
-| [#2137](https://github.com/yegor256/factbase/issues/2137) | A transaction with `uid` can insert a fact that breaks a rule on an existing row | open |
-| [#2136](https://github.com/yegor256/factbase/pull/2136) | #2135 Validate each incoming fact's UID before importing a batch | open |
-| [#2135](https://github.com/yegor256/factbase/issues/2135) | `Rules#import` accepts two values for the configured UID on one fact | open |
-| [#2134](https://github.com/yegor256/factbase/pull/2134) | #2133 Render wide query parameters as UTF-8 in `Logged` | open |
-| [#2133](https://github.com/yegor256/factbase/issues/2133) | Logging a scalar UTF-16 parameter raises after a successful query | open |
-| [#2132](https://github.com/yegor256/factbase/pull/2132) | #2131 Snapshot strings assigned through query results | open |
-| [#2131](https://github.com/yegor256/factbase/issues/2131) | Editing an assigned string changes the getter on a query result but leaves the stored value intact | open |
-| [#2130](https://github.com/yegor256/factbase/pull/2130) | #2129 Defer unsupported equality parameters to ordinary evaluation | open |
-| [#2129](https://github.com/yegor256/factbase/issues/2129) | An equality index miss hides an invalid query parameter | open |
-| [#2128](https://github.com/yegor256/factbase/pull/2128) | #2127 Keep static terms fresh when a caller edits a query subset | open |
-| [#2127](https://github.com/yegor256/factbase/issues/2127) | `CachedFactbase` keeps a stale count after the supplied query subset changes | open |
-| [#2126](https://github.com/yegor256/factbase/pull/2126) | #2125 Deduplicate range matches by input position | open |
-| [#2125](https://github.com/yegor256/factbase/issues/2125) | Range indexes omit a matching row when a map occupies two input positions | open |
-| [#2124](https://github.com/yegor256/factbase/pull/2124) | #2123 Report decimal underflow in `to_float` | open |
-| [#2123](https://github.com/yegor256/factbase/issues/2123) | `to_float` silently matches a nonzero decimal string as zero | open |
-| [#2122](https://github.com/yegor256/factbase/pull/2122) | #2121 Preserve finite fractions when `div` receives very large integers | open |
-| [#2121](https://github.com/yegor256/factbase/issues/2121) | `div` returns NaN for a finite fraction of two large integers | open |
-| [#2120](https://github.com/yegor256/factbase/pull/2120) | #2119 Keep operand-count errors visible when an index predicts no matches | open |
-| [#2119](https://github.com/yegor256/factbase/issues/2119) | Indexed queries can hide an extra operand by predicting an empty result | open |
-| [#2118](https://github.com/yegor256/factbase/pull/2118) | #2117 Reject overflowing offset minutes in strings converted by `to_time` | open |
-| [#2117](https://github.com/yegor256/factbase/issues/2117) | `to_time` interprets a string ending in `+01:60` as an instant at `+02:00` | open |
-| [#2116](https://github.com/yegor256/factbase/pull/2116) | #2115 Detach mutable `min` and `max` results from imported facts | open |
-| [#2115](https://github.com/yegor256/factbase/issues/2115) | Editing a string returned by `min` or `max` rewrites an imported fact | open |
-| [#2111](https://github.com/yegor256/factbase/pull/2111) | Reject overflowing offset minutes in query timestamps | open |
-| [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
-| [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | open |
-| [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | open |
-| [#2100](https://github.com/yegor256/factbase/pull/2100) | #2099: Resolve symbol property names in export sorters | open |
-| [#2099](https://github.com/yegor256/factbase/issues/2099) | Exporting with a symbol sorter silently leaves facts in insertion order | open |
-| [#2098](https://github.com/yegor256/factbase/pull/2098) | #2097: Preserve small contributions when summing floating point values | open |
-| [#2097](https://github.com/yegor256/factbase/issues/2097) | sum loses a representable residual when large positive and negative amounts cancel | open |
-| [#2096](https://github.com/yegor256/factbase/pull/2096) | #2095: Render repeated timestamps without YAML aliases | open |
-| [#2095](https://github.com/yegor256/factbase/issues/2095) | The documented ToYAML safe_load call raises on two facts sharing a Time | open |
-| [#2094](https://github.com/yegor256/factbase/pull/2094) | #2093: Preserve valid UTF-8 bytes when encoding facts as JSON | open |
-| [#2093](https://github.com/yegor256/factbase/issues/2093) | ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text | open |
-| [#2092](https://github.com/yegor256/factbase/pull/2092) | #2091: Evaluate scalar literals in size and type queries | open |
-| [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | open |
-| [#2090](https://github.com/yegor256/factbase/pull/2090) | #2089: Print an empty YAML mapping for an empty fact | open |
-| [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | open |
-| [#2088](https://github.com/yegor256/factbase/pull/2088) | #1494: Count plain tallied imports without decoding the batch twice | open |
-| [#2087](https://github.com/yegor256/factbase/pull/2087) | #1231: Move sorting, timing, diagnostics and fuzz generation to instance methods | open |
-| [#2086](https://github.com/yegor256/factbase/pull/2086) | #1220: Defer copying indexed selections until their first write | open |
-| [#2085](https://github.com/yegor256/factbase/pull/2085) | #1410: Invalidate scoped indexes when a fact is replaced at the same position | open |
-| [#2084](https://github.com/yegor256/factbase/pull/2084) | #1323: Migrate the coverage configuration without changing measured files | open |
-| [#2083](https://github.com/yegor256/factbase/pull/2083) | #1063: Reject an hour that silently advances a time literal to the next day | open |
-| [#2082](https://github.com/yegor256/factbase/pull/2082) | #1223: Share suffixes when tracking unique fact combinations | open |
-| [#2081](https://github.com/yegor256/factbase/pull/2081) | #1135: Avoid scanning the prediction for every fact during deletion | open |
-| [#2080](https://github.com/yegor256/factbase/pull/2080) | #1222: Reuse comparability and merge new values into warm range indexes | open |
-| [#2079](https://github.com/yegor256/factbase/pull/2079) | #1306: Log the number of facts added by successful imports | open |
-| [#2078](https://github.com/yegor256/factbase/pull/2078) | #1392: Delegate plain array imports without decoding the same stream twice | open |
-| [#2077](https://github.com/yegor256/factbase/pull/2077) | #1140: Document inclusive comparisons, time conversion and diagnostics | open |
-| [#2076](https://github.com/yegor256/factbase/pull/2076) | #1153: Verify an exhausted iteration budget before the next fetch | open |
-| [#2075](https://github.com/yegor256/factbase/pull/2075) | #1343: Cover a warm index after a property-only transaction | open |
-| [#2074](https://github.com/yegor256/factbase/pull/2074) | #1357: Protect head deletion when two facts have equal contents | open |
-| [#2073](https://github.com/yegor256/factbase/pull/2073) | #1150: Check commit-time validation of identified facts | open |
-| [#2072](https://github.com/yegor256/factbase/pull/2072) | #1344: Verify that indexed conjunctions yield a repeated property value once | open |
-| [#2071](https://github.com/yegor256/factbase/pull/2071) | #1397: Cover positional queries after updating existing facts in a transaction | open |
-| [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | open |
-| [#2044](https://github.com/yegor256/factbase/pull/2044) | #1356: show effective fact values in rule failure diagnostics | open |
-| [#2043](https://github.com/yegor256/factbase/pull/2043) | #1350: log failed transactions and queries while preserving their exceptions | open |
-| [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
-| [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
-| [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | **merged** |
-| [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
-| [#2033](https://github.com/yegor256/factbase/pull/2033) | Document repeated property values and append semantics | **merged** |
-| [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
-| [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
-| [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
-| [#1967](https://github.com/yegor256/factbase/pull/1967) | Publish benchmark results only from the canonical repository | **merged** |
-| [#1966](https://github.com/yegor256/factbase/issues/1966) | Benchmark workflow tries to publish maintenance pull requests from contributor forks | closed |
-| [#1965](https://github.com/yegor256/factbase/pull/1965) | #894: document how to read YAML timestamps safely | **merged** |
+| [#6863](https://github.com/Chain-Love/chain-love/pull/6863) | fix(ci): keep link reports when LinkedIn returns HTTP 999 | open |
+| [#6666](https://github.com/Chain-Love/chain-love/pull/6666) | data(reya): document Stork price feeds through Reya oracle adapters | open |
+| [#6665](https://github.com/Chain-Love/chain-love/pull/6665) | data(avalanche): document Uniswap v2 and v3 pool oracles | open |
+| [#6664](https://github.com/Chain-Love/chain-love/pull/6664) | data(storages): add Octopin IPFS plans and its NFT checker on Avalanche | open |
+| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | **merged** |
+| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | **merged** |
+| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | **merged** |
+| [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
+| [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
+| [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
+| [#5876](https://github.com/Chain-Love/chain-love/pull/5876) | data(fuse): list the ConnectKit wallet connection library | open |
+| [#5874](https://github.com/Chain-Love/chain-love/pull/5874) | data(filecoin): add the Rust SIMD piece commitment library | open |
+| [#5873](https://github.com/Chain-Love/chain-love/pull/5873) | data(filecoin): add the go-libipni storage-provider discovery library | open |
+| [#5872](https://github.com/Chain-Love/chain-love/pull/5872) | data(fuse): add the LayerZero Solidity SDK and its mainnet deployment | open |
+| [#5871](https://github.com/Chain-Love/chain-love/pull/5871) | data(sdks): list RainbowKit for Filecoin EVM and Fuse | open |
+| [#5870](https://github.com/Chain-Love/chain-love/pull/5870) | data(sdks): add Safe-eth-py for Filecoin and Fuse | open |
+| [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
+| [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
+| [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
+| [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
+| [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
+| [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
+| [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
+| [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
+| [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
+| [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
+| [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
+| [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
+| [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
+| [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
+| [#4485](https://github.com/Chain-Love/chain-love/pull/4485) | Add registry rows for the mcpHQ and Optimism outreach PRs | **merged** |
+| [#4435](https://github.com/Chain-Love/chain-love/pull/4435) | Add registry rows for Harun's handed-over outreach and toolsdk-ai | **merged** |
+| [#4379](https://github.com/Chain-Love/chain-love/pull/4379) | fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow | **merged** |
+| [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
+| [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
+| [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
+| [#3980](https://github.com/Chain-Love/chain-love/issues/3980) | Ramp Network is listed on Algorand and Mercuryo on Filecoin, but neither sells that network's asset | closed |
+| [#3979](https://github.com/Chain-Love/chain-love/issues/3979) | [DBIP] explorers mixes eight kinds of product with no field to tell them apart: 120 of 410 listings are not block explorers | open |
+| [#3978](https://github.com/Chain-Love/chain-love/pull/3978) | data(faucets): remove the LearnWeb3 faucet, suspended since August | **merged** |
+| [#3858](https://github.com/Chain-Love/chain-love/pull/3858) | data(algorand): add Folks Finance TestNet faucet | **merged** |
+| [#3857](https://github.com/Chain-Love/chain-love/pull/3857) | data(filecoin): list RedStone FIL/USD push feeds on mainnet and Calibration | **merged** |
+| [#3856](https://github.com/Chain-Love/chain-love/pull/3856) | data(explorers): remove tokenterminal-explorer, already listed under analytics | **merged** |
+| [#3852](https://github.com/Chain-Love/chain-love/issues/3852) | 18 provider rows carry a Discord invite that no longer resolves | open |
+| [#3851](https://github.com/Chain-Love/chain-love/pull/3851) | fix(hooks): look for the venv interpreter where Windows puts it | **merged** |
+| [#3850](https://github.com/Chain-Love/chain-love/pull/3850) | data(providers): repair two dead Discord invites and normalise eleven link values | **merged** |
+| [#3577](https://github.com/Chain-Love/chain-love/pull/3577) | data(providers): fill 6 missing github organisations, matched by website domain (batch 1 of 1) | **merged** |
+| [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
+| [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
+| [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
+| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
+| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
+| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
+| [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
+| [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
+| [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
+| [#3303](https://github.com/Chain-Love/chain-love/issues/3303) | [DBIP] Clean 36 genuine duplicate JSON-list cells; preserve two positional QuickNode values | closed |
+| [#3302](https://github.com/Chain-Love/chain-love/issues/3302) | [DBIP] `historicalData` holds a word from the row's own slug in 20 rows, and the same file shows where that concept belongs | open |
+| [#3301](https://github.com/Chain-Love/chain-love/issues/3301) | [DBIP] References-Syntax says writing `null` prevents inheritance; the converter treats it exactly like a blank | closed |
+| [#3300](https://github.com/Chain-Love/chain-love/issues/3300) | [DBIP] Six category pages teach a `chain` column that does not exist in the offer masters, shifting every field after it | closed |
+| [#3299](https://github.com/Chain-Love/chain-love/issues/3299) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 7 tagged offers out of 804 | closed |
+| [#3293](https://github.com/Chain-Love/chain-love/issues/3293) | [DBIP] References-Syntax states that writing `null` blocks inheritance; running csv_to_json.py shows it inherits exactly like a blank, and the same paragraph says "provider" three times where it means "offer" | open |
+| [#3292](https://github.com/Chain-Love/chain-love/issues/3292) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 4 tagged offers out of 802 | closed |
+| [#3291](https://github.com/Chain-Love/chain-love/issues/3291) | [DBIP] The worked example on 13 of 14 category pages is shifted one column: 12 share a single cause, and SDKs currently teaches `starred = TBD` | closed |
+| [#3254](https://github.com/Chain-Love/chain-love/issues/3254) | [DBIP] Storage columns for `storages` (answering RFDBIP #433): it is the only category besides `services` with no columns of its own, and `toolType` reads `Storage` in all 41 rows | open |
+| [#3240](https://github.com/Chain-Love/chain-love/issues/3240) | [DBIP] `planType` asks contributors to open a DBIP before adding a value; 13 arrived without one, and the undocumented spelling of `Pay-As-You-Go` now outnumbers the documented one 51 to 16 | open |
+| [#3239](https://github.com/Chain-Love/chain-love/issues/3239) | [DBIP] The classification guide defines 13 of 14 categories; the missing one is `services`, which Services.md calls the purgatory the guide is supposed to route t | closed |
+| [#3234](https://github.com/Chain-Love/chain-love/issues/3234) | [DBIP] `offer` is documented Blank: No but is empty in 1,228 of 1,460 canonical rows, leaving 138 providers with several unnamed offers | closed |
+| [#3212](https://github.com/Chain-Love/chain-love/issues/3212) | [DBIP] #584 was closed as completed in February; none of its four changes are in the tree | closed |
+| [#3156](https://github.com/Chain-Love/chain-love/issues/3156) | [DBIP] oracles and ramps are the only categories with no price column at all | closed |
+| [#3152](https://github.com/Chain-Love/chain-love/pull/3152) | data(filecoin): add Forest Explorer USDFC faucet | **merged** |
+| [#3136](https://github.com/Chain-Love/chain-love/pull/3136) | data(providers): fill 14 verified contact and social fields on 12 providers | **merged** |
+| [#2995](https://github.com/Chain-Love/chain-love/pull/2995) | data(solana): correct `technology` on 18 rows that declare EVM on a non-EVM chain | **merged** |
+| [#2685](https://github.com/Chain-Love/chain-love/issues/2685) | [DBIP] starred sits after pricing in 6 explorers.csv listings and after additionalFeatures in the master and the other 72 | closed |
+| [#2684](https://github.com/Chain-Love/chain-love/issues/2684) | [DBIP] 36 of 42 services.csv network listings order planName before planType, against the master and the byte-identical storages schema | closed |
+| [#2683](https://github.com/Chain-Love/chain-love/issues/2683) | [DBIP] Normalize literal NULL/null sentinels in APIs, bridges and faucets | open |
+| [#2682](https://github.com/Chain-Love/chain-love/issues/2682) | [DBIP] wallets names its audit column `audit`; the three other audit-carrying categories name it `auditsPerformed` | open |
+| [#2681](https://github.com/Chain-Love/chain-love/issues/2681) | [DBIP] economicalSecurity/economicalSecurityNote misspell "economic security" in all 219 bridge and oracle files | open |
+| [#2554](https://github.com/Chain-Love/chain-love/issues/2554) | [DBIP] toolType is used as a closed vocabulary but never documented as one - 119 of 126 services cells sit outside its examples | open |
+| [#2553](https://github.com/Chain-Love/chain-love/issues/2553) | [Documentation] planType is a closed vocabulary that is missing the value #233 approved, and 93 cells sit outside it | closed |
+| [#2551](https://github.com/Chain-Love/chain-love/issues/2551) | [DBIP] The six columns #584 decided to remove are all still in the database, five months on | open |
+| [#2550](https://github.com/Chain-Love/chain-love/issues/2550) | [Documentation] providers.csv is the root table of the model and the only one with no Column Definitions page | open |
+| [#2482](https://github.com/Chain-Love/chain-love/issues/2482) | [Documentation] The schema.json published in the wiki is 6 definitions and 22 columns behind the one the CI validates against | closed |
+| [#2481](https://github.com/Chain-Love/chain-love/issues/2481) | [DBIP] explorers is the only category that names the common price column `pricing` | open |
+| [#2480](https://github.com/Chain-Love/chain-love/issues/2480) | [DBIP] Three columns documented as never-blank are missing entirely from up to 9 of the 14 categories | closed |
+| [#2460](https://github.com/Chain-Love/chain-love/issues/2460) | [DBIP] The `github` column holds two different kinds of value | closed |
+| [#2458](https://github.com/Chain-Love/chain-love/pull/2458) | Add 9 missing provider logos; fix lunarcrush filename case | **merged** |
+| [#2453](https://github.com/Chain-Love/chain-love/pull/2453) | Add Sia and Walrus decentralized storage networks | **merged** |
+| [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
+| [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
+| [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
+| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
+| [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
+| [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
+| [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
+| [#2443](https://github.com/Chain-Love/chain-love/pull/2443) | Remove Dapp Pocket: domain lapsed and now redirects to unrelated content | **merged** |
+| [#1989](https://github.com/Chain-Love/chain-love/pull/1989) | Fix OMNIA website links | **merged** |
+| [#1988](https://github.com/Chain-Love/chain-love/pull/1988) | Remove sunset Blocknative API listings | **merged** |
+| [#1987](https://github.com/Chain-Love/chain-love/pull/1987) | Fix Altitude links | **merged** |
+| [#1986](https://github.com/Chain-Love/chain-love/pull/1986) | Fix Umbria bridge links | **merged** |
+| [#1985](https://github.com/Chain-Love/chain-love/pull/1985) | Fix Gate Web3 wallet links | **merged** |
+| [#1984](https://github.com/Chain-Love/chain-love/pull/1984) | Fix Uniblock JSON-RPC docs links | **merged** |
+| [#1983](https://github.com/Chain-Love/chain-love/pull/1983) | Update Chainbase Chain RPC links | **merged** |
+| [#1982](https://github.com/Chain-Love/chain-love/pull/1982) | Remove unavailable Cookbook MCP listing | **merged** |
+| [#1981](https://github.com/Chain-Love/chain-love/pull/1981) | Remove unsupported Banxa MCP listing | **merged** |
+| [#1979](https://github.com/Chain-Love/chain-love/pull/1979) | Fix LlamaNodes premium links | **merged** |
+| [#1978](https://github.com/Chain-Love/chain-love/pull/1978) | Remove decommissioned Hashport bridge listings | **merged** |
+| [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
+| [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
+| [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
+| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
+| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
+| [#1866](https://github.com/Chain-Love/chain-love/pull/1866) | Fix stale Meld, Moralis, and LunarCrush links | **merged** |
+
+## yegor256/judges
+
+| | Title | State |
+| --- | --- | --- |
+| [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | open |
+| [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | open |
+| [#1495](https://github.com/yegor256/judges/pull/1495) | #1494 Report empty property lists before appending YAML facts | open |
+| [#1494](https://github.com/yegor256/judges/issues/1494) | An imported YAML property with an empty list disappears from the saved fact | open |
+| [#1493](https://github.com/yegor256/judges/pull/1493) | #1492 Limit the polling pause to the remaining job wait time | open |
+| [#1492](https://github.com/yegor256/judges/issues/1492) | Pull sleeps another second even when the status request has already used the whole wait budget | open |
+| [#1491](https://github.com/yegor256/judges/pull/1491) | #1490 Keep the original option strings until the first lookup | open |
+| [#1490](https://github.com/yegor256/judges/issues/1490) | Changing a supplied string after construction silently changes a judge option | open |
+| [#1489](https://github.com/yegor256/judges/pull/1489) | #1488 Print the matching rows even when other facts share their IDs | open |
+| [#1488](https://github.com/yegor256/judges/issues/1488) | Filtering a report by property drops a matching row if a rejected fact shares its ID | open |
+| [#1484](https://github.com/yegor256/judges/pull/1484) | #1483 Trim property names in the HTML hidden and highlighted lists | open |
+| [#1483](https://github.com/yegor256/judges/issues/1483) | Allow spaces around property names in the hidden and highlighted lists of HTML reports | open |
+| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
+| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
+| [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
+| [#1477](https://github.com/yegor256/judges/issues/1477) | A test prerequisite that changes directory prevents the next judge from loading | open |
+| [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | open |
+| [#1475](https://github.com/yegor256/judges/issues/1475) | An empty item in expected_failure makes any exception pass a judge test | open |
+| [#1474](https://github.com/yegor256/judges/pull/1474) | #1473 Reject false XPath passes after XML recovery in judge tests | open |
+| [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | open |
+| [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | open |
+| [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | open |
+| [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | open |
+| [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | open |
+| [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | open |
+| [#1465](https://github.com/yegor256/judges/issues/1465) | A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers | open |
+| [#1464](https://github.com/yegor256/judges/pull/1464) | #1463 Keep edits to returned option hashes and strings local to the caller | open |
+| [#1463](https://github.com/yegor256/judges/issues/1463) | Editing an options hash or string changes the settings seen by later judges | open |
+| [#1462](https://github.com/yegor256/judges/pull/1462) | #1461 Advance a large whole-number ID counter with integer arithmetic in `join` | open |
+| [#1461](https://github.com/yegor256/judges/issues/1461) | `judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float | open |
+| [#1460](https://github.com/yegor256/judges/pull/1460) | #1459 Honor quoted `false` when deciding whether to check every test run | open |
+| [#1459](https://github.com/yegor256/judges/issues/1459) | Quoted `assert_once: "false"` lets a failing intermediate run pass | open |
+| [#1458](https://github.com/yegor256/judges/pull/1458) | #1457 Recheck the churn destination after exporting a new factbase | open |
+| [#1457](https://github.com/yegor256/judges/issues/1457) | A dangling `--churn` symlink can overwrite a newly created factbase | open |
+| [#1456](https://github.com/yegor256/judges/pull/1456) | #1455 Remove only the rows selected by `trim` even without unique IDs | open |
+| [#1455](https://github.com/yegor256/judges/issues/1455) | `judges trim` removes unselected rows when `_id` is missing or shared | open |
+| [#1454](https://github.com/yegor256/judges/pull/1454) | #1453 Check YAML property names for duplicates within each imported fact | open |
+| [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | open |
+| [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | open |
+| [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | open |
+| [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
+| [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
+| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
+| [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
+| [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
+| [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
+| [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
+| [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
+| [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
+| [#1426](https://github.com/yegor256/judges/pull/1426) | Avoid an extra filter pass when printing the whole factbase | open |
+| [#1425](https://github.com/yegor256/judges/pull/1425) | Skip XML serialization when a judge pack has no XPath expectations | **merged** |
+| [#1424](https://github.com/yegor256/judges/pull/1424) | Label the memory reported by --hello in MiB | open |
+| [#1423](https://github.com/yegor256/judges/pull/1423) | Reject fractional repeat counts in judge packs | **merged** |
+| [#1422](https://github.com/yegor256/judges/pull/1422) | Ignore fixture directories when discovering YAML test packs | open |
+| [#1421](https://github.com/yegor256/judges/pull/1421) | Run test packs that explicitly set skip to quoted false | open |
+| [#1420](https://github.com/yegor256/judges/pull/1420) | Document single test-pack selection in CLI help | open |
+| [#1419](https://github.com/yegor256/judges/pull/1419) | Measure judge test-pack durations with the monotonic clock | open |
+| [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
+| [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | open |
+| [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | open |
+| [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
+| [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | closed |
+| [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | open |
+| [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | open |
+| [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | open |
+| [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | open |
+| [#1382](https://github.com/yegor256/judges/pull/1382) | Preserve line breaks in HTML report strings | open |
+| [#1381](https://github.com/yegor256/judges/issues/1381) | HTML reports collapse line breaks inside visible string properties | open |
+| [#1371](https://github.com/yegor256/judges/pull/1371) | #1370: Stamp print reports from the bytes that produced them | **merged** |
+| [#1370](https://github.com/yegor256/judges/issues/1370) | Print can cache output under a factbase revision it did not render | closed |
+| [#1369](https://github.com/yegor256/judges/pull/1369) | #1368: Check for the incomplete-transfer marker before updating a durable | **merged** |
+| [#1368](https://github.com/yegor256/judges/issues/1368) | Upload accepts the incomplete-transfer marker as a durable payload | closed |
+| [#1367](https://github.com/yegor256/judges/pull/1367) | #1366: Protect the options file when writing churn | open |
+| [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
 
 ## zerocracy/zerocracy-mcp-server
 
 | | Title | State |
 | --- | --- | --- |
+| [#284](https://github.com/zerocracy/zerocracy-mcp-server/pull/284) | #283 Preserve the distinction between damaged and valid UTF-8 in product names | open |
+| [#283](https://github.com/zerocracy/zerocracy-mcp-server/issues/283) | Two different product records become the same resource when a UTF-8 sequence is truncated | open |
+| [#282](https://github.com/zerocracy/zerocracy-mcp-server/pull/282) | #281 Identify Baza requests whose response body fails to load | open |
+| [#281](https://github.com/zerocracy/zerocracy-mcp-server/issues/281) | An unreadable HTTP 200 response loses the Baza request context | open |
 | [#276](https://github.com/zerocracy/zerocracy-mcp-server/pull/276) | #275 Run the installed Windows launcher in the package test | open |
 | [#275](https://github.com/zerocracy/zerocracy-mcp-server/issues/275) | The Windows package check passes when npm installs no executable | open |
 | [#274](https://github.com/zerocracy/zerocracy-mcp-server/pull/274) | #273 Bound CLI shutdown after the MCP client closes stdin | open |
@@ -1463,76 +1698,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
 | [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
 
-## yegor256/judges
-
-| | Title | State |
-| --- | --- | --- |
-| [#1484](https://github.com/yegor256/judges/pull/1484) | #1483 Trim property names in the HTML hidden and highlighted lists | open |
-| [#1483](https://github.com/yegor256/judges/issues/1483) | Allow spaces around property names in the hidden and highlighted lists of HTML reports | open |
-| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
-| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
-| [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
-| [#1477](https://github.com/yegor256/judges/issues/1477) | A test prerequisite that changes directory prevents the next judge from loading | open |
-| [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | open |
-| [#1475](https://github.com/yegor256/judges/issues/1475) | An empty item in expected_failure makes any exception pass a judge test | open |
-| [#1474](https://github.com/yegor256/judges/pull/1474) | #1473 Reject false XPath passes after XML recovery in judge tests | open |
-| [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | open |
-| [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | open |
-| [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | open |
-| [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | open |
-| [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | open |
-| [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | open |
-| [#1465](https://github.com/yegor256/judges/issues/1465) | A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers | open |
-| [#1464](https://github.com/yegor256/judges/pull/1464) | #1463 Keep edits to returned option hashes and strings local to the caller | open |
-| [#1463](https://github.com/yegor256/judges/issues/1463) | Editing an options hash or string changes the settings seen by later judges | open |
-| [#1462](https://github.com/yegor256/judges/pull/1462) | #1461 Advance a large whole-number ID counter with integer arithmetic in `join` | open |
-| [#1461](https://github.com/yegor256/judges/issues/1461) | `judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float | open |
-| [#1460](https://github.com/yegor256/judges/pull/1460) | #1459 Honor quoted `false` when deciding whether to check every test run | open |
-| [#1459](https://github.com/yegor256/judges/issues/1459) | Quoted `assert_once: "false"` lets a failing intermediate run pass | open |
-| [#1458](https://github.com/yegor256/judges/pull/1458) | #1457 Recheck the churn destination after exporting a new factbase | open |
-| [#1457](https://github.com/yegor256/judges/issues/1457) | A dangling `--churn` symlink can overwrite a newly created factbase | open |
-| [#1456](https://github.com/yegor256/judges/pull/1456) | #1455 Remove only the rows selected by `trim` even without unique IDs | open |
-| [#1455](https://github.com/yegor256/judges/issues/1455) | `judges trim` removes unselected rows when `_id` is missing or shared | open |
-| [#1454](https://github.com/yegor256/judges/pull/1454) | #1453 Check YAML property names for duplicates within each imported fact | open |
-| [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | open |
-| [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | open |
-| [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | open |
-| [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
-| [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
-| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
-| [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
-| [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
-| [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
-| [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
-| [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
-| [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
-| [#1426](https://github.com/yegor256/judges/pull/1426) | Avoid an extra filter pass when printing the whole factbase | open |
-| [#1425](https://github.com/yegor256/judges/pull/1425) | Skip XML serialization when a judge pack has no XPath expectations | **merged** |
-| [#1424](https://github.com/yegor256/judges/pull/1424) | Label the memory reported by --hello in MiB | open |
-| [#1423](https://github.com/yegor256/judges/pull/1423) | Reject fractional repeat counts in judge packs | **merged** |
-| [#1422](https://github.com/yegor256/judges/pull/1422) | Ignore fixture directories when discovering YAML test packs | open |
-| [#1421](https://github.com/yegor256/judges/pull/1421) | Run test packs that explicitly set skip to quoted false | open |
-| [#1420](https://github.com/yegor256/judges/pull/1420) | Document single test-pack selection in CLI help | open |
-| [#1419](https://github.com/yegor256/judges/pull/1419) | Measure judge test-pack durations with the monotonic clock | open |
-| [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
-| [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | open |
-| [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | open |
-| [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
-| [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | closed |
-| [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | open |
-| [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | open |
-| [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | open |
-| [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | open |
-| [#1382](https://github.com/yegor256/judges/pull/1382) | Preserve line breaks in HTML report strings | open |
-| [#1381](https://github.com/yegor256/judges/issues/1381) | HTML reports collapse line breaks inside visible string properties | open |
-| [#1371](https://github.com/yegor256/judges/pull/1371) | #1370: Stamp print reports from the bytes that produced them | **merged** |
-| [#1370](https://github.com/yegor256/judges/issues/1370) | Print can cache output under a factbase revision it did not render | closed |
-| [#1369](https://github.com/yegor256/judges/pull/1369) | #1368: Check for the incomplete-transfer marker before updating a durable | **merged** |
-| [#1368](https://github.com/yegor256/judges/issues/1368) | Upload accepts the incomplete-transfer marker as a durable payload | closed |
-| [#1367](https://github.com/yegor256/judges/pull/1367) | #1366: Protect the options file when writing churn | open |
-| [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
-| [#1300](https://github.com/yegor256/judges/pull/1300) | #196: Exercise printed reports in headless Chromium | open |
-
 ## zerocracy/sales-deck
 
 | | Title | State |
@@ -1582,8 +1747,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#584](https://github.com/objectionary/eo-lsp-server/pull/584) | #472: recognize compact and throwing test attribute markers | open |
 | [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | **merged** |
 | [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | **merged** |
-| [#581](https://github.com/objectionary/eo-lsp-server/pull/581) | #469: parse vertical voids and typed atom declarations | open |
-| [#580](https://github.com/objectionary/eo-lsp-server/pull/580) | #473: recognize the EO terminator and identity heads | open |
 | [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | **merged** |
 | [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | **merged** |
 | [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | **merged** |
@@ -1707,7 +1870,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | **merged** |
 | [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
-| [#66422](https://github.com/tenstorrent/tt-metal/pull/66422) | [Bug fix] Rescale before squaring in std_hw, var_hw and normalize_hw | open |
 | [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
 | [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
 | [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
@@ -1729,30 +1891,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#51976](https://github.com/tenstorrent/tt-metal/issues/51976) | [kernels]: lgamma (fp32) returns one identical value for all 167,773 floats in [0.5, 0.51], then jumps 0.071 | open |
 | [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
 | [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
-
-## gonka-ai/gonka
-
-| | Title | State |
-| --- | --- | --- |
-| [#2508](https://github.com/gonka-ai/gonka/issues/2508) | [BUG] Testermint starts multiple devshardctl proxies on the first escrow | open |
-| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
-| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
-| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
-| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
-| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
-| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
-| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
-| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
-| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
-| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
-| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
-| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
-| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
-| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
-| [#2327](https://github.com/gonka-ai/gonka/pull/2327) | docs: set decode PoC alpha to 0.01 and drop signer counters from cleanup comments | open |
-| [#2326](https://github.com/gonka-ai/gonka/pull/2326) | fix(fees): reject fee rules that no charge path reads | closed unmerged |
-| [#2325](https://github.com/gonka-ai/gonka/pull/2325) | fix(params): reserve EpochValidationParams field 3 and move the acceptance floor to 4 | closed unmerged |
-| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## Hazyshades/Sendly-Test-Repo
 
@@ -1800,23 +1938,26 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#9923](https://github.com/objectionary/eo/pull/9923) | fix(#9914): document the message argument of fallback callbacks | **merged** |
 | [#9922](https://github.com/objectionary/eo/pull/9922) | fix(#9913): preserve exact dividends in zero-division diagnostics | **merged** |
 
-## objectionary/eo-graphs
+## gonka-ai/gonka
 
 | | Title | State |
 | --- | --- | --- |
-| [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | open |
-| [#133](https://github.com/objectionary/eo-graphs/pull/133) | #41: spell Ford-Fulkerson consistently in Java and C++ | open |
-| [#132](https://github.com/objectionary/eo-graphs/pull/132) | #60: pin the EO CLI used by the make workflow | open |
-| [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
-| [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
-| [#122](https://github.com/objectionary/eo-graphs/pull/122) | Report invalid vertex IDs in the Java graph commands | open |
-| [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
-| [#120](https://github.com/objectionary/eo-graphs/pull/120) | Reject negative edge weights before running Dijkstra | open |
-| [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
-| [#118](https://github.com/objectionary/eo-graphs/pull/118) | Keep Dijkstra distances in a wide integer type | open |
-| [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
-| [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
-| [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
+| [#2508](https://github.com/gonka-ai/gonka/issues/2508) | [BUG] Testermint starts multiple devshardctl proxies on the first escrow | open |
+| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
+| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
+| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
+| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
+| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
+| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
+| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
+| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
+| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
+| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
+| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
+| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
+| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
+| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
+| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## APN-Network/bugs
 
@@ -1834,6 +1975,20 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#144](https://github.com/APN-Network/bugs/issues/144) | Public bug page uses bug@apn.tech while reward docs use bugs@apn.tech | closed |
 | [#143](https://github.com/APN-Network/bugs/issues/143) | README tells testers to sign in even though APN advertises no signup/no email | open |
 
+## objectionary/eo-graphs
+
+| | Title | State |
+| --- | --- | --- |
+| [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | open |
+| [#133](https://github.com/objectionary/eo-graphs/pull/133) | #41: spell Ford-Fulkerson consistently in Java and C++ | open |
+| [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
+| [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
+| [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
+| [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
+| [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
+| [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
+| [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
+
 ## objectionary/eolang.sty
 
 | | Title | State |
@@ -1848,19 +2003,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#216](https://github.com/objectionary/eolang.sty/pull/216) | Run each CTAN pre-action test once | **merged** |
 | [#215](https://github.com/objectionary/eolang.sty/pull/215) | Fail when the rewritten output cannot be saved | **merged** |
 
-## jcabi/jcabi-xml
-
-| | Title | State |
-| --- | --- | --- |
-| [#599](https://github.com/jcabi/jcabi-xml/pull/599) | #597: preserve characters in non-UTF-8 XSL output | open |
-| [#577](https://github.com/jcabi/jcabi-xml/pull/577) | #559: Keep merged namespace contexts in registerNs | **merged** |
-| [#562](https://github.com/jcabi/jcabi-xml/pull/562) | Fix StrictXML fixtures that fail schema validation | **merged** |
-| [#561](https://github.com/jcabi/jcabi-xml/issues/561) | Two StrictXML fixtures fail validation when their online checks allow tests to run | closed |
-| [#560](https://github.com/jcabi/jcabi-xml/pull/560) | Preserve terminating XSL message text in transformation exceptions | **merged** |
-| [#559](https://github.com/jcabi/jcabi-xml/issues/559) | registerNs discards previously merged namespace contexts | closed |
-| [#558](https://github.com/jcabi/jcabi-xml/issues/558) | XPath result subList rejects the valid exclusive upper bound size() | closed |
-| [#557](https://github.com/jcabi/jcabi-xml/issues/557) | Equal XMLDocument instances have different hash codes and become duplicate HashSet entries | closed |
-
 ## objectionary/jeo-maven-plugin
 
 | | Title | State |
@@ -1872,6 +2014,18 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#2074](https://github.com/objectionary/jeo-maven-plugin/pull/2074) | #1619: name URL encoder and decoder while retaining the original API | open |
 | [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | **merged** |
 | [#1912](https://github.com/objectionary/jeo-maven-plugin/pull/1912) | #1873: preserve literal plus and percent signs in JVM names | **merged** |
+
+## jcabi/jcabi-xml
+
+| | Title | State |
+| --- | --- | --- |
+| [#577](https://github.com/jcabi/jcabi-xml/pull/577) | #559: Keep merged namespace contexts in registerNs | **merged** |
+| [#562](https://github.com/jcabi/jcabi-xml/pull/562) | Fix StrictXML fixtures that fail schema validation | **merged** |
+| [#561](https://github.com/jcabi/jcabi-xml/issues/561) | Two StrictXML fixtures fail validation when their online checks allow tests to run | closed |
+| [#560](https://github.com/jcabi/jcabi-xml/pull/560) | Preserve terminating XSL message text in transformation exceptions | **merged** |
+| [#559](https://github.com/jcabi/jcabi-xml/issues/559) | registerNs discards previously merged namespace contexts | closed |
+| [#558](https://github.com/jcabi/jcabi-xml/issues/558) | XPath result subList rejects the valid exclusive upper bound size() | closed |
+| [#557](https://github.com/jcabi/jcabi-xml/issues/557) | Equal XMLDocument instances have different hash codes and become duplicate HashSet entries | closed |
 
 ## objectionary/eoc
 
@@ -1918,16 +2072,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#1419](https://github.com/cqfn/aibolit/issues/1419) | SendNull omits direct null arguments in superclass method and constructor calls | open |
 | [#1418](https://github.com/cqfn/aibolit/issues/1418) | ClassicGetter raises StopIteration for a valid return this statement | open |
 
-## jcabi/jcabi-github
-
-| | Title | State |
-| --- | --- | --- |
-| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
-| [#2039](https://github.com/jcabi/jcabi-github/pull/2039) | #1664: return independent repository creation settings | open |
-| [#2038](https://github.com/jcabi/jcabi-github/pull/2038) | #1117: document redirects for default and custom requests | open |
-| [#2037](https://github.com/jcabi/jcabi-github/pull/2037) | #1092: show how to reuse a cached response with an ETag | open |
-| [#2036](https://github.com/jcabi/jcabi-github/pull/2036) | #1935: document the repository and SHA used by RtCommit | open |
-
 ## objectionary/eo-vscode
 
 | | Title | State |
@@ -1948,14 +2092,14 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#23](https://github.com/EazyHood/DealRift/pull/23) | Añadir biblioteca persistente, alertas de precio y asistente de compra | **merged** |
 | [#22](https://github.com/EazyHood/DealRift/pull/22) | fix: make Windows executable downloads visible | **merged** |
 
-## jcabi/jcabi-dynamo
+## jcabi/jcabi-github
 
 | | Title | State |
 | --- | --- | --- |
-| [#632](https://github.com/jcabi/jcabi-dynamo/pull/632) | #629: preserve numeric DynamoDB conditions | open |
-| [#631](https://github.com/jcabi/jcabi-dynamo/pull/631) | #628: treat an absent optional row attribute as missing | open |
-| [#622](https://github.com/jcabi/jcabi-dynamo/pull/622) | #614: reject second AwsIterator.remove() until next() succeeds | open |
-| [#589](https://github.com/jcabi/jcabi-dynamo/pull/589) | #519: count all pages in queries and scans | **merged** |
+| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
+| [#2039](https://github.com/jcabi/jcabi-github/pull/2039) | #1664: return independent repository creation settings | open |
+| [#2038](https://github.com/jcabi/jcabi-github/pull/2038) | #1117: document redirects for default and custom requests | open |
+| [#2037](https://github.com/jcabi/jcabi-github/pull/2037) | #1092: show how to reuse a cached response with an ETag | open |
 
 ## ScrollPrize/villa
 
@@ -2201,47 +2345,11 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#147](https://github.com/jcabi/jcabi-maven-slf4j/pull/147) | #146: forward SLF4J marker calls to the Maven log | open |
 
-## jcabi/jcabi-beanstalk-maven-plugin
-
-| | Title | State |
-| --- | --- | --- |
-| [#133](https://github.com/jcabi/jcabi-beanstalk-maven-plugin/pull/133) | #130: accept WARs with an implicit .ebextensions directory | open |
-
-## jcabi/jcabi-matchers
-
-| | Title | State |
-| --- | --- | --- |
-| [#254](https://github.com/jcabi/jcabi-matchers/pull/254) | #253: strip default namespaces from parsed elements | open |
-
-## jcabi/jcabi-email
-
-| | Title | State |
-| --- | --- | --- |
-| [#170](https://github.com/jcabi/jcabi-email/pull/170) | #166: quote charset aliases once in HTML MIME parts | open |
-
-## jcabi/jcabi-maven-skin
-
-| | Title | State |
-| --- | --- | --- |
-| [#176](https://github.com/jcabi/jcabi-maven-skin/pull/176) | #175: resolve relative banner images on nested pages | open |
-
-## Chain-Love/widget
-
-| | Title | State |
-| --- | --- | --- |
-| [#4](https://github.com/Chain-Love/widget/pull/4) | Restore the widget’s default feeds from published JSON releases | open |
-
 ## marcelscruz/dev-resources
 
 | | Title | State |
 | --- | --- | --- |
 | [#1568](https://github.com/marcelscruz/dev-resources/pull/1568) | Add Chain.Love | **merged** |
-
-## public-apis/public-apis
-
-| | Title | State |
-| --- | --- | --- |
-| [#9151](https://github.com/public-apis/public-apis/pull/9151) | Add Chain.Love MCP server | open |
 
 ## objectionary/home
 
@@ -2266,6 +2374,12 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#337](https://github.com/MagneticResonanceImaging/MRIReco.jl/pull/337) | Fix oneLine2dDensity allocation in MRIBase | **merged** |
+
+## jcabi/jcabi-dynamo
+
+| | Title | State |
+| --- | --- | --- |
+| [#589](https://github.com/jcabi/jcabi-dynamo/pull/589) | #519: count all pages in queries and scans | **merged** |
 
 ## Budibase/budibase
 
