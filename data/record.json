@@ -1,14 +1,144 @@
 {
   "totals": {
     "generatedAt": "2026-12-19",
-    "prsOpened": 1527,
+    "prsOpened": 1533,
     "prsMerged": 423,
-    "issuesOpened": 681,
+    "issuesOpened": 688,
     "issuesClosed": 161,
     "organizations": 50,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3545,
+      "title": "FakeGithub sends a JSON body and Content-Length on HTTP 204 responses",
+      "url": "https://github.com/zerocracy/judges-action/issues/3545",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:21:17Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1850,
+      "title": "#1849 Measure compiled judge coverage when running tests with --no-cov",
+      "url": "https://github.com/zerocracy/pages-action/pull/1850",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-19T12:21:02Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1849,
+      "title": "The compiled judge regression crashes when running tests with --no-cov",
+      "url": "https://github.com/zerocracy/pages-action/issues/1849",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:20:51Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3544,
+      "title": "#3543 Read the issue event history once per scan for multiple assignees",
+      "url": "https://github.com/zerocracy/judges-action/pull/3544",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-19T12:20:46Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3543,
+      "title": "Each assignee downloads and sorts the same issue history again during unassignment checks",
+      "url": "https://github.com/zerocracy/judges-action/issues/3543",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:20:37Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3542,
+      "title": "#3541 Validate the shape of the entire repository list before expanding masks",
+      "url": "https://github.com/zerocracy/judges-action/pull/3542",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-19T12:20:27Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3541,
+      "title": "An extra path component can turn a repository mask into an organization-wide scan",
+      "url": "https://github.com/zerocracy/judges-action/issues/3541",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:20:17Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 227,
+      "title": "#226 Validate Stash timer intervals before pool startup",
+      "url": "https://github.com/zerocracy/pgtk/pull/227",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-19T12:20:14Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 226,
+      "title": "Stash starts its pool and maintenance workers before discovering an invalid timer interval",
+      "url": "https://github.com/zerocracy/pgtk/issues/226",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:20:06Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3540,
+      "title": "#3539 Preserve unrelated facts when rotating a metric retry cursor",
+      "url": "https://github.com/zerocracy/judges-action/pull/3540",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-19T12:19:55Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3539,
+      "title": "Rotating the metric retry cursor removes an unrelated fact with the same ID",
+      "url": "https://github.com/zerocracy/judges-action/issues/3539",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:19:43Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1848,
+      "title": "#1847 Run the real publisher in the input collision tests",
+      "url": "https://github.com/zerocracy/pages-action/pull/1848",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-19T12:19:36Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1847,
+      "title": "The collision fixture cannot find makes/publish.rb on master",
+      "url": "https://github.com/zerocracy/pages-action/issues/1847",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-19T12:19:27Z"
+    },
     {
       "repo": "gonka-ai/gonka",
       "number": 2508,
@@ -15770,16 +15900,6 @@
       "createdAt": "2026-11-12T16:59:08Z"
     },
     {
-      "repo": "objectionary/eo-graphs",
-      "number": 117,
-      "title": "Normalize sparse vertex labels in Java spanning trees",
-      "url": "https://github.com/objectionary/eo-graphs/pull/117",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-12T16:58:55Z"
-    },
-    {
       "repo": "objectionary/eo-lsp-server",
       "number": 543,
       "title": "Map the current PHI token for semantic highlighting",
@@ -15790,16 +15910,6 @@
       "createdAt": "2026-11-12T16:58:50Z"
     },
     {
-      "repo": "objectionary/eo-graphs",
-      "number": 116,
-      "title": "Normalize sparse vertex labels in C++ spanning trees",
-      "url": "https://github.com/objectionary/eo-graphs/pull/116",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-12T16:58:43Z"
-    },
-    {
       "repo": "objectionary/eo-lsp-server",
       "number": 542,
       "title": "Negotiate semantic token registration with client capabilities",
@@ -15808,16 +15918,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T16:58:32Z"
-    },
-    {
-      "repo": "objectionary/eo-graphs",
-      "number": 115,
-      "title": "Save algorithm output from every run fixture",
-      "url": "https://github.com/objectionary/eo-graphs/pull/115",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-12T16:58:07Z"
     },
     {
       "repo": "objectionary/eo-lsp-server",

@@ -8,6 +8,13 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3545](https://github.com/zerocracy/judges-action/issues/3545) | FakeGithub sends a JSON body and Content-Length on HTTP 204 responses | open |
+| [#3544](https://github.com/zerocracy/judges-action/pull/3544) | #3543 Read the issue event history once per scan for multiple assignees | open |
+| [#3543](https://github.com/zerocracy/judges-action/issues/3543) | Each assignee downloads and sorts the same issue history again during unassignment checks | open |
+| [#3542](https://github.com/zerocracy/judges-action/pull/3542) | #3541 Validate the shape of the entire repository list before expanding masks | open |
+| [#3541](https://github.com/zerocracy/judges-action/issues/3541) | An extra path component can turn a repository mask into an organization-wide scan | open |
+| [#3540](https://github.com/zerocracy/judges-action/pull/3540) | #3539 Preserve unrelated facts when rotating a metric retry cursor | open |
+| [#3539](https://github.com/zerocracy/judges-action/issues/3539) | Rotating the metric retry cursor removes an unrelated fact with the same ID | open |
 | [#3537](https://github.com/zerocracy/judges-action/pull/3537) | #3536 Count distinct suggestion comments across overlapping reviews | open |
 | [#3536](https://github.com/zerocracy/judges-action/issues/3536) | Overlapping reviews and comments multiply the number of suggested changes | open |
 | [#3535](https://github.com/zerocracy/judges-action/pull/3535) | #3534 Count each REST release once per repository in terrain and quality metrics | open |
@@ -307,6 +314,10 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1850](https://github.com/zerocracy/pages-action/pull/1850) | #1849 Measure compiled judge coverage when running tests with --no-cov | open |
+| [#1849](https://github.com/zerocracy/pages-action/issues/1849) | The compiled judge regression crashes when running tests with --no-cov | open |
+| [#1848](https://github.com/zerocracy/pages-action/pull/1848) | #1847 Run the real publisher in the input collision tests | open |
+| [#1847](https://github.com/zerocracy/pages-action/issues/1847) | The collision fixture cannot find makes/publish.rb on master | open |
 | [#1843](https://github.com/zerocracy/pages-action/pull/1843) | #1842 Keep factbase discovery and publication independent of inherited Bash glob settings | open |
 | [#1842](https://github.com/zerocracy/pages-action/issues/1842) | An inherited Bash option can leave the output directory empty after a successful render | open |
 | [#1841](https://github.com/zerocracy/pages-action/pull/1841) | #1840 Honor GitHub boolean spellings for adless and verbose reports | open |
@@ -822,6 +833,8 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#227](https://github.com/zerocracy/pgtk/pull/227) | #226 Validate Stash timer intervals before pool startup | open |
+| [#226](https://github.com/zerocracy/pgtk/issues/226) | Stash starts its pool and maintenance workers before discovering an invalid timer interval | open |
 | [#225](https://github.com/zerocracy/pgtk/pull/225) | #224 Evaluate current_schema and current_schemas on the PostgreSQL session | open |
 | [#224](https://github.com/zerocracy/pgtk/issues/224) | Stash reports the previous current_schema after a search path change | open |
 | [#223](https://github.com/zerocracy/pgtk/pull/223) | #222 Run prepared statement commands outside the Stash read cache | open |
@@ -1801,9 +1814,6 @@ Generated automatically on 2026-12-19. Do not edit by hand: `scripts/update.mjs`
 | [#120](https://github.com/objectionary/eo-graphs/pull/120) | Reject negative edge weights before running Dijkstra | open |
 | [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
 | [#118](https://github.com/objectionary/eo-graphs/pull/118) | Keep Dijkstra distances in a wide integer type | open |
-| [#117](https://github.com/objectionary/eo-graphs/pull/117) | Normalize sparse vertex labels in Java spanning trees | open |
-| [#116](https://github.com/objectionary/eo-graphs/pull/116) | Normalize sparse vertex labels in C++ spanning trees | open |
-| [#115](https://github.com/objectionary/eo-graphs/pull/115) | Save algorithm output from every run fixture | open |
 | [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
 | [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
 | [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
