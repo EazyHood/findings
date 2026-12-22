@@ -2,9 +2,9 @@
   "totals": {
     "generatedAt": "2026-12-22",
     "prsOpened": 1627,
-    "prsMerged": 426,
+    "prsMerged": 430,
     "issuesOpened": 781,
-    "issuesClosed": 162,
+    "issuesClosed": 163,
     "organizations": 49,
     "truncated": true
   },
@@ -9484,8 +9484,8 @@
       "number": 3396,
       "title": "Exercise repeated scans of a missing repository through FakeGithub",
       "url": "https://github.com/zerocracy/judges-action/pull/3396",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T18:40:47Z"
     },
@@ -9544,8 +9544,8 @@
       "number": 3393,
       "title": "Exercise duplicate issue closure on the local GitHub server",
       "url": "https://github.com/zerocracy/judges-action/pull/3393",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T18:36:00Z"
     },
@@ -13034,8 +13034,8 @@
       "number": 1615,
       "title": "#1603 Separate the report from existing Markdown in the step summary",
       "url": "https://github.com/zerocracy/pages-action/pull/1615",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-06T00:38:41Z"
     },
@@ -13574,7 +13574,7 @@
       "number": 1603,
       "title": "Appending a report to an unterminated summary line can leave its figures inside a code fence",
       "url": "https://github.com/zerocracy/pages-action/issues/1603",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:27:49Z"
@@ -17498,6 +17498,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T16:47:08Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2042,
+      "title": "Check parser diagnostics for empty and non-term queries",
+      "url": "https://github.com/yegor256/factbase/pull/2042",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:43:23Z"
     },
     {
       "repo": "yegor256/factbase",

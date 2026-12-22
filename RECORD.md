@@ -193,10 +193,10 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#3399](https://github.com/zerocracy/judges-action/pull/3399) | Exercise pull-opening lookup failures through the local GitHub server | **merged** |
 | [#3398](https://github.com/zerocracy/judges-action/pull/3398) | Verify closed pull review counts through the local GitHub server | **merged** |
 | [#3397](https://github.com/zerocracy/judges-action/pull/3397) | Verify the milestone judge handles a missing repository over HTTP | **merged** |
-| [#3396](https://github.com/zerocracy/judges-action/pull/3396) | Exercise repeated scans of a missing repository through FakeGithub | open |
+| [#3396](https://github.com/zerocracy/judges-action/pull/3396) | Exercise repeated scans of a missing repository through FakeGithub | **merged** |
 | [#3395](https://github.com/zerocracy/judges-action/pull/3395) | Exercise release authorship with the local GitHub server | **merged** |
 | [#3394](https://github.com/zerocracy/judges-action/pull/3394) | Verify user classification after a repository disappears over local HTTP | **merged** |
-| [#3393](https://github.com/zerocracy/judges-action/pull/3393) | Exercise duplicate issue closure on the local GitHub server | open |
+| [#3393](https://github.com/zerocracy/judges-action/pull/3393) | Exercise duplicate issue closure on the local GitHub server | **merged** |
 | [#3392](https://github.com/zerocracy/judges-action/pull/3392) | Validate action time limits before requesting or modifying the factbase | open |
 | [#3387](https://github.com/zerocracy/judges-action/pull/3387) | #3386 Avoid rescanning every saved QoS window for each gap | **merged** |
 | [#3386](https://github.com/zerocracy/judges-action/issues/3386) | Sparse coverage histories are rescanned once per missing interval | closed |
@@ -597,7 +597,7 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#1618](https://github.com/zerocracy/pages-action/pull/1618) | #1610 Sort weekly payout entries by their recorded instants | **merged** |
 | [#1617](https://github.com/zerocracy/pages-action/pull/1617) | #1608 Check the denominator used by each earned-value index | **merged** |
 | [#1616](https://github.com/zerocracy/pages-action/pull/1616) | #1607 Check for a source factbase collision before generating reports | **merged** |
-| [#1615](https://github.com/zerocracy/pages-action/pull/1615) | #1603 Separate the report from existing Markdown in the step summary | open |
+| [#1615](https://github.com/zerocracy/pages-action/pull/1615) | #1603 Separate the report from existing Markdown in the step summary | **merged** |
 | [#1614](https://github.com/zerocracy/pages-action/pull/1614) | #1601 Use the public Pages URL fallback only for GitHub.com repositories | open |
 | [#1613](https://github.com/zerocracy/pages-action/issues/1613) | The Vitals discipline badge hides the average reward from its text alternative | closed |
 | [#1612](https://github.com/zerocracy/pages-action/issues/1612) | The award-details link does not expose whether its rows are expanded | closed |
@@ -609,7 +609,7 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#1606](https://github.com/zerocracy/pages-action/pull/1606) | #1598 Identify award recipients by account ID when their login is unavailable | **merged** |
 | [#1605](https://github.com/zerocracy/pages-action/pull/1605) | #1597 Select the first nonblank text value of an assessment | open |
 | [#1604](https://github.com/zerocracy/pages-action/pull/1604) | #1596 Check the truth value of report fixture XPath assertions | open |
-| [#1603](https://github.com/zerocracy/pages-action/issues/1603) | Appending a report to an unterminated summary line can leave its figures inside a code fence | open |
+| [#1603](https://github.com/zerocracy/pages-action/issues/1603) | Appending a report to an unterminated summary line can leave its figures inside a code fence | closed |
 | [#1602](https://github.com/zerocracy/pages-action/pull/1602) | #1595 Require nonempty generated artifacts in Docker verification | **merged** |
 | [#1601](https://github.com/zerocracy/pages-action/issues/1601) | Reports from an enterprise GitHub host advertise an unrelated github.io publication URL | open |
 | [#1600](https://github.com/zerocracy/pages-action/pull/1600) | #1594 Propagate HTML Tidy execution failures while allowing warnings | **merged** |
@@ -1282,6 +1282,7 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#2072](https://github.com/yegor256/factbase/pull/2072) | #1344: Verify that indexed conjunctions yield a repeated property value once | open |
 | [#2071](https://github.com/yegor256/factbase/pull/2071) | #1397: Cover positional queries after updating existing facts in a transaction | open |
 | [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | open |
+| [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | **merged** |
 | [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
 | [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
 | [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | **merged** |
