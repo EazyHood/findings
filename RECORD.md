@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-21. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -491,8 +491,8 @@ Generated automatically on 2026-12-21. Do not edit by hand: `scripts/update.mjs`
 | [#1738](https://github.com/zerocracy/pages-action/issues/1738) | Vitals checks the binary Factbase size when warning about large XML and HTML downloads | open |
 | [#1737](https://github.com/zerocracy/pages-action/pull/1737) | #1736 Identify local Vitals builds without a release link | open |
 | [#1736](https://github.com/zerocracy/pages-action/issues/1736) | The default local Vitals build links its version to a nonexistent release | open |
-| [#1735](https://github.com/zerocracy/pages-action/pull/1735) | #1734 Wrap long project and repository names in Vitals | open |
-| [#1734](https://github.com/zerocracy/pages-action/issues/1734) | Long project and repository names widen Vitals beyond a phone viewport | open |
+| [#1735](https://github.com/zerocracy/pages-action/pull/1735) | #1734 Wrap long project and repository names in Vitals | **merged** |
+| [#1734](https://github.com/zerocracy/pages-action/issues/1734) | Long project and repository names widen Vitals beyond a phone viewport | closed |
 | [#1733](https://github.com/zerocracy/pages-action/pull/1733) | #1730 Preserve an existing product report when output filenames collide | **merged** |
 | [#1732](https://github.com/zerocracy/pages-action/pull/1732) | #1731 Report unavailable Fbe version metadata in Vitals | open |
 | [#1731](https://github.com/zerocracy/pages-action/issues/1731) | Vitals displays an empty Fbe version when package metadata is unavailable | open |
@@ -560,7 +560,7 @@ Generated automatically on 2026-12-21. Do not edit by hand: `scripts/update.mjs`
 | [#1664](https://github.com/zerocracy/pages-action/pull/1664) | Give the standalone award badge one accessible name and score | open |
 | [#1663](https://github.com/zerocracy/pages-action/pull/1663) | Show the points and source for awards before the first visible week | closed unmerged |
 | [#1662](https://github.com/zerocracy/pages-action/pull/1662) | Make links and status text distinguishable in the vitals report | open |
-| [#1661](https://github.com/zerocracy/pages-action/pull/1661) | Expose the report header, main content and footer to landmark navigation | open |
+| [#1661](https://github.com/zerocracy/pages-action/pull/1661) | Expose the report header, main content and footer to landmark navigation | **merged** |
 | [#1660](https://github.com/zerocracy/pages-action/pull/1660) | Identify the measurement for each row of the weekly terrain report | open |
 | [#1659](https://github.com/zerocracy/pages-action/pull/1659) | Honor reduced motion when displaying and updating report charts | open |
 | [#1658](https://github.com/zerocracy/pages-action/pull/1658) | Resolve custom social preview images against the published report directory | open |
@@ -1697,6 +1697,7 @@ Generated automatically on 2026-12-21. Do not edit by hand: `scripts/update.mjs`
 | [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | **merged** |
 | [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
 | [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
+| [#164](https://github.com/zerocracy/zerocracy-mcp-server/pull/164) | #128: accept a trailing slash in ZEROCRACY_HOST | **merged** |
 
 ## zerocracy/sales-deck
 

@@ -1,10 +1,10 @@
 {
   "totals": {
-    "generatedAt": "2026-12-21",
+    "generatedAt": "2026-12-22",
     "prsOpened": 1627,
-    "prsMerged": 423,
+    "prsMerged": 426,
     "issuesOpened": 781,
-    "issuesClosed": 161,
+    "issuesClosed": 162,
     "organizations": 49,
     "truncated": true
   },
@@ -8104,8 +8104,8 @@
       "number": 1735,
       "title": "#1734 Wrap long project and repository names in Vitals",
       "url": "https://github.com/zerocracy/pages-action/pull/1735",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:43:36Z"
     },
@@ -8204,7 +8204,7 @@
       "number": 1734,
       "title": "Long project and repository names widen Vitals beyond a phone viewport",
       "url": "https://github.com/zerocracy/pages-action/issues/1734",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T03:38:10Z"
@@ -12044,8 +12044,8 @@
       "number": 1661,
       "title": "Expose the report header, main content and footer to landmark navigation",
       "url": "https://github.com/zerocracy/pages-action/pull/1661",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:12:14Z"
     },
@@ -18008,6 +18008,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-07T03:30:25Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 164,
+      "title": "#128: accept a trailing slash in ZEROCRACY_HOST",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/164",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-07T03:29:38Z"
     },
     {
       "repo": "zerocracy/baza.rb",
