@@ -165,7 +165,7 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#3427](https://github.com/zerocracy/judges-action/pull/3427) | #2437 Count pushed commits when GitHub reports zero repository size | **merged** |
 | [#3426](https://github.com/zerocracy/judges-action/pull/3426) | Verify single-page GitHub searches against real pagination links | open |
 | [#3425](https://github.com/zerocracy/judges-action/pull/3425) | Exercise metric timestamp collection at the GitHub quota boundary | open |
-| [#3424](https://github.com/zerocracy/judges-action/pull/3424) | Exercise quality-of-service metrics and rate decisions over GitHub HTTP | open |
+| [#3424](https://github.com/zerocracy/judges-action/pull/3424) | Exercise quality-of-service metrics and rate decisions over GitHub HTTP | **merged** |
 | [#3423](https://github.com/zerocracy/judges-action/pull/3423) | Exercise GitHub event collection over HTTP and respect the configured release endpoint | open |
 | [#3422](https://github.com/zerocracy/judges-action/pull/3422) | Exercise terrain metrics and GitHub quota handling over HTTP | open |
 | [#3421](https://github.com/zerocracy/judges-action/pull/3421) | Exercise merged pull request decisions through the GitHub HTTP interface | **merged** |
@@ -489,8 +489,8 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#1740](https://github.com/zerocracy/pages-action/issues/1740) | Vitals chart tooltips round distinct nonzero changes to zero | closed |
 | [#1739](https://github.com/zerocracy/pages-action/pull/1739) | #1738 Warn about large Vitals downloads using each exported file size | open |
 | [#1738](https://github.com/zerocracy/pages-action/issues/1738) | Vitals checks the binary Factbase size when warning about large XML and HTML downloads | open |
-| [#1737](https://github.com/zerocracy/pages-action/pull/1737) | #1736 Identify local Vitals builds without a release link | open |
-| [#1736](https://github.com/zerocracy/pages-action/issues/1736) | The default local Vitals build links its version to a nonexistent release | open |
+| [#1737](https://github.com/zerocracy/pages-action/pull/1737) | #1736 Identify local Vitals builds without a release link | **merged** |
+| [#1736](https://github.com/zerocracy/pages-action/issues/1736) | The default local Vitals build links its version to a nonexistent release | closed |
 | [#1735](https://github.com/zerocracy/pages-action/pull/1735) | #1734 Wrap long project and repository names in Vitals | **merged** |
 | [#1734](https://github.com/zerocracy/pages-action/issues/1734) | Long project and repository names widen Vitals beyond a phone viewport | closed |
 | [#1733](https://github.com/zerocracy/pages-action/pull/1733) | #1730 Preserve an existing product report when output filenames collide | **merged** |
@@ -1142,8 +1142,8 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#28](https://github.com/zerocracy/pgtk/pull/28) | #26 Validate Liquibase migrations in absolute directories | open |
 | [#27](https://github.com/zerocracy/pgtk/issues/27) | The stash evicts every cached result when three distinct queries exceed a cap of two | open |
 | [#26](https://github.com/zerocracy/pgtk/issues/26) | Liquicheck skips migration files when its directory is an absolute path | open |
-| [#14](https://github.com/zerocracy/pgtk/pull/14) | #13 Validate the selected local backend before preparing PostgreSQL | open |
-| [#13](https://github.com/zerocracy/pgtk/issues/13) | Disabling Docker passes preflight when only Docker is available | open |
+| [#14](https://github.com/zerocracy/pgtk/pull/14) | #13 Validate the selected local backend before preparing PostgreSQL | **merged** |
+| [#13](https://github.com/zerocracy/pgtk/issues/13) | Disabling Docker passes preflight when only Docker is available | closed |
 
 ## yegor256/factbase
 
@@ -1791,8 +1791,8 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#57](https://github.com/zerocracy/words/issues/57) | The earning guide omits the ticket-number branch step for a first pull request | open |
 | [#56](https://github.com/zerocracy/words/pull/56) | #55 Use a branch-name penalty to explain the anger setting | open |
 | [#55](https://github.com/zerocracy/words/issues/55) | The L.A.P. guide describes an anger penalty for lengthy code reviews that the rules do not apply | open |
-| [#54](https://github.com/zerocracy/words/pull/54) | #53 Expose FAQ questions as navigable headings | open |
-| [#53](https://github.com/zerocracy/words/issues/53) | The FAQ questions are missing from heading navigation | open |
+| [#54](https://github.com/zerocracy/words/pull/54) | #53 Expose FAQ questions as navigable headings | **merged** |
+| [#53](https://github.com/zerocracy/words/issues/53) | The FAQ questions are missing from heading navigation | closed |
 | [#52](https://github.com/zerocracy/words/pull/52) | Answer the FAQ about commission on contributor payments | open |
 | [#51](https://github.com/zerocracy/words/pull/51) | #50 Answer the contributor FAQ about oversized tasks and work outside code changes | open |
 | [#50](https://github.com/zerocracy/words/issues/50) | Two planned contributor questions are hidden in the published FAQ | open |
@@ -1857,10 +1857,10 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
 | [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
 | [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
-| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | open |
-| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | open |
-| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | open |
-| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | open |
+| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | **merged** |
+| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | closed |
+| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | **merged** |
+| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | closed |
 | [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | **merged** |
 | [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
 | [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
@@ -2346,6 +2346,12 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#147](https://github.com/jcabi/jcabi-maven-slf4j/pull/147) | #146: forward SLF4J marker calls to the Maven log | open |
+
+## jcabi/jcabi-beanstalk-maven-plugin
+
+| | Title | State |
+| --- | --- | --- |
+| [#133](https://github.com/jcabi/jcabi-beanstalk-maven-plugin/pull/133) | #130: accept WARs with an implicit .ebextensions directory | **merged** |
 
 ## marcelscruz/dev-resources
 

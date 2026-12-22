@@ -2,9 +2,9 @@
   "totals": {
     "generatedAt": "2026-12-22",
     "prsOpened": 1627,
-    "prsMerged": 430,
+    "prsMerged": 437,
     "issuesOpened": 781,
-    "issuesClosed": 163,
+    "issuesClosed": 168,
     "organizations": 49,
     "truncated": true
   },
@@ -8034,8 +8034,8 @@
       "number": 1737,
       "title": "#1736 Identify local Vitals builds without a release link",
       "url": "https://github.com/zerocracy/pages-action/pull/1737",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:47:05Z"
     },
@@ -8064,7 +8064,7 @@
       "number": 1736,
       "title": "The default local Vitals build links its version to a nonexistent release",
       "url": "https://github.com/zerocracy/pages-action/issues/1736",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T03:44:45Z"
@@ -8554,8 +8554,8 @@
       "number": 54,
       "title": "#53 Expose FAQ questions as navigable headings",
       "url": "https://github.com/zerocracy/words/pull/54",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T02:47:59Z"
     },
@@ -8584,7 +8584,7 @@
       "number": 53,
       "title": "The FAQ questions are missing from heading navigation",
       "url": "https://github.com/zerocracy/words/issues/53",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T02:45:46Z"
@@ -8864,8 +8864,8 @@
       "number": 3424,
       "title": "Exercise quality-of-service metrics and rate decisions over GitHub HTTP",
       "url": "https://github.com/zerocracy/judges-action/pull/3424",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T19:54:59Z"
     },
@@ -14604,8 +14604,8 @@
       "number": 98,
       "title": "Print the palette code below each color swatch",
       "url": "https://github.com/zerocracy/brand-book/pull/98",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T15:33:50Z"
     },
@@ -14644,7 +14644,7 @@
       "number": 97,
       "title": "The published Colors page prints “hex” instead of the seven palette codes",
       "url": "https://github.com/zerocracy/brand-book/issues/97",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T15:27:30Z"
@@ -15014,8 +15014,8 @@
       "number": 96,
       "title": "#95: Retry the Molot font download after an empty response",
       "url": "https://github.com/zerocracy/brand-book/pull/96",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T04:27:37Z"
     },
@@ -15024,7 +15024,7 @@
       "number": 95,
       "title": "An empty successful font download is cached and prevents retry",
       "url": "https://github.com/zerocracy/brand-book/issues/95",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:27:27Z"
@@ -15864,8 +15864,8 @@
       "number": 14,
       "title": "#13 Validate the selected local backend before preparing PostgreSQL",
       "url": "https://github.com/zerocracy/pgtk/pull/14",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:29:52Z"
     },
@@ -16304,7 +16304,7 @@
       "number": 13,
       "title": "Disabling Docker passes preflight when only Docker is available",
       "url": "https://github.com/zerocracy/pgtk/issues/13",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:17:42Z"
@@ -16828,6 +16828,16 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:10:20Z"
+    },
+    {
+      "repo": "jcabi/jcabi-beanstalk-maven-plugin",
+      "number": 133,
+      "title": "#130: accept WARs with an implicit .ebextensions directory",
+      "url": "https://github.com/jcabi/jcabi-beanstalk-maven-plugin/pull/133",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T14:09:30Z"
     },
     {
       "repo": "objectionary/eo-lsp-server",
