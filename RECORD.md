@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -2094,15 +2094,6 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#23](https://github.com/EazyHood/DealRift/pull/23) | Añadir biblioteca persistente, alertas de precio y asistente de compra | **merged** |
 | [#22](https://github.com/EazyHood/DealRift/pull/22) | fix: make Windows executable downloads visible | **merged** |
 
-## jcabi/jcabi-github
-
-| | Title | State |
-| --- | --- | --- |
-| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
-| [#2039](https://github.com/jcabi/jcabi-github/pull/2039) | #1664: return independent repository creation settings | open |
-| [#2038](https://github.com/jcabi/jcabi-github/pull/2038) | #1117: document redirects for default and custom requests | open |
-| [#2037](https://github.com/jcabi/jcabi-github/pull/2037) | #1092: show how to reuse a cached response with an ETag | open |
-
 ## ScrollPrize/villa
 
 | | Title | State |
@@ -2155,6 +2146,14 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#168](https://github.com/objectionary/jucs/pull/168) | #89: Report fixture expectations in the correct assertion order | **merged** |
 | [#167](https://github.com/objectionary/jucs/pull/167) | #142: Traverse directories before applying resource globs | **merged** |
 
+## jcabi/jcabi-github
+
+| | Title | State |
+| --- | --- | --- |
+| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
+| [#2039](https://github.com/jcabi/jcabi-github/pull/2039) | #1664: return independent repository creation settings | open |
+| [#2038](https://github.com/jcabi/jcabi-github/pull/2038) | #1117: document redirects for default and custom requests | open |
+
 ## jcabi/jcabi-manifests
 
 | | Title | State |
@@ -2178,6 +2177,13 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | [#18820](https://github.com/datahub-project/datahub/issues/18820) | testIntegrationBatch1 segfaults on master after tests pass; exit 139 is reported as a test failure | open |
 | [#18819](https://github.com/datahub-project/datahub/issues/18819) | Three sources disagree on whether Python 3.12 is supported; python_requires has no upper bound so new Pythons fail opaquely | open |
 | [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
+
+## codepacct/codepact-action
+
+| | Title | State |
+| --- | --- | --- |
+| [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | open |
+| [#106](https://github.com/codepacct/codepact-action/pull/106) | test: verify write-baseline preserves existing files on retry | open |
 
 ## zerocracy/.github
 
@@ -2340,12 +2346,6 @@ Generated automatically on 2026-12-22. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#1833](https://github.com/objectionary/lints/pull/1833) | #1831: keep shared objects outside repeatedly applied formations | **merged** |
-
-## jcabi/jcabi-maven-slf4j
-
-| | Title | State |
-| --- | --- | --- |
-| [#147](https://github.com/jcabi/jcabi-maven-slf4j/pull/147) | #146: forward SLF4J marker calls to the Maven log | open |
 
 ## jcabi/jcabi-beanstalk-maven-plugin
 
