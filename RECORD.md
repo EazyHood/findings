@@ -8,6 +8,8 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3587](https://github.com/zerocracy/judges-action/pull/3587) | #3586 Exercise the configured triage cutoff on both sides of the boundary | open |
+| [#3586](https://github.com/zerocracy/judges-action/issues/3586) | The configurable triage threshold test passes without searching for issues | open |
 | [#3584](https://github.com/zerocracy/judges-action/pull/3584) | #3583 Keep build measurements when a recovery page lacks a completion time | open |
 | [#3583](https://github.com/zerocracy/judges-action/issues/3583) | An undated success on a later page aborts the build quality sample | open |
 | [#3582](https://github.com/zerocracy/judges-action/pull/3582) | #3581 Use the configured scan time for an undated issue closure | open |
@@ -936,6 +938,8 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#236](https://github.com/zerocracy/pgtk/pull/236) | #235 Honor the Docker mode from Rake arguments before resetting PostgreSQL | open |
+| [#235](https://github.com/zerocracy/pgtk/issues/235) | PgsqlTask ignores the Docker backend requested through a Rake argument | open |
 | [#233](https://github.com/zerocracy/pgtk/pull/233) | #232 Track the altered table after IF EXISTS in Stash | open |
 | [#232](https://github.com/zerocracy/pgtk/issues/232) | An ALTER TABLE IF EXISTS leaves SELECT * cached with the old columns | open |
 | [#231](https://github.com/zerocracy/pgtk/pull/231) | #230 Reuse the result of a foreground read after a cache invalidation | open |
@@ -1107,8 +1111,8 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#64](https://github.com/zerocracy/pgtk/issues/64) | Retry replaces deterministic SELECT errors with Exhausted after repeating the query | open |
 | [#63](https://github.com/zerocracy/pgtk/pull/63) | #62 Backport PostgreSQL connection URL parsing for the Zerocracy fork | open |
 | [#62](https://github.com/zerocracy/pgtk/issues/62) | Backport PostgreSQL URL component parsing from upstream PGTK | open |
-| [#61](https://github.com/zerocracy/pgtk/pull/61) | #60 Invalidate cached reads across PostgreSQL partition hierarchies | open |
-| [#60](https://github.com/zerocracy/pgtk/issues/60) | A write to a partition leaves cached reads of its parent stale | open |
+| [#61](https://github.com/zerocracy/pgtk/pull/61) | #60 Invalidate cached reads across PostgreSQL partition hierarchies | **merged** |
+| [#60](https://github.com/zerocracy/pgtk/issues/60) | A write to a partition leaves cached reads of its parent stale | closed |
 | [#59](https://github.com/zerocracy/pgtk/pull/59) | #58 Support standalone PostgreSQL TABLE reads in the query cache | open |
 | [#58](https://github.com/zerocracy/pgtk/issues/58) | Stash rejects a PostgreSQL TABLE read on an existing table | open |
 | [#57](https://github.com/zerocracy/pgtk/pull/57) | #56 Require a whole number of query retry attempts | open |
@@ -1547,6 +1551,8 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1503](https://github.com/yegor256/judges/pull/1503) | #1502 Keep local HTML checks independent of W3C temporary redirects | open |
+| [#1502](https://github.com/yegor256/judges/issues/1502) | A repeated HTTP 307 from the W3C validator breaks the HTML report test | open |
 | [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | open |
 | [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | open |
 | [#1495](https://github.com/yegor256/judges/pull/1495) | #1494 Report empty property lists before appending YAML facts | open |
@@ -1626,6 +1632,8 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#290](https://github.com/zerocracy/zerocracy-mcp-server/pull/290) | #289 Check the token received by FakeBaza on consecutive GET and PUT requests | open |
+| [#289](https://github.com/zerocracy/zerocracy-mcp-server/issues/289) | Baza tests pass even if the client omits the Zerocracy token on every request | open |
 | [#284](https://github.com/zerocracy/zerocracy-mcp-server/pull/284) | #283 Preserve the distinction between damaged and valid UTF-8 in product names | open |
 | [#283](https://github.com/zerocracy/zerocracy-mcp-server/issues/283) | Two different product records become the same resource when a UTF-8 sequence is truncated | open |
 | [#282](https://github.com/zerocracy/zerocracy-mcp-server/pull/282) | #281 Identify Baza requests whose response body fails to load | open |
@@ -1742,39 +1750,6 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#48](https://github.com/zerocracy/sales-deck/pull/48) | Refresh shared logo and palette before building the pitch PDFs | **merged** |
 | [#46](https://github.com/zerocracy/sales-deck/pull/46) | Remove both generated PDFs during make clean | **merged** |
 
-## objectionary/eo-lsp-server
-
-| | Title | State |
-| --- | --- | --- |
-| [#584](https://github.com/objectionary/eo-lsp-server/pull/584) | #472: recognize compact and throwing test attribute markers | open |
-| [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | **merged** |
-| [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | **merged** |
-| [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | **merged** |
-| [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | **merged** |
-| [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | **merged** |
-| [#576](https://github.com/objectionary/eo-lsp-server/pull/576) | #466: parse the program header and all top-level objects | **merged** |
-| [#575](https://github.com/objectionary/eo-lsp-server/pull/575) | #458: split multiline semantic tokens at line boundaries | **merged** |
-| [#574](https://github.com/objectionary/eo-lsp-server/pull/574) | #454: remove compatibility assertions that do not exercise the server | **merged** |
-| [#551](https://github.com/objectionary/eo-lsp-server/pull/551) | Track text blocks even when the opener indentation is invalid | **merged** |
-| [#550](https://github.com/objectionary/eo-lsp-server/pull/550) | Report trailing whitespace in source and text-block lines | **merged** |
-| [#549](https://github.com/objectionary/eo-lsp-server/pull/549) | Accept one trailing blank line after the top-level object | **merged** |
-| [#548](https://github.com/objectionary/eo-lsp-server/pull/548) | Read CRLF source lines without including the terminator | **merged** |
-| [#547](https://github.com/objectionary/eo-lsp-server/pull/547) | Emit the final source token once when no newline follows | **merged** |
-| [#546](https://github.com/objectionary/eo-lsp-server/pull/546) | Discard diagnostics computed with superseded settings | **merged** |
-| [#545](https://github.com/objectionary/eo-lsp-server/pull/545) | Clear diagnostics when a document closes | **merged** |
-| [#544](https://github.com/objectionary/eo-lsp-server/pull/544) | Recover diagnostics after a configuration request fails | **merged** |
-| [#543](https://github.com/objectionary/eo-lsp-server/pull/543) | Map the current PHI token for semantic highlighting | **merged** |
-| [#542](https://github.com/objectionary/eo-lsp-server/pull/542) | Negotiate semantic token registration with client capabilities | **merged** |
-| [#541](https://github.com/objectionary/eo-lsp-server/pull/541) | Extract symbol names from their declaration tokens | **merged** |
-| [#540](https://github.com/objectionary/eo-lsp-server/pull/540) | Keep descendants of nested document symbols | **merged** |
-| [#539](https://github.com/objectionary/eo-lsp-server/pull/539) | Publish lexer recognition errors as diagnostics | **merged** |
-| [#538](https://github.com/objectionary/eo-lsp-server/pull/538) | Fall back to the default for invalid diagnostic limits | **merged** |
-| [#537](https://github.com/objectionary/eo-lsp-server/pull/537) | Retry grammar token loading after a failed read | **merged** |
-| [#510](https://github.com/objectionary/eo-lsp-server/issues/510) | A delayed configuration response overwrites diagnostics computed with newer settings | closed |
-| [#509](https://github.com/objectionary/eo-lsp-server/issues/509) | Document symbol names come from string contents and truncate valid Unicode identifiers | closed |
-| [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
-| [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
-
 ## zerocracy/words
 
 | | Title | State |
@@ -1807,6 +1782,69 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
 | [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
 
+## objectionary/eo-lsp-server
+
+| | Title | State |
+| --- | --- | --- |
+| [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | **merged** |
+| [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | **merged** |
+| [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | **merged** |
+| [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | **merged** |
+| [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | **merged** |
+| [#576](https://github.com/objectionary/eo-lsp-server/pull/576) | #466: parse the program header and all top-level objects | **merged** |
+| [#575](https://github.com/objectionary/eo-lsp-server/pull/575) | #458: split multiline semantic tokens at line boundaries | **merged** |
+| [#574](https://github.com/objectionary/eo-lsp-server/pull/574) | #454: remove compatibility assertions that do not exercise the server | **merged** |
+| [#551](https://github.com/objectionary/eo-lsp-server/pull/551) | Track text blocks even when the opener indentation is invalid | **merged** |
+| [#550](https://github.com/objectionary/eo-lsp-server/pull/550) | Report trailing whitespace in source and text-block lines | **merged** |
+| [#549](https://github.com/objectionary/eo-lsp-server/pull/549) | Accept one trailing blank line after the top-level object | **merged** |
+| [#548](https://github.com/objectionary/eo-lsp-server/pull/548) | Read CRLF source lines without including the terminator | **merged** |
+| [#547](https://github.com/objectionary/eo-lsp-server/pull/547) | Emit the final source token once when no newline follows | **merged** |
+| [#546](https://github.com/objectionary/eo-lsp-server/pull/546) | Discard diagnostics computed with superseded settings | **merged** |
+| [#545](https://github.com/objectionary/eo-lsp-server/pull/545) | Clear diagnostics when a document closes | **merged** |
+| [#544](https://github.com/objectionary/eo-lsp-server/pull/544) | Recover diagnostics after a configuration request fails | **merged** |
+| [#543](https://github.com/objectionary/eo-lsp-server/pull/543) | Map the current PHI token for semantic highlighting | **merged** |
+| [#542](https://github.com/objectionary/eo-lsp-server/pull/542) | Negotiate semantic token registration with client capabilities | **merged** |
+| [#541](https://github.com/objectionary/eo-lsp-server/pull/541) | Extract symbol names from their declaration tokens | **merged** |
+| [#540](https://github.com/objectionary/eo-lsp-server/pull/540) | Keep descendants of nested document symbols | **merged** |
+| [#539](https://github.com/objectionary/eo-lsp-server/pull/539) | Publish lexer recognition errors as diagnostics | **merged** |
+| [#538](https://github.com/objectionary/eo-lsp-server/pull/538) | Fall back to the default for invalid diagnostic limits | **merged** |
+| [#537](https://github.com/objectionary/eo-lsp-server/pull/537) | Retry grammar token loading after a failed read | **merged** |
+| [#510](https://github.com/objectionary/eo-lsp-server/issues/510) | A delayed configuration response overwrites diagnostics computed with newer settings | closed |
+| [#509](https://github.com/objectionary/eo-lsp-server/issues/509) | Document symbol names come from string contents and truncate valid Unicode identifiers | closed |
+| [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
+| [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
+
+## zerocracy/brand-book
+
+| | Title | State |
+| --- | --- | --- |
+| [#118](https://github.com/zerocracy/brand-book/pull/118) | #117 Preserve the cached logo and palette on empty downloads | open |
+| [#117](https://github.com/zerocracy/brand-book/issues/117) | An empty response replaces the cached logo or palette even when Make reports success | open |
+| [#116](https://github.com/zerocracy/brand-book/pull/116) | #115 Document the four missing neutral colors and the page background | open |
+| [#115](https://github.com/zerocracy/brand-book/issues/115) | The Colors page leaves out the background used throughout the brand book | open |
+| [#114](https://github.com/zerocracy/brand-book/pull/114) | #113 Convert CSS shorthand and full palette colors to six-digit HTML values | open |
+| [#113](https://github.com/zerocracy/brand-book/issues/113) | The palette converter turns valid CSS shorthand into a three-digit xcolor HTML value | open |
+| [#112](https://github.com/zerocracy/brand-book/pull/112) | #111 Restrict cleanup to generated brand book files | open |
+| [#111](https://github.com/zerocracy/brand-book/issues/111) | Running make clean removes local fonts, archives and IDE settings | open |
+| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
+| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
+| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
+| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
+| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
+| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
+| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
+| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
+| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
+| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
+| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | **merged** |
+| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | closed |
+| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | **merged** |
+| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | closed |
+| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | **merged** |
+| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
+| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
+| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
+
 ## zerocracy/swarm-template
 
 | | Title | State |
@@ -1836,35 +1874,6 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#346](https://github.com/zerocracy/swarm-template/pull/346) | Check .bash scripts in the Bashate workflow | open |
 | [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
 | [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | **merged** |
-
-## zerocracy/brand-book
-
-| | Title | State |
-| --- | --- | --- |
-| [#116](https://github.com/zerocracy/brand-book/pull/116) | #115 Document the four missing neutral colors and the page background | open |
-| [#115](https://github.com/zerocracy/brand-book/issues/115) | The Colors page leaves out the background used throughout the brand book | open |
-| [#114](https://github.com/zerocracy/brand-book/pull/114) | #113 Convert CSS shorthand and full palette colors to six-digit HTML values | open |
-| [#113](https://github.com/zerocracy/brand-book/issues/113) | The palette converter turns valid CSS shorthand into a three-digit xcolor HTML value | open |
-| [#112](https://github.com/zerocracy/brand-book/pull/112) | #111 Restrict cleanup to generated brand book files | open |
-| [#111](https://github.com/zerocracy/brand-book/issues/111) | Running make clean removes local fonts, archives and IDE settings | open |
-| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
-| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
-| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
-| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
-| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
-| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
-| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
-| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
-| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
-| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
-| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | **merged** |
-| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | closed |
-| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | **merged** |
-| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | closed |
-| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | **merged** |
-| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
-| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
-| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
 
 ## tenstorrent/tt-metal
 
@@ -1977,20 +1986,6 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#144](https://github.com/APN-Network/bugs/issues/144) | Public bug page uses bug@apn.tech while reward docs use bugs@apn.tech | closed |
 | [#143](https://github.com/APN-Network/bugs/issues/143) | README tells testers to sign in even though APN advertises no signup/no email | open |
 
-## objectionary/eo-graphs
-
-| | Title | State |
-| --- | --- | --- |
-| [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | open |
-| [#133](https://github.com/objectionary/eo-graphs/pull/133) | #41: spell Ford-Fulkerson consistently in Java and C++ | open |
-| [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
-| [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
-| [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
-| [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
-| [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
-| [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
-| [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
-
 ## objectionary/eolang.sty
 
 | | Title | State |
@@ -2005,17 +2000,18 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#216](https://github.com/objectionary/eolang.sty/pull/216) | Run each CTAN pre-action test once | **merged** |
 | [#215](https://github.com/objectionary/eolang.sty/pull/215) | Fail when the rewritten output cannot be saved | **merged** |
 
-## objectionary/jeo-maven-plugin
+## objectionary/eo-graphs
 
 | | Title | State |
 | --- | --- | --- |
-| [#2093](https://github.com/objectionary/jeo-maven-plugin/pull/2093) | #1604: Allow a fixed timestamp for reproducible XMIR disassembly | **merged** |
-| [#2077](https://github.com/objectionary/jeo-maven-plugin/pull/2077) | #716: document the XMIR method body and opcode layout | open |
-| [#2076](https://github.com/objectionary/jeo-maven-plugin/pull/2076) | #1625: exercise format listing overrides and invalid properties | open |
-| [#2075](https://github.com/objectionary/jeo-maven-plugin/pull/2075) | #1627: remove the unused stack-size property from Maven projects | **merged** |
-| [#2074](https://github.com/objectionary/jeo-maven-plugin/pull/2074) | #1619: name URL encoder and decoder while retaining the original API | open |
-| [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | **merged** |
-| [#1912](https://github.com/objectionary/jeo-maven-plugin/pull/1912) | #1873: preserve literal plus and percent signs in JVM names | **merged** |
+| [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | open |
+| [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
+| [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
+| [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
+| [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
+| [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
+| [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
+| [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
 
 ## jcabi/jcabi-xml
 
@@ -2040,6 +2036,17 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#1481](https://github.com/objectionary/eoc/pull/1481) | #1244: keep progress output out of redirected stdout | **merged** |
 | [#1480](https://github.com/objectionary/eoc/issues/1480) | generate_comments uses an OpenAI base URL without /v1 by default | closed |
 | [#1479](https://github.com/objectionary/eoc/pull/1479) | #1417: cache parser availability checks per process | **merged** |
+
+## objectionary/jeo-maven-plugin
+
+| | Title | State |
+| --- | --- | --- |
+| [#2093](https://github.com/objectionary/jeo-maven-plugin/pull/2093) | #1604: Allow a fixed timestamp for reproducible XMIR disassembly | **merged** |
+| [#2077](https://github.com/objectionary/jeo-maven-plugin/pull/2077) | #716: document the XMIR method body and opcode layout | open |
+| [#2076](https://github.com/objectionary/jeo-maven-plugin/pull/2076) | #1625: exercise format listing overrides and invalid properties | open |
+| [#2075](https://github.com/objectionary/jeo-maven-plugin/pull/2075) | #1627: remove the unused stack-size property from Maven projects | **merged** |
+| [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | **merged** |
+| [#1912](https://github.com/objectionary/jeo-maven-plugin/pull/1912) | #1873: preserve literal plus and percent signs in JVM names | **merged** |
 
 ## jcabi/jcabi-urn
 

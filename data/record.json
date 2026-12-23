@@ -1,14 +1,114 @@
 {
   "totals": {
     "generatedAt": "2026-12-23",
-    "prsOpened": 1631,
-    "prsMerged": 440,
-    "issuesOpened": 781,
-    "issuesClosed": 168,
+    "prsOpened": 1636,
+    "prsMerged": 441,
+    "issuesOpened": 786,
+    "issuesClosed": 169,
     "organizations": 50,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "yegor256/judges",
+      "number": 1503,
+      "title": "#1502 Keep local HTML checks independent of W3C temporary redirects",
+      "url": "https://github.com/yegor256/judges/pull/1503",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T19:35:46Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1502,
+      "title": "A repeated HTTP 307 from the W3C validator breaks the HTML report test",
+      "url": "https://github.com/yegor256/judges/issues/1502",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-23T19:35:20Z"
+    },
+    {
+      "repo": "zerocracy/brand-book",
+      "number": 118,
+      "title": "#117 Preserve the cached logo and palette on empty downloads",
+      "url": "https://github.com/zerocracy/brand-book/pull/118",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T19:26:20Z"
+    },
+    {
+      "repo": "zerocracy/brand-book",
+      "number": 117,
+      "title": "An empty response replaces the cached logo or palette even when Make reports success",
+      "url": "https://github.com/zerocracy/brand-book/issues/117",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-23T19:25:53Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3587,
+      "title": "#3586 Exercise the configured triage cutoff on both sides of the boundary",
+      "url": "https://github.com/zerocracy/judges-action/pull/3587",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T19:22:21Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3586,
+      "title": "The configurable triage threshold test passes without searching for issues",
+      "url": "https://github.com/zerocracy/judges-action/issues/3586",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-23T19:21:53Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 290,
+      "title": "#289 Check the token received by FakeBaza on consecutive GET and PUT requests",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/290",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T14:21:48Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 289,
+      "title": "Baza tests pass even if the client omits the Zerocracy token on every request",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/289",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-23T14:21:31Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 236,
+      "title": "#235 Honor the Docker mode from Rake arguments before resetting PostgreSQL",
+      "url": "https://github.com/zerocracy/pgtk/pull/236",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T14:21:19Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 235,
+      "title": "PgsqlTask ignores the Docker backend requested through a Rake argument",
+      "url": "https://github.com/zerocracy/pgtk/issues/235",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-23T14:21:01Z"
+    },
     {
       "repo": "codepacct/codepact-conventions",
       "number": 104,
@@ -10744,8 +10844,8 @@
       "number": 61,
       "title": "#60 Invalidate cached reads across PostgreSQL partition hierarchies",
       "url": "https://github.com/zerocracy/pgtk/pull/61",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T21:08:04Z"
     },
@@ -10754,7 +10854,7 @@
       "number": 60,
       "title": "A write to a partition leaves cached reads of its parent stale",
       "url": "https://github.com/zerocracy/pgtk/issues/60",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-07T21:07:53Z"
@@ -16780,26 +16880,6 @@
       "createdAt": "2026-11-26T14:15:40Z"
     },
     {
-      "repo": "objectionary/eo-graphs",
-      "number": 133,
-      "title": "#41: spell Ford-Fulkerson consistently in Java and C++",
-      "url": "https://github.com/objectionary/eo-graphs/pull/133",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T14:15:33Z"
-    },
-    {
-      "repo": "objectionary/eo-lsp-server",
-      "number": 584,
-      "title": "#472: recognize compact and throwing test attribute markers",
-      "url": "https://github.com/objectionary/eo-lsp-server/pull/584",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T14:15:21Z"
-    },
-    {
       "repo": "objectionary/eo-lsp-server",
       "number": 583,
       "title": "#471: recognize auto-named body bindings and their handles",
@@ -16818,16 +16898,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:14:56Z"
-    },
-    {
-      "repo": "objectionary/jeo-maven-plugin",
-      "number": 2074,
-      "title": "#1619: name URL encoder and decoder while retaining the original API",
-      "url": "https://github.com/objectionary/jeo-maven-plugin/pull/2074",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T14:14:42Z"
     },
     {
       "repo": "objectionary/jeo-maven-plugin",
