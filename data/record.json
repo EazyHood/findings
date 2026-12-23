@@ -1,8 +1,8 @@
 {
   "totals": {
     "generatedAt": "2026-12-23",
-    "prsOpened": 1629,
-    "prsMerged": 437,
+    "prsOpened": 1631,
+    "prsMerged": 440,
     "issuesOpened": 781,
     "issuesClosed": 168,
     "organizations": 50,
@@ -10,12 +10,32 @@
   },
   "items": [
     {
+      "repo": "codepacct/codepact-conventions",
+      "number": 104,
+      "title": "test: compare CLI findings for CRLF and LF configs",
+      "url": "https://github.com/codepacct/codepact-conventions/pull/104",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T13:46:27Z"
+    },
+    {
+      "repo": "codepacct/codepact-action",
+      "number": 120,
+      "title": "test: cover reserved characters in one workflow annotation",
+      "url": "https://github.com/codepacct/codepact-action/pull/120",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-23T13:46:26Z"
+    },
+    {
       "repo": "codepacct/codepact-action",
       "number": 107,
       "title": "test: check the input name and original value in boolean errors",
       "url": "https://github.com/codepacct/codepact-action/pull/107",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-23T02:30:28Z"
     },
@@ -24,8 +44,8 @@
       "number": 106,
       "title": "test: verify write-baseline preserves existing files on retry",
       "url": "https://github.com/codepacct/codepact-action/pull/106",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-23T02:30:28Z"
     },
@@ -11384,8 +11404,8 @@
       "number": 39,
       "title": "Query the application table in the README examples",
       "url": "https://github.com/zerocracy/pgtk/pull/39",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:53:27Z"
     },
@@ -16818,16 +16838,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:14:30Z"
-    },
-    {
-      "repo": "jcabi/jcabi-github",
-      "number": 2038,
-      "title": "#1117: document redirects for default and custom requests",
-      "url": "https://github.com/jcabi/jcabi-github/pull/2038",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T14:14:14Z"
     },
     {
       "repo": "jcabi/jcabi-beanstalk-maven-plugin",

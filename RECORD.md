@@ -1129,7 +1129,7 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#42](https://github.com/zerocracy/pgtk/pull/42) | Invalidate cached child rows after foreign key SET actions | open |
 | [#41](https://github.com/zerocracy/pgtk/pull/41) | Detect repeated Liquibase changeSet identifiers within a changelog | open |
 | [#40](https://github.com/zerocracy/pgtk/pull/40) | Return the same started PostgreSQL pool from the Minitest helper | open |
-| [#39](https://github.com/zerocracy/pgtk/pull/39) | Query the application table in the README examples | open |
+| [#39](https://github.com/zerocracy/pgtk/pull/39) | Query the application table in the README examples | **merged** |
 | [#38](https://github.com/zerocracy/pgtk/pull/38) | #37 Check every executable used by the local PostgreSQL task | open |
 | [#37](https://github.com/zerocracy/pgtk/issues/37) | PgsqlTask selects a partial PostgreSQL installation in automatic mode | open |
 | [#35](https://github.com/zerocracy/pgtk/pull/35) | #34 Forward Rake arguments to task configuration blocks | open |
@@ -2130,6 +2130,14 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#132](https://github.com/jcabi/jcabi-immutable/issues/132) | Collection equality and hashing violate List, Set and Map contracts | open |
 | [#131](https://github.com/jcabi/jcabi-immutable/issues/131) | toArray(T[]) returns Object[] unless the supplied array has exactly the collection size | closed |
 
+## codepacct/codepact-action
+
+| | Title | State |
+| --- | --- | --- |
+| [#120](https://github.com/codepacct/codepact-action/pull/120) | test: cover reserved characters in one workflow annotation | open |
+| [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | **merged** |
+| [#106](https://github.com/codepacct/codepact-action/pull/106) | test: verify write-baseline preserves existing files on retry | **merged** |
+
 ## EazyHood/AppCloner
 
 | | Title | State |
@@ -2145,14 +2153,6 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#171](https://github.com/objectionary/jucs/pull/171) | #114: cover fixture discovery inside a directory containing a dot | **merged** |
 | [#168](https://github.com/objectionary/jucs/pull/168) | #89: Report fixture expectations in the correct assertion order | **merged** |
 | [#167](https://github.com/objectionary/jucs/pull/167) | #142: Traverse directories before applying resource globs | **merged** |
-
-## jcabi/jcabi-github
-
-| | Title | State |
-| --- | --- | --- |
-| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
-| [#2039](https://github.com/jcabi/jcabi-github/pull/2039) | #1664: return independent repository creation settings | open |
-| [#2038](https://github.com/jcabi/jcabi-github/pull/2038) | #1117: document redirects for default and custom requests | open |
 
 ## jcabi/jcabi-manifests
 
@@ -2178,13 +2178,6 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | [#18819](https://github.com/datahub-project/datahub/issues/18819) | Three sources disagree on whether Python 3.12 is supported; python_requires has no upper bound so new Pythons fail opaquely | open |
 | [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
 
-## codepacct/codepact-action
-
-| | Title | State |
-| --- | --- | --- |
-| [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | open |
-| [#106](https://github.com/codepacct/codepact-action/pull/106) | test: verify write-baseline preserves existing files on retry | open |
-
 ## zerocracy/.github
 
 | | Title | State |
@@ -2198,6 +2191,13 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#298](https://github.com/objectionary/reo/pull/298) | #270: embed snapshot templates for library consumers | **merged** |
 | [#297](https://github.com/objectionary/reo/pull/297) | #268: pin the PDD and XML checker action revisions | **merged** |
+
+## jcabi/jcabi-github
+
+| | Title | State |
+| --- | --- | --- |
+| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
+| [#2039](https://github.com/jcabi/jcabi-github/pull/2039) | #1664: return independent repository creation settings | open |
 
 ## objectionary/wpa
 
@@ -2226,6 +2226,12 @@ Generated automatically on 2026-12-23. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
 | [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
+
+## codepacct/codepact-conventions
+
+| | Title | State |
+| --- | --- | --- |
+| [#104](https://github.com/codepacct/codepact-conventions/pull/104) | test: compare CLI findings for CRLF and LF configs | open |
 
 ## bugcrowd/adama
 
