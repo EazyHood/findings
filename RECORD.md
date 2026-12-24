@@ -2141,7 +2141,7 @@ Generated automatically on 2026-12-24. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#120](https://github.com/codepacct/codepact-action/pull/120) | test: cover reserved characters in one workflow annotation | open |
+| [#120](https://github.com/codepacct/codepact-action/pull/120) | test: cover reserved characters in one workflow annotation | **merged** |
 | [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | **merged** |
 | [#106](https://github.com/codepacct/codepact-action/pull/106) | test: verify write-baseline preserves existing files on retry | **merged** |
 
@@ -2238,7 +2238,7 @@ Generated automatically on 2026-12-24. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#104](https://github.com/codepacct/codepact-conventions/pull/104) | test: compare CLI findings for CRLF and LF configs | open |
+| [#104](https://github.com/codepacct/codepact-conventions/pull/104) | test: compare CLI findings for CRLF and LF configs | **merged** |
 
 ## bugcrowd/adama
 

@@ -2,7 +2,7 @@
   "totals": {
     "generatedAt": "2026-12-24",
     "prsOpened": 1636,
-    "prsMerged": 441,
+    "prsMerged": 443,
     "issuesOpened": 786,
     "issuesClosed": 169,
     "organizations": 50,
@@ -114,8 +114,8 @@
       "number": 104,
       "title": "test: compare CLI findings for CRLF and LF configs",
       "url": "https://github.com/codepacct/codepact-conventions/pull/104",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-23T13:46:27Z"
     },
@@ -124,8 +124,8 @@
       "number": 120,
       "title": "test: cover reserved characters in one workflow annotation",
       "url": "https://github.com/codepacct/codepact-action/pull/120",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-23T13:46:26Z"
     },
