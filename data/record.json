@@ -1,14 +1,74 @@
 {
   "totals": {
-    "generatedAt": "2026-12-24",
-    "prsOpened": 1636,
-    "prsMerged": 443,
-    "issuesOpened": 786,
+    "generatedAt": "2026-12-25",
+    "prsOpened": 1639,
+    "prsMerged": 447,
+    "issuesOpened": 789,
     "issuesClosed": 169,
     "organizations": 50,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 238,
+      "title": "#237 Stop PostgreSQL only in the process that started it",
+      "url": "https://github.com/zerocracy/pgtk/pull/238",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-25T01:53:35Z"
+    },
+    {
+      "repo": "zerocracy/pgtk",
+      "number": 237,
+      "title": "A forked Rake worker stops its parent’s PostgreSQL server on exit",
+      "url": "https://github.com/zerocracy/pgtk/issues/237",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-25T01:53:19Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 293,
+      "title": "#292 Run the Rultor build on Node 24",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/293",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-25T01:53:00Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 292,
+      "title": "Rultor installs Node 18 and stops at the Jest configuration during merges",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/292",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-25T01:52:41Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2220,
+      "title": "#2219 Check writes against stored properties when a query adds aliases",
+      "url": "https://github.com/yegor256/factbase/pull/2220",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-25T01:52:24Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2219,
+      "title": "A query alias counts as a stored property when Rules checks a write",
+      "url": "https://github.com/yegor256/factbase/issues/2219",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-25T01:52:07Z"
+    },
     {
       "repo": "yegor256/judges",
       "number": 1503,
@@ -16850,34 +16910,14 @@
       "createdAt": "2026-11-26T14:16:05Z"
     },
     {
-      "repo": "jcabi/jcabi-github",
-      "number": 2039,
-      "title": "#1664: return independent repository creation settings",
-      "url": "https://github.com/jcabi/jcabi-github/pull/2039",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T14:15:55Z"
-    },
-    {
       "repo": "objectionary/eo-graphs",
       "number": 134,
       "title": "#80: select Prim edges across the full int weight range",
       "url": "https://github.com/objectionary/eo-graphs/pull/134",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:15:47Z"
-    },
-    {
-      "repo": "objectionary/jeo-maven-plugin",
-      "number": 2076,
-      "title": "#1625: exercise format listing overrides and invalid properties",
-      "url": "https://github.com/objectionary/jeo-maven-plugin/pull/2076",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T14:15:40Z"
     },
     {
       "repo": "objectionary/eo-lsp-server",
@@ -17430,6 +17470,16 @@
       "createdAt": "2026-11-12T16:59:08Z"
     },
     {
+      "repo": "objectionary/eo-graphs",
+      "number": 117,
+      "title": "Normalize sparse vertex labels in Java spanning trees",
+      "url": "https://github.com/objectionary/eo-graphs/pull/117",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:58:55Z"
+    },
+    {
       "repo": "objectionary/eo-lsp-server",
       "number": 543,
       "title": "Map the current PHI token for semantic highlighting",
@@ -17528,6 +17578,26 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T16:55:03Z"
+    },
+    {
+      "repo": "objectionary/eo-graphs",
+      "number": 112,
+      "title": "Report an unrepresentable Prim spanning-tree weight",
+      "url": "https://github.com/objectionary/eo-graphs/pull/112",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:54:32Z"
+    },
+    {
+      "repo": "objectionary/eo-graphs",
+      "number": 111,
+      "title": "Compare Kruskal edge weights without subtraction overflow",
+      "url": "https://github.com/objectionary/eo-graphs/pull/111",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:54:21Z"
     },
     {
       "repo": "objectionary/eo-graphs",
