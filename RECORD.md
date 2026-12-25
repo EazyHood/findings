@@ -8,6 +8,40 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3623](https://github.com/zerocracy/judges-action/pull/3623) | #3622 Run dry updates on a temporary copy of the existing factbase | open |
+| [#3622](https://github.com/zerocracy/judges-action/issues/3622) | Dry runs fail on an existing read-only factbase | open |
+| [#3621](https://github.com/zerocracy/judges-action/pull/3621) | #3620 Preserve Git reference names in release comparisons and tree lookups | open |
+| [#3620](https://github.com/zerocracy/judges-action/issues/3620) | A hash or literal percent escape in a Git ref can select the wrong tree or drop a release comparison | open |
+| [#3619](https://github.com/zerocracy/judges-action/pull/3619) | #3618 Bound the contributor search before GitHub selects the first page | open |
+| [#3618](https://github.com/zerocracy/judges-action/issues/3618) | Later commits can fill the entire search page for an earlier contributor report | open |
+| [#3617](https://github.com/zerocracy/judges-action/pull/3617) | #3616 Select merged pulls by merge time in all three quality metrics | open |
+| [#3616](https://github.com/zerocracy/judges-action/issues/3616) | A pull merged just before its closure moves three quality metrics into the wrong period | open |
+| [#3615](https://github.com/zerocracy/judges-action/pull/3615) | #3614 Measure the workflow attempt available at the QoS cutoff | open |
+| [#3614](https://github.com/zerocracy/judges-action/issues/3614) | A successful rerun can replace a failed build in a historical QoS window | open |
+| [#3613](https://github.com/zerocracy/judges-action/pull/3613) | #3612 Refresh the diff totals supplied by GitHub during closure conversion | open |
+| [#3612](https://github.com/zerocracy/judges-action/issues/3612) | A converted pull closure can retain the size of an earlier diff | open |
+| [#3611](https://github.com/zerocracy/judges-action/pull/3611) | #3610 Preserve repository staleness when a GitHub user returns | open |
+| [#3610](https://github.com/zerocracy/judges-action/issues/3610) | A returning user can reactivate facts in a repository that is still missing | open |
+| [#3609](https://github.com/zerocracy/judges-action/pull/3609) | #3608 Use the first review at or after opening for both QoS delays | open |
+| [#3608](https://github.com/zerocracy/judges-action/issues/3608) | An inconsistent early review hides the first usable submission from both QoS delays | open |
+| [#3607](https://github.com/zerocracy/judges-action/pull/3607) | #3606 Check the source fork before counting unlinked pull workflows | open |
+| [#3606](https://github.com/zerocracy/judges-action/issues/3606) | An unlinked workflow on another fork can add a failed build to the wrong pull | open |
+| [#3605](https://github.com/zerocracy/judges-action/pull/3605) | #3604 Run all five scans in the multi-repository event pack | open |
+| [#3604](https://github.com/zerocracy/judges-action/issues/3604) | The multi-repository event test runs once despite requesting five scans | open |
+| [#3603](https://github.com/zerocracy/judges-action/pull/3603) | #3602 Verify both live revision IDs before copying pull totals into a review | open |
+| [#3602](https://github.com/zerocracy/judges-action/issues/3602) | An incomplete live revision pair can put unrelated change totals on a review | open |
+| [#3601](https://github.com/zerocracy/judges-action/pull/3601) | #3600 Count each resolved thread ID once across GraphQL pages | open |
+| [#3600](https://github.com/zerocracy/judges-action/issues/3600) | Overlapping GraphQL pages inflate the number of resolved review threads | open |
+| [#3599](https://github.com/zerocracy/judges-action/pull/3599) | #3598 Check the judge budget between missing-issue lookups | open |
+| [#3598](https://github.com/zerocracy/judges-action/issues/3598) | A missing-issue scan keeps requesting GitHub data past the judge’s stopping threshold | open |
+| [#3597](https://github.com/zerocracy/judges-action/pull/3597) | #3596 Check completion and tombstones before deleting a reopened pull’s closure | open |
+| [#3596](https://github.com/zerocracy/judges-action/issues/3596) | Reopening a finished pull deletes its recorded closure before the event guard runs | open |
+| [#3595](https://github.com/zerocracy/judges-action/pull/3595) | #3594 Skip undated label entries before creating an attachment fact | open |
+| [#3594](https://github.com/zerocracy/judges-action/issues/3594) | An undated label event stops the timeline scan before a valid attachment | open |
+| [#3593](https://github.com/zerocracy/judges-action/pull/3593) | #3592 Check the returned ticket identity before restoring a missing actor | open |
+| [#3592](https://github.com/zerocracy/judges-action/issues/3592) | A transferred issue can supply the wrong closer to fix-missing-who | open |
+| [#3591](https://github.com/zerocracy/judges-action/pull/3591) | #3590 Validate each multi-value metric before appending its first element | open |
+| [#3590](https://github.com/zerocracy/judges-action/issues/3590) | A rejected array can leave a metric marked as collected | open |
 | [#3587](https://github.com/zerocracy/judges-action/pull/3587) | #3586 Exercise the configured triage cutoff on both sides of the boundary | open |
 | [#3586](https://github.com/zerocracy/judges-action/issues/3586) | The configurable triage threshold test passes without searching for issues | open |
 | [#3584](https://github.com/zerocracy/judges-action/pull/3584) | #3583 Keep build measurements when a recovery page lacks a completion time | open |
@@ -310,15 +344,11 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#3263](https://github.com/zerocracy/judges-action/issues/3263) | QoS misses a participant who comments on a merged PR without submitting a formal review | open |
 | [#3262](https://github.com/zerocracy/judges-action/pull/3262) | #3261 Accept factbase paths in hyphen-prefixed directories | open |
 | [#3261](https://github.com/zerocracy/judges-action/issues/3261) | A relative factbase path starting with a hyphenated directory aborts before the job name check | open |
-| [#3254](https://github.com/zerocracy/judges-action/pull/3254) | #2176: Report individual terrain metric failures in separate tests | open |
-| [#3253](https://github.com/zerocracy/judges-action/pull/3253) | #760: Exercise issue details and label events with FakeGithub | open |
 | [#3247](https://github.com/zerocracy/judges-action/pull/3247) | Explain unexpected terrain measurements in failing assertions | **merged** |
-| [#3246](https://github.com/zerocracy/judges-action/pull/3246) | Limit README version updates to the exact action reference | open |
 | [#3245](https://github.com/zerocracy/judges-action/pull/3245) | Check the first occurrence of each pattern within a shared log line | **merged** |
 | [#3244](https://github.com/zerocracy/judges-action/pull/3244) | Lint both shell extensions watched by the Bashate workflow | **merged** |
 | [#3243](https://github.com/zerocracy/judges-action/pull/3243) | Write the Docker image ID as part of the successful build | **merged** |
 | [#3242](https://github.com/zerocracy/judges-action/pull/3242) | Fail negative log assertions when grep cannot read the log | **merged** |
-| [#3241](https://github.com/zerocracy/judges-action/pull/3241) | Use the entry process status when checking an integration run | open |
 | [#3240](https://github.com/zerocracy/judges-action/issues/3240) | log_precedes accepts reversed patterns on the same log line | closed |
 | [#3239](https://github.com/zerocracy/judges-action/issues/3239) | The README version updater rewrites unrelated owners and removes trailing Markdown | open |
 | [#3238](https://github.com/zerocracy/judges-action/issues/3238) | Bashate reports success without checking .bash files that trigger its workflow | closed |
@@ -337,7 +367,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#3225](https://github.com/zerocracy/judges-action/issues/3225) | FakeGitHub discards caller WebMock host permissions when its block returns | closed |
 | [#3224](https://github.com/zerocracy/judges-action/issues/3224) | Completed metrics with an empty string-keyed result run again on every cycle | closed |
 | [#3223](https://github.com/zerocracy/judges-action/pull/3223) | #3166 Migrate four judge and workflow tests to the fake GitHub server | **merged** |
-| [#3222](https://github.com/zerocracy/judges-action/pull/3222) | #1878: record closed issue assignments on merged pull facts | open |
 | [#3191](https://github.com/zerocracy/judges-action/pull/3191) | #2484: Test that find-all-issues, find-earliest-issue and find-latest-issue skip buried issues | **merged** |
 | [#3190](https://github.com/zerocracy/judges-action/pull/3190) | #2485: Cover the stale branch path in five judges | **merged** |
 | [#3184](https://github.com/zerocracy/judges-action/pull/3184) | #2732: Cover retirement of missing issues in six judges | **merged** |
@@ -355,6 +384,46 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1922](https://github.com/zerocracy/pages-action/pull/1922) | #1921 Run the Nu HTML Checker locally when W3C redirects to an incident | open |
+| [#1921](https://github.com/zerocracy/pages-action/issues/1921) | The W3C outage redirect breaks the Vitals HTML check before it can validate the report | open |
+| [#1920](https://github.com/zerocracy/pages-action/pull/1920) | #1919 Check sticky directory ownership before replacing a report | open |
+| [#1919](https://github.com/zerocracy/pages-action/issues/1919) | A sticky output directory can leave a partially replaced report after a permission error | open |
+| [#1918](https://github.com/zerocracy/pages-action/pull/1918) | #1917 Show unattributed awards in the weekly rows and Run total | open |
+| [#1917](https://github.com/zerocracy/pages-action/issues/1917) | Awards with neither an account ID nor a login count in Total but disappear from the rows | open |
+| [#1916](https://github.com/zerocracy/pages-action/pull/1916) | #1915 Resolve simultaneous award logins in the same order as identity records | open |
+| [#1915](https://github.com/zerocracy/pages-action/issues/1915) | Reversing an award import changes the profile for the same account | open |
+| [#1914](https://github.com/zerocracy/pages-action/pull/1914) | #1913 Close Markdown images in bylaws before inserting them into the XML report | open |
+| [#1913](https://github.com/zerocracy/pages-action/issues/1913) | A Markdown image in a bylaw breaks XPath checks on the published Vitals page | open |
+| [#1912](https://github.com/zerocracy/pages-action/pull/1912) | #1911 Read compact ISO offsets on imported facts in the Vitals and badge stylesheets | open |
+| [#1911](https://github.com/zerocracy/pages-action/issues/1911) | A quoted award time with a compact ISO offset stops the Vitals render | open |
+| [#1910](https://github.com/zerocracy/pages-action/pull/1910) | #1909 Use UTC for reconciliation cutoffs without a time zone | open |
+| [#1909](https://github.com/zerocracy/pages-action/issues/1909) | The renderer's time zone changes Pay for the same reconciliation | open |
+| [#1908](https://github.com/zerocracy/pages-action/pull/1908) | #1907 Render one cached snapshot per repository when a refresh cannot finish | open |
+| [#1907](https://github.com/zerocracy/pages-action/issues/1907) | An interrupted metadata refresh lists a renamed repository twice in Vitals | open |
+| [#1906](https://github.com/zerocracy/pages-action/pull/1906) | #1905 Trim imported account logins before copying them or rendering profile links | open |
+| [#1905](https://github.com/zerocracy/pages-action/issues/1905) | Padding in an imported account identity breaks the Awards profile and avatar links | open |
+| [#1904](https://github.com/zerocracy/pages-action/pull/1904) | #1903 Use the configured HR running score window for the Awards table | open |
+| [#1903](https://github.com/zerocracy/pages-action/issues/1903) | The Awards table ignores the HR running score window declared by FBE | open |
+| [#1902](https://github.com/zerocracy/pages-action/pull/1902) | #1901 Keep overlapping entry checks from clearing each other's working files | open |
+| [#1901](https://github.com/zerocracy/pages-action/issues/1901) | Starting another entry check removes the active test's files and replaces its failure log | open |
+| [#1900](https://github.com/zerocracy/pages-action/pull/1900) | #1899 Count awards through the report cutoff in the empty-window message | open |
+| [#1899](https://github.com/zerocracy/pages-action/issues/1899) | The empty Awards section counts awards made after the report cutoff | open |
+| [#1898](https://github.com/zerocracy/pages-action/pull/1898) | #1897 Limit the W3C validator's live HTTP access to its own test | open |
+| [#1897](https://github.com/zerocracy/pages-action/issues/1897) | Skipping the W3C check leaves live HTTP enabled for later tests | open |
+| [#1896](https://github.com/zerocracy/pages-action/pull/1896) | #1895 Diagnose fixture names that shadow another fixture's XPath checks | open |
+| [#1895](https://github.com/zerocracy/pages-action/issues/1895) | Make silently skips XPath checks when one fixture name matches another fixture's Vitals page | open |
+| [#1894](https://github.com/zerocracy/pages-action/pull/1894) | #1893 Publish the six named report artifacts and leave print caches in staging | open |
+| [#1893](https://github.com/zerocracy/pages-action/issues/1893) | Pages publishes five Judges cache files and overwrites an existing key with a custom JUDGES command | open |
+| [#1891](https://github.com/zerocracy/pages-action/pull/1891) | #1890 Derive the latest assessment and its count from active sources | open |
+| [#1890](https://github.com/zerocracy/pages-action/issues/1890) | Withdrawing the newest assessment leaves its text and count in Vitals | open |
+| [#1889](https://github.com/zerocracy/pages-action/pull/1889) | #1888 Read report timestamps without an offset as UTC | open |
+| [#1888](https://github.com/zerocracy/pages-action/issues/1888) | The same cached repository update is in the past in UTC and in the future in Los Angeles | open |
+| [#1887](https://github.com/zerocracy/pages-action/pull/1887) | #1886 Use imported observations as read-only metric baselines | open |
+| [#1886](https://github.com/zerocracy/pages-action/issues/1886) | An imported metric history can abort normalization before later measurements are updated | open |
+| [#1885](https://github.com/zerocracy/pages-action/pull/1885) | #1884 Match imported account IDs without rewriting incompatible recipient facts | open |
+| [#1884](https://github.com/zerocracy/pages-action/issues/1884) | An imported account number can leave a stale login and abort reconciliation enrichment | open |
+| [#1883](https://github.com/zerocracy/pages-action/pull/1883) | #1882 Render independent HR rules in a stable order | open |
+| [#1882](https://github.com/zerocracy/pages-action/issues/1882) | Reimporting the same HR rules in a different order replaces the bylaws fact | open |
 | [#1880](https://github.com/zerocracy/pages-action/pull/1880) | #1879 Prepare the step summary from the staged Vitals report | open |
 | [#1879](https://github.com/zerocracy/pages-action/issues/1879) | A completed run can announce the figures from a later publication | open |
 | [#1878](https://github.com/zerocracy/pages-action/pull/1878) | #1877 Run entry fixtures independently of caller-supplied action inputs | open |
@@ -660,15 +729,11 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#1534](https://github.com/zerocracy/pages-action/pull/1534) | #1529 Check publication destinations before replacing the previous report | **merged** |
 | [#1533](https://github.com/zerocracy/pages-action/pull/1533) | #1528 Verify all six documented Docker outputs | **merged** |
 | [#1532](https://github.com/zerocracy/pages-action/pull/1532) | #1526 Omit unavailable repository figures from the vitals list | **merged** |
-| [#1531](https://github.com/zerocracy/pages-action/pull/1531) | #1522 Keep equal instants in one weekly chart bucket | open |
 | [#1530](https://github.com/zerocracy/pages-action/issues/1530) | A multiline comma-separated columns list passes a newline as part of a property name | closed |
 | [#1529](https://github.com/zerocracy/pages-action/issues/1529) | A directory in place of an output file leaves a partially replaced report | closed |
 | [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | closed |
 | [#1527](https://github.com/zerocracy/pages-action/pull/1527) | Handle overflow when computing earned-value ratios | **merged** |
 | [#1526](https://github.com/zerocracy/pages-action/issues/1526) | Repositories with partial metadata show empty star, fork and issue counts | closed |
-| [#1525](https://github.com/zerocracy/pages-action/pull/1525) | Keep valid timestamps when a fact has an invalid when value | open |
-| [#1524](https://github.com/zerocracy/pages-action/pull/1524) | #909 Track Saxon-HE as a Maven dependency in Renovate | open |
-| [#1523](https://github.com/zerocracy/pages-action/pull/1523) | #700 Keep the awards week headers visible on scroll | open |
 | [#1522](https://github.com/zerocracy/pages-action/issues/1522) | The QoS chart puts equal instants into different weeks when their offsets differ | open |
 | [#1521](https://github.com/zerocracy/pages-action/issues/1521) | Finite earned-value amounts can overflow the CPI or SPI and abort vitals rendering | closed |
 | [#1520](https://github.com/zerocracy/pages-action/issues/1520) | A mixed valid and malformed when property aborts the vitals transform | open |
@@ -683,6 +748,22 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2392](https://github.com/zerocracy/fbe/pull/2392) | #2391 Share creation instants between simulated searches and direct lookups | open |
+| [#2391](https://github.com/zerocracy/fbe/issues/2391) | The offline issue lookup starts a creation search one month after its own result | open |
+| [#2390](https://github.com/zerocracy/fbe/pull/2390) | #2389 Retain false in sorted iteration over a computed flag | open |
+| [#2389](https://github.com/zerocracy/fbe/issues/2389) | Iterating a boolean projection visits true but silently skips every false result | open |
+| [#2388](https://github.com/zerocracy/fbe/pull/2388) | #2387 Decide which participants to follow from each evaluated row | open |
+| [#2387](https://github.com/zerocracy/fbe/issues/2387) | A short-circuited projection drops a participant on an unrelated conclusion row | open |
+| [#2386](https://github.com/zerocracy/fbe/pull/2386) | #2385 Include nested field errors in strict GraphQL queries | open |
+| [#2385](https://github.com/zerocracy/fbe/issues/2385) | Graph#query silently returns partial data on an error below the repository field | open |
+| [#2384](https://github.com/zerocracy/fbe/pull/2384) | #2383 Keep successful REST responses usable when a quota counter is malformed | open |
+| [#2383](https://github.com/zerocracy/fbe/issues/2383) | An unusable quota header turns a successful user lookup into an ArgumentError | open |
+| [#2382](https://github.com/zerocracy/fbe/pull/2382) | #2381 Apply exclusions and deduplication to resolved repository names | open |
+| [#2381](https://github.com/zerocracy/fbe/issues/2381) | Redirected repository names can bypass exclusions and schedule the same repository twice | open |
+| [#2380](https://github.com/zerocracy/fbe/pull/2380) | #2379 Skip a locked SQLite cache even after its connection has opened | open |
+| [#2379](https://github.com/zerocracy/fbe/issues/2379) | A lock acquired after SqliteStore opens can abort the request using it | open |
+| [#2378](https://github.com/zerocracy/fbe/pull/2378) | #2377 Compare numeric types before skipping a property replacement | open |
+| [#2377](https://github.com/zerocracy/fbe/issues/2377) | A numeric overwrite can leave Factbase type queries matching the old value | open |
 | [#2367](https://github.com/zerocracy/fbe/pull/2367) | #2366 Retry an HTTP 408 on a REST read within the existing GET budget | open |
 | [#2366](https://github.com/zerocracy/fbe/issues/2366) | An HTTP request timeout stops a REST lookup before the next attempt | open |
 | [#2365](https://github.com/zerocracy/fbe/pull/2365) | #2364 Validate both fact builders before inserting the first property | open |
@@ -904,32 +985,15 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#2117](https://github.com/zerocracy/fbe/pull/2117) | Recognize is:pr in fake Octokit searches | open |
 | [#2116](https://github.com/zerocracy/fbe/issues/2116) | The fake Octokit search returns an issue when the query asks for pull requests using is:pr | open |
 | [#2114](https://github.com/zerocracy/fbe/pull/2114) | #1760: Cover contribution size boundaries and published reward wording | open |
-| [#2113](https://github.com/zerocracy/fbe/pull/2113) | #2112: Reuse successful owner listings across wildcard masks | open |
 | [#2112](https://github.com/zerocracy/fbe/issues/2112) | Wildcard masks can lose repositories already returned by the same owner listing | open |
-| [#2111](https://github.com/zerocracy/fbe/pull/2111) | #2110: Preserve a cache entry refreshed after a corrupt read | open |
 | [#2110](https://github.com/zerocracy/fbe/issues/2110) | A failed read of a corrupt cache entry deletes a newer replacement | open |
-| [#2109](https://github.com/zerocracy/fbe/pull/2109) | #2108: Give simulated repository events distinct IDs across repositories | open |
 | [#2108](https://github.com/zerocracy/fbe/issues/2108) | Fake repository events collide when multiple repositories are scanned | open |
-| [#2107](https://github.com/zerocracy/fbe/pull/2107) | #1760: Cover contribution size boundaries and published reward wording | closed unmerged |
-| [#2085](https://github.com/zerocracy/fbe/pull/2085) | #2078 Honor quoted Cache-Control age arguments | open |
-| [#2084](https://github.com/zerocracy/fbe/pull/2084) | #2075 Filter and paginate simulated repository workflow runs | open |
-| [#2083](https://github.com/zerocracy/fbe/pull/2083) | #2080 Log decoded JSON forbidden responses at the warning level | open |
-| [#2082](https://github.com/zerocracy/fbe/pull/2082) | #2077 Apply the review cutoff to simulated pull request discovery | open |
-| [#2081](https://github.com/zerocracy/fbe/pull/2081) | #2076 Scope the resolved conversation fixture to its owning pull request | open |
 | [#2080](https://github.com/zerocracy/fbe/issues/2080) | Decoded JSON 403 responses are reported as errors instead of warnings | open |
-| [#2079](https://github.com/zerocracy/fbe/pull/2079) | #2073 Filter simulated milestones by the requested state | open |
 | [#2078](https://github.com/zerocracy/fbe/issues/2078) | Quoted cache ages bypass the configured minimum freshness | open |
 | [#2077](https://github.com/zerocracy/fbe/issues/2077) | Fake review discovery includes pull requests last reviewed before the cutoff | open |
 | [#2076](https://github.com/zerocracy/fbe/issues/2076) | The fake assigns the same resolved thread to unrelated pull requests | open |
 | [#2075](https://github.com/zerocracy/fbe/issues/2075) | The simulated workflow listing counts runs outside the requested creation window | open |
-| [#2074](https://github.com/zerocracy/fbe/pull/2074) | #1835 Exercise the request counter and cached response headers | open |
 | [#2073](https://github.com/zerocracy/fbe/issues/2073) | The simulated closed-milestone listing returns open milestones | open |
-| [#2072](https://github.com/zerocracy/fbe/pull/2072) | #1844 Cover SQLite cache version and recovery boundaries | open |
-| [#2071](https://github.com/zerocracy/fbe/pull/2071) | #1763 Cover the cap and deductions in bug-fix bills | open |
-| [#2070](https://github.com/zerocracy/fbe/pull/2070) | #1730 Cover the empty repository option and wildcard boundaries | open |
-| [#2069](https://github.com/zerocracy/fbe/pull/2069) | #1729 Exercise iteration stops and duplicate progress markers across passes | open |
-| [#2068](https://github.com/zerocracy/fbe/pull/2068) | #1725 Cover float PMP values and properties of XML-defined areas | open |
-| [#2067](https://github.com/zerocracy/fbe/pull/2067) | #896 Make copy return nil after mutating its target | open |
 | [#2013](https://github.com/zerocracy/fbe/pull/2013) | #1556: Retry transient GraphQL query failures without replaying mutations | **merged** |
 | [#2012](https://github.com/zerocracy/fbe/pull/2012) | #1380: expose review authors and states | **merged** |
 | [#2009](https://github.com/zerocracy/fbe/pull/2009) | #1912: validate the project name before entering a valve | **merged** |
@@ -938,6 +1002,28 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#260](https://github.com/zerocracy/pgtk/pull/260) | #259 Use a single JDBC currentSchema when exporting the PostgreSQL schema | open |
+| [#259](https://github.com/zerocracy/pgtk/issues/259) | A Liquibase migration to currentSchema=tenant exports the public schema instead | open |
+| [#258](https://github.com/zerocracy/pgtk/pull/258) | #257 Check Liquibase IDs against each changeSet’s effective filename | open |
+| [#257](https://github.com/zerocracy/pgtk/issues/257) | Liquicheck checks a relocated changeSet against its new file instead of its logical path | open |
+| [#256](https://github.com/zerocracy/pgtk/pull/256) | #255 Resolve the YAML wire path when the caller constructs it | open |
+| [#255](https://github.com/zerocracy/pgtk/issues/255) | A YAML wire can open a different database after the working directory changes | open |
+| [#254](https://github.com/zerocracy/pgtk/pull/254) | #253 Expire cached reads when a temporary table shadows a permanent one | open |
+| [#253](https://github.com/zerocracy/pgtk/issues/253) | Stash keeps returning rows from the permanent table after a temporary table shadows it | open |
+| [#252](https://github.com/zerocracy/pgtk/pull/252) | #251 Check the process that started a PostgreSQL pool before checkout | open |
+| [#251](https://github.com/zerocracy/pgtk/issues/251) | A worker can change the parent’s PostgreSQL session through an inherited pool | open |
+| [#250](https://github.com/zerocracy/pgtk/pull/250) | #249 Check the refill worker settings when building Stash | open |
+| [#249](https://github.com/zerocracy/pgtk/issues/249) | An invalid refill delay survives Stash startup and fails only after a cached row changes | open |
+| [#248](https://github.com/zerocracy/pgtk/pull/248) | #247 Expire table reads when changing the PostgreSQL search path | open |
+| [#247](https://github.com/zerocracy/pgtk/issues/247) | An unqualified SELECT returns rows from the previous schema after SET search_path | open |
+| [#246](https://github.com/zerocracy/pgtk/pull/246) | #245 Check for an occupied fixed port before resetting the PostgreSQL directory | open |
+| [#245](https://github.com/zerocracy/pgtk/issues/245) | A fresh PgsqlTask resets its data directory even when the fixed TCP port is already occupied | open |
+| [#244](https://github.com/zerocracy/pgtk/pull/244) | #243 Read PostgreSQL catalog metadata from the database on each lookup | open |
+| [#243](https://github.com/zerocracy/pgtk/issues/243) | Stash still reports a missing table after creating it on the same pool | open |
+| [#242](https://github.com/zerocracy/pgtk/pull/242) | #241 Invalidate cached reads after writes to tables with user triggers | open |
+| [#241](https://github.com/zerocracy/pgtk/issues/241) | An INSERT trigger writes to the audit table but Stash still reports it as empty | open |
+| [#240](https://github.com/zerocracy/pgtk/pull/240) | #239 Refresh the partition map when a table joins the hierarchy | open |
+| [#239](https://github.com/zerocracy/pgtk/issues/239) | Stash can serve stale rows from partitions attached after startup | open |
 | [#238](https://github.com/zerocracy/pgtk/pull/238) | #237 Stop PostgreSQL only in the process that started it | open |
 | [#237](https://github.com/zerocracy/pgtk/issues/237) | A forked Rake worker stops its parent’s PostgreSQL server on exit | open |
 | [#236](https://github.com/zerocracy/pgtk/pull/236) | #235 Honor the Docker mode from Rake arguments before resetting PostgreSQL | open |
@@ -1155,6 +1241,66 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2281](https://github.com/yegor256/factbase/pull/2281) | #2280 Preserve XML labels that have no Unicode mapping in their declared encoding | open |
+| [#2280](https://github.com/yegor256/factbase/issues/2280) | XML export silently turns unmappable Windows-1252 bytes into a different label | open |
+| [#2279](https://github.com/yegor256/factbase/pull/2279) | #2278 Count edits made through transaction maps in Tallied | open |
+| [#2278](https://github.com/yegor256/factbase/issues/2278) | A transaction can commit an edit through each while Tallied reports no changes | open |
+| [#2277](https://github.com/yegor256/factbase/pull/2277) | #2276 Preserve individual values when reading and appending fact properties | open |
+| [#2276](https://github.com/yegor256/factbase/issues/2276) | Appending values to a row read from JSON can lose a number and concatenate two names | open |
+| [#2275](https://github.com/yegor256/factbase/pull/2275) | #2274 Check symbol keys on modified transaction maps before commit | open |
+| [#2274](https://github.com/yegor256/factbase/issues/2274) | A committed sum changes after a binary round trip when a transaction writes symbol keys | open |
+| [#2273](https://github.com/yegor256/factbase/pull/2273) | #2272 Compare transaction rows and property lists by value without recording writes | open |
+| [#2272](https://github.com/yegor256/factbase/issues/2272) | Comparing a transaction row with the same hash gives false and can register a write | open |
+| [#2271](https://github.com/yegor256/factbase/pull/2271) | #2270 Keep edits to an env fallback separate from the query input | open |
+| [#2270](https://github.com/yegor256/factbase/issues/2270) | Appending to an env fallback changes the path used by later queries | open |
+| [#2269](https://github.com/yegor256/factbase/pull/2269) | #2268 Identify the fact behind a failed JSON character conversion | open |
+| [#2268](https://github.com/yegor256/factbase/issues/2268) | JSON export loses the fact and property names for an unmappable Windows-1252 byte | open |
+| [#2267](https://github.com/yegor256/factbase/pull/2267) | #2266 Allow property readers to handle a symbol before the full dispatcher is loaded | open |
+| [#2266](https://github.com/yegor256/factbase/issues/2266) | Exists raises an uninitialized constant error on a property name in a fresh process | open |
+| [#2265](https://github.com/yegor256/factbase/pull/2265) | #2264 Invalidate an index when a shared plain fact handle appends a value | open |
+| [#2264](https://github.com/yegor256/factbase/issues/2264) | A warmed equality index misses values appended through the original plain factbase | open |
+| [#2263](https://github.com/yegor256/factbase/pull/2263) | #2262 Normalize symbol keys on explicit query subsets | open |
+| [#2262](https://github.com/yegor256/factbase/issues/2262) | Restricting a sum to the original input maps drops rows with symbol keys | open |
+| [#2261](https://github.com/yegor256/factbase/pull/2261) | #2260 Read individual index values as a single entry when a column also contains lists | open |
+| [#2260](https://github.com/yegor256/factbase/issues/2260) | An index drops a single integer from a one-value query and raises on equality | open |
+| [#2259](https://github.com/yegor256/factbase/pull/2259) | #2258 Preserve a timeout raised by an inner decorator in Impatient queries | open |
+| [#2258](https://github.com/yegor256/factbase/issues/2258) | Impatient reports its full deadline when a nested logger times out immediately | open |
+| [#2257](https://github.com/yegor256/factbase/pull/2257) | #2256 Apply transaction deletions by occurrence when a source map repeats | open |
+| [#2256](https://github.com/yegor256/factbase/issues/2256) | A transactional unique delete removes a repeated row that survives the same plain delete | open |
+| [#2255](https://github.com/yegor256/factbase/pull/2255) | #2254 Preserve scalar values and sort timestamps chronologically when flattening maps | open |
+| [#2254](https://github.com/yegor256/factbase/issues/2254) | A scalar false, float or timestamp stops JSON, YAML and XML export | open |
+| [#2253](https://github.com/yegor256/factbase/pull/2253) | #2252 Check transaction map edits against Inv before commit | open |
+| [#2252](https://github.com/yegor256/factbase/issues/2252) | Editing units through a transaction map lets a negative value pass an Inv check | open |
+| [#2251](https://github.com/yegor256/factbase/pull/2251) | #2250 Keep unmappable bytes alongside readable text in YAML exports | open |
+| [#2250](https://github.com/yegor256/factbase/issues/2250) | A Windows-1252 byte without a Unicode mapping stops the entire YAML export | open |
+| [#2249](https://github.com/yegor256/factbase/pull/2249) | #2248 Report the first failed condition without evaluating the rule again | open |
+| [#2248](https://github.com/yegor256/factbase/issues/2248) | Reporting a failed rule can run a skipped assertion or blame a property that passed | open |
+| [#2247](https://github.com/yegor256/factbase/pull/2247) | #2246 Report partial reads when a caller stops a logged query early | open |
+| [#2246](https://github.com/yegor256/factbase/issues/2246) | Logged records no query when the caller takes the first match | open |
+| [#2245](https://github.com/yegor256/factbase/pull/2245) | #2244 Check operator tokens before building the query tree | closed unmerged |
+| [#2244](https://github.com/yegor256/factbase/issues/2244) | Printing a query with a quoted operator turns a failing expression into a matching one | closed |
+| [#2243](https://github.com/yegor256/factbase/pull/2243) | #2242 Refresh cached and indexed lookups after a transaction map changes | open |
+| [#2242](https://github.com/yegor256/factbase/issues/2242) | A transaction misses a newly added tag when the map came from each | open |
+| [#2241](https://github.com/yegor256/factbase/pull/2241) | #2240 Preserve invalid equality filter errors when an index predicts no rows | open |
+| [#2240](https://github.com/yegor256/factbase/issues/2240) | An indexed lookup silently accepts a malformed list of issue numbers when no key matches | open |
+| [#2239](https://github.com/yegor256/factbase/pull/2239) | #2238 Preserve repeated concrete assignments when simplifying query trees | open |
+| [#2238](https://github.com/yegor256/factbase/issues/2238) | Simplifying a query built with concrete As operands loses one projected value | open |
+| [#2237](https://github.com/yegor256/factbase/pull/2237) | #2236 Clear fresh fact IDs even if a scalar indexed query raises | open |
+| [#2236](https://github.com/yegor256/factbase/issues/2236) | A failed scalar allocation leaves a later write invisible to an indexed lookup | open |
+| [#2235](https://github.com/yegor256/factbase/pull/2235) | #2234 Detach mutable scalar answers from query and term caches | open |
+| [#2234](https://github.com/yegor256/factbase/issues/2234) | Editing a label returned by one query changes the outcome of a different cached predicate | open |
+| [#2232](https://github.com/yegor256/factbase/pull/2232) | #2231 Decode text parameters before combining them in concat and sprintf | open |
+| [#2231](https://github.com/yegor256/factbase/issues/2231) | Building a label with concat or sprintf fails for text from different encodings | open |
+| [#2230](https://github.com/yegor256/factbase/pull/2230) | #2229 Keep projections computed by transaction rules out of stored facts | open |
+| [#2229](https://github.com/yegor256/factbase/issues/2229) | Transaction validation stores a rule’s temporary total on every fact | open |
+| [#2228](https://github.com/yegor256/factbase/pull/2228) | #2227 Reset nested unique filters when reusing a query built with concrete operators | open |
+| [#2227](https://github.com/yegor256/factbase/issues/2227) | A reused query skips every row on its second run when a concrete operator wraps unique | open |
+| [#2226](https://github.com/yegor256/factbase/pull/2226) | #2225 Build missing index entries independently of the supplied Hash default | open |
+| [#2225](https://github.com/yegor256/factbase/issues/2225) | A default value in the supplied index makes the first equality lookup fail | open |
+| [#2224](https://github.com/yegor256/factbase/pull/2224) | #2223 Print wide strings in traces while preserving the original query result | open |
+| [#2223](https://github.com/yegor256/factbase/issues/2223) | Tracing a UTF-16LE query parameter raises instead of returning its value | open |
+| [#2222](https://github.com/yegor256/factbase/pull/2222) | #2221 Deduplicate normalized values before building compound equality keys | open |
+| [#2221](https://github.com/yegor256/factbase/issues/2221) | The compound equality index keeps hundreds of references to one fact for two distinct keys | open |
 | [#2220](https://github.com/yegor256/factbase/pull/2220) | #2219 Check writes against stored properties when a query adds aliases | open |
 | [#2219](https://github.com/yegor256/factbase/issues/2219) | A query alias counts as a stored property when Rules checks a write | open |
 | [#2213](https://github.com/yegor256/factbase/pull/2213) | #2212 Run concrete selectors through the query lifecycle in join, empty and agg | open |
@@ -1271,25 +1417,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | open |
 | [#2090](https://github.com/yegor256/factbase/pull/2090) | #2089: Print an empty YAML mapping for an empty fact | open |
 | [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | open |
-| [#2088](https://github.com/yegor256/factbase/pull/2088) | #1494: Count plain tallied imports without decoding the batch twice | open |
-| [#2087](https://github.com/yegor256/factbase/pull/2087) | #1231: Move sorting, timing, diagnostics and fuzz generation to instance methods | open |
-| [#2086](https://github.com/yegor256/factbase/pull/2086) | #1220: Defer copying indexed selections until their first write | open |
-| [#2085](https://github.com/yegor256/factbase/pull/2085) | #1410: Invalidate scoped indexes when a fact is replaced at the same position | open |
-| [#2084](https://github.com/yegor256/factbase/pull/2084) | #1323: Migrate the coverage configuration without changing measured files | open |
-| [#2083](https://github.com/yegor256/factbase/pull/2083) | #1063: Reject an hour that silently advances a time literal to the next day | open |
-| [#2082](https://github.com/yegor256/factbase/pull/2082) | #1223: Share suffixes when tracking unique fact combinations | open |
-| [#2081](https://github.com/yegor256/factbase/pull/2081) | #1135: Avoid scanning the prediction for every fact during deletion | open |
-| [#2080](https://github.com/yegor256/factbase/pull/2080) | #1222: Reuse comparability and merge new values into warm range indexes | open |
-| [#2079](https://github.com/yegor256/factbase/pull/2079) | #1306: Log the number of facts added by successful imports | open |
-| [#2078](https://github.com/yegor256/factbase/pull/2078) | #1392: Delegate plain array imports without decoding the same stream twice | open |
-| [#2077](https://github.com/yegor256/factbase/pull/2077) | #1140: Document inclusive comparisons, time conversion and diagnostics | open |
-| [#2076](https://github.com/yegor256/factbase/pull/2076) | #1153: Verify an exhausted iteration budget before the next fetch | open |
-| [#2075](https://github.com/yegor256/factbase/pull/2075) | #1343: Cover a warm index after a property-only transaction | open |
-| [#2074](https://github.com/yegor256/factbase/pull/2074) | #1357: Protect head deletion when two facts have equal contents | open |
-| [#2073](https://github.com/yegor256/factbase/pull/2073) | #1150: Check commit-time validation of identified facts | open |
-| [#2072](https://github.com/yegor256/factbase/pull/2072) | #1344: Verify that indexed conjunctions yield a repeated property value once | open |
-| [#2071](https://github.com/yegor256/factbase/pull/2071) | #1397: Cover positional queries after updating existing facts in a transaction | open |
-| [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | open |
 | [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | **merged** |
 | [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
 | [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
@@ -1417,11 +1544,7 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#654](https://github.com/zerocracy/baza.rb/issues/654) | Cover an empty cached valve result without invoking the computation | open |
 | [#652](https://github.com/zerocracy/baza.rb/pull/652) | #651: Count stdout lines without splitting the response | open |
 | [#651](https://github.com/zerocracy/baza.rb/issues/651) | Job stdout diagnostics lose trailing blank lines and allocate an array as large as the log | open |
-| [#650](https://github.com/zerocracy/baza.rb/pull/650) | #649: Append streamed download chunks in place | open |
 | [#649](https://github.com/zerocracy/baza.rb/issues/649) | Downloading large HTTP responses repeatedly copies the entire prefix | open |
-| [#642](https://github.com/zerocracy/baza.rb/pull/642) | #639 Honor longer Retry-After cooldowns for transient responses | open |
-| [#641](https://github.com/zerocracy/baza.rb/pull/641) | #638 Allow recovery at the terminating upload chunk | open |
-| [#640](https://github.com/zerocracy/baza.rb/pull/640) | #637 Request identity encoding for downloads when compression is disabled | open |
 | [#639](https://github.com/zerocracy/baza.rb/issues/639) | HTTP retries ignore the server's Retry-After cooldown | open |
 | [#638](https://github.com/zerocracy/baza.rb/issues/638) | Chunk recovery rejects the valid terminator after the server has accepted the last data chunk | open |
 | [#637](https://github.com/zerocracy/baza.rb/issues/637) | Downloads still advertise gzip when the client is configured with compress: false | open |
@@ -1433,6 +1556,118 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#581](https://github.com/zerocracy/baza.rb/pull/581) | Truncate payment amounts consistently before sending them | **merged** |
 | [#580](https://github.com/zerocracy/baza.rb/pull/580) | Validate durable placement response identifiers | **merged** |
 | [#579](https://github.com/zerocracy/baza.rb/pull/579) | Reject malformed recent job IDs and exit-code responses | **merged** |
+
+## yegor256/judges
+
+| | Title | State |
+| --- | --- | --- |
+| [#1537](https://github.com/yegor256/judges/pull/1537) | #1536 Keep setup time from deciding the update timer tests | open |
+| [#1536](https://github.com/yegor256/judges/issues/1536) | Slow setup makes two update timer tests fail on Windows before the intended deadline checks | open |
+| [#1535](https://github.com/yegor256/judges/pull/1535) | #1534 Keep local conversions of the update epoch inside each judge | open |
+| [#1534](https://github.com/yegor256/judges/issues/1534) | Formatting the epoch in one time zone changes the date seen by later judges | open |
+| [#1533](https://github.com/yegor256/judges/pull/1533) | #1532 Restore the calling judge’s context after a nested run | open |
+| [#1532](https://github.com/yegor256/judges/issues/1532) | Calling a second judge clears the factbase of the caller | open |
+| [#1531](https://github.com/yegor256/judges/pull/1531) | #1530 Match expected failures against the full Octokit message | open |
+| [#1530](https://github.com/yegor256/judges/issues/1530) | expected_failure can match an ellipsis added by the logger and miss the actual server error | open |
+| [#1529](https://github.com/yegor256/judges/pull/1529) | #1528 Resolve relative Ruby imports from the eval invocation directory | open |
+| [#1528](https://github.com/yegor256/judges/issues/1528) | judges eval cannot resolve a relative Ruby helper from the working directory | open |
+| [#1527](https://github.com/yegor256/judges/pull/1527) | #1526 Continue the join counter when existing facts also carry text IDs | open |
+| [#1526](https://github.com/yegor256/judges/issues/1526) | Joining a factbase that contains text IDs fails before copying the new facts | open |
+| [#1525](https://github.com/yegor256/judges/pull/1525) | #1524 Keep colliding test names distinct in the summary table | open |
+| [#1524](https://github.com/yegor256/judges/issues/1524) | Two test packs can appear under one name with opposite results in the summary | open |
+| [#1523](https://github.com/yegor256/judges/pull/1523) | #1522 Validate repeat counts before converting them to integers | open |
+| [#1522](https://github.com/yegor256/judges/issues/1522) | A YAML timestamp in repeat silently determines the number of input facts | open |
+| [#1521](https://github.com/yegor256/judges/pull/1521) | #1520 Reject library loading errors before matching expected judge failures | open |
+| [#1520](https://github.com/yegor256/judges/issues/1520) | A library error can make a test pass before the judge runs | open |
+| [#1519](https://github.com/yegor256/judges/pull/1519) | #1518 Refresh XML and HTML reports when the loaded Factbase version changes | open |
+| [#1518](https://github.com/yegor256/judges/issues/1518) | Changing --factbase leaves the old library version in cached XML | open |
+| [#1517](https://github.com/yegor256/judges/pull/1517) | #1516 Apply ASCII conversion to the final CLI command error | open |
+| [#1516](https://github.com/yegor256/judges/issues/1516) | The final CLI error still contains Unicode when --ascii is set | open |
+| [#1515](https://github.com/yegor256/judges/pull/1515) | #1514 Distinguish a judge’s own timeout from the test pack deadline | open |
+| [#1514](https://github.com/yegor256/judges/issues/1514) | A judge’s own read timeout is reported as expiry of a 30-second test deadline | open |
+| [#1513](https://github.com/yegor256/judges/pull/1513) | #1512 Give repeated test facts independent copies of input values | open |
+| [#1512](https://github.com/yegor256/judges/issues/1512) | In-place edits to one repeated test fact change the other copies | open |
+| [#1511](https://github.com/yegor256/judges/pull/1511) | #1510 Protect judge and library source files from churn output | open |
+| [#1510](https://github.com/yegor256/judges/issues/1510) | A successful update can replace the judge it just ran with churn counters | open |
+| [#1509](https://github.com/yegor256/judges/pull/1509) | #1508 Keep a hard-linked backup intact when replacing a downloaded durable | open |
+| [#1508](https://github.com/yegor256/judges/issues/1508) | Downloading a durable can overwrite a hard-linked backup when TMPDIR is on another filesystem | open |
+| [#1507](https://github.com/yegor256/judges/pull/1507) | #1506 Detect duplicate properties in individual test input facts | open |
+| [#1506](https://github.com/yegor256/judges/issues/1506) | A duplicate property in a test input fact silently replaces its first value | open |
+| [#1503](https://github.com/yegor256/judges/pull/1503) | #1502 Keep local HTML checks independent of W3C temporary redirects | open |
+| [#1502](https://github.com/yegor256/judges/issues/1502) | A repeated HTTP 307 from the W3C validator breaks the HTML report test | open |
+| [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | open |
+| [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | open |
+| [#1495](https://github.com/yegor256/judges/pull/1495) | #1494 Report empty property lists before appending YAML facts | open |
+| [#1494](https://github.com/yegor256/judges/issues/1494) | An imported YAML property with an empty list disappears from the saved fact | open |
+| [#1493](https://github.com/yegor256/judges/pull/1493) | #1492 Limit the polling pause to the remaining job wait time | open |
+| [#1492](https://github.com/yegor256/judges/issues/1492) | Pull sleeps another second even when the status request has already used the whole wait budget | open |
+| [#1491](https://github.com/yegor256/judges/pull/1491) | #1490 Keep the original option strings until the first lookup | open |
+| [#1490](https://github.com/yegor256/judges/issues/1490) | Changing a supplied string after construction silently changes a judge option | open |
+| [#1489](https://github.com/yegor256/judges/pull/1489) | #1488 Print the matching rows even when other facts share their IDs | open |
+| [#1488](https://github.com/yegor256/judges/issues/1488) | Filtering a report by property drops a matching row if a rejected fact shares its ID | open |
+| [#1484](https://github.com/yegor256/judges/pull/1484) | #1483 Trim property names in the HTML hidden and highlighted lists | open |
+| [#1483](https://github.com/yegor256/judges/issues/1483) | Allow spaces around property names in the hidden and highlighted lists of HTML reports | open |
+| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
+| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
+| [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
+| [#1477](https://github.com/yegor256/judges/issues/1477) | A test prerequisite that changes directory prevents the next judge from loading | open |
+| [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | open |
+| [#1475](https://github.com/yegor256/judges/issues/1475) | An empty item in expected_failure makes any exception pass a judge test | open |
+| [#1474](https://github.com/yegor256/judges/pull/1474) | #1473 Reject false XPath passes after XML recovery in judge tests | open |
+| [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | open |
+| [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | open |
+| [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | open |
+| [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | open |
+| [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | open |
+| [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | open |
+| [#1465](https://github.com/yegor256/judges/issues/1465) | A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers | open |
+| [#1464](https://github.com/yegor256/judges/pull/1464) | #1463 Keep edits to returned option hashes and strings local to the caller | open |
+| [#1463](https://github.com/yegor256/judges/issues/1463) | Editing an options hash or string changes the settings seen by later judges | open |
+| [#1462](https://github.com/yegor256/judges/pull/1462) | #1461 Advance a large whole-number ID counter with integer arithmetic in `join` | open |
+| [#1461](https://github.com/yegor256/judges/issues/1461) | `judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float | open |
+| [#1460](https://github.com/yegor256/judges/pull/1460) | #1459 Honor quoted `false` when deciding whether to check every test run | open |
+| [#1459](https://github.com/yegor256/judges/issues/1459) | Quoted `assert_once: "false"` lets a failing intermediate run pass | open |
+| [#1458](https://github.com/yegor256/judges/pull/1458) | #1457 Recheck the churn destination after exporting a new factbase | open |
+| [#1457](https://github.com/yegor256/judges/issues/1457) | A dangling `--churn` symlink can overwrite a newly created factbase | open |
+| [#1456](https://github.com/yegor256/judges/pull/1456) | #1455 Remove only the rows selected by `trim` even without unique IDs | open |
+| [#1455](https://github.com/yegor256/judges/issues/1455) | `judges trim` removes unselected rows when `_id` is missing or shared | open |
+| [#1454](https://github.com/yegor256/judges/pull/1454) | #1453 Check YAML property names for duplicates within each imported fact | open |
+| [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | open |
+| [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | open |
+| [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | open |
+| [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
+| [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
+| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
+| [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
+| [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
+| [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
+| [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
+| [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
+| [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
+| [#1426](https://github.com/yegor256/judges/pull/1426) | Avoid an extra filter pass when printing the whole factbase | open |
+| [#1425](https://github.com/yegor256/judges/pull/1425) | Skip XML serialization when a judge pack has no XPath expectations | **merged** |
+| [#1424](https://github.com/yegor256/judges/pull/1424) | Label the memory reported by --hello in MiB | open |
+| [#1423](https://github.com/yegor256/judges/pull/1423) | Reject fractional repeat counts in judge packs | **merged** |
+| [#1422](https://github.com/yegor256/judges/pull/1422) | Ignore fixture directories when discovering YAML test packs | open |
+| [#1421](https://github.com/yegor256/judges/pull/1421) | Run test packs that explicitly set skip to quoted false | open |
+| [#1420](https://github.com/yegor256/judges/pull/1420) | Document single test-pack selection in CLI help | open |
+| [#1419](https://github.com/yegor256/judges/pull/1419) | Measure judge test-pack durations with the monotonic clock | open |
+| [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
+| [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | open |
+| [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | open |
+| [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
+| [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | closed |
+| [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | open |
+| [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | open |
+| [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | open |
+| [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | open |
+| [#1382](https://github.com/yegor256/judges/pull/1382) | Preserve line breaks in HTML report strings | open |
+| [#1381](https://github.com/yegor256/judges/issues/1381) | HTML reports collapse line breaks inside visible string properties | open |
+| [#1371](https://github.com/yegor256/judges/pull/1371) | #1370: Stamp print reports from the bytes that produced them | **merged** |
+| [#1370](https://github.com/yegor256/judges/issues/1370) | Print can cache output under a factbase revision it did not render | closed |
+| [#1369](https://github.com/yegor256/judges/pull/1369) | #1368: Check for the incomplete-transfer marker before updating a durable | **merged** |
+| [#1368](https://github.com/yegor256/judges/issues/1368) | Upload accepts the incomplete-transfer marker as a durable payload | closed |
+| [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
 
 ## Chain-Love/chain-love
 
@@ -1448,12 +1683,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
 | [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
 | [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
-| [#5876](https://github.com/Chain-Love/chain-love/pull/5876) | data(fuse): list the ConnectKit wallet connection library | open |
-| [#5874](https://github.com/Chain-Love/chain-love/pull/5874) | data(filecoin): add the Rust SIMD piece commitment library | open |
-| [#5873](https://github.com/Chain-Love/chain-love/pull/5873) | data(filecoin): add the go-libipni storage-provider discovery library | open |
-| [#5872](https://github.com/Chain-Love/chain-love/pull/5872) | data(fuse): add the LayerZero Solidity SDK and its mainnet deployment | open |
-| [#5871](https://github.com/Chain-Love/chain-love/pull/5871) | data(sdks): list RainbowKit for Filecoin EVM and Fuse | open |
-| [#5870](https://github.com/Chain-Love/chain-love/pull/5870) | data(sdks): add Safe-eth-py for Filecoin and Fuse | open |
 | [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
 | [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
 | [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
@@ -1624,95 +1853,12 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#207](https://github.com/zerocracy/zerocracy-mcp-server/issues/207) | The prompts/get test accepts the productivity request as an assistant message | open |
 | [#206](https://github.com/zerocracy/zerocracy-mcp-server/pull/206) | Launch Jest through its JavaScript entry point on Windows | open |
 | [#205](https://github.com/zerocracy/zerocracy-mcp-server/issues/205) | The test target passes npm’s Windows shell shim to Node instead of Jest | open |
-| [#199](https://github.com/zerocracy/zerocracy-mcp-server/pull/199) | #196 Preserve the exact product name when building MCP text | open |
-| [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
 | [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
 | [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
 | [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | **merged** |
 | [#168](https://github.com/zerocracy/zerocracy-mcp-server/pull/168) | #129: package the TypeScript runtime and launch it independently of the working directory | **merged** |
 | [#167](https://github.com/zerocracy/zerocracy-mcp-server/pull/167) | #139: reject empty results in mocked resource-list tests | **merged** |
 | [#164](https://github.com/zerocracy/zerocracy-mcp-server/pull/164) | #128: accept a trailing slash in ZEROCRACY_HOST | **merged** |
-
-## yegor256/judges
-
-| | Title | State |
-| --- | --- | --- |
-| [#1503](https://github.com/yegor256/judges/pull/1503) | #1502 Keep local HTML checks independent of W3C temporary redirects | open |
-| [#1502](https://github.com/yegor256/judges/issues/1502) | A repeated HTTP 307 from the W3C validator breaks the HTML report test | open |
-| [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | open |
-| [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | open |
-| [#1495](https://github.com/yegor256/judges/pull/1495) | #1494 Report empty property lists before appending YAML facts | open |
-| [#1494](https://github.com/yegor256/judges/issues/1494) | An imported YAML property with an empty list disappears from the saved fact | open |
-| [#1493](https://github.com/yegor256/judges/pull/1493) | #1492 Limit the polling pause to the remaining job wait time | open |
-| [#1492](https://github.com/yegor256/judges/issues/1492) | Pull sleeps another second even when the status request has already used the whole wait budget | open |
-| [#1491](https://github.com/yegor256/judges/pull/1491) | #1490 Keep the original option strings until the first lookup | open |
-| [#1490](https://github.com/yegor256/judges/issues/1490) | Changing a supplied string after construction silently changes a judge option | open |
-| [#1489](https://github.com/yegor256/judges/pull/1489) | #1488 Print the matching rows even when other facts share their IDs | open |
-| [#1488](https://github.com/yegor256/judges/issues/1488) | Filtering a report by property drops a matching row if a rejected fact shares its ID | open |
-| [#1484](https://github.com/yegor256/judges/pull/1484) | #1483 Trim property names in the HTML hidden and highlighted lists | open |
-| [#1483](https://github.com/yegor256/judges/issues/1483) | Allow spaces around property names in the hidden and highlighted lists of HTML reports | open |
-| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
-| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
-| [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
-| [#1477](https://github.com/yegor256/judges/issues/1477) | A test prerequisite that changes directory prevents the next judge from loading | open |
-| [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | open |
-| [#1475](https://github.com/yegor256/judges/issues/1475) | An empty item in expected_failure makes any exception pass a judge test | open |
-| [#1474](https://github.com/yegor256/judges/pull/1474) | #1473 Reject false XPath passes after XML recovery in judge tests | open |
-| [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | open |
-| [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | open |
-| [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | open |
-| [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | open |
-| [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | open |
-| [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | open |
-| [#1465](https://github.com/yegor256/judges/issues/1465) | A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers | open |
-| [#1464](https://github.com/yegor256/judges/pull/1464) | #1463 Keep edits to returned option hashes and strings local to the caller | open |
-| [#1463](https://github.com/yegor256/judges/issues/1463) | Editing an options hash or string changes the settings seen by later judges | open |
-| [#1462](https://github.com/yegor256/judges/pull/1462) | #1461 Advance a large whole-number ID counter with integer arithmetic in `join` | open |
-| [#1461](https://github.com/yegor256/judges/issues/1461) | `judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float | open |
-| [#1460](https://github.com/yegor256/judges/pull/1460) | #1459 Honor quoted `false` when deciding whether to check every test run | open |
-| [#1459](https://github.com/yegor256/judges/issues/1459) | Quoted `assert_once: "false"` lets a failing intermediate run pass | open |
-| [#1458](https://github.com/yegor256/judges/pull/1458) | #1457 Recheck the churn destination after exporting a new factbase | open |
-| [#1457](https://github.com/yegor256/judges/issues/1457) | A dangling `--churn` symlink can overwrite a newly created factbase | open |
-| [#1456](https://github.com/yegor256/judges/pull/1456) | #1455 Remove only the rows selected by `trim` even without unique IDs | open |
-| [#1455](https://github.com/yegor256/judges/issues/1455) | `judges trim` removes unselected rows when `_id` is missing or shared | open |
-| [#1454](https://github.com/yegor256/judges/pull/1454) | #1453 Check YAML property names for duplicates within each imported fact | open |
-| [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | open |
-| [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | open |
-| [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | open |
-| [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
-| [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
-| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
-| [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
-| [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
-| [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
-| [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
-| [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
-| [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
-| [#1426](https://github.com/yegor256/judges/pull/1426) | Avoid an extra filter pass when printing the whole factbase | open |
-| [#1425](https://github.com/yegor256/judges/pull/1425) | Skip XML serialization when a judge pack has no XPath expectations | **merged** |
-| [#1424](https://github.com/yegor256/judges/pull/1424) | Label the memory reported by --hello in MiB | open |
-| [#1423](https://github.com/yegor256/judges/pull/1423) | Reject fractional repeat counts in judge packs | **merged** |
-| [#1422](https://github.com/yegor256/judges/pull/1422) | Ignore fixture directories when discovering YAML test packs | open |
-| [#1421](https://github.com/yegor256/judges/pull/1421) | Run test packs that explicitly set skip to quoted false | open |
-| [#1420](https://github.com/yegor256/judges/pull/1420) | Document single test-pack selection in CLI help | open |
-| [#1419](https://github.com/yegor256/judges/pull/1419) | Measure judge test-pack durations with the monotonic clock | open |
-| [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
-| [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | open |
-| [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | open |
-| [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
-| [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | closed |
-| [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | open |
-| [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | open |
-| [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | open |
-| [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | open |
-| [#1382](https://github.com/yegor256/judges/pull/1382) | Preserve line breaks in HTML report strings | open |
-| [#1381](https://github.com/yegor256/judges/issues/1381) | HTML reports collapse line breaks inside visible string properties | open |
-| [#1371](https://github.com/yegor256/judges/pull/1371) | #1370: Stamp print reports from the bytes that produced them | **merged** |
-| [#1370](https://github.com/yegor256/judges/issues/1370) | Print can cache output under a factbase revision it did not render | closed |
-| [#1369](https://github.com/yegor256/judges/pull/1369) | #1368: Check for the incomplete-transfer marker before updating a durable | **merged** |
-| [#1368](https://github.com/yegor256/judges/issues/1368) | Upload accepts the incomplete-transfer marker as a durable payload | closed |
-| [#1367](https://github.com/yegor256/judges/pull/1367) | #1366: Protect the options file when writing churn | open |
-| [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
 
 ## zerocracy/sales-deck
 
@@ -1747,14 +1893,44 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | open |
 | [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
 | [#59](https://github.com/zerocracy/sales-deck/issues/59) | GNU Make 3.81 loses the temporary filename while refreshing deck assets | open |
-| [#57](https://github.com/zerocracy/sales-deck/pull/57) | #55 Include the build and SVG tools in the Linux setup command | open |
-| [#56](https://github.com/zerocracy/sales-deck/pull/56) | #53 Keep the cached asset when a successful download is empty | open |
 | [#55](https://github.com/zerocracy/sales-deck/issues/55) | Linux installation instructions omit four commands used to build the decks | open |
-| [#54](https://github.com/zerocracy/sales-deck/pull/54) | #52 Rebuild both decks when the latexmk configuration changes | open |
 | [#53](https://github.com/zerocracy/sales-deck/issues/53) | An empty successful asset download replaces the cached logo or palette | open |
 | [#52](https://github.com/zerocracy/sales-deck/issues/52) | Both PDFs remain stale after the latexmk engine configuration changes | open |
 | [#48](https://github.com/zerocracy/sales-deck/pull/48) | Refresh shared logo and palette before building the pitch PDFs | **merged** |
 | [#46](https://github.com/zerocracy/sales-deck/pull/46) | Remove both generated PDFs during make clean | **merged** |
+
+## zerocracy/brand-book
+
+| | Title | State |
+| --- | --- | --- |
+| [#120](https://github.com/zerocracy/brand-book/pull/120) | #119 Check the font signature before caching the Molot download | open |
+| [#119](https://github.com/zerocracy/brand-book/issues/119) | A successful download of an HTML page suppresses every subsequent Molot font retry | open |
+| [#118](https://github.com/zerocracy/brand-book/pull/118) | #117 Preserve the cached logo and palette on empty downloads | open |
+| [#117](https://github.com/zerocracy/brand-book/issues/117) | An empty response replaces the cached logo or palette even when Make reports success | open |
+| [#116](https://github.com/zerocracy/brand-book/pull/116) | #115 Document the four missing neutral colors and the page background | open |
+| [#115](https://github.com/zerocracy/brand-book/issues/115) | The Colors page leaves out the background used throughout the brand book | open |
+| [#114](https://github.com/zerocracy/brand-book/pull/114) | #113 Convert CSS shorthand and full palette colors to six-digit HTML values | open |
+| [#113](https://github.com/zerocracy/brand-book/issues/113) | The palette converter turns valid CSS shorthand into a three-digit xcolor HTML value | open |
+| [#112](https://github.com/zerocracy/brand-book/pull/112) | #111 Restrict cleanup to generated brand book files | open |
+| [#111](https://github.com/zerocracy/brand-book/issues/111) | Running make clean removes local fonts, archives and IDE settings | open |
+| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
+| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
+| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
+| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
+| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
+| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
+| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
+| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
+| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
+| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
+| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | **merged** |
+| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | closed |
+| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | **merged** |
+| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | closed |
+| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | **merged** |
+| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
+| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
+| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
 
 ## zerocracy/words
 
@@ -1820,37 +1996,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
 | [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
 
-## zerocracy/brand-book
-
-| | Title | State |
-| --- | --- | --- |
-| [#118](https://github.com/zerocracy/brand-book/pull/118) | #117 Preserve the cached logo and palette on empty downloads | open |
-| [#117](https://github.com/zerocracy/brand-book/issues/117) | An empty response replaces the cached logo or palette even when Make reports success | open |
-| [#116](https://github.com/zerocracy/brand-book/pull/116) | #115 Document the four missing neutral colors and the page background | open |
-| [#115](https://github.com/zerocracy/brand-book/issues/115) | The Colors page leaves out the background used throughout the brand book | open |
-| [#114](https://github.com/zerocracy/brand-book/pull/114) | #113 Convert CSS shorthand and full palette colors to six-digit HTML values | open |
-| [#113](https://github.com/zerocracy/brand-book/issues/113) | The palette converter turns valid CSS shorthand into a three-digit xcolor HTML value | open |
-| [#112](https://github.com/zerocracy/brand-book/pull/112) | #111 Restrict cleanup to generated brand book files | open |
-| [#111](https://github.com/zerocracy/brand-book/issues/111) | Running make clean removes local fonts, archives and IDE settings | open |
-| [#110](https://github.com/zerocracy/brand-book/pull/110) | #109 Render the six section headings in PT Sans small capitals | open |
-| [#109](https://github.com/zerocracy/brand-book/issues/109) | PT Sans falls back to ordinary lowercase in all six small-cap section headers | open |
-| [#108](https://github.com/zerocracy/brand-book/pull/108) | #107 Add PDF bookmarks for the six Brand Book sections | open |
-| [#107](https://github.com/zerocracy/brand-book/issues/107) | The published PDF has no bookmarks for its named sections | open |
-| [#106](https://github.com/zerocracy/brand-book/pull/106) | Link the logo and palette pages to the reusable brand assets | open |
-| [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | open |
-| [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | open |
-| [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | open |
-| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
-| [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
-| [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | **merged** |
-| [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | closed |
-| [#96](https://github.com/zerocracy/brand-book/pull/96) | #95: Retry the Molot font download after an empty response | **merged** |
-| [#95](https://github.com/zerocracy/brand-book/issues/95) | An empty successful font download is cached and prevents retry | closed |
-| [#89](https://github.com/zerocracy/brand-book/pull/89) | Refresh logo and palette before deciding whether to rebuild the PDF | **merged** |
-| [#88](https://github.com/zerocracy/brand-book/pull/88) | Run PDD on all pushes to master | **merged** |
-| [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
-| [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
-
 ## zerocracy/swarm-template
 
 | | Title | State |
@@ -1886,7 +2031,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | **merged** |
-| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
 | [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
 | [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
 | [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
@@ -1973,7 +2117,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
 | [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
 | [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
-| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
 | [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## objectionary/eo-graphs
@@ -2079,16 +2222,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#1419](https://github.com/cqfn/aibolit/issues/1419) | SendNull omits direct null arguments in superclass method and constructor calls | open |
 | [#1418](https://github.com/cqfn/aibolit/issues/1418) | ClassicGetter raises StopIteration for a valid return this statement | open |
 
-## objectionary/jeo-maven-plugin
-
-| | Title | State |
-| --- | --- | --- |
-| [#2093](https://github.com/objectionary/jeo-maven-plugin/pull/2093) | #1604: Allow a fixed timestamp for reproducible XMIR disassembly | **merged** |
-| [#2077](https://github.com/objectionary/jeo-maven-plugin/pull/2077) | #716: document the XMIR method body and opcode layout | open |
-| [#2075](https://github.com/objectionary/jeo-maven-plugin/pull/2075) | #1627: remove the unused stack-size property from Maven projects | **merged** |
-| [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | **merged** |
-| [#1912](https://github.com/objectionary/jeo-maven-plugin/pull/1912) | #1873: preserve literal plus and percent signs in JVM names | **merged** |
-
 ## objectionary/eo-vscode
 
 | | Title | State |
@@ -2108,6 +2241,15 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | [#25](https://github.com/EazyHood/DealRift/pull/25) | Añadir PlayStation y Xbox con filtros, catálogo gratuito y seguimiento | **merged** |
 | [#23](https://github.com/EazyHood/DealRift/pull/23) | Añadir biblioteca persistente, alertas de precio y asistente de compra | **merged** |
 | [#22](https://github.com/EazyHood/DealRift/pull/22) | fix: make Windows executable downloads visible | **merged** |
+
+## objectionary/jeo-maven-plugin
+
+| | Title | State |
+| --- | --- | --- |
+| [#2093](https://github.com/objectionary/jeo-maven-plugin/pull/2093) | #1604: Allow a fixed timestamp for reproducible XMIR disassembly | **merged** |
+| [#2075](https://github.com/objectionary/jeo-maven-plugin/pull/2075) | #1627: remove the unused stack-size property from Maven projects | **merged** |
+| [#2073](https://github.com/objectionary/jeo-maven-plugin/pull/2073) | #1603: verify opcode lookups against ASM instruction constants | **merged** |
+| [#1912](https://github.com/objectionary/jeo-maven-plugin/pull/1912) | #1873: preserve literal plus and percent signs in JVM names | **merged** |
 
 ## ScrollPrize/villa
 
@@ -2330,36 +2472,6 @@ Generated automatically on 2026-12-25. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#677](https://github.com/nih-at/libzip/pull/677) | Fix race conditions when cloning the archive on macOS | open |
-
-## sylviangth/awesome-remote-mcp-servers
-
-| | Title | State |
-| --- | --- | --- |
-| [#468](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/468) | Add Chain.Love MCP to Finance & Crypto | open |
-
-## collabnix/awesome-mcp-lists
-
-| | Title | State |
-| --- | --- | --- |
-| [#484](https://github.com/collabnix/awesome-mcp-lists/pull/484) | Add Chain.Love MCP to Integrations & APIs | open |
-
-## jcabi/jcabi-github
-
-| | Title | State |
-| --- | --- | --- |
-| [#2040](https://github.com/jcabi/jcabi-github/pull/2040) | #2032: keep mock milestone numbers distinct after deletion | open |
-
-## jcabi/jcabi-latex-maven-plugin
-
-| | Title | State |
-| --- | --- | --- |
-| [#101](https://github.com/jcabi/jcabi-latex-maven-plugin/pull/101) | #98: rebuild LaTeX images from the current source and closures | open |
-
-## jcabi/jcabi-dynamodb-maven-plugin
-
-| | Title | State |
-| --- | --- | --- |
-| [#382](https://github.com/jcabi/jcabi-dynamodb-maven-plugin/pull/382) | #358: reject a second DynamoDB Local launch on an owned port | open |
 
 ## objectionary/lints
 
