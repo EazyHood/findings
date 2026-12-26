@@ -709,7 +709,6 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | [#1563](https://github.com/zerocracy/pages-action/issues/1563) | The repository list drops all but the first repository referenced by a fact | closed |
 | [#1562](https://github.com/zerocracy/pages-action/pull/1562) | #1561: Select the most recent recorded login when identity facts are absent | **merged** |
 | [#1561](https://github.com/zerocracy/pages-action/issues/1561) | Out-of-order awards link to a contributor’s old GitHub login | closed |
-| [#1560](https://github.com/zerocracy/pages-action/pull/1560) | #1559: Keep rendering bylaws when an award formula has incomplete syntax | open |
 | [#1559](https://github.com/zerocracy/pages-action/issues/1559) | An incomplete award formula stops Vitals from publishing the other bylaws | open |
 | [#1558](https://github.com/zerocracy/pages-action/pull/1558) | #1557: Expand details for the selected contributor identity | **merged** |
 | [#1557](https://github.com/zerocracy/pages-action/issues/1557) | Award details from two contributors with the same login expand together | closed |
@@ -1405,17 +1404,11 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
 | [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | open |
 | [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | open |
-| [#2100](https://github.com/yegor256/factbase/pull/2100) | #2099: Resolve symbol property names in export sorters | open |
 | [#2099](https://github.com/yegor256/factbase/issues/2099) | Exporting with a symbol sorter silently leaves facts in insertion order | open |
-| [#2098](https://github.com/yegor256/factbase/pull/2098) | #2097: Preserve small contributions when summing floating point values | open |
 | [#2097](https://github.com/yegor256/factbase/issues/2097) | sum loses a representable residual when large positive and negative amounts cancel | open |
-| [#2096](https://github.com/yegor256/factbase/pull/2096) | #2095: Render repeated timestamps without YAML aliases | open |
 | [#2095](https://github.com/yegor256/factbase/issues/2095) | The documented ToYAML safe_load call raises on two facts sharing a Time | open |
-| [#2094](https://github.com/yegor256/factbase/pull/2094) | #2093: Preserve valid UTF-8 bytes when encoding facts as JSON | open |
 | [#2093](https://github.com/yegor256/factbase/issues/2093) | ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text | open |
-| [#2092](https://github.com/yegor256/factbase/pull/2092) | #2091: Evaluate scalar literals in size and type queries | open |
 | [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | open |
-| [#2090](https://github.com/yegor256/factbase/pull/2090) | #2089: Print an empty YAML mapping for an empty fact | open |
 | [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | open |
 | [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | **merged** |
 | [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
@@ -1557,6 +1550,123 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | [#580](https://github.com/zerocracy/baza.rb/pull/580) | Validate durable placement response identifiers | **merged** |
 | [#579](https://github.com/zerocracy/baza.rb/pull/579) | Reject malformed recent job IDs and exit-code responses | **merged** |
 
+## Chain-Love/chain-love
+
+| | Title | State |
+| --- | --- | --- |
+| [#7724](https://github.com/Chain-Love/chain-love/pull/7724) | Record Base API listing for public-apis-cn in the outreach registry | open |
+| [#7723](https://github.com/Chain-Love/chain-love/pull/7723) | Record MCP gateway listing for awesome-LLM-resources in the outreach registry | open |
+| [#7722](https://github.com/Chain-Love/chain-love/pull/7722) | Record the electrs outreach as rejected | open |
+| [#7721](https://github.com/Chain-Love/chain-love/pull/7721) | Track the MCP Go client documentation issue in the outreach registry | open |
+| [#7720](https://github.com/Chain-Love/chain-love/pull/7720) | Record Sui faucet guidance in the outreach registry | open |
+| [#7719](https://github.com/Chain-Love/chain-love/pull/7719) | Remove the outdated row number from the Collabnix outreach note | open |
+| [#6863](https://github.com/Chain-Love/chain-love/pull/6863) | fix(ci): keep link reports when LinkedIn returns HTTP 999 | open |
+| [#6666](https://github.com/Chain-Love/chain-love/pull/6666) | data(reya): document Stork price feeds through Reya oracle adapters | open |
+| [#6665](https://github.com/Chain-Love/chain-love/pull/6665) | data(avalanche): document Uniswap v2 and v3 pool oracles | open |
+| [#6664](https://github.com/Chain-Love/chain-love/pull/6664) | data(storages): add Octopin IPFS plans and its NFT checker on Avalanche | open |
+| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | **merged** |
+| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | **merged** |
+| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | **merged** |
+| [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
+| [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
+| [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
+| [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
+| [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
+| [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
+| [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
+| [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
+| [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
+| [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
+| [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
+| [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
+| [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
+| [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
+| [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
+| [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
+| [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
+| [#4485](https://github.com/Chain-Love/chain-love/pull/4485) | Add registry rows for the mcpHQ and Optimism outreach PRs | **merged** |
+| [#4435](https://github.com/Chain-Love/chain-love/pull/4435) | Add registry rows for Harun's handed-over outreach and toolsdk-ai | **merged** |
+| [#4379](https://github.com/Chain-Love/chain-love/pull/4379) | fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow | **merged** |
+| [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
+| [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
+| [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
+| [#3980](https://github.com/Chain-Love/chain-love/issues/3980) | Ramp Network is listed on Algorand and Mercuryo on Filecoin, but neither sells that network's asset | closed |
+| [#3979](https://github.com/Chain-Love/chain-love/issues/3979) | [DBIP] explorers mixes eight kinds of product with no field to tell them apart: 120 of 410 listings are not block explorers | open |
+| [#3978](https://github.com/Chain-Love/chain-love/pull/3978) | data(faucets): remove the LearnWeb3 faucet, suspended since August | **merged** |
+| [#3858](https://github.com/Chain-Love/chain-love/pull/3858) | data(algorand): add Folks Finance TestNet faucet | **merged** |
+| [#3857](https://github.com/Chain-Love/chain-love/pull/3857) | data(filecoin): list RedStone FIL/USD push feeds on mainnet and Calibration | **merged** |
+| [#3856](https://github.com/Chain-Love/chain-love/pull/3856) | data(explorers): remove tokenterminal-explorer, already listed under analytics | **merged** |
+| [#3852](https://github.com/Chain-Love/chain-love/issues/3852) | 18 provider rows carry a Discord invite that no longer resolves | open |
+| [#3851](https://github.com/Chain-Love/chain-love/pull/3851) | fix(hooks): look for the venv interpreter where Windows puts it | **merged** |
+| [#3850](https://github.com/Chain-Love/chain-love/pull/3850) | data(providers): repair two dead Discord invites and normalise eleven link values | **merged** |
+| [#3577](https://github.com/Chain-Love/chain-love/pull/3577) | data(providers): fill 6 missing github organisations, matched by website domain (batch 1 of 1) | **merged** |
+| [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
+| [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
+| [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
+| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
+| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
+| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
+| [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
+| [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
+| [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
+| [#3303](https://github.com/Chain-Love/chain-love/issues/3303) | [DBIP] Clean 36 genuine duplicate JSON-list cells; preserve two positional QuickNode values | closed |
+| [#3302](https://github.com/Chain-Love/chain-love/issues/3302) | [DBIP] `historicalData` holds a word from the row's own slug in 20 rows, and the same file shows where that concept belongs | open |
+| [#3301](https://github.com/Chain-Love/chain-love/issues/3301) | [DBIP] References-Syntax says writing `null` prevents inheritance; the converter treats it exactly like a blank | closed |
+| [#3300](https://github.com/Chain-Love/chain-love/issues/3300) | [DBIP] Six category pages teach a `chain` column that does not exist in the offer masters, shifting every field after it | closed |
+| [#3299](https://github.com/Chain-Love/chain-love/issues/3299) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 7 tagged offers out of 804 | closed |
+| [#3293](https://github.com/Chain-Love/chain-love/issues/3293) | [DBIP] References-Syntax states that writing `null` blocks inheritance; running csv_to_json.py shows it inherits exactly like a blank, and the same paragraph says "provider" three times where it means "offer" | open |
+| [#3292](https://github.com/Chain-Love/chain-love/issues/3292) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 4 tagged offers out of 802 | closed |
+| [#3291](https://github.com/Chain-Love/chain-love/issues/3291) | [DBIP] The worked example on 13 of 14 category pages is shifted one column: 12 share a single cause, and SDKs currently teaches `starred = TBD` | closed |
+| [#3254](https://github.com/Chain-Love/chain-love/issues/3254) | [DBIP] Storage columns for `storages` (answering RFDBIP #433): it is the only category besides `services` with no columns of its own, and `toolType` reads `Storage` in all 41 rows | open |
+| [#3240](https://github.com/Chain-Love/chain-love/issues/3240) | [DBIP] `planType` asks contributors to open a DBIP before adding a value; 13 arrived without one, and the undocumented spelling of `Pay-As-You-Go` now outnumbers the documented one 51 to 16 | open |
+| [#3239](https://github.com/Chain-Love/chain-love/issues/3239) | [DBIP] The classification guide defines 13 of 14 categories; the missing one is `services`, which Services.md calls the purgatory the guide is supposed to route t | closed |
+| [#3234](https://github.com/Chain-Love/chain-love/issues/3234) | [DBIP] `offer` is documented Blank: No but is empty in 1,228 of 1,460 canonical rows, leaving 138 providers with several unnamed offers | closed |
+| [#3212](https://github.com/Chain-Love/chain-love/issues/3212) | [DBIP] #584 was closed as completed in February; none of its four changes are in the tree | closed |
+| [#3156](https://github.com/Chain-Love/chain-love/issues/3156) | [DBIP] oracles and ramps are the only categories with no price column at all | closed |
+| [#3152](https://github.com/Chain-Love/chain-love/pull/3152) | data(filecoin): add Forest Explorer USDFC faucet | **merged** |
+| [#3136](https://github.com/Chain-Love/chain-love/pull/3136) | data(providers): fill 14 verified contact and social fields on 12 providers | **merged** |
+| [#2995](https://github.com/Chain-Love/chain-love/pull/2995) | data(solana): correct `technology` on 18 rows that declare EVM on a non-EVM chain | **merged** |
+| [#2685](https://github.com/Chain-Love/chain-love/issues/2685) | [DBIP] starred sits after pricing in 6 explorers.csv listings and after additionalFeatures in the master and the other 72 | closed |
+| [#2684](https://github.com/Chain-Love/chain-love/issues/2684) | [DBIP] 36 of 42 services.csv network listings order planName before planType, against the master and the byte-identical storages schema | closed |
+| [#2683](https://github.com/Chain-Love/chain-love/issues/2683) | [DBIP] Normalize literal NULL/null sentinels in APIs, bridges and faucets | open |
+| [#2682](https://github.com/Chain-Love/chain-love/issues/2682) | [DBIP] wallets names its audit column `audit`; the three other audit-carrying categories name it `auditsPerformed` | open |
+| [#2681](https://github.com/Chain-Love/chain-love/issues/2681) | [DBIP] economicalSecurity/economicalSecurityNote misspell "economic security" in all 219 bridge and oracle files | open |
+| [#2554](https://github.com/Chain-Love/chain-love/issues/2554) | [DBIP] toolType is used as a closed vocabulary but never documented as one - 119 of 126 services cells sit outside its examples | open |
+| [#2553](https://github.com/Chain-Love/chain-love/issues/2553) | [Documentation] planType is a closed vocabulary that is missing the value #233 approved, and 93 cells sit outside it | closed |
+| [#2551](https://github.com/Chain-Love/chain-love/issues/2551) | [DBIP] The six columns #584 decided to remove are all still in the database, five months on | open |
+| [#2550](https://github.com/Chain-Love/chain-love/issues/2550) | [Documentation] providers.csv is the root table of the model and the only one with no Column Definitions page | open |
+| [#2482](https://github.com/Chain-Love/chain-love/issues/2482) | [Documentation] The schema.json published in the wiki is 6 definitions and 22 columns behind the one the CI validates against | closed |
+| [#2481](https://github.com/Chain-Love/chain-love/issues/2481) | [DBIP] explorers is the only category that names the common price column `pricing` | open |
+| [#2480](https://github.com/Chain-Love/chain-love/issues/2480) | [DBIP] Three columns documented as never-blank are missing entirely from up to 9 of the 14 categories | closed |
+| [#2460](https://github.com/Chain-Love/chain-love/issues/2460) | [DBIP] The `github` column holds two different kinds of value | closed |
+| [#2458](https://github.com/Chain-Love/chain-love/pull/2458) | Add 9 missing provider logos; fix lunarcrush filename case | **merged** |
+| [#2453](https://github.com/Chain-Love/chain-love/pull/2453) | Add Sia and Walrus decentralized storage networks | **merged** |
+| [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
+| [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
+| [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
+| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
+| [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
+| [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
+| [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
+| [#2443](https://github.com/Chain-Love/chain-love/pull/2443) | Remove Dapp Pocket: domain lapsed and now redirects to unrelated content | **merged** |
+| [#1989](https://github.com/Chain-Love/chain-love/pull/1989) | Fix OMNIA website links | **merged** |
+| [#1988](https://github.com/Chain-Love/chain-love/pull/1988) | Remove sunset Blocknative API listings | **merged** |
+| [#1987](https://github.com/Chain-Love/chain-love/pull/1987) | Fix Altitude links | **merged** |
+| [#1986](https://github.com/Chain-Love/chain-love/pull/1986) | Fix Umbria bridge links | **merged** |
+| [#1985](https://github.com/Chain-Love/chain-love/pull/1985) | Fix Gate Web3 wallet links | **merged** |
+| [#1984](https://github.com/Chain-Love/chain-love/pull/1984) | Fix Uniblock JSON-RPC docs links | **merged** |
+| [#1983](https://github.com/Chain-Love/chain-love/pull/1983) | Update Chainbase Chain RPC links | **merged** |
+| [#1982](https://github.com/Chain-Love/chain-love/pull/1982) | Remove unavailable Cookbook MCP listing | **merged** |
+| [#1981](https://github.com/Chain-Love/chain-love/pull/1981) | Remove unsupported Banxa MCP listing | **merged** |
+| [#1979](https://github.com/Chain-Love/chain-love/pull/1979) | Fix LlamaNodes premium links | **merged** |
+| [#1978](https://github.com/Chain-Love/chain-love/pull/1978) | Remove decommissioned Hashport bridge listings | **merged** |
+| [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
+| [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
+| [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
+| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
+| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
+| [#1866](https://github.com/Chain-Love/chain-love/pull/1866) | Fix stale Meld, Moralis, and LunarCrush links | **merged** |
+
 ## yegor256/judges
 
 | | Title | State |
@@ -1668,117 +1778,6 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | [#1369](https://github.com/yegor256/judges/pull/1369) | #1368: Check for the incomplete-transfer marker before updating a durable | **merged** |
 | [#1368](https://github.com/yegor256/judges/issues/1368) | Upload accepts the incomplete-transfer marker as a durable payload | closed |
 | [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
-
-## Chain-Love/chain-love
-
-| | Title | State |
-| --- | --- | --- |
-| [#6863](https://github.com/Chain-Love/chain-love/pull/6863) | fix(ci): keep link reports when LinkedIn returns HTTP 999 | open |
-| [#6666](https://github.com/Chain-Love/chain-love/pull/6666) | data(reya): document Stork price feeds through Reya oracle adapters | open |
-| [#6665](https://github.com/Chain-Love/chain-love/pull/6665) | data(avalanche): document Uniswap v2 and v3 pool oracles | open |
-| [#6664](https://github.com/Chain-Love/chain-love/pull/6664) | data(storages): add Octopin IPFS plans and its NFT checker on Avalanche | open |
-| [#6507](https://github.com/Chain-Love/chain-love/pull/6507) | Link the Rootstock listing request and refresh the Public APIs registry note | **merged** |
-| [#6505](https://github.com/Chain-Love/chain-love/pull/6505) | Add the outreach registry row for iamismile/web-dev-resources | **merged** |
-| [#6503](https://github.com/Chain-Love/chain-love/pull/6503) | Add the outreach registry row for ai-for-developers/awesome-ai-coding-tools | **merged** |
-| [#6201](https://github.com/Chain-Love/chain-love/pull/6201) | Add the outreach registry row for davila7/claude-code-templates | **merged** |
-| [#6196](https://github.com/Chain-Love/chain-love/pull/6196) | Add the outreach registry row for bkrem/awesome-solidity | **merged** |
-| [#5934](https://github.com/Chain-Love/chain-love/pull/5934) | Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers | **merged** |
-| [#5569](https://github.com/Chain-Love/chain-love/pull/5569) | data(sui): correct Nodit's Sui rows to gRPC and drop the archive rows | **merged** |
-| [#5402](https://github.com/Chain-Love/chain-love/pull/5402) | Add outreach registry rows for public-apis and marcelscruz | **merged** |
-| [#5359](https://github.com/Chain-Love/chain-love/pull/5359) | Mark VoltAgent/official-mcp-servers#81 as rejected in the outreach registry | **merged** |
-| [#5351](https://github.com/Chain-Love/chain-love/pull/5351) | feat(validate-csv): check the link format in providers.csv | **merged** |
-| [#5350](https://github.com/Chain-Love/chain-love/pull/5350) | feat(validate-csv): require uppercase TRUE/FALSE in boolean columns | **merged** |
-| [#5286](https://github.com/Chain-Love/chain-love/pull/5286) | Mark yjjnls/awesome-blockchain#162 as merged in the outreach registry | **merged** |
-| [#5146](https://github.com/Chain-Love/chain-love/pull/5146) | Add outreach registry rows for VoltAgent, Sagargupta16, yjjnls and AlexMili | **merged** |
-| [#5128](https://github.com/Chain-Love/chain-love/pull/5128) | feat(validate): limit actionButtons to two per row | **merged** |
-| [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
-| [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
-| [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
-| [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
-| [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
-| [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
-| [#4485](https://github.com/Chain-Love/chain-love/pull/4485) | Add registry rows for the mcpHQ and Optimism outreach PRs | **merged** |
-| [#4435](https://github.com/Chain-Love/chain-love/pull/4435) | Add registry rows for Harun's handed-over outreach and toolsdk-ai | **merged** |
-| [#4379](https://github.com/Chain-Love/chain-love/pull/4379) | fix(ci): remove the deleted enrich_verified_metrics.py from the JSON release workflow | **merged** |
-| [#4286](https://github.com/Chain-Love/chain-love/pull/4286) | data(providers): fill 14 missing social, docs and support-email fields for 13 providers | **merged** |
-| [#4282](https://github.com/Chain-Love/chain-love/pull/4282) | data(security): add iosiro smart contract audits, penetration testing and threat modeling | **merged** |
-| [#4225](https://github.com/Chain-Love/chain-love/pull/4225) | data(analytics): add Coinranking API offers (Free, Startup, Professional, Enterprise), listed on Filecoin, Algorand and Somnia | **merged** |
-| [#3980](https://github.com/Chain-Love/chain-love/issues/3980) | Ramp Network is listed on Algorand and Mercuryo on Filecoin, but neither sells that network's asset | closed |
-| [#3979](https://github.com/Chain-Love/chain-love/issues/3979) | [DBIP] explorers mixes eight kinds of product with no field to tell them apart: 120 of 410 listings are not block explorers | open |
-| [#3978](https://github.com/Chain-Love/chain-love/pull/3978) | data(faucets): remove the LearnWeb3 faucet, suspended since August | **merged** |
-| [#3858](https://github.com/Chain-Love/chain-love/pull/3858) | data(algorand): add Folks Finance TestNet faucet | **merged** |
-| [#3857](https://github.com/Chain-Love/chain-love/pull/3857) | data(filecoin): list RedStone FIL/USD push feeds on mainnet and Calibration | **merged** |
-| [#3856](https://github.com/Chain-Love/chain-love/pull/3856) | data(explorers): remove tokenterminal-explorer, already listed under analytics | **merged** |
-| [#3852](https://github.com/Chain-Love/chain-love/issues/3852) | 18 provider rows carry a Discord invite that no longer resolves | open |
-| [#3851](https://github.com/Chain-Love/chain-love/pull/3851) | fix(hooks): look for the venv interpreter where Windows puts it | **merged** |
-| [#3850](https://github.com/Chain-Love/chain-love/pull/3850) | data(providers): repair two dead Discord invites and normalise eleven link values | **merged** |
-| [#3577](https://github.com/Chain-Love/chain-love/pull/3577) | data(providers): fill 6 missing github organisations, matched by website domain (batch 1 of 1) | **merged** |
-| [#3574](https://github.com/Chain-Love/chain-love/issues/3574) | [DBIP] Seven columns are reserved for the team's automation and hold 0–13% real data; run the scripts, open the fields, or drop the columns | open |
-| [#3557](https://github.com/Chain-Love/chain-love/issues/3557) | [DBIP] `TBD` acts as a missing-value sentinel in 685 cells across five categories; the Style Guide reserves it for internal use and three wiki examples teach it anyway | open |
-| [#3347](https://github.com/Chain-Love/chain-love/issues/3347) | [DBIP] The link check cannot validate the x and linkedin columns: 60% of its errors are X and LinkedIn refusing CI, not broken links | open |
-| [#3326](https://github.com/Chain-Love/chain-love/pull/3326) | data(providers): fill 8 missing link cells for 6 providers and clear one dead docs link | **merged** |
-| [#3325](https://github.com/Chain-Love/chain-love/pull/3325) | data(providers): fill 16 missing link cells for 16 providers (batch 3 of 4) | **merged** |
-| [#3324](https://github.com/Chain-Love/chain-love/pull/3324) | data(providers): fill 12 missing link cells for 11 providers (batch 2 of 4) | **merged** |
-| [#3323](https://github.com/Chain-Love/chain-love/pull/3323) | data(providers): fill 32 missing link cells for 23 providers (batch 1 of 4) | **merged** |
-| [#3322](https://github.com/Chain-Love/chain-love/issues/3322) | [DBIP] 154 of 720 providers name a logoPath file that does not exist, and nothing validates it | closed |
-| [#3304](https://github.com/Chain-Love/chain-love/issues/3304) | [DBIP] The converter warns six times that three networks lose all their all-networks apis and analytics offers, then exits 0 | open |
-| [#3303](https://github.com/Chain-Love/chain-love/issues/3303) | [DBIP] Clean 36 genuine duplicate JSON-list cells; preserve two positional QuickNode values | closed |
-| [#3302](https://github.com/Chain-Love/chain-love/issues/3302) | [DBIP] `historicalData` holds a word from the row's own slug in 20 rows, and the same file shows where that concept belongs | open |
-| [#3301](https://github.com/Chain-Love/chain-love/issues/3301) | [DBIP] References-Syntax says writing `null` prevents inheritance; the converter treats it exactly like a blank | closed |
-| [#3300](https://github.com/Chain-Love/chain-love/issues/3300) | [DBIP] Six category pages teach a `chain` column that does not exist in the offer masters, shifting every field after it | closed |
-| [#3299](https://github.com/Chain-Love/chain-love/issues/3299) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 7 tagged offers out of 804 | closed |
-| [#3293](https://github.com/Chain-Love/chain-love/issues/3293) | [DBIP] References-Syntax states that writing `null` blocks inheritance; running csv_to_json.py shows it inherits exactly like a blank, and the same paragraph says "provider" three times where it means "offer" | open |
-| [#3292](https://github.com/Chain-Love/chain-love/issues/3292) | [DBIP] `tag` is defined on only 6 of the 14 category pages — the other 8 carry the column and 4 tagged offers out of 802 | closed |
-| [#3291](https://github.com/Chain-Love/chain-love/issues/3291) | [DBIP] The worked example on 13 of 14 category pages is shifted one column: 12 share a single cause, and SDKs currently teaches `starred = TBD` | closed |
-| [#3254](https://github.com/Chain-Love/chain-love/issues/3254) | [DBIP] Storage columns for `storages` (answering RFDBIP #433): it is the only category besides `services` with no columns of its own, and `toolType` reads `Storage` in all 41 rows | open |
-| [#3240](https://github.com/Chain-Love/chain-love/issues/3240) | [DBIP] `planType` asks contributors to open a DBIP before adding a value; 13 arrived without one, and the undocumented spelling of `Pay-As-You-Go` now outnumbers the documented one 51 to 16 | open |
-| [#3239](https://github.com/Chain-Love/chain-love/issues/3239) | [DBIP] The classification guide defines 13 of 14 categories; the missing one is `services`, which Services.md calls the purgatory the guide is supposed to route t | closed |
-| [#3234](https://github.com/Chain-Love/chain-love/issues/3234) | [DBIP] `offer` is documented Blank: No but is empty in 1,228 of 1,460 canonical rows, leaving 138 providers with several unnamed offers | closed |
-| [#3212](https://github.com/Chain-Love/chain-love/issues/3212) | [DBIP] #584 was closed as completed in February; none of its four changes are in the tree | closed |
-| [#3156](https://github.com/Chain-Love/chain-love/issues/3156) | [DBIP] oracles and ramps are the only categories with no price column at all | closed |
-| [#3152](https://github.com/Chain-Love/chain-love/pull/3152) | data(filecoin): add Forest Explorer USDFC faucet | **merged** |
-| [#3136](https://github.com/Chain-Love/chain-love/pull/3136) | data(providers): fill 14 verified contact and social fields on 12 providers | **merged** |
-| [#2995](https://github.com/Chain-Love/chain-love/pull/2995) | data(solana): correct `technology` on 18 rows that declare EVM on a non-EVM chain | **merged** |
-| [#2685](https://github.com/Chain-Love/chain-love/issues/2685) | [DBIP] starred sits after pricing in 6 explorers.csv listings and after additionalFeatures in the master and the other 72 | closed |
-| [#2684](https://github.com/Chain-Love/chain-love/issues/2684) | [DBIP] 36 of 42 services.csv network listings order planName before planType, against the master and the byte-identical storages schema | closed |
-| [#2683](https://github.com/Chain-Love/chain-love/issues/2683) | [DBIP] Normalize literal NULL/null sentinels in APIs, bridges and faucets | open |
-| [#2682](https://github.com/Chain-Love/chain-love/issues/2682) | [DBIP] wallets names its audit column `audit`; the three other audit-carrying categories name it `auditsPerformed` | open |
-| [#2681](https://github.com/Chain-Love/chain-love/issues/2681) | [DBIP] economicalSecurity/economicalSecurityNote misspell "economic security" in all 219 bridge and oracle files | open |
-| [#2554](https://github.com/Chain-Love/chain-love/issues/2554) | [DBIP] toolType is used as a closed vocabulary but never documented as one - 119 of 126 services cells sit outside its examples | open |
-| [#2553](https://github.com/Chain-Love/chain-love/issues/2553) | [Documentation] planType is a closed vocabulary that is missing the value #233 approved, and 93 cells sit outside it | closed |
-| [#2551](https://github.com/Chain-Love/chain-love/issues/2551) | [DBIP] The six columns #584 decided to remove are all still in the database, five months on | open |
-| [#2550](https://github.com/Chain-Love/chain-love/issues/2550) | [Documentation] providers.csv is the root table of the model and the only one with no Column Definitions page | open |
-| [#2482](https://github.com/Chain-Love/chain-love/issues/2482) | [Documentation] The schema.json published in the wiki is 6 definitions and 22 columns behind the one the CI validates against | closed |
-| [#2481](https://github.com/Chain-Love/chain-love/issues/2481) | [DBIP] explorers is the only category that names the common price column `pricing` | open |
-| [#2480](https://github.com/Chain-Love/chain-love/issues/2480) | [DBIP] Three columns documented as never-blank are missing entirely from up to 9 of the 14 categories | closed |
-| [#2460](https://github.com/Chain-Love/chain-love/issues/2460) | [DBIP] The `github` column holds two different kinds of value | closed |
-| [#2458](https://github.com/Chain-Love/chain-love/pull/2458) | Add 9 missing provider logos; fix lunarcrush filename case | **merged** |
-| [#2453](https://github.com/Chain-Love/chain-love/pull/2453) | Add Sia and Walrus decentralized storage networks | **merged** |
-| [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
-| [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
-| [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
-| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
-| [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
-| [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
-| [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
-| [#2443](https://github.com/Chain-Love/chain-love/pull/2443) | Remove Dapp Pocket: domain lapsed and now redirects to unrelated content | **merged** |
-| [#1989](https://github.com/Chain-Love/chain-love/pull/1989) | Fix OMNIA website links | **merged** |
-| [#1988](https://github.com/Chain-Love/chain-love/pull/1988) | Remove sunset Blocknative API listings | **merged** |
-| [#1987](https://github.com/Chain-Love/chain-love/pull/1987) | Fix Altitude links | **merged** |
-| [#1986](https://github.com/Chain-Love/chain-love/pull/1986) | Fix Umbria bridge links | **merged** |
-| [#1985](https://github.com/Chain-Love/chain-love/pull/1985) | Fix Gate Web3 wallet links | **merged** |
-| [#1984](https://github.com/Chain-Love/chain-love/pull/1984) | Fix Uniblock JSON-RPC docs links | **merged** |
-| [#1983](https://github.com/Chain-Love/chain-love/pull/1983) | Update Chainbase Chain RPC links | **merged** |
-| [#1982](https://github.com/Chain-Love/chain-love/pull/1982) | Remove unavailable Cookbook MCP listing | **merged** |
-| [#1981](https://github.com/Chain-Love/chain-love/pull/1981) | Remove unsupported Banxa MCP listing | **merged** |
-| [#1979](https://github.com/Chain-Love/chain-love/pull/1979) | Fix LlamaNodes premium links | **merged** |
-| [#1978](https://github.com/Chain-Love/chain-love/pull/1978) | Remove decommissioned Hashport bridge listings | **merged** |
-| [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
-| [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
-| [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
-| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
-| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
-| [#1866](https://github.com/Chain-Love/chain-love/pull/1866) | Fix stale Meld, Moralis, and LunarCrush links | **merged** |
 
 ## zerocracy/zerocracy-mcp-server
 
@@ -2083,7 +2082,6 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#10115](https://github.com/objectionary/eo/pull/10115) | #10114: Isolate XMIR schema overrides in parser tests | **merged** |
 | [#10114](https://github.com/objectionary/eo/issues/10114) | Concurrent parser tests can validate XMIR against a deleted temporary schema | closed |
-| [#10113](https://github.com/objectionary/eo/pull/10113) | #8709: Remove the retired timestamp-based cache footprint | open |
 | [#10112](https://github.com/objectionary/eo/pull/10112) | #8819: Share the top-level marker scan with inline phi | **merged** |
 | [#10111](https://github.com/objectionary/eo/pull/10111) | #8818: Inspect only-phi openness without advancing the emission reader | **merged** |
 | [#10110](https://github.com/objectionary/eo/pull/10110) | #8716: Remove the unused XSL byte-to-string decoder | **merged** |
@@ -2336,6 +2334,13 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | [#18819](https://github.com/datahub-project/datahub/issues/18819) | Three sources disagree on whether Python 3.12 is supported; python_requires has no upper bound so new Pythons fail opaquely | open |
 | [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
 
+## mark3labs/mcp-go
+
+| | Title | State |
+| --- | --- | --- |
+| [#1622](https://github.com/mark3labs/mcp-go/issues/1622) | docs: explain what simple_client --http does during discovery | open |
+| [#1621](https://github.com/mark3labs/mcp-go/pull/1621) | docs: inspect a StreamableHTTP server with the simple client | closed unmerged |
+
 ## zerocracy/.github
 
 | | Title | State |
@@ -2377,6 +2382,30 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
 | [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
+
+## llf007/public-apis-cn
+
+| | Title | State |
+| --- | --- | --- |
+| [#177](https://github.com/llf007/public-apis-cn/pull/177) | 在区块链分类中添加 Base 网络的 API 服务商查询接口 | open |
+
+## WangRongsheng/awesome-LLM-resources
+
+| | Title | State |
+| --- | --- | --- |
+| [#496](https://github.com/WangRongsheng/awesome-LLM-resources/pull/496) | 在「MCP工具聚合」中添加 Chain.Love MCP Gateway | open |
+
+## romanz/electrs
+
+| | Title | State |
+| --- | --- | --- |
+| [#1389](https://github.com/romanz/electrs/pull/1389) | doc: explain the first 1001 blocks in the indexing log | closed unmerged |
+
+## MystenLabs/sui-docs
+
+| | Title | State |
+| --- | --- | --- |
+| [#1623](https://github.com/MystenLabs/sui-docs/pull/1623) | docs: distinguish SUI from Testnet USDC when choosing a faucet | open |
 
 ## codepacct/codepact-conventions
 

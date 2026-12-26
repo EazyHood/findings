@@ -1,14 +1,134 @@
 {
   "totals": {
     "generatedAt": "2026-12-26",
-    "prsOpened": 1742,
+    "prsOpened": 1753,
     "prsMerged": 448,
-    "issuesOpened": 892,
+    "issuesOpened": 893,
     "issuesClosed": 170,
-    "organizations": 48,
+    "organizations": 53,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "mark3labs/mcp-go",
+      "number": 1622,
+      "title": "docs: explain what simple_client --http does during discovery",
+      "url": "https://github.com/mark3labs/mcp-go/issues/1622",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-26T15:48:24Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 7724,
+      "title": "Record Base API listing for public-apis-cn in the outreach registry",
+      "url": "https://github.com/Chain-Love/chain-love/pull/7724",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:40:42Z"
+    },
+    {
+      "repo": "llf007/public-apis-cn",
+      "number": 177,
+      "title": "在区块链分类中添加 Base 网络的 API 服务商查询接口",
+      "url": "https://github.com/llf007/public-apis-cn/pull/177",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:40:14Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 7723,
+      "title": "Record MCP gateway listing for awesome-LLM-resources in the outreach registry",
+      "url": "https://github.com/Chain-Love/chain-love/pull/7723",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:39:33Z"
+    },
+    {
+      "repo": "WangRongsheng/awesome-LLM-resources",
+      "number": 496,
+      "title": "在「MCP工具聚合」中添加 Chain.Love MCP Gateway",
+      "url": "https://github.com/WangRongsheng/awesome-LLM-resources/pull/496",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:39:05Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 7722,
+      "title": "Record the electrs outreach as rejected",
+      "url": "https://github.com/Chain-Love/chain-love/pull/7722",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:38:22Z"
+    },
+    {
+      "repo": "romanz/electrs",
+      "number": 1389,
+      "title": "doc: explain the first 1001 blocks in the indexing log",
+      "url": "https://github.com/romanz/electrs/pull/1389",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:37:51Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 7721,
+      "title": "Track the MCP Go client documentation issue in the outreach registry",
+      "url": "https://github.com/Chain-Love/chain-love/pull/7721",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:37:09Z"
+    },
+    {
+      "repo": "mark3labs/mcp-go",
+      "number": 1621,
+      "title": "docs: inspect a StreamableHTTP server with the simple client",
+      "url": "https://github.com/mark3labs/mcp-go/pull/1621",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:36:39Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 7720,
+      "title": "Record Sui faucet guidance in the outreach registry",
+      "url": "https://github.com/Chain-Love/chain-love/pull/7720",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:35:53Z"
+    },
+    {
+      "repo": "MystenLabs/sui-docs",
+      "number": 1623,
+      "title": "docs: distinguish SUI from Testnet USDC when choosing a faucet",
+      "url": "https://github.com/MystenLabs/sui-docs/pull/1623",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T15:35:24Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 7719,
+      "title": "Remove the outdated row number from the Collabnix outreach note",
+      "url": "https://github.com/Chain-Love/chain-love/pull/7719",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-26T14:57:09Z"
+    },
     {
       "repo": "yegor256/judges",
       "number": 1537,
@@ -17311,16 +17431,6 @@
     },
     {
       "repo": "zerocracy/pages-action",
-      "number": 1560,
-      "title": "#1559: Keep rendering bylaws when an award formula has incomplete syntax",
-      "url": "https://github.com/zerocracy/pages-action/pull/1560",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:27:09Z"
-    },
-    {
-      "repo": "zerocracy/pages-action",
       "number": 1559,
       "title": "An incomplete award formula stops Vitals from publishing the other bylaws",
       "url": "https://github.com/zerocracy/pages-action/issues/1559",
@@ -17328,16 +17438,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:59Z"
-    },
-    {
-      "repo": "yegor256/factbase",
-      "number": 2100,
-      "title": "#2099: Resolve symbol property names in export sorters",
-      "url": "https://github.com/yegor256/factbase/pull/2100",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:26:52Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -17351,16 +17451,6 @@
     },
     {
       "repo": "yegor256/factbase",
-      "number": 2098,
-      "title": "#2097: Preserve small contributions when summing floating point values",
-      "url": "https://github.com/yegor256/factbase/pull/2098",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:26:39Z"
-    },
-    {
-      "repo": "yegor256/factbase",
       "number": 2097,
       "title": "sum loses a representable residual when large positive and negative amounts cancel",
       "url": "https://github.com/yegor256/factbase/issues/2097",
@@ -17368,16 +17458,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:31Z"
-    },
-    {
-      "repo": "yegor256/factbase",
-      "number": 2096,
-      "title": "#2095: Render repeated timestamps without YAML aliases",
-      "url": "https://github.com/yegor256/factbase/pull/2096",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:26:27Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -17391,16 +17471,6 @@
     },
     {
       "repo": "yegor256/factbase",
-      "number": 2094,
-      "title": "#2093: Preserve valid UTF-8 bytes when encoding facts as JSON",
-      "url": "https://github.com/yegor256/factbase/pull/2094",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:26:15Z"
-    },
-    {
-      "repo": "yegor256/factbase",
       "number": 2093,
       "title": "ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text",
       "url": "https://github.com/yegor256/factbase/issues/2093",
@@ -17408,16 +17478,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:08Z"
-    },
-    {
-      "repo": "yegor256/factbase",
-      "number": 2092,
-      "title": "#2091: Evaluate scalar literals in size and type queries",
-      "url": "https://github.com/yegor256/factbase/pull/2092",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:26:04Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -17431,16 +17491,6 @@
     },
     {
       "repo": "yegor256/factbase",
-      "number": 2090,
-      "title": "#2089: Print an empty YAML mapping for an empty fact",
-      "url": "https://github.com/yegor256/factbase/pull/2090",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:25:53Z"
-    },
-    {
-      "repo": "yegor256/factbase",
       "number": 2089,
       "title": "FactAsYaml turns an empty fact into YAML null",
       "url": "https://github.com/yegor256/factbase/issues/2089",
@@ -17448,16 +17498,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:25:44Z"
-    },
-    {
-      "repo": "objectionary/eo",
-      "number": 10113,
-      "title": "#8709: Remove the retired timestamp-based cache footprint",
-      "url": "https://github.com/objectionary/eo/pull/10113",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-01T04:23:50Z"
     },
     {
       "repo": "objectionary/eo",
