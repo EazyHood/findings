@@ -2124,6 +2124,7 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#134](https://github.com/objectionary/eo-graphs/pull/134) | #80: select Prim edges across the full int weight range | **merged** |
+| [#133](https://github.com/objectionary/eo-graphs/pull/133) | #41: spell Ford-Fulkerson consistently in Java and C++ | **merged** |
 | [#124](https://github.com/objectionary/eo-graphs/pull/124) | Preserve zero-weight and lightest parallel edges in C++ Prim | **merged** |
 | [#123](https://github.com/objectionary/eo-graphs/pull/123) | Link GraphGenerator in the canonical repository | **merged** |
 | [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |

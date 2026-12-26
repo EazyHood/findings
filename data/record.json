@@ -2,7 +2,7 @@
   "totals": {
     "generatedAt": "2026-12-26",
     "prsOpened": 1742,
-    "prsMerged": 447,
+    "prsMerged": 448,
     "issuesOpened": 892,
     "issuesClosed": 170,
     "organizations": 48,
@@ -18288,6 +18288,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:15:47Z"
+    },
+    {
+      "repo": "objectionary/eo-graphs",
+      "number": 133,
+      "title": "#41: spell Ford-Fulkerson consistently in Java and C++",
+      "url": "https://github.com/objectionary/eo-graphs/pull/133",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T14:15:33Z"
     },
     {
       "repo": "objectionary/eo-lsp-server",
