@@ -2,9 +2,9 @@
   "totals": {
     "generatedAt": "2026-12-27",
     "prsOpened": 1753,
-    "prsMerged": 451,
+    "prsMerged": 479,
     "issuesOpened": 893,
-    "issuesClosed": 170,
+    "issuesClosed": 194,
     "organizations": 53,
     "truncated": true
   },
@@ -42,7 +42,7 @@
     {
       "repo": "Chain-Love/chain-love",
       "number": 7723,
-      "title": "Record MCP gateway listing for awesome-LLM-resources in the outreach registry",
+      "title": "Record the awesome-LLM-resources outreach as rejected",
       "url": "https://github.com/Chain-Love/chain-love/pull/7723",
       "state": "open",
       "merged": false,
@@ -154,8 +154,8 @@
       "number": 1922,
       "title": "#1921 Run the Nu HTML Checker locally when W3C redirects to an incident",
       "url": "https://github.com/zerocracy/pages-action/pull/1922",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-25T19:36:19Z"
     },
@@ -164,7 +164,7 @@
       "number": 1921,
       "title": "The W3C outage redirect breaks the Vitals HTML check before it can validate the report",
       "url": "https://github.com/zerocracy/pages-action/issues/1921",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-25T19:36:07Z"
@@ -2254,8 +2254,8 @@
       "number": 1503,
       "title": "#1502 Keep local HTML checks independent of W3C temporary redirects",
       "url": "https://github.com/yegor256/judges/pull/1503",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-23T19:35:46Z"
     },
@@ -2264,7 +2264,7 @@
       "number": 1502,
       "title": "A repeated HTTP 307 from the W3C validator breaks the HTML report test",
       "url": "https://github.com/yegor256/judges/issues/1502",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-23T19:35:20Z"
@@ -4374,8 +4374,8 @@
       "number": 1848,
       "title": "#1847 Run the real publisher in the input collision tests",
       "url": "https://github.com/zerocracy/pages-action/pull/1848",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-19T12:19:36Z"
     },
@@ -4384,7 +4384,7 @@
       "number": 1847,
       "title": "The collision fixture cannot find makes/publish.rb on master",
       "url": "https://github.com/zerocracy/pages-action/issues/1847",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-19T12:19:27Z"
@@ -4924,8 +4924,8 @@
       "number": 87,
       "title": "#86 Complete the Homebrew setup for building and testing both decks",
       "url": "https://github.com/zerocracy/sales-deck/pull/87",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-14T15:09:39Z"
     },
@@ -4934,7 +4934,7 @@
       "number": 86,
       "title": "The macOS setup skips the tools and fonts needed to build both decks",
       "url": "https://github.com/zerocracy/sales-deck/issues/86",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-14T15:09:28Z"
@@ -7674,8 +7674,8 @@
       "number": 1470,
       "title": "#1469 Preserve lazy logger messages in ASCII mode",
       "url": "https://github.com/yegor256/judges/pull/1470",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:58:45Z"
     },
@@ -7694,7 +7694,7 @@
       "number": 1469,
       "title": "ASCII logging rejects lazy messages and discards blocks with a program name",
       "url": "https://github.com/yegor256/judges/issues/1469",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:58:34Z"
@@ -8424,8 +8424,8 @@
       "number": 1466,
       "title": "#1465 Load only regular Ruby files from the judge library directory",
       "url": "https://github.com/yegor256/judges/pull/1466",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:17:27Z"
     },
@@ -8434,7 +8434,7 @@
       "number": 1465,
       "title": "A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers",
       "url": "https://github.com/yegor256/judges/issues/1465",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:17:11Z"
@@ -8444,8 +8444,8 @@
       "number": 1464,
       "title": "#1463 Keep edits to returned option hashes and strings local to the caller",
       "url": "https://github.com/yegor256/judges/pull/1464",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:16:55Z"
     },
@@ -8454,7 +8454,7 @@
       "number": 1463,
       "title": "Editing an options hash or string changes the settings seen by later judges",
       "url": "https://github.com/yegor256/judges/issues/1463",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:16:33Z"
@@ -8464,8 +8464,8 @@
       "number": 1462,
       "title": "#1461 Advance a large whole-number ID counter with integer arithmetic in `join`",
       "url": "https://github.com/yegor256/judges/pull/1462",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:16:11Z"
     },
@@ -8474,7 +8474,7 @@
       "number": 1461,
       "title": "`judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float",
       "url": "https://github.com/yegor256/judges/issues/1461",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:15:47Z"
@@ -8484,8 +8484,8 @@
       "number": 1460,
       "title": "#1459 Honor quoted `false` when deciding whether to check every test run",
       "url": "https://github.com/yegor256/judges/pull/1460",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:15:35Z"
     },
@@ -8494,7 +8494,7 @@
       "number": 1459,
       "title": "Quoted `assert_once: \"false\"` lets a failing intermediate run pass",
       "url": "https://github.com/yegor256/judges/issues/1459",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:15:11Z"
@@ -8504,8 +8504,8 @@
       "number": 1458,
       "title": "#1457 Recheck the churn destination after exporting a new factbase",
       "url": "https://github.com/yegor256/judges/pull/1458",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:14:59Z"
     },
@@ -8514,7 +8514,7 @@
       "number": 1457,
       "title": "A dangling `--churn` symlink can overwrite a newly created factbase",
       "url": "https://github.com/yegor256/judges/issues/1457",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:14:35Z"
@@ -8524,8 +8524,8 @@
       "number": 1456,
       "title": "#1455 Remove only the rows selected by `trim` even without unique IDs",
       "url": "https://github.com/yegor256/judges/pull/1456",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:14:23Z"
     },
@@ -8534,7 +8534,7 @@
       "number": 1455,
       "title": "`judges trim` removes unselected rows when `_id` is missing or shared",
       "url": "https://github.com/yegor256/judges/issues/1455",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:13:55Z"
@@ -8934,8 +8934,8 @@
       "number": 1454,
       "title": "#1453 Check YAML property names for duplicates within each imported fact",
       "url": "https://github.com/yegor256/judges/pull/1454",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T14:56:46Z"
     },
@@ -8954,7 +8954,7 @@
       "number": 1453,
       "title": "`judges import` silently discards the first value of a repeated property within a YAML fact",
       "url": "https://github.com/yegor256/judges/issues/1453",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T14:56:31Z"
@@ -8974,8 +8974,8 @@
       "number": 1452,
       "title": "#1451 Reject a `print` cache sidecar that points to the report",
       "url": "https://github.com/yegor256/judges/pull/1452",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T14:56:21Z"
     },
@@ -8994,7 +8994,7 @@
       "number": 1451,
       "title": "`judges print` can replace a JSON report with its own cache digest",
       "url": "https://github.com/yegor256/judges/issues/1451",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T14:56:09Z"
@@ -10084,8 +10084,8 @@
       "number": 77,
       "title": "#76 Date the development figures in the sales deck",
       "url": "https://github.com/zerocracy/sales-deck/pull/77",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T04:12:25Z"
     },
@@ -10134,7 +10134,7 @@
       "number": 76,
       "title": "Slide 5 presents November 2025 figures as a rolling 12-month period",
       "url": "https://github.com/zerocracy/sales-deck/issues/76",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T04:10:37Z"
@@ -10504,8 +10504,8 @@
       "number": 75,
       "title": "#74 Explain when the first repository scan runs",
       "url": "https://github.com/zerocracy/sales-deck/pull/75",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:43:02Z"
     },
@@ -10534,7 +10534,7 @@
       "number": 74,
       "title": "Slide 2 promises a scan on installation that the example workflow never triggers",
       "url": "https://github.com/zerocracy/sales-deck/issues/74",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T03:40:53Z"
@@ -10564,8 +10564,8 @@
       "number": 73,
       "title": "#72 Keep payment labels clear of the arrows on slide 4",
       "url": "https://github.com/zerocracy/sales-deck/pull/73",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:40:03Z"
     },
@@ -10634,7 +10634,7 @@
       "number": 72,
       "title": "Payment arrows overlap the currency labels on slide 4",
       "url": "https://github.com/zerocracy/sales-deck/issues/72",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T03:30:57Z"
@@ -13474,8 +13474,8 @@
       "number": 1430,
       "title": "Preserve an existing factbase when an import contains no facts",
       "url": "https://github.com/yegor256/judges/pull/1430",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T20:11:11Z"
     },
@@ -13624,8 +13624,8 @@
       "number": 70,
       "title": "Explain how funded projects reward contributions in the founder pitch",
       "url": "https://github.com/zerocracy/sales-deck/pull/70",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:57:31Z"
     },
@@ -14524,8 +14524,8 @@
       "number": 67,
       "title": "Use the same unit on both sides of the development cost comparison",
       "url": "https://github.com/zerocracy/sales-deck/pull/67",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T19:00:24Z"
     },
@@ -15614,8 +15614,8 @@
       "number": 66,
       "title": "#65 Convert CSS hex colors to six-digit xcolor definitions",
       "url": "https://github.com/zerocracy/sales-deck/pull/66",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-06T00:32:23Z"
     },
@@ -16204,7 +16204,7 @@
       "number": 65,
       "title": "The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors",
       "url": "https://github.com/zerocracy/sales-deck/issues/65",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:23:03Z"
@@ -16514,8 +16514,8 @@
       "number": 1392,
       "title": "#1391 Check that a rejected YAML batch leaves the destination intact",
       "url": "https://github.com/yegor256/judges/pull/1392",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T17:21:24Z"
     },
@@ -16524,7 +16524,7 @@
       "number": 1391,
       "title": "Import tests miss a partial batch written before a later value is rejected",
       "url": "https://github.com/yegor256/judges/issues/1391",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T17:21:07Z"
@@ -16674,8 +16674,8 @@
       "number": 1388,
       "title": "#1387 Document Ruby 3.3 as the minimum for contributors",
       "url": "https://github.com/yegor256/judges/pull/1388",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T16:20:02Z"
     },
@@ -16684,7 +16684,7 @@
       "number": 1387,
       "title": "Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade",
       "url": "https://github.com/yegor256/judges/issues/1387",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T16:18:50Z"
@@ -16694,8 +16694,8 @@
       "number": 1386,
       "title": "#1385 Give the lifetime interruption test time to start its judge",
       "url": "https://github.com/yegor256/judges/pull/1386",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T16:15:03Z"
     },
@@ -16704,7 +16704,7 @@
       "number": 1385,
       "title": "The lifetime interruption test skips its judge after 38 ms of setup",
       "url": "https://github.com/yegor256/judges/issues/1385",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T16:13:50Z"
@@ -16824,8 +16824,8 @@
       "number": 62,
       "title": "Make the comparison ratings and Zerocracy column readable as text",
       "url": "https://github.com/zerocracy/sales-deck/pull/62",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T15:58:39Z"
     },
@@ -16834,7 +16834,7 @@
       "number": 61,
       "title": "The comparison slide loses all 25 ratings and its fifth column heading when copied as text",
       "url": "https://github.com/zerocracy/sales-deck/issues/61",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T15:57:40Z"
@@ -17740,6 +17740,16 @@
       "createdAt": "2026-11-26T16:41:00Z"
     },
     {
+      "repo": "zerocracy/sales-deck",
+      "number": 57,
+      "title": "#55 Include the build and SVG tools in the Linux setup command",
+      "url": "https://github.com/zerocracy/sales-deck/pull/57",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:37:14Z"
+    },
+    {
       "repo": "zerocracy/pages-action",
       "number": 1540,
       "title": "#1536 Count complete UTC months independently of the viewer time zone",
@@ -17788,6 +17798,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:35:18Z"
+    },
+    {
+      "repo": "zerocracy/sales-deck",
+      "number": 56,
+      "title": "#53 Keep the cached asset when a successful download is empty",
+      "url": "https://github.com/zerocracy/sales-deck/pull/56",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:30:01Z"
     },
     {
       "repo": "zerocracy/pgtk",
@@ -17934,7 +17954,7 @@
       "number": 55,
       "title": "Linux installation instructions omit four commands used to build the decks",
       "url": "https://github.com/zerocracy/sales-deck/issues/55",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:25:55Z"
@@ -17978,6 +17998,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:20:12Z"
+    },
+    {
+      "repo": "zerocracy/sales-deck",
+      "number": 54,
+      "title": "#52 Rebuild both decks when the latexmk configuration changes",
+      "url": "https://github.com/zerocracy/sales-deck/pull/54",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:19:52Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -18044,7 +18074,7 @@
       "number": 53,
       "title": "An empty successful asset download replaces the cached logo or palette",
       "url": "https://github.com/zerocracy/sales-deck/issues/53",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:18:14Z"
@@ -18284,7 +18314,7 @@
       "number": 52,
       "title": "Both PDFs remain stale after the latexmk engine configuration changes",
       "url": "https://github.com/zerocracy/sales-deck/issues/52",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:07:09Z"
@@ -18398,6 +18428,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T14:09:14Z"
+    },
+    {
+      "repo": "objectionary/eo-lsp-server",
+      "number": 580,
+      "title": "#473: recognize the EO terminator and identity heads",
+      "url": "https://github.com/objectionary/eo-lsp-server/pull/580",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T14:08:57Z"
     },
     {
       "repo": "objectionary/reo",

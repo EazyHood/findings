@@ -384,8 +384,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#1922](https://github.com/zerocracy/pages-action/pull/1922) | #1921 Run the Nu HTML Checker locally when W3C redirects to an incident | open |
-| [#1921](https://github.com/zerocracy/pages-action/issues/1921) | The W3C outage redirect breaks the Vitals HTML check before it can validate the report | open |
+| [#1922](https://github.com/zerocracy/pages-action/pull/1922) | #1921 Run the Nu HTML Checker locally when W3C redirects to an incident | **merged** |
+| [#1921](https://github.com/zerocracy/pages-action/issues/1921) | The W3C outage redirect breaks the Vitals HTML check before it can validate the report | closed |
 | [#1920](https://github.com/zerocracy/pages-action/pull/1920) | #1919 Check sticky directory ownership before replacing a report | open |
 | [#1919](https://github.com/zerocracy/pages-action/issues/1919) | A sticky output directory can leave a partially replaced report after a permission error | open |
 | [#1918](https://github.com/zerocracy/pages-action/pull/1918) | #1917 Show unattributed awards in the weekly rows and Run total | open |
@@ -456,8 +456,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1851](https://github.com/zerocracy/pages-action/issues/1851) | After an average becomes unavailable the QoS chart keeps both the old ratio and its replacement | open |
 | [#1850](https://github.com/zerocracy/pages-action/pull/1850) | #1849 Measure compiled judge coverage when running tests with --no-cov | open |
 | [#1849](https://github.com/zerocracy/pages-action/issues/1849) | The compiled judge regression crashes when running tests with --no-cov | open |
-| [#1848](https://github.com/zerocracy/pages-action/pull/1848) | #1847 Run the real publisher in the input collision tests | open |
-| [#1847](https://github.com/zerocracy/pages-action/issues/1847) | The collision fixture cannot find makes/publish.rb on master | open |
+| [#1848](https://github.com/zerocracy/pages-action/pull/1848) | #1847 Run the real publisher in the input collision tests | **merged** |
+| [#1847](https://github.com/zerocracy/pages-action/issues/1847) | The collision fixture cannot find makes/publish.rb on master | closed |
 | [#1843](https://github.com/zerocracy/pages-action/pull/1843) | #1842 Keep factbase discovery and publication independent of inherited Bash glob settings | open |
 | [#1842](https://github.com/zerocracy/pages-action/issues/1842) | An inherited Bash option can leave the output directory empty after a successful render | open |
 | [#1841](https://github.com/zerocracy/pages-action/pull/1841) | #1840 Honor GitHub boolean spellings for adless and verbose reports | open |
@@ -1555,7 +1555,7 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#7724](https://github.com/Chain-Love/chain-love/pull/7724) | Record the public-apis-cn outreach as rejected | open |
-| [#7723](https://github.com/Chain-Love/chain-love/pull/7723) | Record MCP gateway listing for awesome-LLM-resources in the outreach registry | open |
+| [#7723](https://github.com/Chain-Love/chain-love/pull/7723) | Record the awesome-LLM-resources outreach as rejected | open |
 | [#7722](https://github.com/Chain-Love/chain-love/pull/7722) | Record the electrs outreach as rejected | open |
 | [#7721](https://github.com/Chain-Love/chain-love/pull/7721) | Track the MCP Go client documentation issue in the outreach registry | open |
 | [#7720](https://github.com/Chain-Love/chain-love/pull/7720) | Record Sui faucet guidance in the outreach registry | open |
@@ -1703,8 +1703,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1508](https://github.com/yegor256/judges/issues/1508) | Downloading a durable can overwrite a hard-linked backup when TMPDIR is on another filesystem | open |
 | [#1507](https://github.com/yegor256/judges/pull/1507) | #1506 Detect duplicate properties in individual test input facts | open |
 | [#1506](https://github.com/yegor256/judges/issues/1506) | A duplicate property in a test input fact silently replaces its first value | open |
-| [#1503](https://github.com/yegor256/judges/pull/1503) | #1502 Keep local HTML checks independent of W3C temporary redirects | open |
-| [#1502](https://github.com/yegor256/judges/issues/1502) | A repeated HTTP 307 from the W3C validator breaks the HTML report test | open |
+| [#1503](https://github.com/yegor256/judges/pull/1503) | #1502 Keep local HTML checks independent of W3C temporary redirects | **merged** |
+| [#1502](https://github.com/yegor256/judges/issues/1502) | A repeated HTTP 307 from the W3C validator breaks the HTML report test | closed |
 | [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | open |
 | [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | open |
 | [#1495](https://github.com/yegor256/judges/pull/1495) | #1494 Report empty property lists before appending YAML facts | open |
@@ -1727,30 +1727,30 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | open |
 | [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | open |
 | [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | open |
-| [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | open |
-| [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | open |
-| [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | open |
-| [#1465](https://github.com/yegor256/judges/issues/1465) | A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers | open |
-| [#1464](https://github.com/yegor256/judges/pull/1464) | #1463 Keep edits to returned option hashes and strings local to the caller | open |
-| [#1463](https://github.com/yegor256/judges/issues/1463) | Editing an options hash or string changes the settings seen by later judges | open |
-| [#1462](https://github.com/yegor256/judges/pull/1462) | #1461 Advance a large whole-number ID counter with integer arithmetic in `join` | open |
-| [#1461](https://github.com/yegor256/judges/issues/1461) | `judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float | open |
-| [#1460](https://github.com/yegor256/judges/pull/1460) | #1459 Honor quoted `false` when deciding whether to check every test run | open |
-| [#1459](https://github.com/yegor256/judges/issues/1459) | Quoted `assert_once: "false"` lets a failing intermediate run pass | open |
-| [#1458](https://github.com/yegor256/judges/pull/1458) | #1457 Recheck the churn destination after exporting a new factbase | open |
-| [#1457](https://github.com/yegor256/judges/issues/1457) | A dangling `--churn` symlink can overwrite a newly created factbase | open |
-| [#1456](https://github.com/yegor256/judges/pull/1456) | #1455 Remove only the rows selected by `trim` even without unique IDs | open |
-| [#1455](https://github.com/yegor256/judges/issues/1455) | `judges trim` removes unselected rows when `_id` is missing or shared | open |
-| [#1454](https://github.com/yegor256/judges/pull/1454) | #1453 Check YAML property names for duplicates within each imported fact | open |
-| [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | open |
-| [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | open |
-| [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | open |
+| [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | **merged** |
+| [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | closed |
+| [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | **merged** |
+| [#1465](https://github.com/yegor256/judges/issues/1465) | A directory named `archive.rb` in `--lib` prevents a judge from loading its helpers | closed |
+| [#1464](https://github.com/yegor256/judges/pull/1464) | #1463 Keep edits to returned option hashes and strings local to the caller | **merged** |
+| [#1463](https://github.com/yegor256/judges/issues/1463) | Editing an options hash or string changes the settings seen by later judges | closed |
+| [#1462](https://github.com/yegor256/judges/pull/1462) | #1461 Advance a large whole-number ID counter with integer arithmetic in `join` | **merged** |
+| [#1461](https://github.com/yegor256/judges/issues/1461) | `judges join` assigns the same ID to multiple facts when the maximum is `2**53` as a float | closed |
+| [#1460](https://github.com/yegor256/judges/pull/1460) | #1459 Honor quoted `false` when deciding whether to check every test run | **merged** |
+| [#1459](https://github.com/yegor256/judges/issues/1459) | Quoted `assert_once: "false"` lets a failing intermediate run pass | closed |
+| [#1458](https://github.com/yegor256/judges/pull/1458) | #1457 Recheck the churn destination after exporting a new factbase | **merged** |
+| [#1457](https://github.com/yegor256/judges/issues/1457) | A dangling `--churn` symlink can overwrite a newly created factbase | closed |
+| [#1456](https://github.com/yegor256/judges/pull/1456) | #1455 Remove only the rows selected by `trim` even without unique IDs | **merged** |
+| [#1455](https://github.com/yegor256/judges/issues/1455) | `judges trim` removes unselected rows when `_id` is missing or shared | closed |
+| [#1454](https://github.com/yegor256/judges/pull/1454) | #1453 Check YAML property names for duplicates within each imported fact | **merged** |
+| [#1453](https://github.com/yegor256/judges/issues/1453) | `judges import` silently discards the first value of a repeated property within a YAML fact | closed |
+| [#1452](https://github.com/yegor256/judges/pull/1452) | #1451 Reject a `print` cache sidecar that points to the report | **merged** |
+| [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | closed |
 | [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
 | [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
 | [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
 | [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
 | [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
-| [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | open |
+| [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | **merged** |
 | [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
 | [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
 | [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
@@ -1763,14 +1763,14 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1420](https://github.com/yegor256/judges/pull/1420) | Document single test-pack selection in CLI help | open |
 | [#1419](https://github.com/yegor256/judges/pull/1419) | Measure judge test-pack durations with the monotonic clock | open |
 | [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
-| [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | open |
-| [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | open |
+| [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | **merged** |
+| [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | closed |
 | [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
 | [#1389](https://github.com/yegor256/judges/issues/1389) | HTML report sorts distinct 64-bit integers as equal | closed |
-| [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | open |
-| [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | open |
-| [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | open |
-| [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | open |
+| [#1388](https://github.com/yegor256/judges/pull/1388) | #1387 Document Ruby 3.3 as the minimum for contributors | **merged** |
+| [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | closed |
+| [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | **merged** |
+| [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | closed |
 | [#1382](https://github.com/yegor256/judges/pull/1382) | Preserve line breaks in HTML report strings | open |
 | [#1381](https://github.com/yegor256/judges/issues/1381) | HTML reports collapse line breaks inside visible string properties | open |
 | [#1371](https://github.com/yegor256/judges/pull/1371) | #1370: Stamp print reports from the bytes that produced them | **merged** |
@@ -1863,8 +1863,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#87](https://github.com/zerocracy/sales-deck/pull/87) | #86 Complete the Homebrew setup for building and testing both decks | open |
-| [#86](https://github.com/zerocracy/sales-deck/issues/86) | The macOS setup skips the tools and fonts needed to build both decks | open |
+| [#87](https://github.com/zerocracy/sales-deck/pull/87) | #86 Complete the Homebrew setup for building and testing both decks | **merged** |
+| [#86](https://github.com/zerocracy/sales-deck/issues/86) | The macOS setup skips the tools and fonts needed to build both decks | closed |
 | [#85](https://github.com/zerocracy/sales-deck/pull/85) | #84 Identify each pitch and its language in the generated PDFs | open |
 | [#84](https://github.com/zerocracy/sales-deck/issues/84) | The generated pitch PDFs have no document title or language | open |
 | [#83](https://github.com/zerocracy/sales-deck/pull/83) | #82 Isolate the Inkscape logo exports for parallel deck builds | open |
@@ -1873,28 +1873,31 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#80](https://github.com/zerocracy/sales-deck/issues/80) | An invalid palette response replaces the last usable CSS before conversion fails | open |
 | [#79](https://github.com/zerocracy/sales-deck/pull/79) | #78 Regenerate the tracked founder pitch and check its text against the source | **merged** |
 | [#78](https://github.com/zerocracy/sales-deck/issues/78) | The tracked founder-pitch PDF still shows the cover sentence corrected in June | closed |
-| [#77](https://github.com/zerocracy/sales-deck/pull/77) | #76 Date the development figures in the sales deck | open |
-| [#76](https://github.com/zerocracy/sales-deck/issues/76) | Slide 5 presents November 2025 figures as a rolling 12-month period | open |
-| [#75](https://github.com/zerocracy/sales-deck/pull/75) | #74 Explain when the first repository scan runs | open |
-| [#74](https://github.com/zerocracy/sales-deck/issues/74) | Slide 2 promises a scan on installation that the example workflow never triggers | open |
-| [#73](https://github.com/zerocracy/sales-deck/pull/73) | #72 Keep payment labels clear of the arrows on slide 4 | open |
-| [#72](https://github.com/zerocracy/sales-deck/issues/72) | Payment arrows overlap the currency labels on slide 4 | open |
+| [#77](https://github.com/zerocracy/sales-deck/pull/77) | #76 Date the development figures in the sales deck | **merged** |
+| [#76](https://github.com/zerocracy/sales-deck/issues/76) | Slide 5 presents November 2025 figures as a rolling 12-month period | closed |
+| [#75](https://github.com/zerocracy/sales-deck/pull/75) | #74 Explain when the first repository scan runs | **merged** |
+| [#74](https://github.com/zerocracy/sales-deck/issues/74) | Slide 2 promises a scan on installation that the example workflow never triggers | closed |
+| [#73](https://github.com/zerocracy/sales-deck/pull/73) | #72 Keep payment labels clear of the arrows on slide 4 | **merged** |
+| [#72](https://github.com/zerocracy/sales-deck/issues/72) | Payment arrows overlap the currency labels on slide 4 | closed |
 | [#71](https://github.com/zerocracy/sales-deck/pull/71) | Preserve local project notes during make clean | open |
-| [#70](https://github.com/zerocracy/sales-deck/pull/70) | Explain how funded projects reward contributions in the founder pitch | open |
+| [#70](https://github.com/zerocracy/sales-deck/pull/70) | Explain how funded projects reward contributions in the founder pitch | **merged** |
 | [#69](https://github.com/zerocracy/sales-deck/pull/69) | #68 Retry the PDF build after a failed LaTeX run | open |
 | [#68](https://github.com/zerocracy/sales-deck/issues/68) | Make reuses an incomplete PDF after latexmk exits with an error | open |
-| [#67](https://github.com/zerocracy/sales-deck/pull/67) | Use the same unit on both sides of the development cost comparison | open |
-| [#66](https://github.com/zerocracy/sales-deck/pull/66) | #65 Convert CSS hex colors to six-digit xcolor definitions | open |
-| [#65](https://github.com/zerocracy/sales-deck/issues/65) | The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors | open |
+| [#67](https://github.com/zerocracy/sales-deck/pull/67) | Use the same unit on both sides of the development cost comparison | **merged** |
+| [#66](https://github.com/zerocracy/sales-deck/pull/66) | #65 Convert CSS hex colors to six-digit xcolor definitions | **merged** |
+| [#65](https://github.com/zerocracy/sales-deck/issues/65) | The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors | closed |
 | [#64](https://github.com/zerocracy/sales-deck/pull/64) | Restore the shared sans-serif body font for both pitch documents | open |
 | [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | open |
-| [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | open |
-| [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | open |
+| [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | **merged** |
+| [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | closed |
 | [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
 | [#59](https://github.com/zerocracy/sales-deck/issues/59) | GNU Make 3.81 loses the temporary filename while refreshing deck assets | open |
-| [#55](https://github.com/zerocracy/sales-deck/issues/55) | Linux installation instructions omit four commands used to build the decks | open |
-| [#53](https://github.com/zerocracy/sales-deck/issues/53) | An empty successful asset download replaces the cached logo or palette | open |
-| [#52](https://github.com/zerocracy/sales-deck/issues/52) | Both PDFs remain stale after the latexmk engine configuration changes | open |
+| [#57](https://github.com/zerocracy/sales-deck/pull/57) | #55 Include the build and SVG tools in the Linux setup command | **merged** |
+| [#56](https://github.com/zerocracy/sales-deck/pull/56) | #53 Keep the cached asset when a successful download is empty | **merged** |
+| [#55](https://github.com/zerocracy/sales-deck/issues/55) | Linux installation instructions omit four commands used to build the decks | closed |
+| [#54](https://github.com/zerocracy/sales-deck/pull/54) | #52 Rebuild both decks when the latexmk configuration changes | **merged** |
+| [#53](https://github.com/zerocracy/sales-deck/issues/53) | An empty successful asset download replaces the cached logo or palette | closed |
+| [#52](https://github.com/zerocracy/sales-deck/issues/52) | Both PDFs remain stale after the latexmk engine configuration changes | closed |
 | [#48](https://github.com/zerocracy/sales-deck/pull/48) | Refresh shared logo and palette before building the pitch PDFs | **merged** |
 | [#46](https://github.com/zerocracy/sales-deck/pull/46) | Remove both generated PDFs during make clean | **merged** |
 
@@ -1931,6 +1934,39 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#87](https://github.com/zerocracy/brand-book/pull/87) | #79: discard failed font downloads before retrying | **merged** |
 | [#86](https://github.com/zerocracy/brand-book/pull/86) | Rebuild the brand book when latexmk configuration changes | **merged** |
 
+## objectionary/eo-lsp-server
+
+| | Title | State |
+| --- | --- | --- |
+| [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | **merged** |
+| [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | **merged** |
+| [#580](https://github.com/objectionary/eo-lsp-server/pull/580) | #473: recognize the EO terminator and identity heads | **merged** |
+| [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | **merged** |
+| [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | **merged** |
+| [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | **merged** |
+| [#576](https://github.com/objectionary/eo-lsp-server/pull/576) | #466: parse the program header and all top-level objects | **merged** |
+| [#575](https://github.com/objectionary/eo-lsp-server/pull/575) | #458: split multiline semantic tokens at line boundaries | **merged** |
+| [#574](https://github.com/objectionary/eo-lsp-server/pull/574) | #454: remove compatibility assertions that do not exercise the server | **merged** |
+| [#551](https://github.com/objectionary/eo-lsp-server/pull/551) | Track text blocks even when the opener indentation is invalid | **merged** |
+| [#550](https://github.com/objectionary/eo-lsp-server/pull/550) | Report trailing whitespace in source and text-block lines | **merged** |
+| [#549](https://github.com/objectionary/eo-lsp-server/pull/549) | Accept one trailing blank line after the top-level object | **merged** |
+| [#548](https://github.com/objectionary/eo-lsp-server/pull/548) | Read CRLF source lines without including the terminator | **merged** |
+| [#547](https://github.com/objectionary/eo-lsp-server/pull/547) | Emit the final source token once when no newline follows | **merged** |
+| [#546](https://github.com/objectionary/eo-lsp-server/pull/546) | Discard diagnostics computed with superseded settings | **merged** |
+| [#545](https://github.com/objectionary/eo-lsp-server/pull/545) | Clear diagnostics when a document closes | **merged** |
+| [#544](https://github.com/objectionary/eo-lsp-server/pull/544) | Recover diagnostics after a configuration request fails | **merged** |
+| [#543](https://github.com/objectionary/eo-lsp-server/pull/543) | Map the current PHI token for semantic highlighting | **merged** |
+| [#542](https://github.com/objectionary/eo-lsp-server/pull/542) | Negotiate semantic token registration with client capabilities | **merged** |
+| [#541](https://github.com/objectionary/eo-lsp-server/pull/541) | Extract symbol names from their declaration tokens | **merged** |
+| [#540](https://github.com/objectionary/eo-lsp-server/pull/540) | Keep descendants of nested document symbols | **merged** |
+| [#539](https://github.com/objectionary/eo-lsp-server/pull/539) | Publish lexer recognition errors as diagnostics | **merged** |
+| [#538](https://github.com/objectionary/eo-lsp-server/pull/538) | Fall back to the default for invalid diagnostic limits | **merged** |
+| [#537](https://github.com/objectionary/eo-lsp-server/pull/537) | Retry grammar token loading after a failed read | **merged** |
+| [#510](https://github.com/objectionary/eo-lsp-server/issues/510) | A delayed configuration response overwrites diagnostics computed with newer settings | closed |
+| [#509](https://github.com/objectionary/eo-lsp-server/issues/509) | Document symbol names come from string contents and truncate valid Unicode identifiers | closed |
+| [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
+| [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
+
 ## zerocracy/words
 
 | | Title | State |
@@ -1962,38 +1998,6 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#42](https://github.com/zerocracy/words/issues/42) | The earning guide describes an incoming contributor payment as a debit | open |
 | [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
 | [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
-
-## objectionary/eo-lsp-server
-
-| | Title | State |
-| --- | --- | --- |
-| [#583](https://github.com/objectionary/eo-lsp-server/pull/583) | #471: recognize auto-named body bindings and their handles | **merged** |
-| [#582](https://github.com/objectionary/eo-lsp-server/pull/582) | #474: parse fragile dispatch in chains and reversed calls | **merged** |
-| [#579](https://github.com/objectionary/eo-lsp-server/pull/579) | #487: pin the actionlint downloader to its release revision | **merged** |
-| [#578](https://github.com/objectionary/eo-lsp-server/pull/578) | #486: pin the PDD workflow action to the reviewed revision | **merged** |
-| [#577](https://github.com/objectionary/eo-lsp-server/pull/577) | #468: parse receiver parameters in EO formation heads | **merged** |
-| [#576](https://github.com/objectionary/eo-lsp-server/pull/576) | #466: parse the program header and all top-level objects | **merged** |
-| [#575](https://github.com/objectionary/eo-lsp-server/pull/575) | #458: split multiline semantic tokens at line boundaries | **merged** |
-| [#574](https://github.com/objectionary/eo-lsp-server/pull/574) | #454: remove compatibility assertions that do not exercise the server | **merged** |
-| [#551](https://github.com/objectionary/eo-lsp-server/pull/551) | Track text blocks even when the opener indentation is invalid | **merged** |
-| [#550](https://github.com/objectionary/eo-lsp-server/pull/550) | Report trailing whitespace in source and text-block lines | **merged** |
-| [#549](https://github.com/objectionary/eo-lsp-server/pull/549) | Accept one trailing blank line after the top-level object | **merged** |
-| [#548](https://github.com/objectionary/eo-lsp-server/pull/548) | Read CRLF source lines without including the terminator | **merged** |
-| [#547](https://github.com/objectionary/eo-lsp-server/pull/547) | Emit the final source token once when no newline follows | **merged** |
-| [#546](https://github.com/objectionary/eo-lsp-server/pull/546) | Discard diagnostics computed with superseded settings | **merged** |
-| [#545](https://github.com/objectionary/eo-lsp-server/pull/545) | Clear diagnostics when a document closes | **merged** |
-| [#544](https://github.com/objectionary/eo-lsp-server/pull/544) | Recover diagnostics after a configuration request fails | **merged** |
-| [#543](https://github.com/objectionary/eo-lsp-server/pull/543) | Map the current PHI token for semantic highlighting | **merged** |
-| [#542](https://github.com/objectionary/eo-lsp-server/pull/542) | Negotiate semantic token registration with client capabilities | **merged** |
-| [#541](https://github.com/objectionary/eo-lsp-server/pull/541) | Extract symbol names from their declaration tokens | **merged** |
-| [#540](https://github.com/objectionary/eo-lsp-server/pull/540) | Keep descendants of nested document symbols | **merged** |
-| [#539](https://github.com/objectionary/eo-lsp-server/pull/539) | Publish lexer recognition errors as diagnostics | **merged** |
-| [#538](https://github.com/objectionary/eo-lsp-server/pull/538) | Fall back to the default for invalid diagnostic limits | **merged** |
-| [#537](https://github.com/objectionary/eo-lsp-server/pull/537) | Retry grammar token loading after a failed read | **merged** |
-| [#510](https://github.com/objectionary/eo-lsp-server/issues/510) | A delayed configuration response overwrites diagnostics computed with newer settings | closed |
-| [#509](https://github.com/objectionary/eo-lsp-server/issues/509) | Document symbol names come from string contents and truncate valid Unicode identifiers | closed |
-| [#508](https://github.com/objectionary/eo-lsp-server/issues/508) | Document symbols omit every descendant below a nested object | closed |
-| [#507](https://github.com/objectionary/eo-lsp-server/issues/507) | Lexer recognition errors are discarded before diagnostics are published | closed |
 
 ## zerocracy/swarm-template
 
