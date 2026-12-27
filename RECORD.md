@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -1554,7 +1554,7 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#7724](https://github.com/Chain-Love/chain-love/pull/7724) | Record Base API listing for public-apis-cn in the outreach registry | open |
+| [#7724](https://github.com/Chain-Love/chain-love/pull/7724) | Record the public-apis-cn outreach as rejected | open |
 | [#7723](https://github.com/Chain-Love/chain-love/pull/7723) | Record MCP gateway listing for awesome-LLM-resources in the outreach registry | open |
 | [#7722](https://github.com/Chain-Love/chain-love/pull/7722) | Record the electrs outreach as rejected | open |
 | [#7721](https://github.com/Chain-Love/chain-love/pull/7721) | Track the MCP Go client documentation issue in the outreach registry | open |
@@ -2082,6 +2082,7 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#10115](https://github.com/objectionary/eo/pull/10115) | #10114: Isolate XMIR schema overrides in parser tests | **merged** |
 | [#10114](https://github.com/objectionary/eo/issues/10114) | Concurrent parser tests can validate XMIR against a deleted temporary schema | closed |
+| [#10113](https://github.com/objectionary/eo/pull/10113) | #8709: Remove the retired timestamp-based cache footprint | **merged** |
 | [#10112](https://github.com/objectionary/eo/pull/10112) | #8819: Share the top-level marker scan with inline phi | **merged** |
 | [#10111](https://github.com/objectionary/eo/pull/10111) | #8818: Inspect only-phi openness without advancing the emission reader | **merged** |
 | [#10110](https://github.com/objectionary/eo/pull/10110) | #8716: Remove the unused XSL byte-to-string decoder | **merged** |
@@ -2387,7 +2388,7 @@ Generated automatically on 2026-12-26. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#177](https://github.com/llf007/public-apis-cn/pull/177) | 在区块链分类中添加 Base 网络的 API 服务商查询接口 | open |
+| [#177](https://github.com/llf007/public-apis-cn/pull/177) | 在区块链分类中添加 Base 网络的 API 服务商查询接口 | closed unmerged |
 
 ## WangRongsheng/awesome-LLM-resources
 

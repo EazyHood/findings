@@ -1,8 +1,8 @@
 {
   "totals": {
-    "generatedAt": "2026-12-26",
+    "generatedAt": "2026-12-27",
     "prsOpened": 1753,
-    "prsMerged": 448,
+    "prsMerged": 449,
     "issuesOpened": 893,
     "issuesClosed": 170,
     "organizations": 53,
@@ -22,7 +22,7 @@
     {
       "repo": "Chain-Love/chain-love",
       "number": 7724,
-      "title": "Record Base API listing for public-apis-cn in the outreach registry",
+      "title": "Record the public-apis-cn outreach as rejected",
       "url": "https://github.com/Chain-Love/chain-love/pull/7724",
       "state": "open",
       "merged": false,
@@ -34,7 +34,7 @@
       "number": 177,
       "title": "在区块链分类中添加 Base 网络的 API 服务商查询接口",
       "url": "https://github.com/llf007/public-apis-cn/pull/177",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-26T15:40:14Z"
@@ -17498,6 +17498,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:25:44Z"
+    },
+    {
+      "repo": "objectionary/eo",
+      "number": 10113,
+      "title": "#8709: Remove the retired timestamp-based cache footprint",
+      "url": "https://github.com/objectionary/eo/pull/10113",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:23:50Z"
     },
     {
       "repo": "objectionary/eo",
