@@ -2,7 +2,7 @@
   "totals": {
     "generatedAt": "2026-12-27",
     "prsOpened": 1753,
-    "prsMerged": 449,
+    "prsMerged": 451,
     "issuesOpened": 893,
     "issuesClosed": 170,
     "organizations": 53,
@@ -54,7 +54,7 @@
       "number": 496,
       "title": "在「MCP工具聚合」中添加 Chain.Love MCP Gateway",
       "url": "https://github.com/WangRongsheng/awesome-LLM-resources/pull/496",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-26T15:39:05Z"
@@ -18930,6 +18930,16 @@
       "createdAt": "2026-11-12T16:58:32Z"
     },
     {
+      "repo": "objectionary/eo-graphs",
+      "number": 115,
+      "title": "Save algorithm output from every run fixture",
+      "url": "https://github.com/objectionary/eo-graphs/pull/115",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:58:07Z"
+    },
+    {
       "repo": "objectionary/eo-lsp-server",
       "number": 541,
       "title": "Extract symbol names from their declaration tokens",
@@ -19008,6 +19018,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-12T16:55:03Z"
+    },
+    {
+      "repo": "objectionary/eo-graphs",
+      "number": 113,
+      "title": "Reject invalid GraphGenerator command-line arguments",
+      "url": "https://github.com/objectionary/eo-graphs/pull/113",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-12T16:54:40Z"
     },
     {
       "repo": "objectionary/eo-graphs",

@@ -2129,7 +2129,9 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#121](https://github.com/objectionary/eo-graphs/pull/121) | Validate the vertex count before using fixed flow storage | **merged** |
 | [#119](https://github.com/objectionary/eo-graphs/pull/119) | Reject disconnected graphs in Java PrimMST | **merged** |
 | [#117](https://github.com/objectionary/eo-graphs/pull/117) | Normalize sparse vertex labels in Java spanning trees | **merged** |
+| [#115](https://github.com/objectionary/eo-graphs/pull/115) | Save algorithm output from every run fixture | **merged** |
 | [#114](https://github.com/objectionary/eo-graphs/pull/114) | Build Java classes at their declared Makefile targets | **merged** |
+| [#113](https://github.com/objectionary/eo-graphs/pull/113) | Reject invalid GraphGenerator command-line arguments | **merged** |
 | [#112](https://github.com/objectionary/eo-graphs/pull/112) | Report an unrepresentable Prim spanning-tree weight | **merged** |
 | [#111](https://github.com/objectionary/eo-graphs/pull/111) | Compare Kruskal edge weights without subtraction overflow | **merged** |
 | [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
@@ -2394,7 +2396,7 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#496](https://github.com/WangRongsheng/awesome-LLM-resources/pull/496) | 在「MCP工具聚合」中添加 Chain.Love MCP Gateway | open |
+| [#496](https://github.com/WangRongsheng/awesome-LLM-resources/pull/496) | 在「MCP工具聚合」中添加 Chain.Love MCP Gateway | closed unmerged |
 
 ## romanz/electrs
 
