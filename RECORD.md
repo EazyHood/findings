@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -118,8 +118,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#3512](https://github.com/zerocracy/judges-action/issues/3512) | A first release can credit contributors who joined after its tag | open |
 | [#3511](https://github.com/zerocracy/judges-action/pull/3511) | #3510 Preserve regular issues when recovering pull openings | open |
 | [#3510](https://github.com/zerocracy/judges-action/issues/3510) | A pull opening lookup can retire an existing ordinary issue | open |
-| [#3509](https://github.com/zerocracy/judges-action/pull/3509) | #3508 Load FBE overwrite before stubbing closure conversion | open |
-| [#3508](https://github.com/zerocracy/judges-action/issues/3508) | The closure rollback test fails in isolation with seed 34531 | open |
+| [#3509](https://github.com/zerocracy/judges-action/pull/3509) | #3508 Load FBE overwrite before stubbing closure conversion | **merged** |
+| [#3508](https://github.com/zerocracy/judges-action/issues/3508) | The closure rollback test fails in isolation with seed 34531 | closed |
 | [#3507](https://github.com/zerocracy/judges-action/pull/3507) | #3506 Discard incomplete workflow snapshots when measuring recovery time | open |
 | [#3506](https://github.com/zerocracy/judges-action/issues/3506) | A changing workflow count can hide the earliest build recovery | open |
 | [#3505](https://github.com/zerocracy/judges-action/pull/3505) | #3504 Honor GitHub boolean spellings when selecting dry runs and flags | open |
@@ -168,14 +168,14 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#3461](https://github.com/zerocracy/judges-action/issues/3461) | Overlapping review pages inflate the submitted review count | open |
 | [#3460](https://github.com/zerocracy/judges-action/pull/3460) | #3459 Explain how to check the Judges step without a Zerocracy account | open |
 | [#3459](https://github.com/zerocracy/judges-action/issues/3459) | The configuration guide still requires a Zerocracy token for the dry run | open |
-| [#3458](https://github.com/zerocracy/judges-action/pull/3458) | #3457 Keep the last known release when the final version check fails | open |
-| [#3457](https://github.com/zerocracy/judges-action/issues/3457) | A failed release refresh makes the summary contradict the upgrade warning | open |
-| [#3456](https://github.com/zerocracy/judges-action/pull/3456) | #3455 Complete the default-branch sample when GitHub truncates workflow runs | open |
-| [#3455](https://github.com/zerocracy/judges-action/issues/3455) | A busy repository can hide default-branch builds from the success rate | open |
-| [#3454](https://github.com/zerocracy/judges-action/pull/3454) | #3453 Stop counting review threads when a page repeats | open |
-| [#3453](https://github.com/zerocracy/judges-action/issues/3453) | Alternating review thread cursors keep comments_info requesting the same two pages | open |
-| [#3452](https://github.com/zerocracy/judges-action/pull/3452) | #3451 Keep builds with missing start times out of recovery pairs | open |
-| [#3451](https://github.com/zerocracy/judges-action/issues/3451) | An omitted workflow start time aborts the entire build sample even when usage is available | open |
+| [#3458](https://github.com/zerocracy/judges-action/pull/3458) | #3457 Keep the last known release when the final version check fails | **merged** |
+| [#3457](https://github.com/zerocracy/judges-action/issues/3457) | A failed release refresh makes the summary contradict the upgrade warning | closed |
+| [#3456](https://github.com/zerocracy/judges-action/pull/3456) | #3455 Complete the default-branch sample when GitHub truncates workflow runs | **merged** |
+| [#3455](https://github.com/zerocracy/judges-action/issues/3455) | A busy repository can hide default-branch builds from the success rate | closed |
+| [#3454](https://github.com/zerocracy/judges-action/pull/3454) | #3453 Stop counting review threads when a page repeats | **merged** |
+| [#3453](https://github.com/zerocracy/judges-action/issues/3453) | Alternating review thread cursors keep comments_info requesting the same two pages | closed |
+| [#3452](https://github.com/zerocracy/judges-action/pull/3452) | #3451 Keep builds with missing start times out of recovery pairs | **merged** |
+| [#3451](https://github.com/zerocracy/judges-action/issues/3451) | An omitted workflow start time aborts the entire build sample even when usage is available | closed |
 | [#3449](https://github.com/zerocracy/judges-action/pull/3449) | #3448 Record same-second removals of issue assignees | open |
 | [#3448](https://github.com/zerocracy/judges-action/issues/3448) | A same-second removal leaves an issue assignment active | open |
 | [#3447](https://github.com/zerocracy/judges-action/issues/3447) | Overlapping workflow runs across a quality window can yield a negative repair time | closed |
@@ -186,40 +186,40 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#3442](https://github.com/zerocracy/judges-action/issues/3442) | An unavailable quality metric consumes every cycle when the per-fact budget is one | closed |
 | [#3441](https://github.com/zerocracy/judges-action/pull/3441) | #3440 Separate the run heading from earlier step summary text | open |
 | [#3440](https://github.com/zerocracy/judges-action/issues/3440) | A run heading joins the previous text in a step summary without a trailing newline | open |
-| [#3439](https://github.com/zerocracy/judges-action/pull/3439) | #3437 Defer historical service and deliverable metrics until each coverage window closes | open |
-| [#3438](https://github.com/zerocracy/judges-action/pull/3438) | #3436 Preserve caller time offsets when recording coverage windows | open |
-| [#3437](https://github.com/zerocracy/judges-action/issues/3437) | Historical quality and quantity runs measure future coverage windows before they end | open |
-| [#3436](https://github.com/zerocracy/judges-action/issues/3436) | Coverage scheduling leaves an incomplete window when the observation time has a frozen offset | open |
-| [#3435](https://github.com/zerocracy/judges-action/pull/3435) | #3432 Count release changes once across consecutive windows | open |
+| [#3439](https://github.com/zerocracy/judges-action/pull/3439) | #3437 Defer historical service and deliverable metrics until each coverage window closes | **merged** |
+| [#3438](https://github.com/zerocracy/judges-action/pull/3438) | #3436 Preserve caller time offsets when recording coverage windows | **merged** |
+| [#3437](https://github.com/zerocracy/judges-action/issues/3437) | Historical quality and quantity runs measure future coverage windows before they end | closed |
+| [#3436](https://github.com/zerocracy/judges-action/issues/3436) | Coverage scheduling leaves an incomplete window when the observation time has a frozen offset | closed |
+| [#3435](https://github.com/zerocracy/judges-action/pull/3435) | #3432 Count release changes once across consecutive windows | **merged** |
 | [#3434](https://github.com/zerocracy/judges-action/pull/3434) | #2924 Count workflow runs once across adjacent sampling windows | open |
 | [#3433](https://github.com/zerocracy/judges-action/pull/3433) | #3430 Exclude workflow successes completed before the failure | **merged** |
-| [#3432](https://github.com/zerocracy/judges-action/issues/3432) | A release published at a shared QoS window boundary contributes its size twice | open |
+| [#3432](https://github.com/zerocracy/judges-action/issues/3432) | A release published at a shared QoS window boundary contributes its size twice | closed |
 | [#3431](https://github.com/zerocracy/judges-action/pull/3431) | #3429 Measure the first qualifying issue triage label | open |
 | [#3430](https://github.com/zerocracy/judges-action/issues/3430) | Concurrent runs can give a failed workflow a negative time to repair | closed |
 | [#3429](https://github.com/zerocracy/judges-action/issues/3429) | An early label hides a later qualifying issue triage in the QoS sample | open |
 | [#3428](https://github.com/zerocracy/judges-action/pull/3428) | #2435 Compute the build success rate on each repository default branch | **merged** |
 | [#3427](https://github.com/zerocracy/judges-action/pull/3427) | #2437 Count pushed commits when GitHub reports zero repository size | **merged** |
-| [#3426](https://github.com/zerocracy/judges-action/pull/3426) | Verify single-page GitHub searches against real pagination links | open |
-| [#3425](https://github.com/zerocracy/judges-action/pull/3425) | Exercise metric timestamp collection at the GitHub quota boundary | open |
+| [#3426](https://github.com/zerocracy/judges-action/pull/3426) | Verify single-page GitHub searches against real pagination links | **merged** |
+| [#3425](https://github.com/zerocracy/judges-action/pull/3425) | Exercise metric timestamp collection at the GitHub quota boundary | **merged** |
 | [#3424](https://github.com/zerocracy/judges-action/pull/3424) | Exercise quality-of-service metrics and rate decisions over GitHub HTTP | **merged** |
-| [#3423](https://github.com/zerocracy/judges-action/pull/3423) | Exercise GitHub event collection over HTTP and respect the configured release endpoint | open |
+| [#3423](https://github.com/zerocracy/judges-action/pull/3423) | Exercise GitHub event collection over HTTP and respect the configured release endpoint | **merged** |
 | [#3422](https://github.com/zerocracy/judges-action/pull/3422) | Exercise terrain metrics and GitHub quota handling over HTTP | open |
 | [#3421](https://github.com/zerocracy/judges-action/pull/3421) | Exercise merged pull request decisions through the GitHub HTTP interface | **merged** |
 | [#3420](https://github.com/zerocracy/judges-action/pull/3420) | Exercise review recording and transport failures through the loopback GitHub server | **merged** |
-| [#3419](https://github.com/zerocracy/judges-action/pull/3419) | Exercise deliverables metric requests through the loopback GitHub server | open |
-| [#3418](https://github.com/zerocracy/judges-action/pull/3418) | Exercise pull request metrics through the loopback GitHub server | open |
-| [#3417](https://github.com/zerocracy/judges-action/pull/3417) | Exercise issue backfill searches through the loopback GitHub server | open |
-| [#3416](https://github.com/zerocracy/judges-action/pull/3416) | Exercise repository mask expansion through the loopback GitHub server | open |
-| [#3415](https://github.com/zerocracy/judges-action/pull/3415) | Exercise GitHub search transport failures and secondary rate limits over HTTP | open |
-| [#3414](https://github.com/zerocracy/judges-action/pull/3414) | Verify issue type timeline requests and GraphQL node identifiers | open |
-| [#3413](https://github.com/zerocracy/judges-action/pull/3413) | Exercise historical review-comment backfills over HTTP | open |
-| [#3412](https://github.com/zerocracy/judges-action/pull/3412) | Verify missing pull recovery across successive HTTP scans | open |
-| [#3411](https://github.com/zerocracy/judges-action/pull/3411) | Verify issue closure and label timelines through the local GitHub API | open |
-| [#3410](https://github.com/zerocracy/judges-action/pull/3410) | Verify review facts when the pull request omits activity counts | open |
-| [#3409](https://github.com/zerocracy/judges-action/pull/3409) | Exercise milestone discovery and lookup failures over HTTP | open |
-| [#3408](https://github.com/zerocracy/judges-action/pull/3408) | Verify issue assignment lookups over the local GitHub API | open |
-| [#3407](https://github.com/zerocracy/judges-action/pull/3407) | Exercise label attachment timelines through the local GitHub server | open |
-| [#3406](https://github.com/zerocracy/judges-action/pull/3406) | Verify which issue timelines the unassignment judge polls | open |
+| [#3419](https://github.com/zerocracy/judges-action/pull/3419) | Exercise deliverables metric requests through the loopback GitHub server | **merged** |
+| [#3418](https://github.com/zerocracy/judges-action/pull/3418) | Exercise pull request metrics through the loopback GitHub server | **merged** |
+| [#3417](https://github.com/zerocracy/judges-action/pull/3417) | Exercise issue backfill searches through the loopback GitHub server | **merged** |
+| [#3416](https://github.com/zerocracy/judges-action/pull/3416) | Exercise repository mask expansion through the loopback GitHub server | **merged** |
+| [#3415](https://github.com/zerocracy/judges-action/pull/3415) | Exercise GitHub search transport failures and secondary rate limits over HTTP | **merged** |
+| [#3414](https://github.com/zerocracy/judges-action/pull/3414) | Verify issue type timeline requests and GraphQL node identifiers | **merged** |
+| [#3413](https://github.com/zerocracy/judges-action/pull/3413) | Exercise historical review-comment backfills over HTTP | **merged** |
+| [#3412](https://github.com/zerocracy/judges-action/pull/3412) | Verify missing pull recovery across successive HTTP scans | **merged** |
+| [#3411](https://github.com/zerocracy/judges-action/pull/3411) | Verify issue closure and label timelines through the local GitHub API | **merged** |
+| [#3410](https://github.com/zerocracy/judges-action/pull/3410) | Verify review facts when the pull request omits activity counts | **merged** |
+| [#3409](https://github.com/zerocracy/judges-action/pull/3409) | Exercise milestone discovery and lookup failures over HTTP | **merged** |
+| [#3408](https://github.com/zerocracy/judges-action/pull/3408) | Verify issue assignment lookups over the local GitHub API | **merged** |
+| [#3407](https://github.com/zerocracy/judges-action/pull/3407) | Exercise label attachment timelines through the local GitHub server | **merged** |
+| [#3406](https://github.com/zerocracy/judges-action/pull/3406) | Verify which issue timelines the unassignment judge polls | **merged** |
 | [#3405](https://github.com/zerocracy/judges-action/pull/3405) | Exercise pull closure corrections and transport timeouts over HTTP | open |
 | [#3404](https://github.com/zerocracy/judges-action/pull/3404) | Verify missing and forbidden user lookups through HTTP | **merged** |
 | [#3403](https://github.com/zerocracy/judges-action/pull/3403) | Verify latest issue discovery and cursor updates through HTTP | **merged** |
@@ -306,13 +306,13 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#3304](https://github.com/zerocracy/judges-action/pull/3304) | Reuse each owner listing across wildcard repository masks | **merged** |
 | [#3303](https://github.com/zerocracy/judges-action/pull/3303) | Retry unavailable review comment counts without blocking other pulls | **merged** |
 | [#3302](https://github.com/zerocracy/judges-action/pull/3302) | Skip undated assignment facts during unassignment checks | **merged** |
-| [#3301](https://github.com/zerocracy/judges-action/pull/3301) | Compare GitHub releases with predecessors from the same source | open |
+| [#3301](https://github.com/zerocracy/judges-action/pull/3301) | Compare GitHub releases with predecessors from the same source | **merged** |
 | [#3300](https://github.com/zerocracy/judges-action/pull/3300) | Use the reported merger when repairing a pull closure | open |
 | [#3299](https://github.com/zerocracy/judges-action/pull/3299) | Keep identified contributors when a release listing includes an anonymous contributor | **merged** |
-| [#3298](https://github.com/zerocracy/judges-action/pull/3298) | Keep terrain snapshots inside the observation window | open |
-| [#3297](https://github.com/zerocracy/judges-action/pull/3297) | Keep churn metadata in a per-run temporary file | open |
+| [#3298](https://github.com/zerocracy/judges-action/pull/3298) | Keep terrain snapshots inside the observation window | **merged** |
+| [#3297](https://github.com/zerocracy/judges-action/pull/3297) | Keep churn metadata in a per-run temporary file | **merged** |
 | [#3296](https://github.com/zerocracy/judges-action/pull/3296) | Skip comment role attribution when the pull author is unknown | **merged** |
-| [#3295](https://github.com/zerocracy/judges-action/pull/3295) | Match the whole suggestion language in Markdown fences | open |
+| [#3295](https://github.com/zerocracy/judges-action/pull/3295) | Match the whole suggestion language in Markdown fences | **merged** |
 | [#3294](https://github.com/zerocracy/judges-action/issues/3294) | Stored empty or inverted QoS windows suppress the next valid coverage interval | closed |
 | [#3293](https://github.com/zerocracy/judges-action/issues/3293) | A release after the first one downloads the same commit comparison twice per event | closed |
 | [#3292](https://github.com/zerocracy/judges-action/issues/3292) | Each wildcard mask for one owner fetches the same full repository listing again | closed |
@@ -321,41 +321,44 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#3289](https://github.com/zerocracy/judges-action/issues/3289) | Release comparisons can use a tag from another source with the same repository ID | closed |
 | [#3288](https://github.com/zerocracy/judges-action/issues/3288) | Repairing a closed-then-merged pull credits its earlier closer instead of the reported merger | open |
 | [#3287](https://github.com/zerocracy/judges-action/issues/3287) | A contributor without a GitHub ID prevents the first release event from being recorded | closed |
-| [#3286](https://github.com/zerocracy/judges-action/issues/3286) | A future terrain snapshot absorbs measurements when running for an earlier date | open |
-| [#3285](https://github.com/zerocracy/judges-action/issues/3285) | Local action runs overwrite churn.txt in the shared action directory | open |
+| [#3286](https://github.com/zerocracy/judges-action/issues/3286) | A future terrain snapshot absorbs measurements when running for an earlier date | closed |
+| [#3285](https://github.com/zerocracy/judges-action/issues/3285) | Local action runs overwrite churn.txt in the shared action directory | closed |
 | [#3284](https://github.com/zerocracy/judges-action/issues/3284) | Comments are attributed to a missing pull author | closed |
-| [#3283](https://github.com/zerocracy/judges-action/issues/3283) | Suggestion metrics count fenced code samples in unrelated languages starting with suggestion | open |
-| [#3282](https://github.com/zerocracy/judges-action/pull/3282) | Validate all input properties before filling a fact | open |
+| [#3283](https://github.com/zerocracy/judges-action/issues/3283) | Suggestion metrics count fenced code samples in unrelated languages starting with suggestion | closed |
+| [#3282](https://github.com/zerocracy/judges-action/pull/3282) | Validate all input properties before filling a fact | **merged** |
 | [#3281](https://github.com/zerocracy/judges-action/pull/3281) | Reject unknown expectations in run_entry_script | open |
-| [#3280](https://github.com/zerocracy/judges-action/pull/3280) | Protect the factbase from a colliding SQLite cache path | open |
-| [#3279](https://github.com/zerocracy/judges-action/pull/3279) | Require regular files in the entry artifact assertions | open |
-| [#3278](https://github.com/zerocracy/judges-action/pull/3278) | Reject an invalid cycle count before pulling the factbase | open |
-| [#3277](https://github.com/zerocracy/judges-action/issues/3277) | fill_fact_by_hash keeps earlier properties when validation rejects a later property | open |
+| [#3280](https://github.com/zerocracy/judges-action/pull/3280) | Protect the factbase from a colliding SQLite cache path | **merged** |
+| [#3279](https://github.com/zerocracy/judges-action/pull/3279) | Require regular files in the entry artifact assertions | **merged** |
+| [#3278](https://github.com/zerocracy/judges-action/pull/3278) | Reject an invalid cycle count before pulling the factbase | **merged** |
+| [#3277](https://github.com/zerocracy/judges-action/issues/3277) | fill_fact_by_hash keeps earlier properties when validation rejects a later property | closed |
 | [#3276](https://github.com/zerocracy/judges-action/issues/3276) | A misspelled expected result lets a failed entry script pass its integration test | open |
-| [#3275](https://github.com/zerocracy/judges-action/issues/3275) | Pointing sqlite-cache at the factbase replaces the pulled data with the HTTP cache | open |
-| [#3274](https://github.com/zerocracy/judges-action/issues/3274) | Entry tests accept a directory in place of a factbase or SQLite file | open |
-| [#3273](https://github.com/zerocracy/judges-action/issues/3273) | An invalid cycles input lets pull overwrite the local factbase before the action exits | open |
-| [#3269](https://github.com/zerocracy/judges-action/pull/3269) | #3268 Test QoD review counting across two pages of pull requests | open |
-| [#3268](https://github.com/zerocracy/judges-action/issues/3268) | The QoD review-count tests miss the second page of pull requests | open |
+| [#3275](https://github.com/zerocracy/judges-action/issues/3275) | Pointing sqlite-cache at the factbase replaces the pulled data with the HTTP cache | closed |
+| [#3274](https://github.com/zerocracy/judges-action/issues/3274) | Entry tests accept a directory in place of a factbase or SQLite file | closed |
+| [#3273](https://github.com/zerocracy/judges-action/issues/3273) | An invalid cycles input lets pull overwrite the local factbase before the action exits | closed |
+| [#3269](https://github.com/zerocracy/judges-action/pull/3269) | #3268 Test QoD review counting across two pages of pull requests | **merged** |
+| [#3268](https://github.com/zerocracy/judges-action/issues/3268) | The QoD review-count tests miss the second page of pull requests | closed |
 | [#3267](https://github.com/zerocracy/judges-action/pull/3267) | #5 Track the full release tag of the issue title action | **merged** |
 | [#3266](https://github.com/zerocracy/judges-action/pull/3266) | #3265 Limit daily backlog searches to the QoS window | open |
 | [#3265](https://github.com/zerocracy/judges-action/issues/3265) | Backlog samples include issues outside the hours covered by the QoS fact | open |
-| [#3264](https://github.com/zerocracy/judges-action/pull/3264) | #3263 Count human PR conversation participants in QoS | open |
-| [#3263](https://github.com/zerocracy/judges-action/issues/3263) | QoS misses a participant who comments on a merged PR without submitting a formal review | open |
-| [#3262](https://github.com/zerocracy/judges-action/pull/3262) | #3261 Accept factbase paths in hyphen-prefixed directories | open |
-| [#3261](https://github.com/zerocracy/judges-action/issues/3261) | A relative factbase path starting with a hyphenated directory aborts before the job name check | open |
+| [#3264](https://github.com/zerocracy/judges-action/pull/3264) | #3263 Count human PR conversation participants in QoS | **merged** |
+| [#3263](https://github.com/zerocracy/judges-action/issues/3263) | QoS misses a participant who comments on a merged PR without submitting a formal review | closed |
+| [#3262](https://github.com/zerocracy/judges-action/pull/3262) | #3261 Accept factbase paths in hyphen-prefixed directories | **merged** |
+| [#3261](https://github.com/zerocracy/judges-action/issues/3261) | A relative factbase path starting with a hyphenated directory aborts before the job name check | closed |
+| [#3254](https://github.com/zerocracy/judges-action/pull/3254) | #2176: Report individual terrain metric failures in separate tests | **merged** |
+| [#3253](https://github.com/zerocracy/judges-action/pull/3253) | #760: Exercise issue details and label events with FakeGithub | **merged** |
 | [#3247](https://github.com/zerocracy/judges-action/pull/3247) | Explain unexpected terrain measurements in failing assertions | **merged** |
 | [#3245](https://github.com/zerocracy/judges-action/pull/3245) | Check the first occurrence of each pattern within a shared log line | **merged** |
 | [#3244](https://github.com/zerocracy/judges-action/pull/3244) | Lint both shell extensions watched by the Bashate workflow | **merged** |
 | [#3243](https://github.com/zerocracy/judges-action/pull/3243) | Write the Docker image ID as part of the successful build | **merged** |
 | [#3242](https://github.com/zerocracy/judges-action/pull/3242) | Fail negative log assertions when grep cannot read the log | **merged** |
+| [#3241](https://github.com/zerocracy/judges-action/pull/3241) | Use the entry process status when checking an integration run | **merged** |
 | [#3240](https://github.com/zerocracy/judges-action/issues/3240) | log_precedes accepts reversed patterns on the same log line | closed |
 | [#3239](https://github.com/zerocracy/judges-action/issues/3239) | The README version updater rewrites unrelated owners and removes trailing Markdown | open |
 | [#3238](https://github.com/zerocracy/judges-action/issues/3238) | Bashate reports success without checking .bash files that trigger its workflow | closed |
 | [#3237](https://github.com/zerocracy/judges-action/issues/3237) | The Docker image marker can remain empty after the second Make build fails | closed |
 | [#3236](https://github.com/zerocracy/judges-action/pull/3236) | #2181 Check restored issues independently of fact insertion order | **merged** |
 | [#3235](https://github.com/zerocracy/judges-action/issues/3235) | log_not_contains passes when the integration log is missing | closed |
-| [#3234](https://github.com/zerocracy/judges-action/issues/3234) | run_entry_script reports a failed entry as successful when pipefail is disabled | open |
+| [#3234](https://github.com/zerocracy/judges-action/issues/3234) | run_entry_script reports a failed entry as successful when pipefail is disabled | closed |
 | [#3233](https://github.com/zerocracy/judges-action/pull/3233) | Discover metric scripts relative to the literal judge directory | **merged** |
 | [#3232](https://github.com/zerocracy/judges-action/pull/3232) | Restore WebMock connection settings when a fake GitHub scope ends | **merged** |
 | [#3231](https://github.com/zerocracy/judges-action/pull/3231) | Record successful empty metrics returned under a string key | **merged** |
@@ -416,8 +419,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1893](https://github.com/zerocracy/pages-action/issues/1893) | Pages publishes five Judges cache files and overwrites an existing key with a custom JUDGES command | open |
 | [#1891](https://github.com/zerocracy/pages-action/pull/1891) | #1890 Derive the latest assessment and its count from active sources | open |
 | [#1890](https://github.com/zerocracy/pages-action/issues/1890) | Withdrawing the newest assessment leaves its text and count in Vitals | open |
-| [#1889](https://github.com/zerocracy/pages-action/pull/1889) | #1888 Read report timestamps without an offset as UTC | open |
-| [#1888](https://github.com/zerocracy/pages-action/issues/1888) | The same cached repository update is in the past in UTC and in the future in Los Angeles | open |
+| [#1889](https://github.com/zerocracy/pages-action/pull/1889) | #1888 Read report timestamps without an offset as UTC | **merged** |
+| [#1888](https://github.com/zerocracy/pages-action/issues/1888) | The same cached repository update is in the past in UTC and in the future in Los Angeles | closed |
 | [#1887](https://github.com/zerocracy/pages-action/pull/1887) | #1886 Use imported observations as read-only metric baselines | open |
 | [#1886](https://github.com/zerocracy/pages-action/issues/1886) | An imported metric history can abort normalization before later measurements are updated | open |
 | [#1885](https://github.com/zerocracy/pages-action/pull/1885) | #1884 Match imported account IDs without rewriting incompatible recipient facts | open |
@@ -442,8 +445,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1865](https://github.com/zerocracy/pages-action/issues/1865) | Compiling a judge reports coverage beyond the end of the file | open |
 | [#1864](https://github.com/zerocracy/pages-action/pull/1864) | #1863 Check the JSON and YAML snapshots against each other during Docker verification | open |
 | [#1863](https://github.com/zerocracy/pages-action/issues/1863) | Docker verification accepts contradictory JSON and YAML snapshots | open |
-| [#1862](https://github.com/zerocracy/pages-action/pull/1862) | #1861 Handle cancellation while the Judges executable reports its version | open |
-| [#1861](https://github.com/zerocracy/pages-action/issues/1861) | Cancelling the first Judges invocation leaves the version command running | open |
+| [#1862](https://github.com/zerocracy/pages-action/pull/1862) | #1861 Handle cancellation while the Judges executable reports its version | **merged** |
+| [#1861](https://github.com/zerocracy/pages-action/issues/1861) | Cancelling the first Judges invocation leaves the version command running | closed |
 | [#1860](https://github.com/zerocracy/pages-action/pull/1860) | #1859 Keep source facts when bylaws and repository details share their IDs | open |
 | [#1859](https://github.com/zerocracy/pages-action/issues/1859) | Regenerating bylaws and repository details can remove the source facts | open |
 | [#1858](https://github.com/zerocracy/pages-action/pull/1858) | #1857 Order imported account names by instant alongside native Factbase times | open |
@@ -460,8 +463,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1847](https://github.com/zerocracy/pages-action/issues/1847) | The collision fixture cannot find makes/publish.rb on master | closed |
 | [#1843](https://github.com/zerocracy/pages-action/pull/1843) | #1842 Keep factbase discovery and publication independent of inherited Bash glob settings | open |
 | [#1842](https://github.com/zerocracy/pages-action/issues/1842) | An inherited Bash option can leave the output directory empty after a successful render | open |
-| [#1841](https://github.com/zerocracy/pages-action/pull/1841) | #1840 Honor GitHub boolean spellings for adless and verbose reports | open |
-| [#1840](https://github.com/zerocracy/pages-action/issues/1840) | Using adless with the quoted value True still publishes the Zerocracy logo | open |
+| [#1841](https://github.com/zerocracy/pages-action/pull/1841) | #1840 Honor GitHub boolean spellings for adless and verbose reports | **merged** |
+| [#1840](https://github.com/zerocracy/pages-action/issues/1840) | Using adless with the quoted value True still publishes the Zerocracy logo | closed |
 | [#1839](https://github.com/zerocracy/pages-action/pull/1839) | #1838 Recalculate Vitals from active measurements when the baseline changes | open |
 | [#1838](https://github.com/zerocracy/pages-action/issues/1838) | Retiring the first QoS measurement leaves Vitals reporting +650% instead of +50% | open |
 | [#1837](https://github.com/zerocracy/pages-action/pull/1837) | #1836 Roll back an assessment refresh that would remove other facts | open |
@@ -480,81 +483,81 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1823](https://github.com/zerocracy/pages-action/issues/1823) | The release workflow rewrites unrelated README examples and drops inline notes | open |
 | [#1822](https://github.com/zerocracy/pages-action/pull/1822) | #1821 Report badge copy failures that happen before a promise is returned | open |
 | [#1821](https://github.com/zerocracy/pages-action/issues/1821) | The badge copy button can fail silently before a clipboard promise exists | open |
-| [#1820](https://github.com/zerocracy/pages-action/pull/1820) | #1819 Validate cached repository update dates before rendering relative times | open |
-| [#1819](https://github.com/zerocracy/pages-action/issues/1819) | An invalid repository update date can turn February 30 into a March timestamp | open |
-| [#1818](https://github.com/zerocracy/pages-action/pull/1818) | #1817 Scale the score and label together when resizing an SVG badge | open |
-| [#1817](https://github.com/zerocracy/pages-action/issues/1817) | Resizing the inline SVG badge can cut off the score | open |
+| [#1820](https://github.com/zerocracy/pages-action/pull/1820) | #1819 Validate cached repository update dates before rendering relative times | **merged** |
+| [#1819](https://github.com/zerocracy/pages-action/issues/1819) | An invalid repository update date can turn February 30 into a March timestamp | closed |
+| [#1818](https://github.com/zerocracy/pages-action/pull/1818) | #1817 Scale the score and label together when resizing an SVG badge | **merged** |
+| [#1817](https://github.com/zerocracy/pages-action/issues/1817) | Resizing the inline SVG badge can cut off the score | closed |
 | [#1816](https://github.com/zerocracy/pages-action/pull/1816) | #1815 Respect repository retirement markers during refresh and rendering | open |
 | [#1815](https://github.com/zerocracy/pages-action/issues/1815) | Vitals refreshes and displays repositories already marked stale | open |
-| [#1814](https://github.com/zerocracy/pages-action/pull/1814) | #1813 Stabilize weekly QoS and QoD chart values when observation times tie | open |
-| [#1813](https://github.com/zerocracy/pages-action/issues/1813) | Reordering simultaneous QoS measurements changes the weekly chart | open |
-| [#1812](https://github.com/zerocracy/pages-action/pull/1812) | #1811 Replace the normalized sample and its average in one Factbase write | open |
-| [#1811](https://github.com/zerocracy/pages-action/issues/1811) | A rejected switch to an average leaves the stored QoS measurements changed | open |
+| [#1814](https://github.com/zerocracy/pages-action/pull/1814) | #1813 Stabilize weekly QoS and QoD chart values when observation times tie | **merged** |
+| [#1813](https://github.com/zerocracy/pages-action/issues/1813) | Reordering simultaneous QoS measurements changes the weekly chart | closed |
+| [#1812](https://github.com/zerocracy/pages-action/pull/1812) | #1811 Replace the normalized sample and its average in one Factbase write | **merged** |
+| [#1811](https://github.com/zerocracy/pages-action/issues/1811) | A rejected switch to an average leaves the stored QoS measurements changed | closed |
 | [#1810](https://github.com/zerocracy/pages-action/pull/1810) | #1809 Include commented award formulas in the published bylaws | open |
 | [#1809](https://github.com/zerocracy/pages-action/issues/1809) | Vitals omits active award formulas that start with Factbase comments | open |
 | [#1808](https://github.com/zerocracy/pages-action/pull/1808) | #1807 Check the NodeSource download before running the setup script | open |
 | [#1807](https://github.com/zerocracy/pages-action/issues/1807) | The image build accepts HTTP error responses as the NodeSource setup script | open |
 | [#1806](https://github.com/zerocracy/pages-action/pull/1806) | #1805 Use the login fallback for blank award account IDs | open |
 | [#1805](https://github.com/zerocracy/pages-action/issues/1805) | Blank account IDs drop named awards and hide their payable balances | open |
-| [#1804](https://github.com/zerocracy/pages-action/pull/1804) | #1803 Resolve contributor profile names at the report cutoff | open |
-| [#1803](https://github.com/zerocracy/pages-action/issues/1803) | A historical awards report uses GitHub logins learned after its cutoff | open |
+| [#1804](https://github.com/zerocracy/pages-action/pull/1804) | #1803 Resolve contributor profile names at the report cutoff | **merged** |
+| [#1803](https://github.com/zerocracy/pages-action/issues/1803) | A historical awards report uses GitHub logins learned after its cutoff | closed |
 | [#1802](https://github.com/zerocracy/pages-action/pull/1802) | #1801 Select the same reconciliation balance after a change in fact order | open |
 | [#1801](https://github.com/zerocracy/pages-action/issues/1801) | Reordering simultaneous reconciliations in XML changes the Pay column | open |
-| [#1799](https://github.com/zerocracy/pages-action/pull/1799) | #1798 Keep obsolete XML Resolver releases off the renderer classpath | open |
-| [#1798](https://github.com/zerocracy/pages-action/issues/1798) | An incremental Saxon build can load a different XML Resolver version from the one in the Makefile | open |
-| [#1797](https://github.com/zerocracy/pages-action/pull/1797) | #1796 Read the release tag only after a successful complete response | open |
-| [#1796](https://github.com/zerocracy/pages-action/issues/1796) | A failed release transfer can still produce an update banner | open |
-| [#1795](https://github.com/zerocracy/pages-action/pull/1795) | #1794 Validate the factbase and badge XML documents in make verify | open |
-| [#1794](https://github.com/zerocracy/pages-action/issues/1794) | The Docker verification accepts truncated XML and a badge outside the SVG namespace | open |
-| [#1793](https://github.com/zerocracy/pages-action/pull/1793) | #1792 Resolve a relative judges wrapper before changing workspaces | open |
-| [#1792](https://github.com/zerocracy/pages-action/issues/1792) | A relative JUDGES wrapper with arguments stops working after the version check | open |
-| [#1791](https://github.com/zerocracy/pages-action/pull/1791) | #1790 Drop removed stylesheets when rebuilding local report assets | open |
-| [#1790](https://github.com/zerocracy/pages-action/issues/1790) | Incremental builds keep removed XSL includes available to Saxon | open |
-| [#1789](https://github.com/zerocracy/pages-action/pull/1789) | #1788 Preserve integer amounts until the EVA summary computes the ratios | open |
-| [#1788](https://github.com/zerocracy/pages-action/issues/1788) | The EVA summary reports missing data for integer amounts with valid performance indices | open |
+| [#1799](https://github.com/zerocracy/pages-action/pull/1799) | #1798 Keep obsolete XML Resolver releases off the renderer classpath | **merged** |
+| [#1798](https://github.com/zerocracy/pages-action/issues/1798) | An incremental Saxon build can load a different XML Resolver version from the one in the Makefile | closed |
+| [#1797](https://github.com/zerocracy/pages-action/pull/1797) | #1796 Read the release tag only after a successful complete response | **merged** |
+| [#1796](https://github.com/zerocracy/pages-action/issues/1796) | A failed release transfer can still produce an update banner | closed |
+| [#1795](https://github.com/zerocracy/pages-action/pull/1795) | #1794 Validate the factbase and badge XML documents in make verify | **merged** |
+| [#1794](https://github.com/zerocracy/pages-action/issues/1794) | The Docker verification accepts truncated XML and a badge outside the SVG namespace | closed |
+| [#1793](https://github.com/zerocracy/pages-action/pull/1793) | #1792 Resolve a relative judges wrapper before changing workspaces | **merged** |
+| [#1792](https://github.com/zerocracy/pages-action/issues/1792) | A relative JUDGES wrapper with arguments stops working after the version check | closed |
+| [#1791](https://github.com/zerocracy/pages-action/pull/1791) | #1790 Drop removed stylesheets when rebuilding local report assets | **merged** |
+| [#1790](https://github.com/zerocracy/pages-action/issues/1790) | Incremental builds keep removed XSL includes available to Saxon | closed |
+| [#1789](https://github.com/zerocracy/pages-action/pull/1789) | #1788 Preserve integer amounts until the EVA summary computes the ratios | **merged** |
+| [#1788](https://github.com/zerocracy/pages-action/issues/1788) | The EVA summary reports missing data for integer amounts with valid performance indices | closed |
 | [#1787](https://github.com/zerocracy/pages-action/pull/1787) | #1786 Sum integer awards exactly before computing balances and averages | open |
 | [#1786](https://github.com/zerocracy/pages-action/issues/1786) | Offsetting integer awards lose a point in the running balance, Pay and badge | open |
-| [#1785](https://github.com/zerocracy/pages-action/pull/1785) | #1784 Use integral day counts from floating-point policies in the awards duration | open |
-| [#1784](https://github.com/zerocracy/pages-action/issues/1784) | A policy exported as 7.0 days prevents the awards report from opening | open |
-| [#1783](https://github.com/zerocracy/pages-action/pull/1783) | #1782 Match each declared policy area when choosing the awards window | open |
-| [#1782](https://github.com/zerocracy/pages-action/issues/1782) | An HR policy shared with another area is skipped when calculating the running balance | open |
+| [#1785](https://github.com/zerocracy/pages-action/pull/1785) | #1784 Use integral day counts from floating-point policies in the awards duration | **merged** |
+| [#1784](https://github.com/zerocracy/pages-action/issues/1784) | A policy exported as 7.0 days prevents the awards report from opening | closed |
+| [#1783](https://github.com/zerocracy/pages-action/pull/1783) | #1782 Match each declared policy area when choosing the awards window | **merged** |
+| [#1782](https://github.com/zerocracy/pages-action/issues/1782) | An HR policy shared with another area is skipped when calculating the running balance | closed |
 | [#1781](https://github.com/zerocracy/pages-action/pull/1781) | #1780 Read a single human flag when counting awards and balances | open |
 | [#1780](https://github.com/zerocracy/pages-action/issues/1780) | A repeated is_human flag stops Vitals from rendering an award | open |
-| [#1779](https://github.com/zerocracy/pages-action/pull/1779) | #1778 Break weekly terrain measurement ties by numeric fact ID | open |
-| [#1778](https://github.com/zerocracy/pages-action/issues/1778) | The DoT table picks different weekly values from the same tied measurements in a different XML order | open |
-| [#1777](https://github.com/zerocracy/pages-action/pull/1777) | #1776 Identify incomplete repository records without linking to the GitHub home page | open |
-| [#1776](https://github.com/zerocracy/pages-action/issues/1776) | Repository details without a name create empty links to the GitHub home page | open |
-| [#1775](https://github.com/zerocracy/pages-action/pull/1775) | #1774 Keep the latest nonblank terrain measurement for each week | open |
-| [#1774](https://github.com/zerocracy/pages-action/issues/1774) | A later blank terrain measurement hides a recorded value for the same week | open |
-| [#1773](https://github.com/zerocracy/pages-action/pull/1773) | #1772 Skip invalid repository IDs before looking up report metadata | open |
-| [#1772](https://github.com/zerocracy/pages-action/issues/1772) | An imported repository name stops Vitals from refreshing later repositories | open |
-| [#1771](https://github.com/zerocracy/pages-action/pull/1771) | #1770 Reject empty Maven artifacts when preparing the renderer | open |
-| [#1770](https://github.com/zerocracy/pages-action/issues/1770) | Make installs a zero-byte renderer JAR and then treats it as up to date | open |
-| [#1769](https://github.com/zerocracy/pages-action/pull/1769) | #1768 Fail the entry check when no shell tests are found | open |
-| [#1768](https://github.com/zerocracy/pages-action/issues/1768) | The entry test runner returns success when discovery finds no shell tests | open |
-| [#1767](https://github.com/zerocracy/pages-action/pull/1767) | #1766 Resolve the input workspace from the invocation directory | open |
-| [#1766](https://github.com/zerocracy/pages-action/issues/1766) | A relative GITHUB_WORKSPACE can select a different factbase through CDPATH | open |
+| [#1779](https://github.com/zerocracy/pages-action/pull/1779) | #1778 Break weekly terrain measurement ties by numeric fact ID | **merged** |
+| [#1778](https://github.com/zerocracy/pages-action/issues/1778) | The DoT table picks different weekly values from the same tied measurements in a different XML order | closed |
+| [#1777](https://github.com/zerocracy/pages-action/pull/1777) | #1776 Identify incomplete repository records without linking to the GitHub home page | **merged** |
+| [#1776](https://github.com/zerocracy/pages-action/issues/1776) | Repository details without a name create empty links to the GitHub home page | closed |
+| [#1775](https://github.com/zerocracy/pages-action/pull/1775) | #1774 Keep the latest nonblank terrain measurement for each week | **merged** |
+| [#1774](https://github.com/zerocracy/pages-action/issues/1774) | A later blank terrain measurement hides a recorded value for the same week | closed |
+| [#1773](https://github.com/zerocracy/pages-action/pull/1773) | #1772 Skip invalid repository IDs before looking up report metadata | **merged** |
+| [#1772](https://github.com/zerocracy/pages-action/issues/1772) | An imported repository name stops Vitals from refreshing later repositories | closed |
+| [#1771](https://github.com/zerocracy/pages-action/pull/1771) | #1770 Reject empty Maven artifacts when preparing the renderer | **merged** |
+| [#1770](https://github.com/zerocracy/pages-action/issues/1770) | Make installs a zero-byte renderer JAR and then treats it as up to date | closed |
+| [#1769](https://github.com/zerocracy/pages-action/pull/1769) | #1768 Fail the entry check when no shell tests are found | **merged** |
+| [#1768](https://github.com/zerocracy/pages-action/issues/1768) | The entry test runner returns success when discovery finds no shell tests | closed |
+| [#1767](https://github.com/zerocracy/pages-action/pull/1767) | #1766 Resolve the input workspace from the invocation directory | **merged** |
+| [#1766](https://github.com/zerocracy/pages-action/issues/1766) | A relative GITHUB_WORKSPACE can select a different factbase through CDPATH | closed |
 | [#1765](https://github.com/zerocracy/pages-action/pull/1765) | #1764 Verify all six generated files before publishing the report | open |
 | [#1764](https://github.com/zerocracy/pages-action/issues/1764) | A successful print command that omits a dump leaves a mixed report in the output directory | open |
 | [#1763](https://github.com/zerocracy/pages-action/pull/1763) | #1762 Preserve the last saved bylaws on a failed replacement | open |
 | [#1762](https://github.com/zerocracy/pages-action/issues/1762) | A failed write in add-bylaws-html removes the last published policy | open |
-| [#1761](https://github.com/zerocracy/pages-action/pull/1761) | #1760 Stop refreshing repository names when GitHub rate-limits the scan | open |
-| [#1760](https://github.com/zerocracy/pages-action/issues/1760) | Repository name refresh keeps making requests after GitHub rate-limits the scan | open |
-| [#1757](https://github.com/zerocracy/pages-action/pull/1757) | #1754 Keep complete repository metadata when a refresh write fails | open |
+| [#1761](https://github.com/zerocracy/pages-action/pull/1761) | #1760 Stop refreshing repository names when GitHub rate-limits the scan | **merged** |
+| [#1760](https://github.com/zerocracy/pages-action/issues/1760) | Repository name refresh keeps making requests after GitHub rate-limits the scan | closed |
+| [#1757](https://github.com/zerocracy/pages-action/pull/1757) | #1754 Keep complete repository metadata when a refresh write fails | **merged** |
 | [#1756](https://github.com/zerocracy/pages-action/pull/1756) | #1751 Distinguish the report generation time from its data cutoff | open |
 | [#1755](https://github.com/zerocracy/pages-action/pull/1755) | #1750 Keep the latest assessment stable across unrelated note edits | open |
-| [#1754](https://github.com/zerocracy/pages-action/issues/1754) | A failed metadata write removes the previous repository from the stored report data | open |
+| [#1754](https://github.com/zerocracy/pages-action/issues/1754) | A failed metadata write removes the previous repository from the stored report data | closed |
 | [#1753](https://github.com/zerocracy/pages-action/pull/1753) | #1746 Preserve comparable baselines across Vitals metric source changes | open |
-| [#1752](https://github.com/zerocracy/pages-action/pull/1752) | #1748 Keep tied metric baselines stable across unrelated edits | open |
+| [#1752](https://github.com/zerocracy/pages-action/pull/1752) | #1748 Keep tied metric baselines stable across unrelated edits | **merged** |
 | [#1751](https://github.com/zerocracy/pages-action/issues/1751) | Vitals reports the data cutoff as the time the page was generated | open |
 | [#1750](https://github.com/zerocracy/pages-action/issues/1750) | Editing an unrelated note changes the assessment shown in Vitals | open |
-| [#1749](https://github.com/zerocracy/pages-action/pull/1749) | #1747 Open Vitals chart controls on a visible series | open |
-| [#1748](https://github.com/zerocracy/pages-action/issues/1748) | An unrelated edit changes QoD growth when the earliest observations share a timestamp | open |
-| [#1747](https://github.com/zerocracy/pages-action/issues/1747) | Opening the QoS chart table shows a hidden series instead of the only plotted line | open |
+| [#1749](https://github.com/zerocracy/pages-action/pull/1749) | #1747 Open Vitals chart controls on a visible series | **merged** |
+| [#1748](https://github.com/zerocracy/pages-action/issues/1748) | An unrelated edit changes QoD growth when the earliest observations share a timestamp | closed |
+| [#1747](https://github.com/zerocracy/pages-action/issues/1747) | Opening the QoS chart table shows a hidden series instead of the only plotted line | closed |
 | [#1746](https://github.com/zerocracy/pages-action/issues/1746) | A QoS metric loses its baseline when a later week switches between a recorded average and raw samples | open |
-| [#1745](https://github.com/zerocracy/pages-action/pull/1745) | #1743 Match the EVA summary to the chart when observations are tied | open |
+| [#1745](https://github.com/zerocracy/pages-action/pull/1745) | #1743 Match the EVA summary to the chart when observations are tied | **merged** |
 | [#1744](https://github.com/zerocracy/pages-action/pull/1744) | #1742 Identify normalized changes in QoS and QoD chart values | **merged** |
-| [#1743](https://github.com/zerocracy/pages-action/issues/1743) | The EVA summary and chart report different indices for observations tied at the latest timestamp | open |
+| [#1743](https://github.com/zerocracy/pages-action/issues/1743) | The EVA summary and chart report different indices for observations tied at the latest timestamp | closed |
 | [#1742](https://github.com/zerocracy/pages-action/issues/1742) | Vitals presents normalized QoS and QoD changes as raw metric values | closed |
 | [#1741](https://github.com/zerocracy/pages-action/pull/1741) | #1740 Preserve observed values in Vitals chart tooltips | **merged** |
 | [#1740](https://github.com/zerocracy/pages-action/issues/1740) | Vitals chart tooltips round distinct nonzero changes to zero | closed |
@@ -565,12 +568,12 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1735](https://github.com/zerocracy/pages-action/pull/1735) | #1734 Wrap long project and repository names in Vitals | **merged** |
 | [#1734](https://github.com/zerocracy/pages-action/issues/1734) | Long project and repository names widen Vitals beyond a phone viewport | closed |
 | [#1733](https://github.com/zerocracy/pages-action/pull/1733) | #1730 Preserve an existing product report when output filenames collide | **merged** |
-| [#1732](https://github.com/zerocracy/pages-action/pull/1732) | #1731 Report unavailable Fbe version metadata in Vitals | open |
-| [#1731](https://github.com/zerocracy/pages-action/issues/1731) | Vitals displays an empty Fbe version when package metadata is unavailable | open |
+| [#1732](https://github.com/zerocracy/pages-action/pull/1732) | #1731 Report unavailable Fbe version metadata in Vitals | **merged** |
+| [#1731](https://github.com/zerocracy/pages-action/issues/1731) | Vitals displays an empty Fbe version when package metadata is unavailable | closed |
 | [#1730](https://github.com/zerocracy/pages-action/issues/1730) | Publishing foo-vitals.fb overwrites the Vitals page generated from foo.fb | closed |
 | [#1729](https://github.com/zerocracy/pages-action/pull/1729) | #2 Migrate the Renovate base preset to config:recommended | **merged** |
 | [#1728](https://github.com/zerocracy/pages-action/pull/1728) | Distinguish downloadable facts from facts added while generating Vitals | open |
-| [#1727](https://github.com/zerocracy/pages-action/pull/1727) | Keep award balances and contributor counts together across GitHub login casing | open |
+| [#1727](https://github.com/zerocracy/pages-action/pull/1727) | Keep award balances and contributor counts together across GitHub login casing | **merged** |
 | [#1726](https://github.com/zerocracy/pages-action/pull/1726) | Resolve historical award logins to one recipient in Vitals | open |
 | [#1720](https://github.com/zerocracy/pages-action/pull/1720) | #1719 Keep a custom judges executable path intact across entry dispatch | **merged** |
 | [#1719](https://github.com/zerocracy/pages-action/issues/1719) | Running entry fixtures from a checkout with spaces splits the judges executable path | closed |
@@ -618,9 +621,9 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1677](https://github.com/zerocracy/pages-action/pull/1677) | Calculate award dates only for facts that contain an award | open |
 | [#1676](https://github.com/zerocracy/pages-action/pull/1676) | Group terrain observations by week before calculating table cells | **merged** |
 | [#1675](https://github.com/zerocracy/pages-action/pull/1675) | Share the chronological week order across chart axes and series | **merged** |
-| [#1674](https://github.com/zerocracy/pages-action/pull/1674) | Stream the exact log from a failed entry test | open |
+| [#1674](https://github.com/zerocracy/pages-action/pull/1674) | Stream the exact log from a failed entry test | **merged** |
 | [#1673](https://github.com/zerocracy/pages-action/pull/1673) | Find each metric’s normalization baseline during the chronological pass | **merged** |
-| [#1672](https://github.com/zerocracy/pages-action/pull/1672) | Read just the report metadata when preparing the Actions summary | open |
+| [#1672](https://github.com/zerocracy/pages-action/pull/1672) | Read just the report metadata when preparing the Actions summary | **merged** |
 | [#1671](https://github.com/zerocracy/pages-action/pull/1671) | #1670 Anchor the local ESLint installation to the pages-action checkout | **merged** |
 | [#1670](https://github.com/zerocracy/pages-action/issues/1670) | make install puts the local ESLint dependency into an unrelated parent npm project | closed |
 | [#1669](https://github.com/zerocracy/pages-action/pull/1669) | Preserve selected report text across relative-time refreshes | **merged** |
@@ -633,7 +636,7 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1662](https://github.com/zerocracy/pages-action/pull/1662) | Make links and status text distinguishable in the vitals report | open |
 | [#1661](https://github.com/zerocracy/pages-action/pull/1661) | Expose the report header, main content and footer to landmark navigation | **merged** |
 | [#1660](https://github.com/zerocracy/pages-action/pull/1660) | Identify the measurement for each row of the weekly terrain report | open |
-| [#1659](https://github.com/zerocracy/pages-action/pull/1659) | Honor reduced motion when displaying and updating report charts | open |
+| [#1659](https://github.com/zerocracy/pages-action/pull/1659) | Honor reduced motion when displaying and updating report charts | **merged** |
 | [#1658](https://github.com/zerocracy/pages-action/pull/1658) | Resolve custom social preview images against the published report directory | open |
 | [#1657](https://github.com/zerocracy/pages-action/pull/1657) | Make the badge copy control work with Space and describe its action | **merged** |
 | [#1656](https://github.com/zerocracy/pages-action/pull/1656) | #1655 Exclude retired identity records when resolving award logins | open |
@@ -669,7 +672,7 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1617](https://github.com/zerocracy/pages-action/pull/1617) | #1608 Check the denominator used by each earned-value index | **merged** |
 | [#1616](https://github.com/zerocracy/pages-action/pull/1616) | #1607 Check for a source factbase collision before generating reports | **merged** |
 | [#1615](https://github.com/zerocracy/pages-action/pull/1615) | #1603 Separate the report from existing Markdown in the step summary | **merged** |
-| [#1614](https://github.com/zerocracy/pages-action/pull/1614) | #1601 Use the public Pages URL fallback only for GitHub.com repositories | open |
+| [#1614](https://github.com/zerocracy/pages-action/pull/1614) | #1601 Use the public Pages URL fallback only for GitHub.com repositories | **merged** |
 | [#1613](https://github.com/zerocracy/pages-action/issues/1613) | The Vitals discipline badge hides the average reward from its text alternative | closed |
 | [#1612](https://github.com/zerocracy/pages-action/issues/1612) | The award-details link does not expose whether its rows are expanded | closed |
 | [#1611](https://github.com/zerocracy/pages-action/issues/1611) | Whitespace in days_of_running_balance prevents the awards window from rendering | open |
@@ -678,16 +681,16 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1608](https://github.com/zerocracy/pages-action/issues/1608) | A zero in a later cost or planned-value entry hides a valid earned-value chart index | closed |
 | [#1607](https://github.com/zerocracy/pages-action/issues/1607) | Publishing to the source directory can replace the input factbase with its XML dump | closed |
 | [#1606](https://github.com/zerocracy/pages-action/pull/1606) | #1598 Identify award recipients by account ID when their login is unavailable | **merged** |
-| [#1605](https://github.com/zerocracy/pages-action/pull/1605) | #1597 Select the first nonblank text value of an assessment | open |
-| [#1604](https://github.com/zerocracy/pages-action/pull/1604) | #1596 Check the truth value of report fixture XPath assertions | open |
+| [#1605](https://github.com/zerocracy/pages-action/pull/1605) | #1597 Select the first nonblank text value of an assessment | **merged** |
+| [#1604](https://github.com/zerocracy/pages-action/pull/1604) | #1596 Check the truth value of report fixture XPath assertions | **merged** |
 | [#1603](https://github.com/zerocracy/pages-action/issues/1603) | Appending a report to an unterminated summary line can leave its figures inside a code fence | closed |
 | [#1602](https://github.com/zerocracy/pages-action/pull/1602) | #1595 Require nonempty generated artifacts in Docker verification | **merged** |
-| [#1601](https://github.com/zerocracy/pages-action/issues/1601) | Reports from an enterprise GitHub host advertise an unrelated github.io publication URL | open |
+| [#1601](https://github.com/zerocracy/pages-action/issues/1601) | Reports from an enterprise GitHub host advertise an unrelated github.io publication URL | closed |
 | [#1600](https://github.com/zerocracy/pages-action/pull/1600) | #1594 Propagate HTML Tidy execution failures while allowing warnings | **merged** |
 | [#1599](https://github.com/zerocracy/pages-action/issues/1599) | A removed repository stays in the report because its cached details reference themselves | open |
 | [#1598](https://github.com/zerocracy/pages-action/issues/1598) | An award with only a contributor ID links to the GitHub home page | closed |
-| [#1597](https://github.com/zerocracy/pages-action/issues/1597) | A blank first text value hides a later nonblank assessment in the same fact | open |
-| [#1596](https://github.com/zerocracy/pages-action/issues/1596) | A false boolean XPath in a report fixture passes make validation | open |
+| [#1597](https://github.com/zerocracy/pages-action/issues/1597) | A blank first text value hides a later nonblank assessment in the same fact | closed |
+| [#1596](https://github.com/zerocracy/pages-action/issues/1596) | A false boolean XPath in a report fixture passes make validation | closed |
 | [#1595](https://github.com/zerocracy/pages-action/issues/1595) | make verify accepts a zero-byte SVG badge as a complete Docker output | closed |
 | [#1594](https://github.com/zerocracy/pages-action/issues/1594) | Make treats an unavailable HTML validator as a successful check | closed |
 | [#1587](https://github.com/zerocracy/pages-action/pull/1587) | #1586 Add keyboard controls for chart-line visibility in Vitals | **merged** |
@@ -733,6 +736,7 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | closed |
 | [#1527](https://github.com/zerocracy/pages-action/pull/1527) | Handle overflow when computing earned-value ratios | **merged** |
 | [#1526](https://github.com/zerocracy/pages-action/issues/1526) | Repositories with partial metadata show empty star, fork and issue counts | closed |
+| [#1523](https://github.com/zerocracy/pages-action/pull/1523) | #700 Keep the awards week headers visible on scroll | **merged** |
 | [#1522](https://github.com/zerocracy/pages-action/issues/1522) | The QoS chart puts equal instants into different weeks when their offsets differ | open |
 | [#1521](https://github.com/zerocracy/pages-action/issues/1521) | Finite earned-value amounts can overflow the CPI or SPI and abort vitals rendering | closed |
 | [#1520](https://github.com/zerocracy/pages-action/issues/1520) | A mixed valid and malformed when property aborts the vitals transform | open |
@@ -741,6 +745,7 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1473](https://github.com/zerocracy/pages-action/pull/1473) | Use the project logo for adless social previews | **merged** |
 | [#1472](https://github.com/zerocracy/pages-action/pull/1472) | Limit contributor-name writes to awards and reconciliations | **merged** |
 | [#1471](https://github.com/zerocracy/pages-action/pull/1471) | Test bylaws selection with a non-HR PMP before HR | **merged** |
+| [#1462](https://github.com/zerocracy/pages-action/pull/1462) | #1433: invalidate the Docker image when a source is deleted | **merged** |
 | [#1361](https://github.com/zerocracy/pages-action/pull/1361) | #1356: round decimal halves away from zero | **merged** |
 
 ## zerocracy/fbe
@@ -1671,62 +1676,62 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#1537](https://github.com/yegor256/judges/pull/1537) | #1536 Keep setup time from deciding the update timer tests | open |
-| [#1536](https://github.com/yegor256/judges/issues/1536) | Slow setup makes two update timer tests fail on Windows before the intended deadline checks | open |
-| [#1535](https://github.com/yegor256/judges/pull/1535) | #1534 Keep local conversions of the update epoch inside each judge | open |
-| [#1534](https://github.com/yegor256/judges/issues/1534) | Formatting the epoch in one time zone changes the date seen by later judges | open |
+| [#1537](https://github.com/yegor256/judges/pull/1537) | #1536 Keep setup time from deciding the update timer tests | **merged** |
+| [#1536](https://github.com/yegor256/judges/issues/1536) | Slow setup makes two update timer tests fail on Windows before the intended deadline checks | closed |
+| [#1535](https://github.com/yegor256/judges/pull/1535) | #1534 Keep local conversions of the update epoch inside each judge | **merged** |
+| [#1534](https://github.com/yegor256/judges/issues/1534) | Formatting the epoch in one time zone changes the date seen by later judges | closed |
 | [#1533](https://github.com/yegor256/judges/pull/1533) | #1532 Restore the calling judge’s context after a nested run | open |
 | [#1532](https://github.com/yegor256/judges/issues/1532) | Calling a second judge clears the factbase of the caller | open |
 | [#1531](https://github.com/yegor256/judges/pull/1531) | #1530 Match expected failures against the full Octokit message | open |
 | [#1530](https://github.com/yegor256/judges/issues/1530) | expected_failure can match an ellipsis added by the logger and miss the actual server error | open |
-| [#1529](https://github.com/yegor256/judges/pull/1529) | #1528 Resolve relative Ruby imports from the eval invocation directory | open |
-| [#1528](https://github.com/yegor256/judges/issues/1528) | judges eval cannot resolve a relative Ruby helper from the working directory | open |
+| [#1529](https://github.com/yegor256/judges/pull/1529) | #1528 Resolve relative Ruby imports from the eval invocation directory | **merged** |
+| [#1528](https://github.com/yegor256/judges/issues/1528) | judges eval cannot resolve a relative Ruby helper from the working directory | closed |
 | [#1527](https://github.com/yegor256/judges/pull/1527) | #1526 Continue the join counter when existing facts also carry text IDs | open |
 | [#1526](https://github.com/yegor256/judges/issues/1526) | Joining a factbase that contains text IDs fails before copying the new facts | open |
 | [#1525](https://github.com/yegor256/judges/pull/1525) | #1524 Keep colliding test names distinct in the summary table | open |
 | [#1524](https://github.com/yegor256/judges/issues/1524) | Two test packs can appear under one name with opposite results in the summary | open |
-| [#1523](https://github.com/yegor256/judges/pull/1523) | #1522 Validate repeat counts before converting them to integers | open |
-| [#1522](https://github.com/yegor256/judges/issues/1522) | A YAML timestamp in repeat silently determines the number of input facts | open |
+| [#1523](https://github.com/yegor256/judges/pull/1523) | #1522 Validate repeat counts before converting them to integers | **merged** |
+| [#1522](https://github.com/yegor256/judges/issues/1522) | A YAML timestamp in repeat silently determines the number of input facts | closed |
 | [#1521](https://github.com/yegor256/judges/pull/1521) | #1520 Reject library loading errors before matching expected judge failures | open |
 | [#1520](https://github.com/yegor256/judges/issues/1520) | A library error can make a test pass before the judge runs | open |
-| [#1519](https://github.com/yegor256/judges/pull/1519) | #1518 Refresh XML and HTML reports when the loaded Factbase version changes | open |
-| [#1518](https://github.com/yegor256/judges/issues/1518) | Changing --factbase leaves the old library version in cached XML | open |
+| [#1519](https://github.com/yegor256/judges/pull/1519) | #1518 Refresh XML and HTML reports when the loaded Factbase version changes | **merged** |
+| [#1518](https://github.com/yegor256/judges/issues/1518) | Changing --factbase leaves the old library version in cached XML | closed |
 | [#1517](https://github.com/yegor256/judges/pull/1517) | #1516 Apply ASCII conversion to the final CLI command error | open |
 | [#1516](https://github.com/yegor256/judges/issues/1516) | The final CLI error still contains Unicode when --ascii is set | open |
-| [#1515](https://github.com/yegor256/judges/pull/1515) | #1514 Distinguish a judge’s own timeout from the test pack deadline | open |
-| [#1514](https://github.com/yegor256/judges/issues/1514) | A judge’s own read timeout is reported as expiry of a 30-second test deadline | open |
-| [#1513](https://github.com/yegor256/judges/pull/1513) | #1512 Give repeated test facts independent copies of input values | open |
-| [#1512](https://github.com/yegor256/judges/issues/1512) | In-place edits to one repeated test fact change the other copies | open |
+| [#1515](https://github.com/yegor256/judges/pull/1515) | #1514 Distinguish a judge’s own timeout from the test pack deadline | **merged** |
+| [#1514](https://github.com/yegor256/judges/issues/1514) | A judge’s own read timeout is reported as expiry of a 30-second test deadline | closed |
+| [#1513](https://github.com/yegor256/judges/pull/1513) | #1512 Give repeated test facts independent copies of input values | **merged** |
+| [#1512](https://github.com/yegor256/judges/issues/1512) | In-place edits to one repeated test fact change the other copies | closed |
 | [#1511](https://github.com/yegor256/judges/pull/1511) | #1510 Protect judge and library source files from churn output | open |
 | [#1510](https://github.com/yegor256/judges/issues/1510) | A successful update can replace the judge it just ran with churn counters | open |
-| [#1509](https://github.com/yegor256/judges/pull/1509) | #1508 Keep a hard-linked backup intact when replacing a downloaded durable | open |
-| [#1508](https://github.com/yegor256/judges/issues/1508) | Downloading a durable can overwrite a hard-linked backup when TMPDIR is on another filesystem | open |
+| [#1509](https://github.com/yegor256/judges/pull/1509) | #1508 Keep a hard-linked backup intact when replacing a downloaded durable | **merged** |
+| [#1508](https://github.com/yegor256/judges/issues/1508) | Downloading a durable can overwrite a hard-linked backup when TMPDIR is on another filesystem | closed |
 | [#1507](https://github.com/yegor256/judges/pull/1507) | #1506 Detect duplicate properties in individual test input facts | open |
 | [#1506](https://github.com/yegor256/judges/issues/1506) | A duplicate property in a test input fact silently replaces its first value | open |
 | [#1503](https://github.com/yegor256/judges/pull/1503) | #1502 Keep local HTML checks independent of W3C temporary redirects | **merged** |
 | [#1502](https://github.com/yegor256/judges/issues/1502) | A repeated HTTP 307 from the W3C validator breaks the HTML report test | closed |
-| [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | open |
-| [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | open |
+| [#1497](https://github.com/yegor256/judges/pull/1497) | #1496 Forward keyword arguments to logger extensions in ASCII mode | **merged** |
+| [#1496](https://github.com/yegor256/judges/issues/1496) | The ASCII wrapper advertises a logger method but loses its required keyword | closed |
 | [#1495](https://github.com/yegor256/judges/pull/1495) | #1494 Report empty property lists before appending YAML facts | open |
 | [#1494](https://github.com/yegor256/judges/issues/1494) | An imported YAML property with an empty list disappears from the saved fact | open |
-| [#1493](https://github.com/yegor256/judges/pull/1493) | #1492 Limit the polling pause to the remaining job wait time | open |
-| [#1492](https://github.com/yegor256/judges/issues/1492) | Pull sleeps another second even when the status request has already used the whole wait budget | open |
-| [#1491](https://github.com/yegor256/judges/pull/1491) | #1490 Keep the original option strings until the first lookup | open |
-| [#1490](https://github.com/yegor256/judges/issues/1490) | Changing a supplied string after construction silently changes a judge option | open |
+| [#1493](https://github.com/yegor256/judges/pull/1493) | #1492 Limit the polling pause to the remaining job wait time | **merged** |
+| [#1492](https://github.com/yegor256/judges/issues/1492) | Pull sleeps another second even when the status request has already used the whole wait budget | closed |
+| [#1491](https://github.com/yegor256/judges/pull/1491) | #1490 Keep the original option strings until the first lookup | **merged** |
+| [#1490](https://github.com/yegor256/judges/issues/1490) | Changing a supplied string after construction silently changes a judge option | closed |
 | [#1489](https://github.com/yegor256/judges/pull/1489) | #1488 Print the matching rows even when other facts share their IDs | open |
 | [#1488](https://github.com/yegor256/judges/issues/1488) | Filtering a report by property drops a matching row if a rejected fact shares its ID | open |
 | [#1484](https://github.com/yegor256/judges/pull/1484) | #1483 Trim property names in the HTML hidden and highlighted lists | open |
 | [#1483](https://github.com/yegor256/judges/issues/1483) | Allow spaces around property names in the hidden and highlighted lists of HTML reports | open |
-| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | open |
-| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | open |
+| [#1480](https://github.com/yegor256/judges/pull/1480) | #1479 Keep events that share an ID with the previous summary during update | **merged** |
+| [#1479](https://github.com/yegor256/judges/issues/1479) | Replacing a summary during update deletes events with the same ID | closed |
 | [#1478](https://github.com/yegor256/judges/pull/1478) | #1477 Restore the working directory after each judge invoked by test | open |
 | [#1477](https://github.com/yegor256/judges/issues/1477) | A test prerequisite that changes directory prevents the next judge from loading | open |
-| [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | open |
-| [#1475](https://github.com/yegor256/judges/issues/1475) | An empty item in expected_failure makes any exception pass a judge test | open |
-| [#1474](https://github.com/yegor256/judges/pull/1474) | #1473 Reject false XPath passes after XML recovery in judge tests | open |
-| [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | open |
-| [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | open |
-| [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | open |
+| [#1476](https://github.com/yegor256/judges/pull/1476) | #1475 Reject empty expected failure patterns in judge test packs | **merged** |
+| [#1475](https://github.com/yegor256/judges/issues/1475) | An empty item in expected_failure makes any exception pass a judge test | closed |
+| [#1474](https://github.com/yegor256/judges/pull/1474) | #1473 Reject false XPath passes after XML recovery in judge tests | **merged** |
+| [#1473](https://github.com/yegor256/judges/issues/1473) | XPath expectations can pass on a value changed by XML error recovery | closed |
+| [#1472](https://github.com/yegor256/judges/pull/1472) | #1471 Sort large integers exactly alongside floats in HTML reports | **merged** |
+| [#1471](https://github.com/yegor256/judges/issues/1471) | A decimal value breaks the ordering of large integers in an HTML report | closed |
 | [#1470](https://github.com/yegor256/judges/pull/1470) | #1469 Preserve lazy logger messages in ASCII mode | **merged** |
 | [#1469](https://github.com/yegor256/judges/issues/1469) | ASCII logging rejects lazy messages and discards blocks with a program name | closed |
 | [#1466](https://github.com/yegor256/judges/pull/1466) | #1465 Load only regular Ruby files from the judge library directory | **merged** |
@@ -1747,22 +1752,22 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1451](https://github.com/yegor256/judges/issues/1451) | `judges print` can replace a JSON report with its own cache digest | closed |
 | [#1450](https://github.com/yegor256/judges/pull/1450) | #1449 Restore the working directory before exporting a factbase in `eval` | **merged** |
 | [#1449](https://github.com/yegor256/judges/issues/1449) | An expression that changes directory redirects the export of `judges eval` | closed |
-| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | open |
+| [#1443](https://github.com/yegor256/judges/pull/1443) | Restore the environment after test-pack assertion scripts | **merged** |
 | [#1432](https://github.com/yegor256/judges/pull/1432) | Report bytes transferred when reading or writing a factbase stream | **merged** |
 | [#1431](https://github.com/yegor256/judges/pull/1431) | Keep data exports cached when only HTML presentation options change | **merged** |
 | [#1430](https://github.com/yegor256/judges/pull/1430) | Preserve an existing factbase when an import contains no facts | **merged** |
 | [#1429](https://github.com/yegor256/judges/pull/1429) | Report duplicate top-level keys in test pack YAML | open |
 | [#1428](https://github.com/yegor256/judges/pull/1428) | Restore the working directory after a test pack’s assertion scripts | **merged** |
-| [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | open |
+| [#1427](https://github.com/yegor256/judges/pull/1427) | Reject fractional test runs before evaluating a pack | **merged** |
 | [#1426](https://github.com/yegor256/judges/pull/1426) | Avoid an extra filter pass when printing the whole factbase | open |
 | [#1425](https://github.com/yegor256/judges/pull/1425) | Skip XML serialization when a judge pack has no XPath expectations | **merged** |
-| [#1424](https://github.com/yegor256/judges/pull/1424) | Label the memory reported by --hello in MiB | open |
+| [#1424](https://github.com/yegor256/judges/pull/1424) | Label the memory reported by --hello in MiB | **merged** |
 | [#1423](https://github.com/yegor256/judges/pull/1423) | Reject fractional repeat counts in judge packs | **merged** |
 | [#1422](https://github.com/yegor256/judges/pull/1422) | Ignore fixture directories when discovering YAML test packs | open |
-| [#1421](https://github.com/yegor256/judges/pull/1421) | Run test packs that explicitly set skip to quoted false | open |
+| [#1421](https://github.com/yegor256/judges/pull/1421) | Run test packs that explicitly set skip to quoted false | **merged** |
 | [#1420](https://github.com/yegor256/judges/pull/1420) | Document single test-pack selection in CLI help | open |
 | [#1419](https://github.com/yegor256/judges/pull/1419) | Measure judge test-pack durations with the monotonic clock | open |
-| [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | open |
+| [#1418](https://github.com/yegor256/judges/pull/1418) | Name the catch-all properties column in HTML fact reports | **merged** |
 | [#1392](https://github.com/yegor256/judges/pull/1392) | #1391 Check that a rejected YAML batch leaves the destination intact | **merged** |
 | [#1391](https://github.com/yegor256/judges/issues/1391) | Import tests miss a partial batch written before a later value is rejected | closed |
 | [#1390](https://github.com/yegor256/judges/pull/1390) | #1389 Sort large integers exactly in HTML reports | **merged** |
@@ -1777,7 +1782,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#1370](https://github.com/yegor256/judges/issues/1370) | Print can cache output under a factbase revision it did not render | closed |
 | [#1369](https://github.com/yegor256/judges/pull/1369) | #1368: Check for the incomplete-transfer marker before updating a durable | **merged** |
 | [#1368](https://github.com/yegor256/judges/issues/1368) | Upload accepts the incomplete-transfer marker as a durable payload | closed |
-| [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | open |
+| [#1367](https://github.com/yegor256/judges/pull/1367) | #1366: Protect the options file when writing churn | **merged** |
+| [#1366](https://github.com/yegor256/judges/issues/1366) | Churn output overwrites a configuration file that resolves to the same path | closed |
 
 ## zerocracy/zerocracy-mcp-server
 
@@ -1865,8 +1871,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#87](https://github.com/zerocracy/sales-deck/pull/87) | #86 Complete the Homebrew setup for building and testing both decks | **merged** |
 | [#86](https://github.com/zerocracy/sales-deck/issues/86) | The macOS setup skips the tools and fonts needed to build both decks | closed |
-| [#85](https://github.com/zerocracy/sales-deck/pull/85) | #84 Identify each pitch and its language in the generated PDFs | open |
-| [#84](https://github.com/zerocracy/sales-deck/issues/84) | The generated pitch PDFs have no document title or language | open |
+| [#85](https://github.com/zerocracy/sales-deck/pull/85) | #84 Identify each pitch and its language in the generated PDFs | **merged** |
+| [#84](https://github.com/zerocracy/sales-deck/issues/84) | The generated pitch PDFs have no document title or language | closed |
 | [#83](https://github.com/zerocracy/sales-deck/pull/83) | #82 Isolate the Inkscape logo exports for parallel deck builds | open |
 | [#82](https://github.com/zerocracy/sales-deck/issues/82) | Both pitch builds export the same logo files under make -j2 | open |
 | [#81](https://github.com/zerocracy/sales-deck/pull/81) | #80 Check the downloaded palette before replacing cached CSS | open |
@@ -1886,8 +1892,8 @@ Generated automatically on 2026-12-27. Do not edit by hand: `scripts/update.mjs`
 | [#67](https://github.com/zerocracy/sales-deck/pull/67) | Use the same unit on both sides of the development cost comparison | **merged** |
 | [#66](https://github.com/zerocracy/sales-deck/pull/66) | #65 Convert CSS hex colors to six-digit xcolor definitions | **merged** |
 | [#65](https://github.com/zerocracy/sales-deck/issues/65) | The palette converter writes invalid xcolor HTML values for CSS shorthand and named colors | closed |
-| [#64](https://github.com/zerocracy/sales-deck/pull/64) | Restore the shared sans-serif body font for both pitch documents | open |
-| [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | open |
+| [#64](https://github.com/zerocracy/sales-deck/pull/64) | Restore the shared sans-serif body font for both pitch documents | **merged** |
+| [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | closed |
 | [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | **merged** |
 | [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | closed |
 | [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
