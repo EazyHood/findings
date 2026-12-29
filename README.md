@@ -8,9 +8,9 @@ outcome column is not my claim — it is what the maintainers did. Where somethi
 says so.
 
 <!-- AUTO:TOTALS -->
-**Totals as of 2026-12-28:** 1798 pull requests opened, **580 merged**; 934 issues opened, 264 closed. Across 52 organizations. The complete list is in [RECORD.md](RECORD.md), regenerated automatically.
+**Totals as of 2026-12-29:** 1668 pull requests opened, **578 merged**; 864 issues opened, 264 closed. Across 55 organizations. The complete list is in [RECORD.md](RECORD.md), regenerated automatically.
 
-Two honest notes on those totals. First, 243 of the 580 merges come from two high-volume repositories (`zerocracy/judges-action` and `zerocracy/pages-action`) where the work was individually small — the range is better shown by the other 337. Second, 670 of the 934 issues are still open, which is ordinary for issues filed against large projects and is not evidence of anything either way.
+Two honest notes on those totals. First, 244 of the 578 merges come from two high-volume repositories (`zerocracy/judges-action` and `zerocracy/pages-action`) where the work was individually small — the range is better shown by the other 334. Second, 600 of the 864 issues are still open, which is ordinary for issues filed against large projects and is not evidence of anything either way.
 
 > Note: the totals above are the search API's own counts and are exact. The search API returns at most 1,000 results per query, so RECORD.md lists every merged pull request but only the newest 1,000 pull requests and issues overall, and the organization count is a floor.
 <!-- /AUTO:TOTALS -->

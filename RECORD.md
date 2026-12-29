@@ -2,12 +2,20 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#3668](https://github.com/zerocracy/judges-action/pull/3668) | #3667 Reject directories at either output path before pulling | open |
+| [#3667](https://github.com/zerocracy/judges-action/issues/3667) | The action calls pull when the factbase or SQLite output is a directory | open |
+| [#3666](https://github.com/zerocracy/judges-action/pull/3666) | #3665 Check mapped values before appending metrics to the destination fact | open |
+| [#3665](https://github.com/zerocracy/judges-action/issues/3665) | A rejected metric can leave earlier values appended to the fact | open |
+| [#3664](https://github.com/zerocracy/judges-action/pull/3664) | #3663 Retry issue discovery after an incomplete opening date | open |
+| [#3663](https://github.com/zerocracy/judges-action/issues/3663) | An issue returned without created_at aborts discovery before the next valid opening | open |
+| [#3662](https://github.com/zerocracy/judges-action/pull/3662) | #3661 Defer backlog and pull samples when a Search count is missing | open |
+| [#3661](https://github.com/zerocracy/judges-action/issues/3661) | A Search result without total_count breaks the backlog and pairs a pull count with nil | open |
 | [#3660](https://github.com/zerocracy/judges-action/pull/3660) | #3659 Preserve the observation time in both GitHub identity refresh queries | open |
 | [#3659](https://github.com/zerocracy/judges-action/issues/3659) | An overdue GitHub name or liveness check can miss a cycle at the refresh boundary | open |
 | [#3658](https://github.com/zerocracy/judges-action/pull/3658) | #3657 Count drafted review comments from the time their review was submitted | open |
@@ -380,6 +388,7 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#3254](https://github.com/zerocracy/judges-action/pull/3254) | #2176: Report individual terrain metric failures in separate tests | **merged** |
 | [#3253](https://github.com/zerocracy/judges-action/pull/3253) | #760: Exercise issue details and label events with FakeGithub | **merged** |
 | [#3247](https://github.com/zerocracy/judges-action/pull/3247) | Explain unexpected terrain measurements in failing assertions | **merged** |
+| [#3246](https://github.com/zerocracy/judges-action/pull/3246) | Limit README version updates to the exact action reference | open |
 | [#3245](https://github.com/zerocracy/judges-action/pull/3245) | Check the first occurrence of each pattern within a shared log line | **merged** |
 | [#3244](https://github.com/zerocracy/judges-action/pull/3244) | Lint both shell extensions watched by the Bashate workflow | **merged** |
 | [#3243](https://github.com/zerocracy/judges-action/pull/3243) | Write the Docker image ID as part of the successful build | **merged** |
@@ -420,6 +429,14 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1961](https://github.com/zerocracy/pages-action/pull/1961) | #1960 Keep the calendar date when a repository update has no time of day | open |
+| [#1960](https://github.com/zerocracy/pages-action/issues/1960) | A repository update known only by day is shown as an exact number of hours ago | open |
+| [#1959](https://github.com/zerocracy/pages-action/pull/1959) | #1958 Detach the Qo line selector and checkbox when a chart is destroyed | open |
+| [#1958](https://github.com/zerocracy/pages-action/issues/1958) | Reusing a Qo chart leaves its line controls bound to the destroyed instance | open |
+| [#1957](https://github.com/zerocracy/pages-action/pull/1957) | #1956 Recognize Unicode whitespace when selecting contributor names and assessment text | open |
+| [#1956](https://github.com/zerocracy/pages-action/issues/1956) | A nonbreaking space can replace a contributor name or the latest assessment | open |
+| [#1955](https://github.com/zerocracy/pages-action/pull/1955) | #1954 Trim imported repository names before sorting and linking them in Vitals | open |
+| [#1954](https://github.com/zerocracy/pages-action/issues/1954) | Vitals builds broken GitHub paths for repository names with surrounding whitespace | open |
 | [#1953](https://github.com/zerocracy/pages-action/pull/1953) | #1952 Name award links with their visible recipient and reason | open |
 | [#1952](https://github.com/zerocracy/pages-action/issues/1952) | Different award sources have the same link name when amounts repeat | open |
 | [#1951](https://github.com/zerocracy/pages-action/pull/1951) | #1950 Look up historical Pay awards by recipient in both balance calculations | open |
@@ -600,8 +617,8 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#1766](https://github.com/zerocracy/pages-action/issues/1766) | A relative GITHUB_WORKSPACE can select a different factbase through CDPATH | closed |
 | [#1765](https://github.com/zerocracy/pages-action/pull/1765) | #1764 Verify all six generated files before publishing the report | open |
 | [#1764](https://github.com/zerocracy/pages-action/issues/1764) | A successful print command that omits a dump leaves a mixed report in the output directory | open |
-| [#1763](https://github.com/zerocracy/pages-action/pull/1763) | #1762 Preserve the last saved bylaws on a failed replacement | open |
-| [#1762](https://github.com/zerocracy/pages-action/issues/1762) | A failed write in add-bylaws-html removes the last published policy | open |
+| [#1763](https://github.com/zerocracy/pages-action/pull/1763) | #1762 Preserve the last saved bylaws on a failed replacement | **merged** |
+| [#1762](https://github.com/zerocracy/pages-action/issues/1762) | A failed write in add-bylaws-html removes the last published policy | closed |
 | [#1761](https://github.com/zerocracy/pages-action/pull/1761) | #1760 Stop refreshing repository names when GitHub rate-limits the scan | **merged** |
 | [#1760](https://github.com/zerocracy/pages-action/issues/1760) | Repository name refresh keeps making requests after GitHub rate-limits the scan | closed |
 | [#1757](https://github.com/zerocracy/pages-action/pull/1757) | #1754 Keep complete repository metadata when a refresh write fails | **merged** |
@@ -762,14 +779,18 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#1582](https://github.com/zerocracy/pages-action/pull/1582) | #1580 Check the source of each repository counter in the vitals report | **merged** |
 | [#1581](https://github.com/zerocracy/pages-action/issues/1581) | normalize-metrics rewrites an unchanged raw-sample fact when its average is unusable | closed |
 | [#1580](https://github.com/zerocracy/pages-action/issues/1580) | Repository rendering tests accept the open-issue count under the fork label | closed |
+| [#1579](https://github.com/zerocracy/pages-action/pull/1579) | #1578: publish reports from read-only factbases | open |
 | [#1578](https://github.com/zerocracy/pages-action/issues/1578) | Publishing a read-only factbase fails during enrichment and leaves the output empty | open |
 | [#1572](https://github.com/zerocracy/pages-action/issues/1572) | Changing the Actions summary writer leaves the local Docker image marked up to date | closed |
+| [#1569](https://github.com/zerocracy/pages-action/pull/1569) | #1568: Scope GitHub repository lookups and links to their source | open |
 | [#1568](https://github.com/zerocracy/pages-action/issues/1568) | GitHub repository IDs are looked up without checking the fact's source | open |
+| [#1566](https://github.com/zerocracy/pages-action/pull/1566) | #1565: Show the observation date of each weekly chart point | open |
 | [#1565](https://github.com/zerocracy/pages-action/issues/1565) | Hovering an earlier weekly metric shows the date of a different observation | open |
 | [#1564](https://github.com/zerocracy/pages-action/pull/1564) | #1563: Include every repository ID referenced by a fact | **merged** |
 | [#1563](https://github.com/zerocracy/pages-action/issues/1563) | The repository list drops all but the first repository referenced by a fact | closed |
 | [#1562](https://github.com/zerocracy/pages-action/pull/1562) | #1561: Select the most recent recorded login when identity facts are absent | **merged** |
 | [#1561](https://github.com/zerocracy/pages-action/issues/1561) | Out-of-order awards link to a contributor’s old GitHub login | closed |
+| [#1560](https://github.com/zerocracy/pages-action/pull/1560) | #1559: Keep rendering bylaws when an award formula has incomplete syntax | open |
 | [#1559](https://github.com/zerocracy/pages-action/issues/1559) | An incomplete award formula stops Vitals from publishing the other bylaws | open |
 | [#1558](https://github.com/zerocracy/pages-action/pull/1558) | #1557: Expand details for the selected contributor identity | **merged** |
 | [#1557](https://github.com/zerocracy/pages-action/issues/1557) | Award details from two contributors with the same login expand together | closed |
@@ -789,6 +810,7 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#1534](https://github.com/zerocracy/pages-action/pull/1534) | #1529 Check publication destinations before replacing the previous report | **merged** |
 | [#1533](https://github.com/zerocracy/pages-action/pull/1533) | #1528 Verify all six documented Docker outputs | **merged** |
 | [#1532](https://github.com/zerocracy/pages-action/pull/1532) | #1526 Omit unavailable repository figures from the vitals list | **merged** |
+| [#1531](https://github.com/zerocracy/pages-action/pull/1531) | #1522 Keep equal instants in one weekly chart bucket | open |
 | [#1530](https://github.com/zerocracy/pages-action/issues/1530) | A multiline comma-separated columns list passes a newline as part of a property name | closed |
 | [#1529](https://github.com/zerocracy/pages-action/issues/1529) | A directory in place of an output file leaves a partially replaced report | closed |
 | [#1528](https://github.com/zerocracy/pages-action/issues/1528) | make verify succeeds when the Docker run omits its documented SVG badge | closed |
@@ -1042,261 +1064,53 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#2128](https://github.com/zerocracy/fbe/issues/2128) | The same simulated release changes its publication time between list and detail requests | open |
 | [#2123](https://github.com/zerocracy/fbe/pull/2123) | #2122 Preserve logical grouping in published award policies | open |
 | [#2122](https://github.com/zerocracy/fbe/issues/2122) | Different logical award conditions publish identical bylaw text | open |
+| [#2121](https://github.com/zerocracy/fbe/pull/2121) | Verify hash-form overwrite preserves repeated values in untouched properties | open |
 | [#2120](https://github.com/zerocracy/fbe/issues/2120) | Hash-form overwrite coverage misses loss of repeated observations from an untouched property | open |
+| [#2119](https://github.com/zerocracy/fbe/pull/2119) | Keep issue and pull creation searches within fractional time bounds | open |
 | [#2118](https://github.com/zerocracy/fbe/issues/2118) | The issue creation search counts items created before a fractional start time | open |
+| [#2117](https://github.com/zerocracy/fbe/pull/2117) | Recognize is:pr in fake Octokit searches | open |
 | [#2116](https://github.com/zerocracy/fbe/issues/2116) | The fake Octokit search returns an issue when the query asks for pull requests using is:pr | open |
+| [#2114](https://github.com/zerocracy/fbe/pull/2114) | #1760: Cover contribution size boundaries and published reward wording | open |
 | [#2113](https://github.com/zerocracy/fbe/pull/2113) | #2112: Reuse successful owner listings across wildcard masks | **merged** |
 | [#2112](https://github.com/zerocracy/fbe/issues/2112) | Wildcard masks can lose repositories already returned by the same owner listing | closed |
+| [#2111](https://github.com/zerocracy/fbe/pull/2111) | #2110: Preserve a cache entry refreshed after a corrupt read | open |
 | [#2110](https://github.com/zerocracy/fbe/issues/2110) | A failed read of a corrupt cache entry deletes a newer replacement | open |
+| [#2109](https://github.com/zerocracy/fbe/pull/2109) | #2108: Give simulated repository events distinct IDs across repositories | open |
 | [#2108](https://github.com/zerocracy/fbe/issues/2108) | Fake repository events collide when multiple repositories are scanned | open |
+| [#2107](https://github.com/zerocracy/fbe/pull/2107) | #1760: Cover contribution size boundaries and published reward wording | closed unmerged |
+| [#2085](https://github.com/zerocracy/fbe/pull/2085) | #2078 Honor quoted Cache-Control age arguments | open |
+| [#2084](https://github.com/zerocracy/fbe/pull/2084) | #2075 Filter and paginate simulated repository workflow runs | open |
+| [#2083](https://github.com/zerocracy/fbe/pull/2083) | #2080 Log decoded JSON forbidden responses at the warning level | open |
+| [#2082](https://github.com/zerocracy/fbe/pull/2082) | #2077 Apply the review cutoff to simulated pull request discovery | open |
+| [#2081](https://github.com/zerocracy/fbe/pull/2081) | #2076 Scope the resolved conversation fixture to its owning pull request | open |
 | [#2080](https://github.com/zerocracy/fbe/issues/2080) | Decoded JSON 403 responses are reported as errors instead of warnings | open |
+| [#2079](https://github.com/zerocracy/fbe/pull/2079) | #2073 Filter simulated milestones by the requested state | open |
 | [#2078](https://github.com/zerocracy/fbe/issues/2078) | Quoted cache ages bypass the configured minimum freshness | open |
 | [#2077](https://github.com/zerocracy/fbe/issues/2077) | Fake review discovery includes pull requests last reviewed before the cutoff | open |
 | [#2076](https://github.com/zerocracy/fbe/issues/2076) | The fake assigns the same resolved thread to unrelated pull requests | open |
 | [#2075](https://github.com/zerocracy/fbe/issues/2075) | The simulated workflow listing counts runs outside the requested creation window | open |
+| [#2074](https://github.com/zerocracy/fbe/pull/2074) | #1835 Exercise the request counter and cached response headers | open |
 | [#2073](https://github.com/zerocracy/fbe/issues/2073) | The simulated closed-milestone listing returns open milestones | open |
+| [#2072](https://github.com/zerocracy/fbe/pull/2072) | #1844 Cover SQLite cache version and recovery boundaries | open |
+| [#2071](https://github.com/zerocracy/fbe/pull/2071) | #1763 Cover the cap and deductions in bug-fix bills | open |
+| [#2070](https://github.com/zerocracy/fbe/pull/2070) | #1730 Cover the empty repository option and wildcard boundaries | open |
+| [#2069](https://github.com/zerocracy/fbe/pull/2069) | #1729 Exercise iteration stops and duplicate progress markers across passes | open |
 | [#2013](https://github.com/zerocracy/fbe/pull/2013) | #1556: Retry transient GraphQL query failures without replaying mutations | **merged** |
 | [#2012](https://github.com/zerocracy/fbe/pull/2012) | #1380: expose review authors and states | **merged** |
 | [#2009](https://github.com/zerocracy/fbe/pull/2009) | #1912: validate the project name before entering a valve | **merged** |
-
-## zerocracy/pgtk
-
-| | Title | State |
-| --- | --- | --- |
-| [#260](https://github.com/zerocracy/pgtk/pull/260) | #259 Use a single JDBC currentSchema when exporting the PostgreSQL schema | open |
-| [#259](https://github.com/zerocracy/pgtk/issues/259) | A Liquibase migration to currentSchema=tenant exports the public schema instead | open |
-| [#258](https://github.com/zerocracy/pgtk/pull/258) | #257 Check Liquibase IDs against each changeSet’s effective filename | open |
-| [#257](https://github.com/zerocracy/pgtk/issues/257) | Liquicheck checks a relocated changeSet against its new file instead of its logical path | open |
-| [#256](https://github.com/zerocracy/pgtk/pull/256) | #255 Resolve the YAML wire path when the caller constructs it | open |
-| [#255](https://github.com/zerocracy/pgtk/issues/255) | A YAML wire can open a different database after the working directory changes | open |
-| [#254](https://github.com/zerocracy/pgtk/pull/254) | #253 Expire cached reads when a temporary table shadows a permanent one | open |
-| [#253](https://github.com/zerocracy/pgtk/issues/253) | Stash keeps returning rows from the permanent table after a temporary table shadows it | open |
-| [#252](https://github.com/zerocracy/pgtk/pull/252) | #251 Check the process that started a PostgreSQL pool before checkout | open |
-| [#251](https://github.com/zerocracy/pgtk/issues/251) | A worker can change the parent’s PostgreSQL session through an inherited pool | open |
-| [#250](https://github.com/zerocracy/pgtk/pull/250) | #249 Check the refill worker settings when building Stash | open |
-| [#249](https://github.com/zerocracy/pgtk/issues/249) | An invalid refill delay survives Stash startup and fails only after a cached row changes | open |
-| [#248](https://github.com/zerocracy/pgtk/pull/248) | #247 Expire table reads when changing the PostgreSQL search path | open |
-| [#247](https://github.com/zerocracy/pgtk/issues/247) | An unqualified SELECT returns rows from the previous schema after SET search_path | open |
-| [#246](https://github.com/zerocracy/pgtk/pull/246) | #245 Check for an occupied fixed port before resetting the PostgreSQL directory | open |
-| [#245](https://github.com/zerocracy/pgtk/issues/245) | A fresh PgsqlTask resets its data directory even when the fixed TCP port is already occupied | open |
-| [#244](https://github.com/zerocracy/pgtk/pull/244) | #243 Read PostgreSQL catalog metadata from the database on each lookup | open |
-| [#243](https://github.com/zerocracy/pgtk/issues/243) | Stash still reports a missing table after creating it on the same pool | open |
-| [#242](https://github.com/zerocracy/pgtk/pull/242) | #241 Invalidate cached reads after writes to tables with user triggers | open |
-| [#241](https://github.com/zerocracy/pgtk/issues/241) | An INSERT trigger writes to the audit table but Stash still reports it as empty | open |
-| [#240](https://github.com/zerocracy/pgtk/pull/240) | #239 Refresh the partition map when a table joins the hierarchy | open |
-| [#239](https://github.com/zerocracy/pgtk/issues/239) | Stash can serve stale rows from partitions attached after startup | open |
-| [#238](https://github.com/zerocracy/pgtk/pull/238) | #237 Stop PostgreSQL only in the process that started it | open |
-| [#237](https://github.com/zerocracy/pgtk/issues/237) | A forked Rake worker stops its parent’s PostgreSQL server on exit | open |
-| [#236](https://github.com/zerocracy/pgtk/pull/236) | #235 Honor the Docker mode from Rake arguments before resetting PostgreSQL | open |
-| [#235](https://github.com/zerocracy/pgtk/issues/235) | PgsqlTask ignores the Docker backend requested through a Rake argument | open |
-| [#233](https://github.com/zerocracy/pgtk/pull/233) | #232 Track the altered table after IF EXISTS in Stash | open |
-| [#232](https://github.com/zerocracy/pgtk/issues/232) | An ALTER TABLE IF EXISTS leaves SELECT * cached with the old columns | open |
-| [#231](https://github.com/zerocracy/pgtk/pull/231) | #230 Reuse the result of a foreground read after a cache invalidation | open |
-| [#230](https://github.com/zerocracy/pgtk/issues/230) | After the first write Stash reads the same rows from PostgreSQL forever with refill disabled | open |
-| [#229](https://github.com/zerocracy/pgtk/pull/229) | #228 Avoid creating duplicate PostgreSQL large objects after a lost reply | open |
-| [#228](https://github.com/zerocracy/pgtk/issues/228) | Retry replays large object writes issued through SELECT | open |
-| [#227](https://github.com/zerocracy/pgtk/pull/227) | #226 Validate Stash timer intervals before pool startup | open |
-| [#226](https://github.com/zerocracy/pgtk/issues/226) | Stash starts its pool and maintenance workers before discovering an invalid timer interval | open |
-| [#225](https://github.com/zerocracy/pgtk/pull/225) | #224 Evaluate current_schema and current_schemas on the PostgreSQL session | open |
-| [#224](https://github.com/zerocracy/pgtk/issues/224) | Stash reports the previous current_schema after a search path change | open |
-| [#223](https://github.com/zerocracy/pgtk/pull/223) | #222 Run prepared statement commands outside the Stash read cache | open |
-| [#222](https://github.com/zerocracy/pgtk/issues/222) | Stash reports a failure after a prepared PostgreSQL write has already run | open |
-| [#221](https://github.com/zerocracy/pgtk/pull/221) | #220 Validate the PostgreSQL timeout range when constructing Impatient | open |
-| [#220](https://github.com/zerocracy/pgtk/issues/220) | Impatient accepts deadlines that PostgreSQL cannot apply | open |
-| [#219](https://github.com/zerocracy/pgtk/pull/219) | #218 Preserve transaction exits when the PostgreSQL connection closes | open |
-| [#218](https://github.com/zerocracy/pgtk/issues/218) | Rollback inspection masks the original exit after a connection closes | open |
-| [#217](https://github.com/zerocracy/pgtk/pull/217) | #216 Expose server metadata through decorated transaction sessions | open |
-| [#216](https://github.com/zerocracy/pgtk/issues/216) | Spy and Stash cannot report the PostgreSQL version or diagnostics inside a transaction | open |
-| [#215](https://github.com/zerocracy/pgtk/pull/215) | #214 Run PostgreSQL cursor and notification commands on the current session | open |
-| [#214](https://github.com/zerocracy/pgtk/issues/214) | Stash replays a cursor row and reports successful session commands as missing-table errors | open |
-| [#213](https://github.com/zerocracy/pgtk/pull/213) | #212 Validate the PostgreSQL idle check interval before opening connections | open |
-| [#212](https://github.com/zerocracy/pgtk/issues/212) | An invalid idle check interval fails after Pool opens a PostgreSQL connection | open |
-| [#211](https://github.com/zerocracy/pgtk/pull/211) | #210 Read PostgreSQL table functions outside the relation cache | open |
-| [#210](https://github.com/zerocracy/pgtk/issues/210) | Stash misses dependencies hidden inside PostgreSQL table functions | open |
-| [#209](https://github.com/zerocracy/pgtk/pull/209) | #208 Preserve SQL clauses after PostgreSQL line comments | open |
-| [#208](https://github.com/zerocracy/pgtk/issues/208) | Stash can turn a filtered UPDATE into an update of every row after a line comment | open |
-| [#207](https://github.com/zerocracy/pgtk/pull/207) | #206 Run EXPLAIN on PostgreSQL every time a plan is requested | open |
-| [#206](https://github.com/zerocracy/pgtk/issues/206) | Stash can skip the second execution of EXPLAIN ANALYZE | open |
-| [#205](https://github.com/zerocracy/pgtk/pull/205) | #204 Avoid replaying PostgreSQL notifications and session advisory locks | open |
-| [#204](https://github.com/zerocracy/pgtk/issues/204) | Retry repeats PostgreSQL notifications and session locks after a lost SELECT reply | open |
-| [#203](https://github.com/zerocracy/pgtk/pull/203) | #202 Check Liquibase identities across migration directories | open |
-| [#202](https://github.com/zerocracy/pgtk/issues/202) | Liquicheck accepts the same Liquibase identity in two migration directories | open |
-| [#201](https://github.com/zerocracy/pgtk/pull/201) | #200 Reject a fresh PostgreSQL reset of the working directory or its ancestors | open |
-| [#200](https://github.com/zerocracy/pgtk/issues/200) | An empty PostgreSQL data directory setting selects the Rake working directory for a fresh reset | open |
-| [#199](https://github.com/zerocracy/pgtk/pull/199) | #198 Release the pool queue mutex before inspecting connections | open |
-| [#198](https://github.com/zerocracy/pgtk/issues/198) | Inspecting pool slots holds the checkout mutex while running the inspection | open |
-| [#197](https://github.com/zerocracy/pgtk/pull/197) | #196 Expire cached PostgreSQL reads after procedures and anonymous blocks | open |
-| [#196](https://github.com/zerocracy/pgtk/issues/196) | Stash reports a successful PostgreSQL CALL as an error and keeps rows changed by procedures | open |
-| [#195](https://github.com/zerocracy/pgtk/pull/195) | #194 Expire temporary transaction handles before the connection returns to the pool | open |
-| [#194](https://github.com/zerocracy/pgtk/issues/194) | A transaction handle can modify a later transaction after its block has ended | open |
-| [#193](https://github.com/zerocracy/pgtk/pull/193) | #192 Coalesce pending PostgreSQL cache refills by query and parameter key | open |
-| [#192](https://github.com/zerocracy/pgtk/issues/192) | Repeated Stash timer ticks queue duplicate reads for the same stale cache entry | open |
-| [#191](https://github.com/zerocracy/pgtk/pull/191) | #190 Expire cached rows when a PostgreSQL write loses its reply | open |
-| [#190](https://github.com/zerocracy/pgtk/issues/190) | A lost write reply leaves old rows in the Stash cache | open |
-| [#189](https://github.com/zerocracy/pgtk/pull/189) | #188 Preserve exact millisecond timeouts in Impatient | open |
-| [#188](https://github.com/zerocracy/pgtk/issues/188) | Impatient sends 1000 ms to PostgreSQL for a 1.001 second timeout | open |
-| [#187](https://github.com/zerocracy/pgtk/pull/187) | #186 Avoid a lock upgrade when counting cached query results | open |
-| [#186](https://github.com/zerocracy/pgtk/issues/186) | Two concurrent Stash diagnostics can block each other indefinitely | open |
-| [#185](https://github.com/zerocracy/pgtk/pull/185) | #184 Check fixed PostgreSQL ports before a fresh cluster reset | open |
-| [#184](https://github.com/zerocracy/pgtk/issues/184) | An invalid fixed PostgreSQL port reaches cluster reset before it is rejected | open |
-| [#183](https://github.com/zerocracy/pgtk/pull/183) | #182 Reject a directory as the Liquibase master changelog before migration | open |
-| [#182](https://github.com/zerocracy/pgtk/issues/182) | A directory passes the Liquibase master changelog check and reaches the migration step | open |
-| [#181](https://github.com/zerocracy/pgtk/pull/181) | #180 Release Stash write reservations on nonlocal exits | open |
-| [#180](https://github.com/zerocracy/pgtk/issues/180) | Stash can keep serving pre-insert rows when a pool decorator exits with throw | open |
-| [#179](https://github.com/zerocracy/pgtk/pull/179) | #178 Reject schema output directories before running Liquibase | open |
-| [#178](https://github.com/zerocracy/pgtk/issues/178) | Liquibase applies the migration before rejecting a directory as the schema output | open |
-| [#177](https://github.com/zerocracy/pgtk/pull/177) | #176 Use monotonic time to validate idle PostgreSQL connections | open |
-| [#176](https://github.com/zerocracy/pgtk/issues/176) | A backward wall-clock adjustment skips the PostgreSQL idle check | open |
-| [#175](https://github.com/zerocracy/pgtk/pull/175) | #174 Expire cached reads when PostgreSQL drops their schema | open |
-| [#174](https://github.com/zerocracy/pgtk/issues/174) | Stash still returns rows from a table removed by DROP SCHEMA CASCADE | open |
-| [#173](https://github.com/zerocracy/pgtk/pull/173) | #170 Validate the PostgreSQL connection file destination before resetting the cluster | open |
-| [#172](https://github.com/zerocracy/pgtk/pull/172) | #171 Preserve active Liquibase input files when exporting the schema | open |
-| [#171](https://github.com/zerocracy/pgtk/issues/171) | Liquibase can silently replace the active changelog or connection YAML with SQL | open |
-| [#170](https://github.com/zerocracy/pgtk/issues/170) | PgsqlTask replaces the previous data directory before rejecting a directory as the YAML output | open |
-| [#169](https://github.com/zerocracy/pgtk/pull/169) | #167 Export schema from literal PostgreSQL database names | open |
-| [#168](https://github.com/zerocracy/pgtk/pull/168) | #163 Resolve Liquibase changelogs inside directories containing commas | open |
-| [#167](https://github.com/zerocracy/pgtk/issues/167) | Schema dumps fail when a PostgreSQL database name contains an equals sign | open |
-| [#166](https://github.com/zerocracy/pgtk/pull/166) | #164 Match changeset context suffixes at the end of the ID | open |
-| [#165](https://github.com/zerocracy/pgtk/pull/165) | #162 Validate the Stash cache capacity at construction | open |
-| [#164](https://github.com/zerocracy/pgtk/issues/164) | Liquicheck accepts a prefix as the required context suffix in a changeset ID | open |
-| [#163](https://github.com/zerocracy/pgtk/issues/163) | Liquibase cannot find a master changelog stored in a directory containing a comma | open |
-| [#162](https://github.com/zerocracy/pgtk/issues/162) | Stash accepts a cache capacity that an empty cache can never meet | open |
-| [#161](https://github.com/zerocracy/pgtk/pull/161) | #155 Refresh foreign-key dependencies after table schema changes | open |
-| [#160](https://github.com/zerocracy/pgtk/pull/160) | #159 Validate the root namespace in Liquibase changelogs | open |
-| [#159](https://github.com/zerocracy/pgtk/issues/159) | Liquicheck accepts a changelog with the wrong XML namespace | open |
-| [#158](https://github.com/zerocracy/pgtk/pull/158) | #157 Clean previous coverage when the Rake tests run | open |
-| [#157](https://github.com/zerocracy/pgtk/issues/157) | Listing Rake tasks erases the last PGTK coverage report | open |
-| [#156](https://github.com/zerocracy/pgtk/pull/156) | #154 Document the PostgreSQL deadline for transaction setup | open |
-| [#155](https://github.com/zerocracy/pgtk/issues/155) | Stash serves deleted child rows after adding a cascading foreign key at runtime | open |
-| [#154](https://github.com/zerocracy/pgtk/issues/154) | The timeout guide leaves transaction setup without a PostgreSQL statement deadline | open |
-| [#153](https://github.com/zerocracy/pgtk/pull/153) | #152 Execute PostgreSQL session settings on the current backend | open |
-| [#152](https://github.com/zerocracy/pgtk/issues/152) | Stash replays old PostgreSQL settings and skips session configuration changes | open |
-| [#151](https://github.com/zerocracy/pgtk/pull/151) | #149 Connect through PostgreSQL URLs with failover endpoints | open |
-| [#150](https://github.com/zerocracy/pgtk/pull/150) | #140 Install the PostgreSQL server tools on Ubuntu 24.04 LTS | open |
-| [#149](https://github.com/zerocracy/pgtk/issues/149) | The environment wire rejects PostgreSQL failover URLs with multiple hosts | open |
-| [#148](https://github.com/zerocracy/pgtk/pull/148) | #145 Expire child rows after PostgreSQL cascades across schemas | open |
-| [#147](https://github.com/zerocracy/pgtk/pull/147) | #146 Verify the PostgreSQL log opened by the Rake task | open |
-| [#146](https://github.com/zerocracy/pgtk/issues/146) | The PostgreSQL logging integration test silently skips its logging assertions | open |
-| [#145](https://github.com/zerocracy/pgtk/issues/145) | Stash serves deleted rows after a foreign-key cascade between different schemas | open |
-| [#144](https://github.com/zerocracy/pgtk/pull/144) | #139 Coordinate automatic PostgreSQL ports between concurrent Rake processes | open |
-| [#143](https://github.com/zerocracy/pgtk/pull/143) | #142 Create local PostgreSQL databases whose names start with a dash | open |
-| [#142](https://github.com/zerocracy/pgtk/issues/142) | A local Rake task cannot create a PostgreSQL database whose name starts with a dash | open |
-| [#141](https://github.com/zerocracy/pgtk/pull/141) | #137 Preserve sequence state after a lost SELECT reply | open |
-| [#140](https://github.com/zerocracy/pgtk/issues/140) | The Ubuntu setup commands cannot install PostgreSQL on 24.04 LTS | open |
-| [#139](https://github.com/zerocracy/pgtk/issues/139) | Concurrent local Rake processes can connect to the same PostgreSQL test server | open |
-| [#138](https://github.com/zerocracy/pgtk/pull/138) | #136 Start local PostgreSQL in deeply nested data directories | open |
-| [#137](https://github.com/zerocracy/pgtk/issues/137) | Retrying a SELECT that resets a PostgreSQL sequence can allocate the same value twice | open |
-| [#136](https://github.com/zerocracy/pgtk/issues/136) | Local PostgreSQL fails to start in a deeply nested data directory | open |
-| [#135](https://github.com/zerocracy/pgtk/pull/135) | #134 Read the Liquibase migration number before the descriptive filename suffix | open |
-| [#134](https://github.com/zerocracy/pgtk/issues/134) | Liquicheck counts digits in the descriptive part of a numbered migration filename | open |
-| [#133](https://github.com/zerocracy/pgtk/pull/133) | #132 Search for Liquibase migrations inside the literal configured directory | open |
-| [#132](https://github.com/zerocracy/pgtk/issues/132) | Liquicheck scans a different migration directory when the configured path contains brackets | open |
-| [#131](https://github.com/zerocracy/pgtk/pull/131) | #130 Bound diagnostics test concurrency to the four-slot pool | open |
-| [#130](https://github.com/zerocracy/pgtk/issues/130) | The pool diagnostics test fails on higher-core hosts by exhausting its four connection slots | open |
-| [#129](https://github.com/zerocracy/pgtk/pull/129) | #128 Package the runtime files and dependencies for PGTK Rake tasks | open |
-| [#128](https://github.com/zerocracy/pgtk/issues/128) | Fresh gem consumers cannot load the three public PGTK Rake tasks | open |
-| [#127](https://github.com/zerocracy/pgtk/pull/127) | #125 Validate Liquibase configuration mappings before migration | open |
-| [#126](https://github.com/zerocracy/pgtk/pull/126) | #118 Expire cached PostgreSQL rows after MERGE writes | open |
-| [#124](https://github.com/zerocracy/pgtk/pull/124) | #120 Preserve healthy PostgreSQL sessions after application errors | open |
-| [#125](https://github.com/zerocracy/pgtk/issues/125) | Liquibase accepts a scalar PostgreSQL configuration and starts migration with its substrings | open |
-| [#123](https://github.com/zerocracy/pgtk/pull/123) | #119 Reject whitespace-only Liquibase changeset authors | open |
-| [#122](https://github.com/zerocracy/pgtk/pull/122) | #117 Release the reserved port after PostgreSQL initialization fails | open |
-| [#121](https://github.com/zerocracy/pgtk/pull/121) | #116 Retry plain reads preceded by PostgreSQL comments | open |
-| [#120](https://github.com/zerocracy/pgtk/issues/120) | A Ruby callback exception discards a healthy PostgreSQL session and its temporary tables | open |
-| [#119](https://github.com/zerocracy/pgtk/issues/119) | Liquicheck accepts a changeset whose author consists only of spaces | open |
-| [#118](https://github.com/zerocracy/pgtk/issues/118) | A successful MERGE leaves cached reads of its target stale | open |
-| [#117](https://github.com/zerocracy/pgtk/issues/117) | Failed PostgreSQL initialization leaves a random port reserved in the Rake process | open |
-| [#116](https://github.com/zerocracy/pgtk/issues/116) | A leading SQL comment disables retries for an ordinary SELECT | open |
-| [#115](https://github.com/zerocracy/pgtk/pull/115) | Draw PostgreSQL table samples on each Stash read | open |
-| [#114](https://github.com/zerocracy/pgtk/pull/114) | Expire cached PostgreSQL materialized views after a successful refresh | open |
-| [#113](https://github.com/zerocracy/pgtk/pull/113) | Distinguish real SQL writes from commands quoted inside plain PostgreSQL reads | open |
-| [#112](https://github.com/zerocracy/pgtk/pull/112) | Run Liquibase migrations and pg_dump from DATABASE_URL without a YAML configuration | open |
-| [#111](https://github.com/zerocracy/pgtk/pull/111) | Validate changeset IDs under inherited Liquibase contexts and contextFilter | open |
-| [#110](https://github.com/zerocracy/pgtk/pull/110) | Invalidate cached ordinary views when their PostgreSQL source rows change | open |
-| [#109](https://github.com/zerocracy/pgtk/pull/109) | Preserve original PostgreSQL parameter values for background cache refills | open |
-| [#108](https://github.com/zerocracy/pgtk/pull/108) | Expire cached reads after PostgreSQL truncates foreign-key dependents | open |
-| [#107](https://github.com/zerocracy/pgtk/pull/107) | Scan regular Liquibase changelogs and close each file after parsing | open |
-| [#106](https://github.com/zerocracy/pgtk/pull/106) | Expire cached source and destination rows when SELECT INTO creates a table | open |
-| [#105](https://github.com/zerocracy/pgtk/pull/105) | Read PostgreSQL session functions directly without taking cache write locks | open |
-| [#104](https://github.com/zerocracy/pgtk/pull/104) | Retry self-contained read-only common table expressions after transient PostgreSQL errors | open |
-| [#103](https://github.com/zerocracy/pgtk/pull/103) | Report executed PostgreSQL transaction boundaries to every Spy observer | open |
-| [#102](https://github.com/zerocracy/pgtk/pull/102) | Offer independent mutable copies of cached PostgreSQL results | open |
-| [#101](https://github.com/zerocracy/pgtk/pull/101) | Execute locking SELECT statements on PostgreSQL for every row lock | open |
-| [#100](https://github.com/zerocracy/pgtk/pull/100) | Scope CI tokens to read access and verify lint tools before execution | open |
-| [#99](https://github.com/zerocracy/pgtk/pull/99) | Resolve the schema dump destination from the Liquibase JDBC URL | open |
-| [#98](https://github.com/zerocracy/pgtk/pull/98) | Invalidate each explicitly truncated table in single statements and SQL batches | open |
-| [#97](https://github.com/zerocracy/pgtk/pull/97) | Track qualified table names across cached PostgreSQL reads and writes | open |
-| [#96](https://github.com/zerocracy/pgtk/pull/96) | Return a renewed PostgreSQL connection to its own pool slot | open |
-| [#95](https://github.com/zerocracy/pgtk/pull/95) | Report byte lengths of cached PostgreSQL result strings in Stash dumps | open |
-| [#94](https://github.com/zerocracy/pgtk/pull/94) | Apply optional timeouts to excluded SQL on one PostgreSQL session | open |
-| [#93](https://github.com/zerocracy/pgtk/pull/93) | Bypass the query cache for externally updated tables | open |
-| [#92](https://github.com/zerocracy/pgtk/pull/92) | Inspect the PostgreSQL pool without borrowing a connection | open |
-| [#91](https://github.com/zerocracy/pgtk/pull/91) | Keep SELECT batches and table creation out of query retries | open |
-| [#90](https://github.com/zerocracy/pgtk/pull/90) | Detect intervening table writes even when the clock does not advance | open |
-| [#89](https://github.com/zerocracy/pgtk/pull/89) | Report failed cache maintenance and background refills | open |
-| [#88](https://github.com/zerocracy/pgtk/pull/88) | Evaluate PostgreSQL clock and random functions on each stash read | open |
-| [#87](https://github.com/zerocracy/pgtk/pull/87) | Translate PostgreSQL query cancellations inside transactions | open |
-| [#86](https://github.com/zerocracy/pgtk/pull/86) | Preserve live query result blocks through the PostgreSQL decorators | open |
-| [#85](https://github.com/zerocracy/pgtk/pull/85) | Report the missing database URL variable by name | open |
-| [#84](https://github.com/zerocracy/pgtk/pull/84) | Run Liquibase and pg_dump without changing the Ruby process directory | open |
-| [#83](https://github.com/zerocracy/pgtk/pull/83) | Check schema dump tool availability before applying a Liquibase migration | open |
-| [#82](https://github.com/zerocracy/pgtk/pull/82) | Track PostgreSQL parent-table reads in the stash cache | open |
-| [#81](https://github.com/zerocracy/pgtk/pull/81) | Keep transactional reads and writes outside the shared query cache | open |
-| [#80](https://github.com/zerocracy/pgtk/pull/80) | Validate pool checkout deadlines at construction | open |
-| [#79](https://github.com/zerocracy/pgtk/pull/79) | Record cache hits on the entry that served the read | open |
-| [#78](https://github.com/zerocracy/pgtk/pull/78) | Invalidate cached reads for each relation in DROP TABLE | open |
-| [#77](https://github.com/zerocracy/pgtk/pull/77) | Distinguish text and binary results in the query cache | open |
-| [#76](https://github.com/zerocracy/pgtk/pull/76) | Execute PostgreSQL sequence reads on every stash call | open |
-| [#75](https://github.com/zerocracy/pgtk/pull/75) | Synchronize concurrent initialization of a PostgreSQL pool | open |
-| [#74](https://github.com/zerocracy/pgtk/pull/74) | Read the negotiated PostgreSQL version from the checked-out connection | open |
-| [#73](https://github.com/zerocracy/pgtk/pull/73) | Forward supported PostgreSQL connection options from YAML | open |
-| [#72](https://github.com/zerocracy/pgtk/pull/72) | Make the documented Rake and cache configuration examples runnable | open |
-| [#71](https://github.com/zerocracy/pgtk/pull/71) | Retry pool checkout when no connection was available to dispatch a write | open |
-| [#70](https://github.com/zerocracy/pgtk/pull/70) | Distinguish cached statements from their parameterized results in the stash report | open |
-| [#69](https://github.com/zerocracy/pgtk/pull/69) | Create the parent directories for the generated PostgreSQL configuration | open |
-| [#68](https://github.com/zerocracy/pgtk/pull/68) | Reject unusable pool sizes when constructing a PostgreSQL pool | open |
-| [#67](https://github.com/zerocracy/pgtk/pull/67) | Report XML parser errors when validating Liquibase changelogs | open |
-| [#65](https://github.com/zerocracy/pgtk/pull/65) | #64 Propagate deterministic PostgreSQL errors without retrying the SELECT | open |
-| [#64](https://github.com/zerocracy/pgtk/issues/64) | Retry replaces deterministic SELECT errors with Exhausted after repeating the query | open |
-| [#63](https://github.com/zerocracy/pgtk/pull/63) | #62 Backport PostgreSQL connection URL parsing for the Zerocracy fork | open |
-| [#62](https://github.com/zerocracy/pgtk/issues/62) | Backport PostgreSQL URL component parsing from upstream PGTK | open |
-| [#61](https://github.com/zerocracy/pgtk/pull/61) | #60 Invalidate cached reads across PostgreSQL partition hierarchies | **merged** |
-| [#60](https://github.com/zerocracy/pgtk/issues/60) | A write to a partition leaves cached reads of its parent stale | closed |
-| [#59](https://github.com/zerocracy/pgtk/pull/59) | #58 Support standalone PostgreSQL TABLE reads in the query cache | open |
-| [#58](https://github.com/zerocracy/pgtk/issues/58) | Stash rejects a PostgreSQL TABLE read on an existing table | open |
-| [#57](https://github.com/zerocracy/pgtk/pull/57) | #56 Require a whole number of query retry attempts | open |
-| [#56](https://github.com/zerocracy/pgtk/issues/56) | Retry accepts fractional and nonfinite attempt limits | open |
-| [#55](https://github.com/zerocracy/pgtk/pull/55) | #54 Reuse the stash maintenance scheduler on repeated startup | open |
-| [#54](https://github.com/zerocracy/pgtk/issues/54) | Starting a stash twice registers the same maintenance timers again | open |
-| [#53](https://github.com/zerocracy/pgtk/pull/53) | #52 Backport binary result formats for parameterless queries | open |
-| [#52](https://github.com/zerocracy/pgtk/issues/52) | Backport the upstream fix for parameterless binary queries to the Zerocracy fork | open |
-| [#51](https://github.com/zerocracy/pgtk/pull/51) | #50 Backport the query duration fix for Spy | open |
-| [#50](https://github.com/zerocracy/pgtk/issues/50) | Backport the upstream Spy duration fix to the Zerocracy fork | open |
-| [#49](https://github.com/zerocracy/pgtk/pull/49) | Invalidate cached rows after PostgreSQL writes qualified with ONLY | open |
-| [#48](https://github.com/zerocracy/pgtk/pull/48) | Skip directories when selecting a Liquibase YAML configuration file | open |
-| [#47](https://github.com/zerocracy/pgtk/pull/47) | Create nested output directories for the Liquibase schema dump | open |
-| [#46](https://github.com/zerocracy/pgtk/pull/46) | Use the initial postgres database when starting the local test server | open |
-| [#45](https://github.com/zerocracy/pgtk/pull/45) | Count bound SQL parameters in query timeout reports | open |
-| [#44](https://github.com/zerocracy/pgtk/pull/44) | Surface a rolled-back COMMIT to transaction callers | open |
-| [#43](https://github.com/zerocracy/pgtk/pull/43) | Track a cached subquery’s last table before its closing parenthesis | open |
-| [#42](https://github.com/zerocracy/pgtk/pull/42) | Invalidate cached child rows after foreign key SET actions | open |
-| [#41](https://github.com/zerocracy/pgtk/pull/41) | Detect repeated Liquibase changeSet identifiers within a changelog | open |
-| [#40](https://github.com/zerocracy/pgtk/pull/40) | Return the same started PostgreSQL pool from the Minitest helper | open |
-| [#39](https://github.com/zerocracy/pgtk/pull/39) | Query the application table in the README examples | **merged** |
-| [#38](https://github.com/zerocracy/pgtk/pull/38) | #37 Check every executable used by the local PostgreSQL task | open |
-| [#37](https://github.com/zerocracy/pgtk/issues/37) | PgsqlTask selects a partial PostgreSQL installation in automatic mode | open |
-| [#34](https://github.com/zerocracy/pgtk/issues/34) | Optional configuration block parameters lose the arguments supplied to a Rake task | open |
-| [#31](https://github.com/zerocracy/pgtk/issues/31) | Wire::Yaml reports unrelated errors when the YAML document or connection node is not a mapping | open |
-| [#30](https://github.com/zerocracy/pgtk/issues/30) | Retry documentation gives the wrong exception to rescue when a connection keeps failing | open |
-| [#27](https://github.com/zerocracy/pgtk/issues/27) | The stash evicts every cached result when three distinct queries exceed a cap of two | open |
-| [#26](https://github.com/zerocracy/pgtk/issues/26) | Liquicheck skips migration files when its directory is an absolute path | open |
-| [#14](https://github.com/zerocracy/pgtk/pull/14) | #13 Validate the selected local backend before preparing PostgreSQL | **merged** |
-| [#13](https://github.com/zerocracy/pgtk/issues/13) | Disabling Docker passes preflight when only Docker is available | closed |
 
 ## yegor256/factbase
 
 | | Title | State |
 | --- | --- | --- |
+| [#2293](https://github.com/yegor256/factbase/pull/2293) | #2292 Keep retained property handles with their own array on deletion or replacement | open |
+| [#2292](https://github.com/yegor256/factbase/issues/2292) | An old property handle writes into a replacement array inside a transaction | open |
+| [#2291](https://github.com/yegor256/factbase/pull/2291) | #2290 Check surviving facts before committing a direct Rules deletion | open |
+| [#2290](https://github.com/yegor256/factbase/issues/2290) | Direct deletes through Rules can leave a child without its parent | open |
+| [#2289](https://github.com/yegor256/factbase/pull/2289) | #2288 Look up environment names supplied as wide query parameters | open |
+| [#2288](https://github.com/yegor256/factbase/issues/2288) | Looking up an environment setting fails when its name comes from a UTF-16 parameter | open |
+| [#2287](https://github.com/yegor256/factbase/pull/2287) | #2286 Keep matches anchors on the whole value across text encodings | open |
+| [#2286](https://github.com/yegor256/factbase/issues/2286) | A UTF-16 pattern with whole-value anchors accepts a single matching line | open |
 | [#2281](https://github.com/yegor256/factbase/pull/2281) | #2280 Preserve XML labels that have no Unicode mapping in their declared encoding | open |
 | [#2280](https://github.com/yegor256/factbase/issues/2280) | XML export silently turns unmappable Windows-1252 bytes into a different label | open |
 | [#2279](https://github.com/yegor256/factbase/pull/2279) | #2278 Count edits made through transaction maps in Tallied | open |
@@ -1459,14 +1273,39 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#2115](https://github.com/yegor256/factbase/issues/2115) | Editing a string returned by `min` or `max` rewrites an imported fact | open |
 | [#2111](https://github.com/yegor256/factbase/pull/2111) | Reject overflowing offset minutes in query timestamps | open |
 | [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
-| [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | open |
-| [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | open |
+| [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | closed unmerged |
+| [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | closed |
+| [#2100](https://github.com/yegor256/factbase/pull/2100) | #2099: Resolve symbol property names in export sorters | open |
 | [#2099](https://github.com/yegor256/factbase/issues/2099) | Exporting with a symbol sorter silently leaves facts in insertion order | open |
+| [#2098](https://github.com/yegor256/factbase/pull/2098) | #2097: Preserve small contributions when summing floating point values | open |
 | [#2097](https://github.com/yegor256/factbase/issues/2097) | sum loses a representable residual when large positive and negative amounts cancel | open |
+| [#2096](https://github.com/yegor256/factbase/pull/2096) | #2095: Render repeated timestamps without YAML aliases | open |
 | [#2095](https://github.com/yegor256/factbase/issues/2095) | The documented ToYAML safe_load call raises on two facts sharing a Time | open |
+| [#2094](https://github.com/yegor256/factbase/pull/2094) | #2093: Preserve valid UTF-8 bytes when encoding facts as JSON | open |
 | [#2093](https://github.com/yegor256/factbase/issues/2093) | ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text | open |
+| [#2092](https://github.com/yegor256/factbase/pull/2092) | #2091: Evaluate scalar literals in size and type queries | open |
 | [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | open |
+| [#2090](https://github.com/yegor256/factbase/pull/2090) | #2089: Print an empty YAML mapping for an empty fact | open |
 | [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | open |
+| [#2088](https://github.com/yegor256/factbase/pull/2088) | #1494: Count plain tallied imports without decoding the batch twice | open |
+| [#2087](https://github.com/yegor256/factbase/pull/2087) | #1231: Move sorting, timing, diagnostics and fuzz generation to instance methods | open |
+| [#2086](https://github.com/yegor256/factbase/pull/2086) | #1220: Defer copying indexed selections until their first write | open |
+| [#2085](https://github.com/yegor256/factbase/pull/2085) | #1410: Invalidate scoped indexes when a fact is replaced at the same position | open |
+| [#2084](https://github.com/yegor256/factbase/pull/2084) | #1323: Migrate the coverage configuration without changing measured files | open |
+| [#2083](https://github.com/yegor256/factbase/pull/2083) | #1063: Reject an hour that silently advances a time literal to the next day | open |
+| [#2082](https://github.com/yegor256/factbase/pull/2082) | #1223: Share suffixes when tracking unique fact combinations | open |
+| [#2081](https://github.com/yegor256/factbase/pull/2081) | #1135: Avoid scanning the prediction for every fact during deletion | open |
+| [#2080](https://github.com/yegor256/factbase/pull/2080) | #1222: Reuse comparability and merge new values into warm range indexes | open |
+| [#2079](https://github.com/yegor256/factbase/pull/2079) | #1306: Log the number of facts added by successful imports | open |
+| [#2078](https://github.com/yegor256/factbase/pull/2078) | #1392: Delegate plain array imports without decoding the same stream twice | open |
+| [#2077](https://github.com/yegor256/factbase/pull/2077) | #1140: Document inclusive comparisons, time conversion and diagnostics | open |
+| [#2076](https://github.com/yegor256/factbase/pull/2076) | #1153: Verify an exhausted iteration budget before the next fetch | open |
+| [#2075](https://github.com/yegor256/factbase/pull/2075) | #1343: Cover a warm index after a property-only transaction | open |
+| [#2074](https://github.com/yegor256/factbase/pull/2074) | #1357: Protect head deletion when two facts have equal contents | open |
+| [#2073](https://github.com/yegor256/factbase/pull/2073) | #1150: Check commit-time validation of identified facts | open |
+| [#2072](https://github.com/yegor256/factbase/pull/2072) | #1344: Verify that indexed conjunctions yield a repeated property value once | open |
+| [#2071](https://github.com/yegor256/factbase/pull/2071) | #1397: Cover positional queries after updating existing facts in a transaction | open |
+| [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | open |
 | [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | **merged** |
 | [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
 | [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
@@ -1484,6 +1323,10 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#804](https://github.com/zerocracy/baza.rb/pull/804) | #803 Decode each gzip coding in a download | open |
+| [#803](https://github.com/zerocracy/baza.rb/issues/803) | pull returns compressed bytes for a response with two gzip codings | open |
+| [#802](https://github.com/zerocracy/baza.rb/pull/802) | #801 Report the file size and acknowledged bodies across upload retries | open |
+| [#801](https://github.com/zerocracy/baza.rb/issues/801) | The upload log loses the acknowledged prefix when resuming at chunk one | open |
 | [#792](https://github.com/zerocracy/baza.rb/pull/792) | #791 Keep the valve computation outside the timing helper | open |
 | [#791](https://github.com/zerocracy/baza.rb/issues/791) | A missing catch in a valve block is mistaken for a successful computation | open |
 | [#790](https://github.com/zerocracy/baza.rb/pull/790) | #789 Keep a single known length across partial downloads | open |
@@ -1582,13 +1425,23 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#670](https://github.com/zerocracy/baza.rb/issues/670) | Chunked durable uploads mix file versions after an atomic replacement of the source path | open |
 | [#665](https://github.com/zerocracy/baza.rb/pull/665) | #664 Check that the client returns the server's verification verdict | open |
 | [#664](https://github.com/zerocracy/baza.rb/issues/664) | The client tests accept a constant successful result from verified for every job | open |
+| [#663](https://github.com/zerocracy/baza.rb/pull/663) | #661 Preserve field matchers in the Baza URL-encoded Pact forms | open |
+| [#662](https://github.com/zerocracy/baza.rb/pull/662) | #660 Accept hyphenated product names in the Baza consumer contract | open |
 | [#661](https://github.com/zerocracy/baza.rb/issues/661) | The released Pact loses all field matchers for URL-encoded forms | open |
 | [#660](https://github.com/zerocracy/baza.rb/issues/660) | The released Pact rejects product names containing hyphens | open |
+| [#659](https://github.com/zerocracy/baza.rb/pull/659) | Cover the exact threshold for chunked job uploads | open |
 | [#658](https://github.com/zerocracy/baza.rb/issues/658) | The upload tests accept a chunk header on a payload that exactly fits one request | open |
+| [#657](https://github.com/zerocracy/baza.rb/pull/657) | Keep ranged durable downloads on the same file version | open |
+| [#656](https://github.com/zerocracy/baza.rb/pull/656) | Cover an empty cached valve result | open |
 | [#655](https://github.com/zerocracy/baza.rb/issues/655) | durable_load combines byte ranges from different versions of the same file | open |
 | [#654](https://github.com/zerocracy/baza.rb/issues/654) | Cover an empty cached valve result without invoking the computation | open |
+| [#652](https://github.com/zerocracy/baza.rb/pull/652) | #651: Count stdout lines without splitting the response | open |
 | [#651](https://github.com/zerocracy/baza.rb/issues/651) | Job stdout diagnostics lose trailing blank lines and allocate an array as large as the log | open |
+| [#650](https://github.com/zerocracy/baza.rb/pull/650) | #649: Append streamed download chunks in place | open |
 | [#649](https://github.com/zerocracy/baza.rb/issues/649) | Downloading large HTTP responses repeatedly copies the entire prefix | open |
+| [#642](https://github.com/zerocracy/baza.rb/pull/642) | #639 Honor longer Retry-After cooldowns for transient responses | open |
+| [#641](https://github.com/zerocracy/baza.rb/pull/641) | #638 Allow recovery at the terminating upload chunk | open |
+| [#640](https://github.com/zerocracy/baza.rb/pull/640) | #637 Request identity encoding for downloads when compression is disabled | open |
 | [#639](https://github.com/zerocracy/baza.rb/issues/639) | HTTP retries ignore the server's Retry-After cooldown | open |
 | [#638](https://github.com/zerocracy/baza.rb/issues/638) | Chunk recovery rejects the valid terminator after the server has accepted the last data chunk | open |
 | [#637](https://github.com/zerocracy/baza.rb/issues/637) | Downloads still advertise gzip when the client is configured with compress: false | open |
@@ -1827,6 +1680,7 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#1387](https://github.com/yegor256/judges/issues/1387) | Contributor setup fails on the documented Ruby 3.2 after the Cucumber 12 upgrade | closed |
 | [#1386](https://github.com/yegor256/judges/pull/1386) | #1385 Give the lifetime interruption test time to start its judge | **merged** |
 | [#1385](https://github.com/yegor256/judges/issues/1385) | The lifetime interruption test skips its judge after 38 ms of setup | closed |
+| [#1382](https://github.com/yegor256/judges/pull/1382) | Preserve line breaks in HTML report strings | open |
 | [#1381](https://github.com/yegor256/judges/issues/1381) | HTML reports collapse line breaks inside visible string properties | open |
 | [#1371](https://github.com/yegor256/judges/pull/1371) | #1370: Stamp print reports from the bytes that produced them | **merged** |
 | [#1370](https://github.com/yegor256/judges/issues/1370) | Print can cache output under a factbase revision it did not render | closed |
@@ -1839,6 +1693,10 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#306](https://github.com/zerocracy/zerocracy-mcp-server/pull/306) | #305 Apply the packed startup deadline through the first tools/list response | open |
+| [#305](https://github.com/zerocracy/zerocracy-mcp-server/issues/305) | The packed startup test passes when tools/list takes over ten seconds | open |
+| [#304](https://github.com/zerocracy/zerocracy-mcp-server/pull/304) | #303 Report a blank Zerocracy token before calling Baza | open |
+| [#303](https://github.com/zerocracy/zerocracy-mcp-server/issues/303) | A whitespace-only ZEROCRACY_TOKEN sends an empty header to Baza | open |
 | [#300](https://github.com/zerocracy/zerocracy-mcp-server/pull/300) | #299 Check the Baza resource selector on the HTTP side of a product read | open |
 | [#299](https://github.com/zerocracy/zerocracy-mcp-server/issues/299) | The product read tests pass when the HTTP request loses name=product | open |
 | [#298](https://github.com/zerocracy/zerocracy-mcp-server/pull/298) | #297 Use a readable subject for an unnamed product in the productivity prompt | open |
@@ -1904,10 +1762,16 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#215](https://github.com/zerocracy/zerocracy-mcp-server/pull/215) | #213 Launch the inspector fixture with Node on Windows and Unix | open |
 | [#214](https://github.com/zerocracy/zerocracy-mcp-server/issues/214) | The integration test passes when the Inspector lists no management advice tool | open |
 | [#213](https://github.com/zerocracy/zerocracy-mcp-server/issues/213) | The integration fixture cannot launch the server through stdio on Windows | open |
+| [#212](https://github.com/zerocracy/zerocracy-mcp-server/pull/212) | #211 Point setup instructions to the Claude Desktop configuration file | open |
 | [#211](https://github.com/zerocracy/zerocracy-mcp-server/issues/211) | Setup instructions name a different file from Claude Desktop’s MCP configuration | open |
+| [#210](https://github.com/zerocracy/zerocracy-mcp-server/pull/210) | #209 Set the release version without changing dependency ranges | open |
 | [#209](https://github.com/zerocracy/zerocracy-mcp-server/issues/209) | Stamping a release tag also rewrites Jest and ESLint dependency ranges | open |
+| [#208](https://github.com/zerocracy/zerocracy-mcp-server/pull/208) | #207 Check the speaker of the productivity prompt | open |
 | [#207](https://github.com/zerocracy/zerocracy-mcp-server/issues/207) | The prompts/get test accepts the productivity request as an assistant message | open |
+| [#206](https://github.com/zerocracy/zerocracy-mcp-server/pull/206) | Launch Jest through its JavaScript entry point on Windows | open |
 | [#205](https://github.com/zerocracy/zerocracy-mcp-server/issues/205) | The test target passes npm’s Windows shell shim to Node instead of Jest | open |
+| [#199](https://github.com/zerocracy/zerocracy-mcp-server/pull/199) | #196 Preserve the exact product name when building MCP text | open |
+| [#198](https://github.com/zerocracy/zerocracy-mcp-server/pull/198) | #197 Document a working Node version for the development checks | open |
 | [#197](https://github.com/zerocracy/zerocracy-mcp-server/issues/197) | The documented Node 18 contributor setup fails before Jest can load its config | open |
 | [#196](https://github.com/zerocracy/zerocracy-mcp-server/issues/196) | Generated prompt and resource descriptions alter the quoted product name | open |
 | [#195](https://github.com/zerocracy/zerocracy-mcp-server/pull/195) | #58: build the MCP server with TypeScript 6 | **merged** |
@@ -1950,6 +1814,7 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | closed |
 | [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | **merged** |
 | [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | closed |
+| [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
 | [#59](https://github.com/zerocracy/sales-deck/issues/59) | GNU Make 3.81 loses the temporary filename while refreshing deck assets | open |
 | [#57](https://github.com/zerocracy/sales-deck/pull/57) | #55 Include the build and SVG tools in the Linux setup command | **merged** |
 | [#56](https://github.com/zerocracy/sales-deck/pull/56) | #53 Keep the cached asset when a successful download is empty | **merged** |
@@ -1964,6 +1829,8 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#74](https://github.com/zerocracy/words/pull/74) | #73 Explain the award and running score in a GitHub notification | open |
+| [#73](https://github.com/zerocracy/words/issues/73) | The earning guide does not explain the two scores in a GitHub award comment | open |
 | [#72](https://github.com/zerocracy/words/pull/72) | #71 Run the Markdown check on the published guides | open |
 | [#71](https://github.com/zerocracy/words/issues/71) | The Markdown workflow skips all the guides under md/ | open |
 | [#70](https://github.com/zerocracy/words/pull/70) | #69 Explain the effect of a missing review on the author’s points | open |
@@ -1995,6 +1862,7 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#44](https://github.com/zerocracy/words/pull/44) | Explain how and when a submitted pull request review is recognized | open |
 | [#43](https://github.com/zerocracy/words/pull/43) | #42 Describe contributor earnings as a credit to their account | open |
 | [#42](https://github.com/zerocracy/words/issues/42) | The earning guide describes an incoming contributor payment as a debit | open |
+| [#41](https://github.com/zerocracy/words/pull/41) | #40 Explain how paranoia affects the fast bug-fix bonus | open |
 | [#40](https://github.com/zerocracy/words/issues/40) | The L.A.P. guide describes a review requirement that paranoia does not change | open |
 
 ## zerocracy/brand-book
@@ -2091,7 +1959,9 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#353](https://github.com/zerocracy/swarm-template/issues/353) | Quick Start does not show how to run the shipped swarm on local data | open |
 | [#352](https://github.com/zerocracy/swarm-template/pull/352) | Give the tutorial judge its own observable business rule | open |
 | [#351](https://github.com/zerocracy/swarm-template/issues/351) | The tutorial judge repeats the existing say-hello rule and makes no distinguishable change | open |
+| [#348](https://github.com/zerocracy/swarm-template/pull/348) | #347: Cover mixed fact eligibility in the say-hello judge | open |
 | [#347](https://github.com/zerocracy/swarm-template/issues/347) | The say-hello tests stay green when the judge greets facts without hi | open |
+| [#346](https://github.com/zerocracy/swarm-template/pull/346) | Check .bash scripts in the Bashate workflow | open |
 | [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
 | [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | **merged** |
 
@@ -2100,6 +1970,7 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | **merged** |
+| [#67645](https://github.com/tenstorrent/tt-metal/pull/67645) | [Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding | open |
 | [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
 | [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
 | [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
@@ -2168,6 +2039,27 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#9923](https://github.com/objectionary/eo/pull/9923) | fix(#9914): document the message argument of fallback callbacks | **merged** |
 | [#9922](https://github.com/objectionary/eo/pull/9922) | fix(#9913): preserve exact dividends in zero-division diagnostics | **merged** |
 
+## gonka-ai/gonka
+
+| | Title | State |
+| --- | --- | --- |
+| [#2508](https://github.com/gonka-ai/gonka/issues/2508) | [BUG] Testermint starts multiple devshardctl proxies on the first escrow | open |
+| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
+| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
+| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
+| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
+| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
+| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
+| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
+| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
+| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
+| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
+| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
+| [#2361](https://github.com/gonka-ai/gonka/pull/2361) | fix(gateway): export one clock-divergence series per host, or none | closed unmerged |
+| [#2360](https://github.com/gonka-ai/gonka/pull/2360) | fix(gateway): pay the owed-vote book at the end of a chained refusal | open |
+| [#2342](https://github.com/gonka-ai/gonka/pull/2342) | fix(rehearsal): resolve the previous release images from the v0.2.16 join compose | open |
+| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
+
 ## objectionary/eo-graphs
 
 | | Title | State |
@@ -2186,24 +2078,6 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#111](https://github.com/objectionary/eo-graphs/pull/111) | Compare Kruskal edge weights without subtraction overflow | **merged** |
 | [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
 | [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
-
-## gonka-ai/gonka
-
-| | Title | State |
-| --- | --- | --- |
-| [#2508](https://github.com/gonka-ai/gonka/issues/2508) | [BUG] Testermint starts multiple devshardctl proxies on the first escrow | open |
-| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
-| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
-| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
-| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
-| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
-| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
-| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
-| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
-| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
-| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
-| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
-| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## APN-Network/bugs
 
@@ -2365,6 +2239,14 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | **merged** |
 | [#106](https://github.com/codepacct/codepact-action/pull/106) | test: verify write-baseline preserves existing files on retry | **merged** |
 
+## EazyHood/AppCloner
+
+| | Title | State |
+| --- | --- | --- |
+| [#3](https://github.com/EazyHood/AppCloner/pull/3) | Clones no longer inherit AppCloner's PyInstaller environment | open |
+| [#2](https://github.com/EazyHood/AppCloner/pull/2) | AppCloner Plus: optional supporter license (backups, hotkeys, window arranging) — v4.3.0 | open |
+| [#1](https://github.com/EazyHood/AppCloner/pull/1) | v4: rebuild the launch engine, icons and isolation | **merged** |
+
 ## objectionary/jucs
 
 | | Title | State |
@@ -2403,13 +2285,6 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#1622](https://github.com/mark3labs/mcp-go/issues/1622) | docs: explain what simple_client --http does during discovery | open |
 | [#1621](https://github.com/mark3labs/mcp-go/pull/1621) | docs: inspect a StreamableHTTP server with the simple client | closed unmerged |
-
-## EazyHood/AppCloner
-
-| | Title | State |
-| --- | --- | --- |
-| [#3](https://github.com/EazyHood/AppCloner/pull/3) | Clones no longer inherit AppCloner's PyInstaller environment | open |
-| [#1](https://github.com/EazyHood/AppCloner/pull/1) | v4: rebuild the launch engine, icons and isolation | **merged** |
 
 ## zerocracy/.github
 
@@ -2566,6 +2441,24 @@ Generated automatically on 2026-12-28. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#243](https://github.com/bkrem/awesome-solidity/pull/243) | Add Chain-Love/chain-love to Tools > General | open |
+
+## nih-at/libzip
+
+| | Title | State |
+| --- | --- | --- |
+| [#677](https://github.com/nih-at/libzip/pull/677) | Fix race conditions when cloning the archive on macOS | open |
+
+## sylviangth/awesome-remote-mcp-servers
+
+| | Title | State |
+| --- | --- | --- |
+| [#468](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/468) | Add Chain.Love MCP to Finance & Crypto | open |
+
+## collabnix/awesome-mcp-lists
+
+| | Title | State |
+| --- | --- | --- |
+| [#484](https://github.com/collabnix/awesome-mcp-lists/pull/484) | Add Chain.Love MCP to Integrations & APIs | open |
 
 ## objectionary/lints
 

@@ -1,14 +1,354 @@
 {
   "totals": {
-    "generatedAt": "2026-12-28",
-    "prsOpened": 1798,
-    "prsMerged": 580,
-    "issuesOpened": 934,
+    "generatedAt": "2026-12-29",
+    "prsOpened": 1668,
+    "prsMerged": 578,
+    "issuesOpened": 864,
     "issuesClosed": 264,
-    "organizations": 52,
+    "organizations": 55,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1961,
+      "title": "#1960 Keep the calendar date when a repository update has no time of day",
+      "url": "https://github.com/zerocracy/pages-action/pull/1961",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T04:15:23Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1960,
+      "title": "A repository update known only by day is shown as an exact number of hours ago",
+      "url": "https://github.com/zerocracy/pages-action/issues/1960",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T04:15:15Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1959,
+      "title": "#1958 Detach the Qo line selector and checkbox when a chart is destroyed",
+      "url": "https://github.com/zerocracy/pages-action/pull/1959",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:58:52Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1958,
+      "title": "Reusing a Qo chart leaves its line controls bound to the destroyed instance",
+      "url": "https://github.com/zerocracy/pages-action/issues/1958",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T03:58:43Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 306,
+      "title": "#305 Apply the packed startup deadline through the first tools/list response",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/306",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:58:06Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 305,
+      "title": "The packed startup test passes when tools/list takes over ten seconds",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/305",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T03:57:58Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2293,
+      "title": "#2292 Keep retained property handles with their own array on deletion or replacement",
+      "url": "https://github.com/yegor256/factbase/pull/2293",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:39:00Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2292,
+      "title": "An old property handle writes into a replacement array inside a transaction",
+      "url": "https://github.com/yegor256/factbase/issues/2292",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T03:38:51Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3668,
+      "title": "#3667 Reject directories at either output path before pulling",
+      "url": "https://github.com/zerocracy/judges-action/pull/3668",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:36:01Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3667,
+      "title": "The action calls pull when the factbase or SQLite output is a directory",
+      "url": "https://github.com/zerocracy/judges-action/issues/3667",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T03:35:52Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 804,
+      "title": "#803 Decode each gzip coding in a download",
+      "url": "https://github.com/zerocracy/baza.rb/pull/804",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:25:11Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 803,
+      "title": "pull returns compressed bytes for a response with two gzip codings",
+      "url": "https://github.com/zerocracy/baza.rb/issues/803",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T03:25:02Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3666,
+      "title": "#3665 Check mapped values before appending metrics to the destination fact",
+      "url": "https://github.com/zerocracy/judges-action/pull/3666",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:00:44Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3665,
+      "title": "A rejected metric can leave earlier values appended to the fact",
+      "url": "https://github.com/zerocracy/judges-action/issues/3665",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T03:00:35Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 802,
+      "title": "#801 Report the file size and acknowledged bodies across upload retries",
+      "url": "https://github.com/zerocracy/baza.rb/pull/802",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T03:00:08Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 801,
+      "title": "The upload log loses the acknowledged prefix when resuming at chunk one",
+      "url": "https://github.com/zerocracy/baza.rb/issues/801",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T02:59:59Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2291,
+      "title": "#2290 Check surviving facts before committing a direct Rules deletion",
+      "url": "https://github.com/yegor256/factbase/pull/2291",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T02:54:39Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2290,
+      "title": "Direct deletes through Rules can leave a child without its parent",
+      "url": "https://github.com/yegor256/factbase/issues/2290",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T02:54:31Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3664,
+      "title": "#3663 Retry issue discovery after an incomplete opening date",
+      "url": "https://github.com/zerocracy/judges-action/pull/3664",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T02:39:24Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3663,
+      "title": "An issue returned without created_at aborts discovery before the next valid opening",
+      "url": "https://github.com/zerocracy/judges-action/issues/3663",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T02:39:15Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2289,
+      "title": "#2288 Look up environment names supplied as wide query parameters",
+      "url": "https://github.com/yegor256/factbase/pull/2289",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T02:24:02Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2288,
+      "title": "Looking up an environment setting fails when its name comes from a UTF-16 parameter",
+      "url": "https://github.com/yegor256/factbase/issues/2288",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T02:23:53Z"
+    },
+    {
+      "repo": "zerocracy/words",
+      "number": 74,
+      "title": "#73 Explain the award and running score in a GitHub notification",
+      "url": "https://github.com/zerocracy/words/pull/74",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T02:10:49Z"
+    },
+    {
+      "repo": "zerocracy/words",
+      "number": 73,
+      "title": "The earning guide does not explain the two scores in a GitHub award comment",
+      "url": "https://github.com/zerocracy/words/issues/73",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T02:10:41Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2287,
+      "title": "#2286 Keep matches anchors on the whole value across text encodings",
+      "url": "https://github.com/yegor256/factbase/pull/2287",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T02:05:47Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2286,
+      "title": "A UTF-16 pattern with whole-value anchors accepts a single matching line",
+      "url": "https://github.com/yegor256/factbase/issues/2286",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T02:05:38Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3662,
+      "title": "#3661 Defer backlog and pull samples when a Search count is missing",
+      "url": "https://github.com/zerocracy/judges-action/pull/3662",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T01:35:08Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3661,
+      "title": "A Search result without total_count breaks the backlog and pairs a pull count with nil",
+      "url": "https://github.com/zerocracy/judges-action/issues/3661",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T01:34:59Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1957,
+      "title": "#1956 Recognize Unicode whitespace when selecting contributor names and assessment text",
+      "url": "https://github.com/zerocracy/pages-action/pull/1957",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T00:56:01Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1956,
+      "title": "A nonbreaking space can replace a contributor name or the latest assessment",
+      "url": "https://github.com/zerocracy/pages-action/issues/1956",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T00:55:53Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 304,
+      "title": "#303 Report a blank Zerocracy token before calling Baza",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/304",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-29T00:19:42Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 303,
+      "title": "A whitespace-only ZEROCRACY_TOKEN sends an empty header to Baza",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/303",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-29T00:19:34Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1955,
+      "title": "#1954 Trim imported repository names before sorting and linking them in Vitals",
+      "url": "https://github.com/zerocracy/pages-action/pull/1955",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-28T23:20:26Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1954,
+      "title": "Vitals builds broken GitHub paths for repository names with surrounding whitespace",
+      "url": "https://github.com/zerocracy/pages-action/issues/1954",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-28T23:20:17Z"
+    },
     {
       "repo": "zerocracy/judges-action",
       "number": 3660,
@@ -1110,46 +1450,6 @@
       "createdAt": "2026-12-25T16:03:17Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 260,
-      "title": "#259 Use a single JDBC currentSchema when exporting the PostgreSQL schema",
-      "url": "https://github.com/zerocracy/pgtk/pull/260",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T16:03:00Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 259,
-      "title": "A Liquibase migration to currentSchema=tenant exports the public schema instead",
-      "url": "https://github.com/zerocracy/pgtk/issues/259",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T16:02:50Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 258,
-      "title": "#257 Check Liquibase IDs against each changeSet’s effective filename",
-      "url": "https://github.com/zerocracy/pgtk/pull/258",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T16:02:38Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 257,
-      "title": "Liquicheck checks a relocated changeSet against its new file instead of its logical path",
-      "url": "https://github.com/zerocracy/pgtk/issues/257",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T16:02:27Z"
-    },
-    {
       "repo": "yegor256/factbase",
       "number": 2281,
       "title": "#2280 Preserve XML labels that have no Unicode mapping in their declared encoding",
@@ -1210,46 +1510,6 @@
       "createdAt": "2026-12-25T15:56:45Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 256,
-      "title": "#255 Resolve the YAML wire path when the caller constructs it",
-      "url": "https://github.com/zerocracy/pgtk/pull/256",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:56:37Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 255,
-      "title": "A YAML wire can open a different database after the working directory changes",
-      "url": "https://github.com/zerocracy/pgtk/issues/255",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:56:28Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 254,
-      "title": "#253 Expire cached reads when a temporary table shadows a permanent one",
-      "url": "https://github.com/zerocracy/pgtk/pull/254",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:56:17Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 253,
-      "title": "Stash keeps returning rows from the permanent table after a temporary table shadows it",
-      "url": "https://github.com/zerocracy/pgtk/issues/253",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:56:08Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1916,
       "title": "#1915 Resolve simultaneous award logins in the same order as identity records",
@@ -1288,26 +1548,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-25T15:55:33Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 252,
-      "title": "#251 Check the process that started a PostgreSQL pool before checkout",
-      "url": "https://github.com/zerocracy/pgtk/pull/252",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:50:43Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 251,
-      "title": "A worker can change the parent’s PostgreSQL session through an inherited pool",
-      "url": "https://github.com/zerocracy/pgtk/issues/251",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:50:35Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -1570,26 +1810,6 @@
       "createdAt": "2026-12-25T15:41:26Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 250,
-      "title": "#249 Check the refill worker settings when building Stash",
-      "url": "https://github.com/zerocracy/pgtk/pull/250",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:41:17Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 249,
-      "title": "An invalid refill delay survives Stash startup and fails only after a cached row changes",
-      "url": "https://github.com/zerocracy/pgtk/issues/249",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:41:07Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2390,
       "title": "#2389 Retain false in sorted iteration over a computed flag",
@@ -1710,26 +1930,6 @@
       "createdAt": "2026-12-25T15:31:53Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 248,
-      "title": "#247 Expire table reads when changing the PostgreSQL search path",
-      "url": "https://github.com/zerocracy/pgtk/pull/248",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:28:27Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 247,
-      "title": "An unqualified SELECT returns rows from the previous schema after SET search_path",
-      "url": "https://github.com/zerocracy/pgtk/issues/247",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:28:18Z"
-    },
-    {
       "repo": "yegor256/factbase",
       "number": 2267,
       "title": "#2266 Allow property readers to handle a symbol before the full dispatcher is loaded",
@@ -1770,26 +1970,6 @@
       "createdAt": "2026-12-25T15:27:40Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 246,
-      "title": "#245 Check for an occupied fixed port before resetting the PostgreSQL directory",
-      "url": "https://github.com/zerocracy/pgtk/pull/246",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:26:48Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 245,
-      "title": "A fresh PgsqlTask resets its data directory even when the fixed TCP port is already occupied",
-      "url": "https://github.com/zerocracy/pgtk/issues/245",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:26:35Z"
-    },
-    {
       "repo": "yegor256/factbase",
       "number": 2263,
       "title": "#2262 Normalize symbol keys on explicit query subsets",
@@ -1808,26 +1988,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-25T15:26:12Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 244,
-      "title": "#243 Read PostgreSQL catalog metadata from the database on each lookup",
-      "url": "https://github.com/zerocracy/pgtk/pull/244",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:23:53Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 243,
-      "title": "Stash still reports a missing table after creating it on the same pool",
-      "url": "https://github.com/zerocracy/pgtk/issues/243",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:23:44Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -2148,46 +2308,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-25T15:05:09Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 242,
-      "title": "#241 Invalidate cached reads after writes to tables with user triggers",
-      "url": "https://github.com/zerocracy/pgtk/pull/242",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:04:59Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 241,
-      "title": "An INSERT trigger writes to the audit table but Stash still reports it as empty",
-      "url": "https://github.com/zerocracy/pgtk/issues/241",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:04:50Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 240,
-      "title": "#239 Refresh the partition map when a table joins the hierarchy",
-      "url": "https://github.com/zerocracy/pgtk/pull/240",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T15:04:36Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 239,
-      "title": "Stash can serve stale rows from partitions attached after startup",
-      "url": "https://github.com/zerocracy/pgtk/issues/239",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T15:04:23Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -3050,26 +3170,6 @@
       "createdAt": "2026-12-25T14:22:43Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 238,
-      "title": "#237 Stop PostgreSQL only in the process that started it",
-      "url": "https://github.com/zerocracy/pgtk/pull/238",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-25T01:53:35Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 237,
-      "title": "A forked Rake worker stops its parent’s PostgreSQL server on exit",
-      "url": "https://github.com/zerocracy/pgtk/issues/237",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-25T01:53:19Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 293,
       "title": "#292 Run the Rultor build on Node 24",
@@ -3188,26 +3288,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-23T14:21:31Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 236,
-      "title": "#235 Honor the Docker mode from Rake arguments before resetting PostgreSQL",
-      "url": "https://github.com/zerocracy/pgtk/pull/236",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-23T14:21:19Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 235,
-      "title": "PgsqlTask ignores the Docker backend requested through a Rake argument",
-      "url": "https://github.com/zerocracy/pgtk/issues/235",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-23T14:21:01Z"
     },
     {
       "repo": "codepacct/codepact-conventions",
@@ -3990,16 +4070,6 @@
       "createdAt": "2026-12-19T12:57:22Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 233,
-      "title": "#232 Track the altered table after IF EXISTS in Stash",
-      "url": "https://github.com/zerocracy/pgtk/pull/233",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-19T12:57:17Z"
-    },
-    {
       "repo": "yegor256/factbase",
       "number": 2183,
       "title": "#2182 Resolve lazy equality parameters before merging index hits",
@@ -4008,16 +4078,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-19T12:57:14Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 232,
-      "title": "An ALTER TABLE IF EXISTS leaves SELECT * cached with the old columns",
-      "url": "https://github.com/zerocracy/pgtk/issues/232",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-19T12:57:09Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -4168,26 +4228,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-19T12:50:49Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 231,
-      "title": "#230 Reuse the result of a foreground read after a cache invalidation",
-      "url": "https://github.com/zerocracy/pgtk/pull/231",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-19T12:50:35Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 230,
-      "title": "After the first write Stash reads the same rows from PostgreSQL forever with refill disabled",
-      "url": "https://github.com/zerocracy/pgtk/issues/230",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-19T12:50:25Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -5070,26 +5110,6 @@
       "createdAt": "2026-12-19T12:24:57Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 229,
-      "title": "#228 Avoid creating duplicate PostgreSQL large objects after a lost reply",
-      "url": "https://github.com/zerocracy/pgtk/pull/229",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-19T12:24:48Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 228,
-      "title": "Retry replays large object writes issued through SELECT",
-      "url": "https://github.com/zerocracy/pgtk/issues/228",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-19T12:24:38Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2335,
       "title": "#2334 Scale SQLite eviction batches to the excess page count",
@@ -5188,26 +5208,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-19T12:20:17Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 227,
-      "title": "#226 Validate Stash timer intervals before pool startup",
-      "url": "https://github.com/zerocracy/pgtk/pull/227",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-19T12:20:14Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 226,
-      "title": "Stash starts its pool and maintenance workers before discovering an invalid timer interval",
-      "url": "https://github.com/zerocracy/pgtk/issues/226",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-19T12:20:06Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -5700,26 +5700,6 @@
       "createdAt": "2026-12-15T14:47:25Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 225,
-      "title": "#224 Evaluate current_schema and current_schemas on the PostgreSQL session",
-      "url": "https://github.com/zerocracy/pgtk/pull/225",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-15T14:40:26Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 224,
-      "title": "Stash reports the previous current_schema after a search path change",
-      "url": "https://github.com/zerocracy/pgtk/issues/224",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-15T14:40:05Z"
-    },
-    {
       "repo": "yegor256/judges",
       "number": 1484,
       "title": "#1483 Trim property names in the HTML hidden and highlighted lists",
@@ -5758,26 +5738,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-15T14:37:26Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 223,
-      "title": "#222 Run prepared statement commands outside the Stash read cache",
-      "url": "https://github.com/zerocracy/pgtk/pull/223",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T15:10:05Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 222,
-      "title": "Stash reports a failure after a prepared PostgreSQL write has already run",
-      "url": "https://github.com/zerocracy/pgtk/issues/222",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T15:09:52Z"
     },
     {
       "repo": "zerocracy/sales-deck",
@@ -5878,46 +5838,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-14T15:07:53Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 221,
-      "title": "#220 Validate the PostgreSQL timeout range when constructing Impatient",
-      "url": "https://github.com/zerocracy/pgtk/pull/221",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T15:07:47Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 220,
-      "title": "Impatient accepts deadlines that PostgreSQL cannot apply",
-      "url": "https://github.com/zerocracy/pgtk/issues/220",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T15:07:33Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 219,
-      "title": "#218 Preserve transaction exits when the PostgreSQL connection closes",
-      "url": "https://github.com/zerocracy/pgtk/pull/219",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T15:07:26Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 218,
-      "title": "Rollback inspection masks the original exit after a connection closes",
-      "url": "https://github.com/zerocracy/pgtk/issues/218",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T15:07:09Z"
     },
     {
       "repo": "zerocracy/swarm-template",
@@ -6300,26 +6220,6 @@
       "createdAt": "2026-12-14T14:51:08Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 217,
-      "title": "#216 Expose server metadata through decorated transaction sessions",
-      "url": "https://github.com/zerocracy/pgtk/pull/217",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:50:35Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 216,
-      "title": "Spy and Stash cannot report the PostgreSQL version or diagnostics inside a transaction",
-      "url": "https://github.com/zerocracy/pgtk/issues/216",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:50:23Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 267,
       "title": "#266 Check the installed CLI's tool, prompt and resource template",
@@ -6520,46 +6420,6 @@
       "createdAt": "2026-12-14T14:45:22Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 215,
-      "title": "#214 Run PostgreSQL cursor and notification commands on the current session",
-      "url": "https://github.com/zerocracy/pgtk/pull/215",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:43:06Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 214,
-      "title": "Stash replays a cursor row and reports successful session commands as missing-table errors",
-      "url": "https://github.com/zerocracy/pgtk/issues/214",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:42:53Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 213,
-      "title": "#212 Validate the PostgreSQL idle check interval before opening connections",
-      "url": "https://github.com/zerocracy/pgtk/pull/213",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:42:43Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 212,
-      "title": "An invalid idle check interval fails after Pool opens a PostgreSQL connection",
-      "url": "https://github.com/zerocracy/pgtk/issues/212",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:42:31Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1824,
       "title": "#1823 Limit the README release edit to numeric Zerocracy action references",
@@ -6740,26 +6600,6 @@
       "createdAt": "2026-12-14T14:38:20Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 211,
-      "title": "#210 Read PostgreSQL table functions outside the relation cache",
-      "url": "https://github.com/zerocracy/pgtk/pull/211",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:38:14Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 210,
-      "title": "Stash misses dependencies hidden inside PostgreSQL table functions",
-      "url": "https://github.com/zerocracy/pgtk/issues/210",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:38:02Z"
-    },
-    {
       "repo": "zerocracy/sales-deck",
       "number": 81,
       "title": "#80 Check the downloaded palette before replacing cached CSS",
@@ -6798,46 +6638,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-14T14:37:09Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 209,
-      "title": "#208 Preserve SQL clauses after PostgreSQL line comments",
-      "url": "https://github.com/zerocracy/pgtk/pull/209",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:37:02Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 208,
-      "title": "Stash can turn a filtered UPDATE into an update of every row after a line comment",
-      "url": "https://github.com/zerocracy/pgtk/issues/208",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:36:46Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 207,
-      "title": "#206 Run EXPLAIN on PostgreSQL every time a plan is requested",
-      "url": "https://github.com/zerocracy/pgtk/pull/207",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:36:23Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 206,
-      "title": "Stash can skip the second execution of EXPLAIN ANALYZE",
-      "url": "https://github.com/zerocracy/pgtk/issues/206",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:36:11Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -7220,46 +7020,6 @@
       "createdAt": "2026-12-14T14:13:01Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 205,
-      "title": "#204 Avoid replaying PostgreSQL notifications and session advisory locks",
-      "url": "https://github.com/zerocracy/pgtk/pull/205",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:12:09Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 204,
-      "title": "Retry repeats PostgreSQL notifications and session locks after a lost SELECT reply",
-      "url": "https://github.com/zerocracy/pgtk/issues/204",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:11:57Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 203,
-      "title": "#202 Check Liquibase identities across migration directories",
-      "url": "https://github.com/zerocracy/pgtk/pull/203",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:09:10Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 202,
-      "title": "Liquicheck accepts the same Liquibase identity in two migration directories",
-      "url": "https://github.com/zerocracy/pgtk/issues/202",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:08:53Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2297,
       "title": "#2296 Resolve the repository once for each simulated issue timeline",
@@ -7280,16 +7040,6 @@
       "createdAt": "2026-12-14T14:08:29Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 201,
-      "title": "#200 Reject a fresh PostgreSQL reset of the working directory or its ancestors",
-      "url": "https://github.com/zerocracy/pgtk/pull/201",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:08:09Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3503,
       "title": "#3502 Stop a delayed GitHub search at the judge deadline",
@@ -7298,16 +7048,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-14T14:07:47Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 200,
-      "title": "An empty PostgreSQL data directory setting selects the Rake working directory for a fresh reset",
-      "url": "https://github.com/zerocracy/pgtk/issues/200",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:07:33Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -7440,26 +7180,6 @@
       "createdAt": "2026-12-14T14:02:45Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 199,
-      "title": "#198 Release the pool queue mutex before inspecting connections",
-      "url": "https://github.com/zerocracy/pgtk/pull/199",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T14:02:12Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 198,
-      "title": "Inspecting pool slots holds the checkout mutex while running the inspection",
-      "url": "https://github.com/zerocracy/pgtk/issues/198",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T14:01:53Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2291,
       "title": "#2290 Apply the requested start time to simulated commit history",
@@ -7560,26 +7280,6 @@
       "createdAt": "2026-12-14T13:59:11Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 197,
-      "title": "#196 Expire cached PostgreSQL reads after procedures and anonymous blocks",
-      "url": "https://github.com/zerocracy/pgtk/pull/197",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T13:57:22Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 196,
-      "title": "Stash reports a successful PostgreSQL CALL as an error and keeps rows changed by procedures",
-      "url": "https://github.com/zerocracy/pgtk/issues/196",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T13:57:08Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3491,
       "title": "#3490 Skip pauses that would put the next metric past the collection deadline",
@@ -7620,26 +7320,6 @@
       "createdAt": "2026-12-14T13:54:23Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 195,
-      "title": "#194 Expire temporary transaction handles before the connection returns to the pool",
-      "url": "https://github.com/zerocracy/pgtk/pull/195",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T13:53:24Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 194,
-      "title": "A transaction handle can modify a later transaction after its block has ended",
-      "url": "https://github.com/zerocracy/pgtk/issues/194",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T13:53:08Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1806,
       "title": "#1805 Use the login fallback for blank award account IDs",
@@ -7678,46 +7358,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-14T13:51:17Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 193,
-      "title": "#192 Coalesce pending PostgreSQL cache refills by query and parameter key",
-      "url": "https://github.com/zerocracy/pgtk/pull/193",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T13:50:05Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 192,
-      "title": "Repeated Stash timer ticks queue duplicate reads for the same stale cache entry",
-      "url": "https://github.com/zerocracy/pgtk/issues/192",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T13:49:51Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 191,
-      "title": "#190 Expire cached rows when a PostgreSQL write loses its reply",
-      "url": "https://github.com/zerocracy/pgtk/pull/191",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-14T13:49:45Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 190,
-      "title": "A lost write reply leaves old rows in the Stash cache",
-      "url": "https://github.com/zerocracy/pgtk/issues/190",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-14T13:49:30Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -7838,46 +7478,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T16:26:27Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 189,
-      "title": "#188 Preserve exact millisecond timeouts in Impatient",
-      "url": "https://github.com/zerocracy/pgtk/pull/189",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T16:25:16Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 188,
-      "title": "Impatient sends 1000 ms to PostgreSQL for a 1.001 second timeout",
-      "url": "https://github.com/zerocracy/pgtk/issues/188",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T16:24:56Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 187,
-      "title": "#186 Avoid a lock upgrade when counting cached query results",
-      "url": "https://github.com/zerocracy/pgtk/pull/187",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T16:24:34Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 186,
-      "title": "Two concurrent Stash diagnostics can block each other indefinitely",
-      "url": "https://github.com/zerocracy/pgtk/issues/186",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T16:24:16Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -8280,26 +7880,6 @@
       "createdAt": "2026-12-13T16:15:38Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 185,
-      "title": "#184 Check fixed PostgreSQL ports before a fresh cluster reset",
-      "url": "https://github.com/zerocracy/pgtk/pull/185",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T16:07:33Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 184,
-      "title": "An invalid fixed PostgreSQL port reaches cluster reset before it is rejected",
-      "url": "https://github.com/zerocracy/pgtk/issues/184",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T16:07:20Z"
-    },
-    {
       "repo": "yegor256/factbase",
       "number": 2148,
       "title": "#2147 Validate transaction maps changed through `Rules#each`",
@@ -8520,16 +8100,6 @@
       "createdAt": "2026-12-13T15:58:55Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 183,
-      "title": "#182 Reject a directory as the Liquibase master changelog before migration",
-      "url": "https://github.com/zerocracy/pgtk/pull/183",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T15:58:48Z"
-    },
-    {
       "repo": "yegor256/judges",
       "number": 1470,
       "title": "#1469 Preserve lazy logger messages in ASCII mode",
@@ -8538,16 +8108,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:58:45Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 182,
-      "title": "A directory passes the Liquibase master changelog check and reaches the migration step",
-      "url": "https://github.com/zerocracy/pgtk/issues/182",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T15:58:38Z"
     },
     {
       "repo": "yegor256/judges",
@@ -9700,26 +9260,6 @@
       "createdAt": "2026-12-13T14:58:51Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 181,
-      "title": "#180 Release Stash write reservations on nonlocal exits",
-      "url": "https://github.com/zerocracy/pgtk/pull/181",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T14:58:41Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 180,
-      "title": "Stash can keep serving pre-insert rows when a pool decorator exits with throw",
-      "url": "https://github.com/zerocracy/pgtk/issues/180",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T14:58:27Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1767,
       "title": "#1766 Resolve the input workspace from the invocation directory",
@@ -9738,26 +9278,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T14:58:03Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 179,
-      "title": "#178 Reject schema output directories before running Liquibase",
-      "url": "https://github.com/zerocracy/pgtk/pull/179",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T14:57:54Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 178,
-      "title": "Liquibase applies the migration before rejecting a directory as the schema output",
-      "url": "https://github.com/zerocracy/pgtk/issues/178",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T14:57:37Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -9780,16 +9300,6 @@
       "createdAt": "2026-12-13T14:56:59Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 177,
-      "title": "#176 Use monotonic time to validate idle PostgreSQL connections",
-      "url": "https://github.com/zerocracy/pgtk/pull/177",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-13T14:56:48Z"
-    },
-    {
       "repo": "yegor256/judges",
       "number": 1454,
       "title": "#1453 Check YAML property names for duplicates within each imported fact",
@@ -9798,16 +9308,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T14:56:46Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 176,
-      "title": "A backward wall-clock adjustment skips the PostgreSQL idle check",
-      "url": "https://github.com/zerocracy/pgtk/issues/176",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-13T14:56:34Z"
     },
     {
       "repo": "yegor256/judges",
@@ -9824,8 +9324,8 @@
       "number": 1763,
       "title": "#1762 Preserve the last saved bylaws on a failed replacement",
       "url": "https://github.com/zerocracy/pages-action/pull/1763",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T14:56:24Z"
     },
@@ -9844,7 +9344,7 @@
       "number": 1762,
       "title": "A failed write in add-bylaws-html removes the last published policy",
       "url": "https://github.com/zerocracy/pages-action/issues/1762",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T14:56:12Z"
@@ -9920,16 +9420,6 @@
       "createdAt": "2026-12-12T14:10:14Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 175,
-      "title": "#174 Expire cached reads when PostgreSQL drops their schema",
-      "url": "https://github.com/zerocracy/pgtk/pull/175",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:34:18Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 753,
       "title": "#752 Package runtime files when building Baza from a source archive",
@@ -9938,16 +9428,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T05:28:52Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 174,
-      "title": "Stash still returns rows from a table removed by DROP SCHEMA CASCADE",
-      "url": "https://github.com/zerocracy/pgtk/issues/174",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:28:42Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -9960,16 +9440,6 @@
       "createdAt": "2026-12-12T05:28:02Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 173,
-      "title": "#170 Validate the PostgreSQL connection file destination before resetting the cluster",
-      "url": "https://github.com/zerocracy/pgtk/pull/173",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:27:01Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2251,
       "title": "The offline client loses the quota when a judge uses the relative rate_limit path",
@@ -9978,16 +9448,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T05:26:31Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 172,
-      "title": "#171 Preserve active Liquibase input files when exporting the schema",
-      "url": "https://github.com/zerocracy/pgtk/pull/172",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:26:16Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -10020,16 +9480,6 @@
       "createdAt": "2026-12-12T05:25:38Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 171,
-      "title": "Liquibase can silently replace the active changelog or connection YAML with SQL",
-      "url": "https://github.com/zerocracy/pgtk/issues/171",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:22:59Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 241,
       "title": "The HTTP adapter tests stay green when the management concern is dropped from the PUT body",
@@ -10038,16 +9488,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T05:22:51Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 170,
-      "title": "PgsqlTask replaces the previous data directory before rejecting a directory as the YAML output",
-      "url": "https://github.com/zerocracy/pgtk/issues/170",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:22:24Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -10080,16 +9520,6 @@
       "createdAt": "2026-12-12T05:19:53Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 169,
-      "title": "#167 Export schema from literal PostgreSQL database names",
-      "url": "https://github.com/zerocracy/pgtk/pull/169",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:18:40Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2248,
       "title": "#2247 Respect creation windows in offline issue searches",
@@ -10098,16 +9528,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T05:16:51Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 168,
-      "title": "#163 Resolve Liquibase changelogs inside directories containing commas",
-      "url": "https://github.com/zerocracy/pgtk/pull/168",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:16:35Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -10130,16 +9550,6 @@
       "createdAt": "2026-12-12T05:15:49Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 167,
-      "title": "Schema dumps fail when a PostgreSQL database name contains an equals sign",
-      "url": "https://github.com/zerocracy/pgtk/issues/167",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:15:09Z"
-    },
-    {
       "repo": "zerocracy/swarm-template",
       "number": 367,
       "title": "#366 Identify the workflow badge when adopting the swarm template",
@@ -10148,26 +9558,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T05:15:04Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 166,
-      "title": "#164 Match changeset context suffixes at the end of the ID",
-      "url": "https://github.com/zerocracy/pgtk/pull/166",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:14:32Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 165,
-      "title": "#162 Validate the Stash cache capacity at construction",
-      "url": "https://github.com/zerocracy/pgtk/pull/165",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:13:41Z"
     },
     {
       "repo": "zerocracy/swarm-template",
@@ -10180,16 +9570,6 @@
       "createdAt": "2026-12-12T05:13:33Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 164,
-      "title": "Liquicheck accepts a prefix as the required context suffix in a changeset ID",
-      "url": "https://github.com/zerocracy/pgtk/issues/164",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:12:52Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2247,
       "title": "Offline creation-range searches count issues before they exist in the QoS backlog",
@@ -10200,16 +9580,6 @@
       "createdAt": "2026-12-12T05:12:49Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 163,
-      "title": "Liquibase cannot find a master changelog stored in a directory containing a comma",
-      "url": "https://github.com/zerocracy/pgtk/issues/163",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:11:59Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2246,
       "title": "#2245 Follow manual commit pages in the offline GitHub client",
@@ -10218,16 +9588,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T05:11:54Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 162,
-      "title": "Stash accepts a cache capacity that an empty cache can never meet",
-      "url": "https://github.com/zerocracy/pgtk/issues/162",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:10:36Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -10250,26 +9610,6 @@
       "createdAt": "2026-12-12T05:08:50Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 161,
-      "title": "#155 Refresh foreign-key dependencies after table schema changes",
-      "url": "https://github.com/zerocracy/pgtk/pull/161",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:08:37Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 160,
-      "title": "#159 Validate the root namespace in Liquibase changelogs",
-      "url": "https://github.com/zerocracy/pgtk/pull/160",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:06:59Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2244,
       "title": "#2243 Keep posted issue comments in the offline GitHub client",
@@ -10278,36 +9618,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T05:06:23Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 159,
-      "title": "Liquicheck accepts a changelog with the wrong XML namespace",
-      "url": "https://github.com/zerocracy/pgtk/issues/159",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:04:16Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 158,
-      "title": "#157 Clean previous coverage when the Rake tests run",
-      "url": "https://github.com/zerocracy/pgtk/pull/158",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T05:03:25Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 157,
-      "title": "Listing Rake tasks erases the last PGTK coverage report",
-      "url": "https://github.com/zerocracy/pgtk/issues/157",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T05:02:07Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -10320,36 +9630,6 @@
       "createdAt": "2026-12-12T05:01:03Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 156,
-      "title": "#154 Document the PostgreSQL deadline for transaction setup",
-      "url": "https://github.com/zerocracy/pgtk/pull/156",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:59:00Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 155,
-      "title": "Stash serves deleted child rows after adding a cascading foreign key at runtime",
-      "url": "https://github.com/zerocracy/pgtk/issues/155",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:57:59Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 154,
-      "title": "The timeout guide leaves transaction setup without a PostgreSQL statement deadline",
-      "url": "https://github.com/zerocracy/pgtk/issues/154",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:56:22Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1757,
       "title": "#1754 Keep complete repository metadata when a refresh write fails",
@@ -10358,16 +9638,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T04:56:17Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 153,
-      "title": "#152 Execute PostgreSQL session settings on the current backend",
-      "url": "https://github.com/zerocracy/pgtk/pull/153",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:55:11Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -10408,16 +9678,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T04:49:00Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 152,
-      "title": "Stash replays old PostgreSQL settings and skips session configuration changes",
-      "url": "https://github.com/zerocracy/pgtk/issues/152",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:48:16Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -10480,16 +9740,6 @@
       "createdAt": "2026-12-12T04:43:52Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 151,
-      "title": "#149 Connect through PostgreSQL URLs with failover endpoints",
-      "url": "https://github.com/zerocracy/pgtk/pull/151",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:43:16Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2242,
       "title": "The offline GitHub client returns open milestones when a judge requests closed ones",
@@ -10508,16 +9758,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T04:41:20Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 150,
-      "title": "#140 Install the PostgreSQL server tools on Ubuntu 24.04 LTS",
-      "url": "https://github.com/zerocracy/pgtk/pull/150",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:40:13Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -10570,26 +9810,6 @@
       "createdAt": "2026-12-12T04:37:40Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 149,
-      "title": "The environment wire rejects PostgreSQL failover URLs with multiple hosts",
-      "url": "https://github.com/zerocracy/pgtk/issues/149",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:36:40Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 148,
-      "title": "#145 Expire child rows after PostgreSQL cascades across schemas",
-      "url": "https://github.com/zerocracy/pgtk/pull/148",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:36:03Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3446,
       "title": "#2929 Keep pull measurements pending when repository lookup times out",
@@ -10598,16 +9818,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T04:35:32Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 147,
-      "title": "#146 Verify the PostgreSQL log opened by the Rake task",
-      "url": "https://github.com/zerocracy/pgtk/pull/147",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:34:24Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -10630,36 +9840,6 @@
       "createdAt": "2026-12-12T04:34:08Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 146,
-      "title": "The PostgreSQL logging integration test silently skips its logging assertions",
-      "url": "https://github.com/zerocracy/pgtk/issues/146",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:33:13Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 145,
-      "title": "Stash serves deleted rows after a foreign-key cascade between different schemas",
-      "url": "https://github.com/zerocracy/pgtk/issues/145",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:32:04Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 144,
-      "title": "#139 Coordinate automatic PostgreSQL ports between concurrent Rake processes",
-      "url": "https://github.com/zerocracy/pgtk/pull/144",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:31:05Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1749,
       "title": "#1747 Open Vitals chart controls on a visible series",
@@ -10678,16 +9858,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T04:30:10Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 143,
-      "title": "#142 Create local PostgreSQL databases whose names start with a dash",
-      "url": "https://github.com/zerocracy/pgtk/pull/143",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:29:56Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -10710,36 +9880,6 @@
       "createdAt": "2026-12-12T04:29:24Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 142,
-      "title": "A local Rake task cannot create a PostgreSQL database whose name starts with a dash",
-      "url": "https://github.com/zerocracy/pgtk/issues/142",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:28:46Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 141,
-      "title": "#137 Preserve sequence state after a lost SELECT reply",
-      "url": "https://github.com/zerocracy/pgtk/pull/141",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:27:01Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 140,
-      "title": "The Ubuntu setup commands cannot install PostgreSQL on 24.04 LTS",
-      "url": "https://github.com/zerocracy/pgtk/issues/140",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:26:07Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3442,
       "title": "An unavailable quality metric consumes every cycle when the per-fact budget is one",
@@ -10748,16 +9888,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T04:24:56Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 139,
-      "title": "Concurrent local Rake processes can connect to the same PostgreSQL test server",
-      "url": "https://github.com/zerocracy/pgtk/issues/139",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:24:39Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -10820,16 +9950,6 @@
       "createdAt": "2026-12-12T04:20:29Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 138,
-      "title": "#136 Start local PostgreSQL in deeply nested data directories",
-      "url": "https://github.com/zerocracy/pgtk/pull/138",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:20:08Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 236,
       "title": "#235 Document Git in the Claude Desktop installation prerequisites",
@@ -10850,16 +9970,6 @@
       "createdAt": "2026-12-12T04:19:51Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 137,
-      "title": "Retrying a SELECT that resets a PostgreSQL sequence can allocate the same value twice",
-      "url": "https://github.com/zerocracy/pgtk/issues/137",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:19:47Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3441,
       "title": "#3440 Separate the run heading from earlier step summary text",
@@ -10868,16 +9978,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T04:18:16Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 136,
-      "title": "Local PostgreSQL fails to start in a deeply nested data directory",
-      "url": "https://github.com/zerocracy/pgtk/issues/136",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T04:18:02Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -11070,16 +10170,6 @@
       "createdAt": "2026-12-12T04:06:04Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 135,
-      "title": "#134 Read the Liquibase migration number before the descriptive filename suffix",
-      "url": "https://github.com/zerocracy/pgtk/pull/135",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T04:05:23Z"
-    },
-    {
       "repo": "zerocracy/words",
       "number": 55,
       "title": "The L.A.P. guide describes an anger penalty for lengthy code reviews that the rules do not apply",
@@ -11097,16 +10187,6 @@
       "state": "open",
       "merged": false,
       "isPullRequest": true,
-      "createdAt": "2026-12-12T04:02:00Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 134,
-      "title": "Liquicheck counts digits in the descriptive part of a numbered migration filename",
-      "url": "https://github.com/zerocracy/pgtk/issues/134",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
       "createdAt": "2026-12-12T04:02:00Z"
     },
     {
@@ -11158,16 +10238,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:54:14Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 133,
-      "title": "#132 Search for Liquibase migrations inside the literal configured directory",
-      "url": "https://github.com/zerocracy/pgtk/pull/133",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:53:29Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -11240,16 +10310,6 @@
       "createdAt": "2026-12-12T03:49:53Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 132,
-      "title": "Liquicheck scans a different migration directory when the configured path contains brackets",
-      "url": "https://github.com/zerocracy/pgtk/issues/132",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:49:24Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3436,
       "title": "Coverage scheduling leaves an incomplete window when the observation time has a frozen offset",
@@ -11258,16 +10318,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-12T03:49:08Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 131,
-      "title": "#130 Bound diagnostics test concurrency to the four-slot pool",
-      "url": "https://github.com/zerocracy/pgtk/pull/131",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:47:34Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -11330,16 +10380,6 @@
       "createdAt": "2026-12-12T03:43:56Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 130,
-      "title": "The pool diagnostics test fails on higher-core hosts by exhausting its four connection slots",
-      "url": "https://github.com/zerocracy/pgtk/issues/130",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:43:40Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1735,
       "title": "#1734 Wrap long project and repository names in Vitals",
@@ -11348,16 +10388,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:43:36Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 129,
-      "title": "#128 Package the runtime files and dependencies for PGTK Rake tasks",
-      "url": "https://github.com/zerocracy/pgtk/pull/129",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:43:31Z"
     },
     {
       "repo": "zerocracy/sales-deck",
@@ -11380,16 +10410,6 @@
       "createdAt": "2026-12-12T03:42:07Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 128,
-      "title": "Fresh gem consumers cannot load the three public PGTK Rake tasks",
-      "url": "https://github.com/zerocracy/pgtk/issues/128",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:40:58Z"
-    },
-    {
       "repo": "zerocracy/sales-deck",
       "number": 74,
       "title": "Slide 2 promises a scan on installation that the example workflow never triggers",
@@ -11408,16 +10428,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:40:22Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 127,
-      "title": "#125 Validate Liquibase configuration mappings before migration",
-      "url": "https://github.com/zerocracy/pgtk/pull/127",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:40:15Z"
     },
     {
       "repo": "zerocracy/sales-deck",
@@ -11450,36 +10460,6 @@
       "createdAt": "2026-12-12T03:38:10Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 126,
-      "title": "#118 Expire cached PostgreSQL rows after MERGE writes",
-      "url": "https://github.com/zerocracy/pgtk/pull/126",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:37:56Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 124,
-      "title": "#120 Preserve healthy PostgreSQL sessions after application errors",
-      "url": "https://github.com/zerocracy/pgtk/pull/124",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:37:15Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 125,
-      "title": "Liquibase accepts a scalar PostgreSQL configuration and starts migration with its substrings",
-      "url": "https://github.com/zerocracy/pgtk/issues/125",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:37:15Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 737,
       "title": "Job-output Pacts reject valid multiline and empty text responses",
@@ -11510,16 +10490,6 @@
       "createdAt": "2026-12-12T03:29:33Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 123,
-      "title": "#119 Reject whitespace-only Liquibase changeset authors",
-      "url": "https://github.com/zerocracy/pgtk/pull/123",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:28:46Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1733,
       "title": "#1730 Preserve an existing product report when output filenames collide",
@@ -11528,26 +10498,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:26:41Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 122,
-      "title": "#117 Release the reserved port after PostgreSQL initialization fails",
-      "url": "https://github.com/zerocracy/pgtk/pull/122",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:26:04Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 121,
-      "title": "#116 Retry plain reads preceded by PostgreSQL comments",
-      "url": "https://github.com/zerocracy/pgtk/pull/121",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-12T03:25:52Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -11568,16 +10518,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:25:16Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 120,
-      "title": "A Ruby callback exception discards a healthy PostgreSQL session and its temporary tables",
-      "url": "https://github.com/zerocracy/pgtk/issues/120",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:22:58Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -11630,16 +10570,6 @@
       "createdAt": "2026-12-12T03:10:43Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 119,
-      "title": "Liquicheck accepts a changeset whose author consists only of spaces",
-      "url": "https://github.com/zerocracy/pgtk/issues/119",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:06:48Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 735,
       "title": "#734 Share the retry limit across HTTP and transport failures",
@@ -11648,16 +10578,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T03:05:57Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 118,
-      "title": "A successful MERGE leaves cached reads of its target stale",
-      "url": "https://github.com/zerocracy/pgtk/issues/118",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T03:05:56Z"
     },
     {
       "repo": "zerocracy/brand-book",
@@ -11748,16 +10668,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-12T02:55:23Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 117,
-      "title": "Failed PostgreSQL initialization leaves a random port reserved in the Rake process",
-      "url": "https://github.com/zerocracy/pgtk/issues/117",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T02:55:18Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -11860,16 +10770,6 @@
       "createdAt": "2026-12-12T02:44:46Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 116,
-      "title": "A leading SQL comment disables retries for an ordinary SELECT",
-      "url": "https://github.com/zerocracy/pgtk/issues/116",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-12T02:41:00Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 730,
       "title": "The published balance Pact rejects numeric bodies accepted by the client",
@@ -11880,36 +10780,6 @@
       "createdAt": "2026-12-12T02:37:09Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 115,
-      "title": "Draw PostgreSQL table samples on each Stash read",
-      "url": "https://github.com/zerocracy/pgtk/pull/115",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:45:47Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 114,
-      "title": "Expire cached PostgreSQL materialized views after a successful refresh",
-      "url": "https://github.com/zerocracy/pgtk/pull/114",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:44:29Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 113,
-      "title": "Distinguish real SQL writes from commands quoted inside plain PostgreSQL reads",
-      "url": "https://github.com/zerocracy/pgtk/pull/113",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:40:19Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2230,
       "title": "Look up simulated pull requests by their associated commit SHA",
@@ -11918,16 +10788,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-11T20:39:43Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 112,
-      "title": "Run Liquibase migrations and pg_dump from DATABASE_URL without a YAML configuration",
-      "url": "https://github.com/zerocracy/pgtk/pull/112",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:38:56Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -11948,56 +10808,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-11T20:32:58Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 111,
-      "title": "Validate changeset IDs under inherited Liquibase contexts and contextFilter",
-      "url": "https://github.com/zerocracy/pgtk/pull/111",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:32:37Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 110,
-      "title": "Invalidate cached ordinary views when their PostgreSQL source rows change",
-      "url": "https://github.com/zerocracy/pgtk/pull/110",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:31:40Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 109,
-      "title": "Preserve original PostgreSQL parameter values for background cache refills",
-      "url": "https://github.com/zerocracy/pgtk/pull/109",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:31:14Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 108,
-      "title": "Expire cached reads after PostgreSQL truncates foreign-key dependents",
-      "url": "https://github.com/zerocracy/pgtk/pull/108",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:30:57Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 107,
-      "title": "Scan regular Liquibase changelogs and close each file after parsing",
-      "url": "https://github.com/zerocracy/pgtk/pull/107",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:30:10Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -12040,36 +10850,6 @@
       "createdAt": "2026-12-11T20:26:35Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 106,
-      "title": "Expire cached source and destination rows when SELECT INTO creates a table",
-      "url": "https://github.com/zerocracy/pgtk/pull/106",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T20:22:50Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 105,
-      "title": "Read PostgreSQL session functions directly without taking cache write locks",
-      "url": "https://github.com/zerocracy/pgtk/pull/105",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:58:18Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 104,
-      "title": "Retry self-contained read-only common table expressions after transient PostgreSQL errors",
-      "url": "https://github.com/zerocracy/pgtk/pull/104",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:58:07Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3426,
       "title": "Verify single-page GitHub searches against real pagination links",
@@ -12090,16 +10870,6 @@
       "createdAt": "2026-12-11T19:55:59Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 103,
-      "title": "Report executed PostgreSQL transaction boundaries to every Spy observer",
-      "url": "https://github.com/zerocracy/pgtk/pull/103",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:55:09Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3424,
       "title": "Exercise quality-of-service metrics and rate decisions over GitHub HTTP",
@@ -12108,16 +10878,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T19:54:59Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 102,
-      "title": "Offer independent mutable copies of cached PostgreSQL results",
-      "url": "https://github.com/zerocracy/pgtk/pull/102",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:53:31Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -12130,46 +10890,6 @@
       "createdAt": "2026-12-11T19:51:04Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 101,
-      "title": "Execute locking SELECT statements on PostgreSQL for every row lock",
-      "url": "https://github.com/zerocracy/pgtk/pull/101",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:50:10Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 100,
-      "title": "Scope CI tokens to read access and verify lint tools before execution",
-      "url": "https://github.com/zerocracy/pgtk/pull/100",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:47:27Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 99,
-      "title": "Resolve the schema dump destination from the Liquibase JDBC URL",
-      "url": "https://github.com/zerocracy/pgtk/pull/99",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:46:46Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 98,
-      "title": "Invalidate each explicitly truncated table in single statements and SQL batches",
-      "url": "https://github.com/zerocracy/pgtk/pull/98",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:46:33Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3422,
       "title": "Exercise terrain metrics and GitHub quota handling over HTTP",
@@ -12178,16 +10898,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-11T19:44:50Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 97,
-      "title": "Track qualified table names across cached PostgreSQL reads and writes",
-      "url": "https://github.com/zerocracy/pgtk/pull/97",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:44:18Z"
     },
     {
       "repo": "rsksmart/devportal",
@@ -12200,16 +10910,6 @@
       "createdAt": "2026-12-11T19:44:07Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 96,
-      "title": "Return a renewed PostgreSQL connection to its own pool slot",
-      "url": "https://github.com/zerocracy/pgtk/pull/96",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:42:13Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3421,
       "title": "Exercise merged pull request decisions through the GitHub HTTP interface",
@@ -12218,36 +10918,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T19:41:07Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 95,
-      "title": "Report byte lengths of cached PostgreSQL result strings in Stash dumps",
-      "url": "https://github.com/zerocracy/pgtk/pull/95",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:39:48Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 94,
-      "title": "Apply optional timeouts to excluded SQL on one PostgreSQL session",
-      "url": "https://github.com/zerocracy/pgtk/pull/94",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:39:18Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 93,
-      "title": "Bypass the query cache for externally updated tables",
-      "url": "https://github.com/zerocracy/pgtk/pull/93",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:38:41Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -12280,36 +10950,6 @@
       "createdAt": "2026-12-11T19:31:48Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 92,
-      "title": "Inspect the PostgreSQL pool without borrowing a connection",
-      "url": "https://github.com/zerocracy/pgtk/pull/92",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:31:15Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 91,
-      "title": "Keep SELECT batches and table creation out of query retries",
-      "url": "https://github.com/zerocracy/pgtk/pull/91",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:31:05Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 90,
-      "title": "Detect intervening table writes even when the clock does not advance",
-      "url": "https://github.com/zerocracy/pgtk/pull/90",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:29:49Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3417,
       "title": "Exercise issue backfill searches through the loopback GitHub server",
@@ -12340,36 +10980,6 @@
       "createdAt": "2026-12-11T19:26:23Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 89,
-      "title": "Report failed cache maintenance and background refills",
-      "url": "https://github.com/zerocracy/pgtk/pull/89",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:26:13Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 88,
-      "title": "Evaluate PostgreSQL clock and random functions on each stash read",
-      "url": "https://github.com/zerocracy/pgtk/pull/88",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:22:00Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 87,
-      "title": "Translate PostgreSQL query cancellations inside transactions",
-      "url": "https://github.com/zerocracy/pgtk/pull/87",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:21:02Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3415,
       "title": "Exercise GitHub search transport failures and secondary rate limits over HTTP",
@@ -12388,26 +10998,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T19:16:40Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 86,
-      "title": "Preserve live query result blocks through the PostgreSQL decorators",
-      "url": "https://github.com/zerocracy/pgtk/pull/86",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:16:02Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 85,
-      "title": "Report the missing database URL variable by name",
-      "url": "https://github.com/zerocracy/pgtk/pull/85",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:13:34Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -12460,36 +11050,6 @@
       "createdAt": "2026-12-11T19:08:11Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 84,
-      "title": "Run Liquibase and pg_dump without changing the Ruby process directory",
-      "url": "https://github.com/zerocracy/pgtk/pull/84",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:07:38Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 83,
-      "title": "Check schema dump tool availability before applying a Liquibase migration",
-      "url": "https://github.com/zerocracy/pgtk/pull/83",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:07:13Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 82,
-      "title": "Track PostgreSQL parent-table reads in the stash cache",
-      "url": "https://github.com/zerocracy/pgtk/pull/82",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:06:14Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3409,
       "title": "Exercise milestone discovery and lookup failures over HTTP",
@@ -12540,16 +11100,6 @@
       "createdAt": "2026-12-11T19:02:21Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 81,
-      "title": "Keep transactional reads and writes outside the shared query cache",
-      "url": "https://github.com/zerocracy/pgtk/pull/81",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T19:01:18Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 230,
       "title": "Isolate the MCP Inspector response for each integration run",
@@ -12568,16 +11118,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-11T18:59:42Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 80,
-      "title": "Validate pool checkout deadlines at construction",
-      "url": "https://github.com/zerocracy/pgtk/pull/80",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:56:54Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -12660,26 +11200,6 @@
       "createdAt": "2026-12-11T18:51:53Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 79,
-      "title": "Record cache hits on the entry that served the read",
-      "url": "https://github.com/zerocracy/pgtk/pull/79",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:51:31Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 78,
-      "title": "Invalidate cached reads for each relation in DROP TABLE",
-      "url": "https://github.com/zerocracy/pgtk/pull/78",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:51:20Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2225,
       "title": "Respect author-day comparisons in offline commit searches",
@@ -12688,16 +11208,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-11T18:46:08Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 77,
-      "title": "Distinguish text and binary results in the query cache",
-      "url": "https://github.com/zerocracy/pgtk/pull/77",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:45:24Z"
     },
     {
       "repo": "zerocracy/sales-deck",
@@ -12770,16 +11280,6 @@
       "createdAt": "2026-12-11T18:38:55Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 76,
-      "title": "Execute PostgreSQL sequence reads on every stash call",
-      "url": "https://github.com/zerocracy/pgtk/pull/76",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:36:14Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3393,
       "title": "Exercise duplicate issue closure on the local GitHub server",
@@ -12810,46 +11310,6 @@
       "createdAt": "2026-12-11T18:35:13Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 75,
-      "title": "Synchronize concurrent initialization of a PostgreSQL pool",
-      "url": "https://github.com/zerocracy/pgtk/pull/75",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:23:21Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 74,
-      "title": "Read the negotiated PostgreSQL version from the checked-out connection",
-      "url": "https://github.com/zerocracy/pgtk/pull/74",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:21:55Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 73,
-      "title": "Forward supported PostgreSQL connection options from YAML",
-      "url": "https://github.com/zerocracy/pgtk/pull/73",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:21:44Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 72,
-      "title": "Make the documented Rake and cache configuration examples runnable",
-      "url": "https://github.com/zerocracy/pgtk/pull/72",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:21:32Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3392,
       "title": "Validate action time limits before requesting or modifying the factbase",
@@ -12870,56 +11330,6 @@
       "createdAt": "2026-12-11T18:19:59Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 71,
-      "title": "Retry pool checkout when no connection was available to dispatch a write",
-      "url": "https://github.com/zerocracy/pgtk/pull/71",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:14:14Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 70,
-      "title": "Distinguish cached statements from their parameterized results in the stash report",
-      "url": "https://github.com/zerocracy/pgtk/pull/70",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:13:58Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 69,
-      "title": "Create the parent directories for the generated PostgreSQL configuration",
-      "url": "https://github.com/zerocracy/pgtk/pull/69",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:13:43Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 68,
-      "title": "Reject unusable pool sizes when constructing a PostgreSQL pool",
-      "url": "https://github.com/zerocracy/pgtk/pull/68",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:13:30Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 67,
-      "title": "Report XML parser errors when validating Liquibase changelogs",
-      "url": "https://github.com/zerocracy/pgtk/pull/67",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-11T18:07:18Z"
-    },
-    {
       "repo": "tenstorrent/tt-metal",
       "number": 69230,
       "title": "[Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight",
@@ -12938,26 +11348,6 @@
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-08T19:50:05Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 65,
-      "title": "#64 Propagate deterministic PostgreSQL errors without retrying the SELECT",
-      "url": "https://github.com/zerocracy/pgtk/pull/65",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-08T05:27:51Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 64,
-      "title": "Retry replaces deterministic SELECT errors with Exhausted after repeating the query",
-      "url": "https://github.com/zerocracy/pgtk/issues/64",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-08T05:27:41Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -13660,26 +12050,6 @@
       "createdAt": "2026-12-07T22:37:08Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 63,
-      "title": "#62 Backport PostgreSQL connection URL parsing for the Zerocracy fork",
-      "url": "https://github.com/zerocracy/pgtk/pull/63",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T22:33:00Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 62,
-      "title": "Backport PostgreSQL URL component parsing from upstream PGTK",
-      "url": "https://github.com/zerocracy/pgtk/issues/62",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T22:32:53Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 721,
       "title": "#720 Finalize the consumer Pact only when an interaction was requested",
@@ -13940,56 +12310,6 @@
       "createdAt": "2026-12-07T21:11:38Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 61,
-      "title": "#60 Invalidate cached reads across PostgreSQL partition hierarchies",
-      "url": "https://github.com/zerocracy/pgtk/pull/61",
-      "state": "closed",
-      "merged": true,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T21:08:04Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 60,
-      "title": "A write to a partition leaves cached reads of its parent stale",
-      "url": "https://github.com/zerocracy/pgtk/issues/60",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T21:07:53Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 59,
-      "title": "#58 Support standalone PostgreSQL TABLE reads in the query cache",
-      "url": "https://github.com/zerocracy/pgtk/pull/59",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T21:07:48Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 58,
-      "title": "Stash rejects a PostgreSQL TABLE read on an existing table",
-      "url": "https://github.com/zerocracy/pgtk/issues/58",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T21:07:38Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 57,
-      "title": "#56 Require a whole number of query retry attempts",
-      "url": "https://github.com/zerocracy/pgtk/pull/57",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T21:07:32Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1682,
       "title": "#1681 Keep the current assessment summary when its text, date and count match",
@@ -14000,16 +12320,6 @@
       "createdAt": "2026-12-07T21:07:29Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 56,
-      "title": "Retry accepts fractional and nonfinite attempt limits",
-      "url": "https://github.com/zerocracy/pgtk/issues/56",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T21:07:21Z"
-    },
-    {
       "repo": "zerocracy/pages-action",
       "number": 1681,
       "title": "Rendering identical assessments replaces the assessment summary and records a new job even when its sources are identical",
@@ -14018,26 +12328,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-07T21:07:19Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 55,
-      "title": "#54 Reuse the stash maintenance scheduler on repeated startup",
-      "url": "https://github.com/zerocracy/pgtk/pull/55",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T21:07:16Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 54,
-      "title": "Starting a stash twice registers the same maintenance timers again",
-      "url": "https://github.com/zerocracy/pgtk/issues/54",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T21:07:05Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -14160,26 +12450,6 @@
       "createdAt": "2026-12-07T20:45:51Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 53,
-      "title": "#52 Backport binary result formats for parameterless queries",
-      "url": "https://github.com/zerocracy/pgtk/pull/53",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T20:41:37Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 52,
-      "title": "Backport the upstream fix for parameterless binary queries to the Zerocracy fork",
-      "url": "https://github.com/zerocracy/pgtk/issues/52",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T20:41:25Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 223,
       "title": "#222 Run the complete recommended TypeScript ESLint preset",
@@ -14198,26 +12468,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-07T20:37:07Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 51,
-      "title": "#50 Backport the query duration fix for Spy",
-      "url": "https://github.com/zerocracy/pgtk/pull/51",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T20:28:59Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 50,
-      "title": "Backport the upstream Spy duration fix to the Zerocracy fork",
-      "url": "https://github.com/zerocracy/pgtk/issues/50",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-07T20:28:49Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -14338,46 +12588,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-07T20:11:11Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 49,
-      "title": "Invalidate cached rows after PostgreSQL writes qualified with ONLY",
-      "url": "https://github.com/zerocracy/pgtk/pull/49",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T20:10:32Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 48,
-      "title": "Skip directories when selecting a Liquibase YAML configuration file",
-      "url": "https://github.com/zerocracy/pgtk/pull/48",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T20:10:20Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 47,
-      "title": "Create nested output directories for the Liquibase schema dump",
-      "url": "https://github.com/zerocracy/pgtk/pull/47",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T20:10:09Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 46,
-      "title": "Use the initial postgres database when starting the local test server",
-      "url": "https://github.com/zerocracy/pgtk/pull/46",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T20:09:57Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -14520,66 +12730,6 @@
       "createdAt": "2026-12-07T19:56:44Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 45,
-      "title": "Count bound SQL parameters in query timeout reports",
-      "url": "https://github.com/zerocracy/pgtk/pull/45",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:54:48Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 44,
-      "title": "Surface a rolled-back COMMIT to transaction callers",
-      "url": "https://github.com/zerocracy/pgtk/pull/44",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:54:36Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 43,
-      "title": "Track a cached subquery’s last table before its closing parenthesis",
-      "url": "https://github.com/zerocracy/pgtk/pull/43",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:54:24Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 42,
-      "title": "Invalidate cached child rows after foreign key SET actions",
-      "url": "https://github.com/zerocracy/pgtk/pull/42",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:54:11Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 41,
-      "title": "Detect repeated Liquibase changeSet identifiers within a changelog",
-      "url": "https://github.com/zerocracy/pgtk/pull/41",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:53:53Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 40,
-      "title": "Return the same started PostgreSQL pool from the Minitest helper",
-      "url": "https://github.com/zerocracy/pgtk/pull/40",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:53:39Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 713,
       "title": "#712 Accept mixed-case GitHub logins in consumer Pacts",
@@ -14598,16 +12748,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-07T19:53:29Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 39,
-      "title": "Query the application table in the README examples",
-      "url": "https://github.com/zerocracy/pgtk/pull/39",
-      "state": "closed",
-      "merged": true,
-      "isPullRequest": true,
-      "createdAt": "2026-12-07T19:53:27Z"
     },
     {
       "repo": "yegor256/judges",
@@ -15434,7 +13574,7 @@
       "number": 2105,
       "title": "#2104: Move the SPDX header up and give the failed-copy double `copied?`",
       "url": "https://github.com/yegor256/factbase/pull/2105",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": true,
       "createdAt": "2026-12-07T18:56:17Z"
@@ -15444,7 +13584,7 @@
       "number": 2104,
       "title": "`rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?`",
       "url": "https://github.com/yegor256/factbase/issues/2104",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-07T18:55:59Z"
@@ -16530,16 +14670,6 @@
       "createdAt": "2026-12-06T00:31:32Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 38,
-      "title": "#37 Check every executable used by the local PostgreSQL task",
-      "url": "https://github.com/zerocracy/pgtk/pull/38",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:31:21Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2137,
       "title": "#2131 Keep review pages distinct in batched GraphQL requests",
@@ -17040,16 +15170,6 @@
       "createdAt": "2026-12-06T00:23:17Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 37,
-      "title": "PgsqlTask selects a partial PostgreSQL installation in automatic mode",
-      "url": "https://github.com/zerocracy/pgtk/issues/37",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-06T00:23:09Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3276,
       "title": "A misspelled expected result lets a failed entry script pass its integration test",
@@ -17461,6 +15581,16 @@
     },
     {
       "repo": "zerocracy/fbe",
+      "number": 2121,
+      "title": "Verify hash-form overwrite preserves repeated values in untouched properties",
+      "url": "https://github.com/zerocracy/fbe/pull/2121",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T16:33:02Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
       "number": 2120,
       "title": "Hash-form overwrite coverage misses loss of repeated observations from an untouched property",
       "url": "https://github.com/zerocracy/fbe/issues/2120",
@@ -17561,6 +15691,16 @@
     },
     {
       "repo": "zerocracy/words",
+      "number": 41,
+      "title": "#40 Explain how paranoia affects the fast bug-fix bonus",
+      "url": "https://github.com/zerocracy/words/pull/41",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T16:10:24Z"
+    },
+    {
+      "repo": "zerocracy/words",
       "number": 40,
       "title": "The L.A.P. guide describes a review requirement that paranoia does not change",
       "url": "https://github.com/zerocracy/words/issues/40",
@@ -17568,6 +15708,26 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T16:09:39Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 663,
+      "title": "#661 Preserve field matchers in the Baza URL-encoded Pact forms",
+      "url": "https://github.com/zerocracy/baza.rb/pull/663",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T16:07:38Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 662,
+      "title": "#660 Accept hyphenated product names in the Baza consumer contract",
+      "url": "https://github.com/zerocracy/baza.rb/pull/662",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T16:07:23Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -17588,6 +15748,26 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T16:06:23Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1382,
+      "title": "Preserve line breaks in HTML report strings",
+      "url": "https://github.com/yegor256/judges/pull/1382",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T16:04:19Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 212,
+      "title": "#211 Point setup instructions to the Claude Desktop configuration file",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/212",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T16:03:05Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -17630,6 +15810,16 @@
       "createdAt": "2026-12-03T15:57:40Z"
     },
     {
+      "repo": "zerocracy/fbe",
+      "number": 2119,
+      "title": "Keep issue and pull creation searches within fractional time bounds",
+      "url": "https://github.com/zerocracy/fbe/pull/2119",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:54:25Z"
+    },
+    {
       "repo": "zerocracy/judges-action",
       "number": 3262,
       "title": "#3261 Accept factbase paths in hyphen-prefixed directories",
@@ -17638,16 +15828,6 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T15:53:57Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 34,
-      "title": "Optional configuration block parameters lose the arguments supplied to a Rake task",
-      "url": "https://github.com/zerocracy/pgtk/issues/34",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-03T15:53:49Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -17671,6 +15851,16 @@
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 210,
+      "title": "#209 Set the release version without changing dependency ranges",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/210",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:48:02Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
       "number": 209,
       "title": "Stamping a release tag also rewrites Jest and ESLint dependency ranges",
       "url": "https://github.com/zerocracy/zerocracy-mcp-server/issues/209",
@@ -17680,24 +15870,24 @@
       "createdAt": "2026-12-03T15:47:21Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 31,
-      "title": "Wire::Yaml reports unrelated errors when the YAML document or connection node is not a mapping",
-      "url": "https://github.com/zerocracy/pgtk/issues/31",
+      "repo": "zerocracy/baza.rb",
+      "number": 659,
+      "title": "Cover the exact threshold for chunked job uploads",
+      "url": "https://github.com/zerocracy/baza.rb/pull/659",
       "state": "open",
       "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-03T15:38:52Z"
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:40:22Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 30,
-      "title": "Retry documentation gives the wrong exception to rescue when a connection keeps failing",
-      "url": "https://github.com/zerocracy/pgtk/issues/30",
+      "repo": "zerocracy/fbe",
+      "number": 2117,
+      "title": "Recognize is:pr in fake Octokit searches",
+      "url": "https://github.com/zerocracy/fbe/pull/2117",
       "state": "open",
       "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-03T15:36:53Z"
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:39:09Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -17718,6 +15908,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-03T15:33:50Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 208,
+      "title": "#207 Check the speaker of the productivity prompt",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/208",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:31:36Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -17751,6 +15951,16 @@
     },
     {
       "repo": "zerocracy/swarm-template",
+      "number": 348,
+      "title": "#347: Cover mixed fact eligibility in the say-hello judge",
+      "url": "https://github.com/zerocracy/swarm-template/pull/348",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:27:17Z"
+    },
+    {
+      "repo": "zerocracy/swarm-template",
       "number": 347,
       "title": "The say-hello tests stay green when the judge greets facts without hi",
       "url": "https://github.com/zerocracy/swarm-template/issues/347",
@@ -17761,6 +15971,16 @@
     },
     {
       "repo": "zerocracy/pages-action",
+      "number": 1579,
+      "title": "#1578: publish reports from read-only factbases",
+      "url": "https://github.com/zerocracy/pages-action/pull/1579",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:23:44Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
       "number": 1578,
       "title": "Publishing a read-only factbase fails during enrichment and leaves the output empty",
       "url": "https://github.com/zerocracy/pages-action/issues/1578",
@@ -17768,6 +15988,26 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T15:18:02Z"
+    },
+    {
+      "repo": "zerocracy/swarm-template",
+      "number": 346,
+      "title": "Check .bash scripts in the Bashate workflow",
+      "url": "https://github.com/zerocracy/swarm-template/pull/346",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:15:51Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 206,
+      "title": "Launch Jest through its JavaScript entry point on Windows",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/206",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:13:44Z"
     },
     {
       "repo": "zerocracy/zerocracy-mcp-server",
@@ -17791,6 +16031,16 @@
     },
     {
       "repo": "zerocracy/sales-deck",
+      "number": 60,
+      "title": "Keep asset refresh recipes in one shell on GNU Make 3.81",
+      "url": "https://github.com/zerocracy/sales-deck/pull/60",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:09:56Z"
+    },
+    {
+      "repo": "zerocracy/sales-deck",
       "number": 59,
       "title": "GNU Make 3.81 loses the temporary filename while refreshing deck assets",
       "url": "https://github.com/zerocracy/sales-deck/issues/59",
@@ -17800,14 +16050,34 @@
       "createdAt": "2026-12-03T15:09:04Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 27,
-      "title": "The stash evicts every cached result when three distinct queries exceed a cap of two",
-      "url": "https://github.com/zerocracy/pgtk/issues/27",
+      "repo": "zerocracy/baza.rb",
+      "number": 657,
+      "title": "Keep ranged durable downloads on the same file version",
+      "url": "https://github.com/zerocracy/baza.rb/pull/657",
       "state": "open",
       "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-03T15:08:18Z"
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:08:36Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 656,
+      "title": "Cover an empty cached valve result",
+      "url": "https://github.com/zerocracy/baza.rb/pull/656",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T15:08:12Z"
+    },
+    {
+      "repo": "EazyHood/AppCloner",
+      "number": 2,
+      "title": "AppCloner Plus: optional supporter license (backups, hotkeys, window arranging) — v4.3.0",
+      "url": "https://github.com/EazyHood/AppCloner/pull/2",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-03T10:06:13Z"
     },
     {
       "repo": "gonka-ai/gonka",
@@ -17820,6 +16090,36 @@
       "createdAt": "2026-12-02T23:11:55Z"
     },
     {
+      "repo": "gonka-ai/gonka",
+      "number": 2361,
+      "title": "fix(gateway): export one clock-divergence series per host, or none",
+      "url": "https://github.com/gonka-ai/gonka/pull/2361",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:11:53Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2360,
+      "title": "fix(gateway): pay the owed-vote book at the end of a chained refusal",
+      "url": "https://github.com/gonka-ai/gonka/pull/2360",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:11:46Z"
+    },
+    {
+      "repo": "nih-at/libzip",
+      "number": 677,
+      "title": "Fix race conditions when cloning the archive on macOS",
+      "url": "https://github.com/nih-at/libzip/pull/677",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-02T23:10:44Z"
+    },
+    {
       "repo": "zerocracy/pages-action",
       "number": 1572,
       "title": "Changing the Actions summary writer leaves the local Docker image marked up to date",
@@ -17828,16 +16128,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-02T22:12:46Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 26,
-      "title": "Liquicheck skips migration files when its directory is an absolute path",
-      "url": "https://github.com/zerocracy/pgtk/issues/26",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-12-02T22:12:41Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -17858,6 +16148,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-02T21:20:56Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1569,
+      "title": "#1568: Scope GitHub repository lookups and links to their source",
+      "url": "https://github.com/zerocracy/pages-action/pull/1569",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T17:59:09Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -17900,6 +16200,26 @@
       "createdAt": "2026-12-01T17:58:31Z"
     },
     {
+      "repo": "zerocracy/fbe",
+      "number": 2114,
+      "title": "#1760: Cover contribution size boundaries and published reward wording",
+      "url": "https://github.com/zerocracy/fbe/pull/2114",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T14:19:54Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1566,
+      "title": "#1565: Show the observation date of each weekly chart point",
+      "url": "https://github.com/zerocracy/pages-action/pull/1566",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:30:20Z"
+    },
+    {
       "repo": "zerocracy/pages-action",
       "number": 1565,
       "title": "Hovering an earlier weekly metric shows the date of a different observation",
@@ -17928,6 +16248,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:27:56Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 652,
+      "title": "#651: Count stdout lines without splitting the response",
+      "url": "https://github.com/zerocracy/baza.rb/pull/652",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:27:52Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -17981,6 +16311,16 @@
     },
     {
       "repo": "zerocracy/pages-action",
+      "number": 1560,
+      "title": "#1559: Keep rendering bylaws when an award formula has incomplete syntax",
+      "url": "https://github.com/zerocracy/pages-action/pull/1560",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:27:09Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
       "number": 1559,
       "title": "An incomplete award formula stops Vitals from publishing the other bylaws",
       "url": "https://github.com/zerocracy/pages-action/issues/1559",
@@ -17988,6 +16328,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:59Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2100,
+      "title": "#2099: Resolve symbol property names in export sorters",
+      "url": "https://github.com/yegor256/factbase/pull/2100",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:52Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -18001,6 +16351,16 @@
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2098,
+      "title": "#2097: Preserve small contributions when summing floating point values",
+      "url": "https://github.com/yegor256/factbase/pull/2098",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:39Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2097,
       "title": "sum loses a representable residual when large positive and negative amounts cancel",
       "url": "https://github.com/yegor256/factbase/issues/2097",
@@ -18008,6 +16368,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:31Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2096,
+      "title": "#2095: Render repeated timestamps without YAML aliases",
+      "url": "https://github.com/yegor256/factbase/pull/2096",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:27Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -18021,6 +16391,16 @@
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2094,
+      "title": "#2093: Preserve valid UTF-8 bytes when encoding facts as JSON",
+      "url": "https://github.com/yegor256/factbase/pull/2094",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:15Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2093,
       "title": "ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text",
       "url": "https://github.com/yegor256/factbase/issues/2093",
@@ -18031,6 +16411,16 @@
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2092,
+      "title": "#2091: Evaluate scalar literals in size and type queries",
+      "url": "https://github.com/yegor256/factbase/pull/2092",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:04Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2091,
       "title": "size and type reject literal values that work when supplied through parameters",
       "url": "https://github.com/yegor256/factbase/issues/2091",
@@ -18038,6 +16428,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:25:57Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2090,
+      "title": "#2089: Print an empty YAML mapping for an empty fact",
+      "url": "https://github.com/yegor256/factbase/pull/2090",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:25:53Z"
     },
     {
       "repo": "yegor256/factbase",
@@ -18261,6 +16661,16 @@
     },
     {
       "repo": "zerocracy/fbe",
+      "number": 2111,
+      "title": "#2110: Preserve a cache entry refreshed after a corrupt read",
+      "url": "https://github.com/zerocracy/fbe/pull/2111",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:20:35Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
       "number": 2110,
       "title": "A failed read of a corrupt cache entry deletes a newer replacement",
       "url": "https://github.com/zerocracy/fbe/issues/2110",
@@ -18268,6 +16678,16 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:20:27Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2109,
+      "title": "#2108: Give simulated repository events distinct IDs across repositories",
+      "url": "https://github.com/zerocracy/fbe/pull/2109",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:20:22Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -18281,6 +16701,16 @@
     },
     {
       "repo": "zerocracy/baza.rb",
+      "number": 650,
+      "title": "#649: Append streamed download chunks in place",
+      "url": "https://github.com/zerocracy/baza.rb/pull/650",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:20:09Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
       "number": 649,
       "title": "Downloading large HTTP responses repeatedly copies the entire prefix",
       "url": "https://github.com/zerocracy/baza.rb/issues/649",
@@ -18288,6 +16718,36 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:20:00Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2088,
+      "title": "#1494: Count plain tallied imports without decoding the batch twice",
+      "url": "https://github.com/yegor256/factbase/pull/2088",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:07:52Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2087,
+      "title": "#1231: Move sorting, timing, diagnostics and fuzz generation to instance methods",
+      "url": "https://github.com/yegor256/factbase/pull/2087",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:04:30Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2086,
+      "title": "#1220: Defer copying indexed selections until their first write",
+      "url": "https://github.com/yegor256/factbase/pull/2086",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:04:20Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -18300,6 +16760,106 @@
       "createdAt": "2026-12-01T04:01:19Z"
     },
     {
+      "repo": "yegor256/factbase",
+      "number": 2085,
+      "title": "#1410: Invalidate scoped indexes when a fact is replaced at the same position",
+      "url": "https://github.com/yegor256/factbase/pull/2085",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:01:09Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2084,
+      "title": "#1323: Migrate the coverage configuration without changing measured files",
+      "url": "https://github.com/yegor256/factbase/pull/2084",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:56:33Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2083,
+      "title": "#1063: Reject an hour that silently advances a time literal to the next day",
+      "url": "https://github.com/yegor256/factbase/pull/2083",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:54:45Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2082,
+      "title": "#1223: Share suffixes when tracking unique fact combinations",
+      "url": "https://github.com/yegor256/factbase/pull/2082",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:54:36Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2081,
+      "title": "#1135: Avoid scanning the prediction for every fact during deletion",
+      "url": "https://github.com/yegor256/factbase/pull/2081",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:54:28Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2080,
+      "title": "#1222: Reuse comparability and merge new values into warm range indexes",
+      "url": "https://github.com/yegor256/factbase/pull/2080",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:53Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2079,
+      "title": "#1306: Log the number of facts added by successful imports",
+      "url": "https://github.com/yegor256/factbase/pull/2079",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:46Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2078,
+      "title": "#1392: Delegate plain array imports without decoding the same stream twice",
+      "url": "https://github.com/yegor256/factbase/pull/2078",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:32Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2077,
+      "title": "#1140: Document inclusive comparisons, time conversion and diagnostics",
+      "url": "https://github.com/yegor256/factbase/pull/2077",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:25Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2076,
+      "title": "#1153: Verify an exhausted iteration budget before the next fetch",
+      "url": "https://github.com/yegor256/factbase/pull/2076",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:16Z"
+    },
+    {
       "repo": "zerocracy/judges-action",
       "number": 3253,
       "title": "#760: Exercise issue details and label events with FakeGithub",
@@ -18310,6 +16870,86 @@
       "createdAt": "2026-12-01T03:51:22Z"
     },
     {
+      "repo": "zerocracy/fbe",
+      "number": 2107,
+      "title": "#1760: Cover contribution size boundaries and published reward wording",
+      "url": "https://github.com/zerocracy/fbe/pull/2107",
+      "state": "closed",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:48:50Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2075,
+      "title": "#1343: Cover a warm index after a property-only transaction",
+      "url": "https://github.com/yegor256/factbase/pull/2075",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:55Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2074,
+      "title": "#1357: Protect head deletion when two facts have equal contents",
+      "url": "https://github.com/yegor256/factbase/pull/2074",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:47Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2073,
+      "title": "#1150: Check commit-time validation of identified facts",
+      "url": "https://github.com/yegor256/factbase/pull/2073",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:39Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2072,
+      "title": "#1344: Verify that indexed conjunctions yield a repeated property value once",
+      "url": "https://github.com/yegor256/factbase/pull/2072",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:08Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2071,
+      "title": "#1397: Cover positional queries after updating existing facts in a transaction",
+      "url": "https://github.com/yegor256/factbase/pull/2071",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:46:58Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2070,
+      "title": "#1299: Exercise rollback after an insertion in a logged transaction",
+      "url": "https://github.com/yegor256/factbase/pull/2070",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:46:51Z"
+    },
+    {
+      "repo": "tenstorrent/tt-metal",
+      "number": 67645,
+      "title": "[Bug fix] conv2d: don't auto-fold kernel == stride convs with padding_mode=Replicate and padding",
+      "url": "https://github.com/tenstorrent/tt-metal/pull/67645",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-28T10:59:35Z"
+    },
+    {
       "repo": "Chain-Love/chain-love",
       "number": 5934,
       "title": "Add the outreach registry rows for collabnix/awesome-mcp-lists and sylviangth/awesome-remote-mcp-servers",
@@ -18318,6 +16958,46 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-27T17:34:23Z"
+    },
+    {
+      "repo": "sylviangth/awesome-remote-mcp-servers",
+      "number": 468,
+      "title": "Add Chain.Love MCP to Finance & Crypto",
+      "url": "https://github.com/sylviangth/awesome-remote-mcp-servers/pull/468",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-27T17:32:08Z"
+    },
+    {
+      "repo": "collabnix/awesome-mcp-lists",
+      "number": 484,
+      "title": "Add Chain.Love MCP to Integrations & APIs",
+      "url": "https://github.com/collabnix/awesome-mcp-lists/pull/484",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-27T17:31:03Z"
+    },
+    {
+      "repo": "gonka-ai/gonka",
+      "number": 2342,
+      "title": "fix(rehearsal): resolve the previous release images from the v0.2.16 join compose",
+      "url": "https://github.com/gonka-ai/gonka/pull/2342",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T19:42:50Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2085,
+      "title": "#2078 Honor quoted Cache-Control age arguments",
+      "url": "https://github.com/zerocracy/fbe/pull/2085",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:42:47Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -18338,6 +17018,46 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:37:14Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2084,
+      "title": "#2075 Filter and paginate simulated repository workflow runs",
+      "url": "https://github.com/zerocracy/fbe/pull/2084",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:37:04Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2083,
+      "title": "#2080 Log decoded JSON forbidden responses at the warning level",
+      "url": "https://github.com/zerocracy/fbe/pull/2083",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:36:53Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2082,
+      "title": "#2077 Apply the review cutoff to simulated pull request discovery",
+      "url": "https://github.com/zerocracy/fbe/pull/2082",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:36:39Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2081,
+      "title": "#2076 Scope the resolved conversation fixture to its owning pull request",
+      "url": "https://github.com/zerocracy/fbe/pull/2081",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:36:28Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -18400,16 +17120,6 @@
       "createdAt": "2026-11-26T16:30:01Z"
     },
     {
-      "repo": "zerocracy/pgtk",
-      "number": 14,
-      "title": "#13 Validate the selected local backend before preparing PostgreSQL",
-      "url": "https://github.com/zerocracy/pgtk/pull/14",
-      "state": "closed",
-      "merged": true,
-      "isPullRequest": true,
-      "createdAt": "2026-11-26T16:29:52Z"
-    },
-    {
       "repo": "zerocracy/fbe",
       "number": 2080,
       "title": "Decoded JSON 403 responses are reported as errors instead of warnings",
@@ -18430,6 +17140,26 @@
       "createdAt": "2026-11-26T16:29:42Z"
     },
     {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 199,
+      "title": "#196 Preserve the exact product name when building MCP text",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/199",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:29:39Z"
+    },
+    {
+      "repo": "zerocracy/zerocracy-mcp-server",
+      "number": 198,
+      "title": "#197 Document a working Node version for the development checks",
+      "url": "https://github.com/zerocracy/zerocracy-mcp-server/pull/198",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:29:27Z"
+    },
+    {
       "repo": "zerocracy/pages-action",
       "number": 1535,
       "title": "The Docker recipe builds the image twice just to record the image ID",
@@ -18438,6 +17168,26 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:29:26Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2079,
+      "title": "#2073 Filter simulated milestones by the requested state",
+      "url": "https://github.com/zerocracy/fbe/pull/2079",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:29:17Z"
+    },
+    {
+      "repo": "zerocracy/baza.rb",
+      "number": 642,
+      "title": "#639 Honor longer Retry-After cooldowns for transient responses",
+      "url": "https://github.com/zerocracy/baza.rb/pull/642",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:29:09Z"
     },
     {
       "repo": "zerocracy/pages-action",
@@ -18478,6 +17228,26 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-26T16:28:36Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1531,
+      "title": "#1522 Keep equal instants in one weekly chart bucket",
+      "url": "https://github.com/zerocracy/pages-action/pull/1531",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:28:20Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3246,
+      "title": "Limit README version updates to the exact action reference",
+      "url": "https://github.com/zerocracy/judges-action/pull/3246",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:28:02Z"
     },
     {
       "repo": "zerocracy/fbe",
@@ -18600,6 +17370,16 @@
       "createdAt": "2026-11-26T16:20:12Z"
     },
     {
+      "repo": "zerocracy/fbe",
+      "number": 2074,
+      "title": "#1835 Exercise the request counter and cached response headers",
+      "url": "https://github.com/zerocracy/fbe/pull/2074",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:20:05Z"
+    },
+    {
       "repo": "zerocracy/sales-deck",
       "number": 54,
       "title": "#52 Rebuild both decks when the latexmk configuration changes",
@@ -18630,6 +17410,16 @@
       "createdAt": "2026-11-26T16:19:43Z"
     },
     {
+      "repo": "zerocracy/baza.rb",
+      "number": 641,
+      "title": "#638 Allow recovery at the terminating upload chunk",
+      "url": "https://github.com/zerocracy/baza.rb/pull/641",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:19:38Z"
+    },
+    {
       "repo": "zerocracy/fbe",
       "number": 2073,
       "title": "The simulated closed-milestone listing returns open milestones",
@@ -18640,6 +17430,16 @@
       "createdAt": "2026-11-26T16:19:34Z"
     },
     {
+      "repo": "zerocracy/baza.rb",
+      "number": 640,
+      "title": "#637 Request identity encoding for downloads when compression is disabled",
+      "url": "https://github.com/zerocracy/baza.rb/pull/640",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:19:27Z"
+    },
+    {
       "repo": "zerocracy/pages-action",
       "number": 1528,
       "title": "make verify succeeds when the Docker run omits its documented SVG badge",
@@ -18648,6 +17448,26 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-11-26T16:19:22Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2072,
+      "title": "#1844 Cover SQLite cache version and recovery boundaries",
+      "url": "https://github.com/zerocracy/fbe/pull/2072",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:19:12Z"
+    },
+    {
+      "repo": "zerocracy/fbe",
+      "number": 2071,
+      "title": "#1763 Cover the cap and deductions in bug-fix bills",
+      "url": "https://github.com/zerocracy/fbe/pull/2071",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:19:03Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -18670,6 +17490,16 @@
       "createdAt": "2026-11-26T16:18:28Z"
     },
     {
+      "repo": "zerocracy/fbe",
+      "number": 2070,
+      "title": "#1730 Cover the empty repository option and wildcard boundaries",
+      "url": "https://github.com/zerocracy/fbe/pull/2070",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:18:19Z"
+    },
+    {
       "repo": "zerocracy/sales-deck",
       "number": 53,
       "title": "An empty successful asset download replaces the cached logo or palette",
@@ -18680,6 +17510,16 @@
       "createdAt": "2026-11-26T16:18:14Z"
     },
     {
+      "repo": "zerocracy/fbe",
+      "number": 2069,
+      "title": "#1729 Exercise iteration stops and duplicate progress markers across passes",
+      "url": "https://github.com/zerocracy/fbe/pull/2069",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-11-26T16:18:10Z"
+    },
+    {
       "repo": "zerocracy/pages-action",
       "number": 1527,
       "title": "Handle overflow when computing earned-value ratios",
@@ -18687,16 +17527,6 @@
       "state": "closed",
       "merged": true,
       "isPullRequest": true,
-      "createdAt": "2026-11-26T16:17:42Z"
-    },
-    {
-      "repo": "zerocracy/pgtk",
-      "number": 13,
-      "title": "Disabling Docker passes preflight when only Docker is available",
-      "url": "https://github.com/zerocracy/pgtk/issues/13",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": false,
       "createdAt": "2026-11-26T16:17:42Z"
     },
     {
