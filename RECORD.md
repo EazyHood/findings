@@ -8,6 +8,9 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3671](https://github.com/zerocracy/judges-action/pull/3671) | #3670 Exercise the 60-run cutoff while filling the default branch sample | open |
+| [#3670](https://github.com/zerocracy/judges-action/issues/3670) | The default branch tests miss an off-by-one in the supplementary run limit | open |
+| [#3669](https://github.com/zerocracy/judges-action/pull/3669) | #3166 Run the remaining quality-of-service conversation test against FakeGithub | open |
 | [#3668](https://github.com/zerocracy/judges-action/pull/3668) | #3667 Reject directories at either output path before pulling | open |
 | [#3667](https://github.com/zerocracy/judges-action/issues/3667) | The action calls pull when the factbase or SQLite output is a directory | open |
 | [#3666](https://github.com/zerocracy/judges-action/pull/3666) | #3665 Check mapped values before appending metrics to the destination fact | open |
@@ -429,6 +432,10 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1966](https://github.com/zerocracy/pages-action/pull/1966) | #1965 Check the stale report warning across two timer ticks | open |
+| [#1965](https://github.com/zerocracy/pages-action/issues/1965) | An open report can stop warning about its age without failing the tests | open |
+| [#1964](https://github.com/zerocracy/pages-action/pull/1964) | #1963 Allow five more minutes for the full Make job | open |
+| [#1963](https://github.com/zerocracy/pages-action/issues/1963) | The Make job can time out even after the final make step passes | open |
 | [#1961](https://github.com/zerocracy/pages-action/pull/1961) | #1960 Keep the calendar date when a repository update has no time of day | open |
 | [#1960](https://github.com/zerocracy/pages-action/issues/1960) | A repository update known only by day is shown as an exact number of hours ago | open |
 | [#1959](https://github.com/zerocracy/pages-action/pull/1959) | #1958 Detach the Qo line selector and checkbox when a chart is destroyed | open |
@@ -1089,12 +1096,7 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 | [#2077](https://github.com/zerocracy/fbe/issues/2077) | Fake review discovery includes pull requests last reviewed before the cutoff | open |
 | [#2076](https://github.com/zerocracy/fbe/issues/2076) | The fake assigns the same resolved thread to unrelated pull requests | open |
 | [#2075](https://github.com/zerocracy/fbe/issues/2075) | The simulated workflow listing counts runs outside the requested creation window | open |
-| [#2074](https://github.com/zerocracy/fbe/pull/2074) | #1835 Exercise the request counter and cached response headers | open |
 | [#2073](https://github.com/zerocracy/fbe/issues/2073) | The simulated closed-milestone listing returns open milestones | open |
-| [#2072](https://github.com/zerocracy/fbe/pull/2072) | #1844 Cover SQLite cache version and recovery boundaries | open |
-| [#2071](https://github.com/zerocracy/fbe/pull/2071) | #1763 Cover the cap and deductions in bug-fix bills | open |
-| [#2070](https://github.com/zerocracy/fbe/pull/2070) | #1730 Cover the empty repository option and wildcard boundaries | open |
-| [#2069](https://github.com/zerocracy/fbe/pull/2069) | #1729 Exercise iteration stops and duplicate progress markers across passes | open |
 | [#2013](https://github.com/zerocracy/fbe/pull/2013) | #1556: Retry transient GraphQL query failures without replaying mutations | **merged** |
 | [#2012](https://github.com/zerocracy/fbe/pull/2012) | #1380: expose review authors and states | **merged** |
 | [#2009](https://github.com/zerocracy/fbe/pull/2009) | #1912: validate the project name before entering a valve | **merged** |
@@ -1103,6 +1105,8 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2295](https://github.com/yegor256/factbase/pull/2295) | #2294 Compare text consistently in min and max without rewriting imported values | open |
+| [#2294](https://github.com/yegor256/factbase/issues/2294) | Importing the same city names as UTF-16LE swaps min and max | open |
 | [#2293](https://github.com/yegor256/factbase/pull/2293) | #2292 Keep retained property handles with their own array on deletion or replacement | open |
 | [#2292](https://github.com/yegor256/factbase/issues/2292) | An old property handle writes into a replacement array inside a transaction | open |
 | [#2291](https://github.com/yegor256/factbase/pull/2291) | #2290 Check surviving facts before committing a direct Rules deletion | open |
@@ -1402,7 +1406,7 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 | [#712](https://github.com/zerocracy/baza.rb/issues/712) | The released consumer Pact rejects valid mixed-case GitHub logins | open |
 | [#711](https://github.com/zerocracy/baza.rb/pull/711) | Verify the actual cached value in the valve provider contract | open |
 | [#710](https://github.com/zerocracy/baza.rb/pull/710) | Show how to read the latest job result with the Ruby client | open |
-| [#709](https://github.com/zerocracy/baza.rb/pull/709) | Report source bytes and accepted requests after upload recovery | open |
+| [#709](https://github.com/zerocracy/baza.rb/pull/709) | Report source bytes and accepted requests after upload recovery | closed unmerged |
 | [#708](https://github.com/zerocracy/baza.rb/pull/708) | Preserve decompressed job payload bytes under Ruby transcoding | open |
 | [#707](https://github.com/zerocracy/baza.rb/pull/707) | Decode textual job output and verification reports | open |
 | [#706](https://github.com/zerocracy/baza.rb/pull/706) | #705 Read HTTP balances as finite decimal numbers | open |
@@ -1440,8 +1444,6 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 | [#650](https://github.com/zerocracy/baza.rb/pull/650) | #649: Append streamed download chunks in place | open |
 | [#649](https://github.com/zerocracy/baza.rb/issues/649) | Downloading large HTTP responses repeatedly copies the entire prefix | open |
 | [#642](https://github.com/zerocracy/baza.rb/pull/642) | #639 Honor longer Retry-After cooldowns for transient responses | open |
-| [#641](https://github.com/zerocracy/baza.rb/pull/641) | #638 Allow recovery at the terminating upload chunk | open |
-| [#640](https://github.com/zerocracy/baza.rb/pull/640) | #637 Request identity encoding for downloads when compression is disabled | open |
 | [#639](https://github.com/zerocracy/baza.rb/issues/639) | HTTP retries ignore the server's Retry-After cooldown | open |
 | [#638](https://github.com/zerocracy/baza.rb/issues/638) | Chunk recovery rejects the valid terminator after the server has accepted the last data chunk | open |
 | [#637](https://github.com/zerocracy/baza.rb/issues/637) | Downloads still advertise gzip when the client is configured with compress: false | open |
@@ -1458,14 +1460,14 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#7856](https://github.com/Chain-Love/chain-love/pull/7856) | data(storages): add Tarlo Starter and Pro IPFS pinning plans | open |
-| [#7855](https://github.com/Chain-Love/chain-love/pull/7855) | data(avalanche): list AvalancheGo stores for EVM state, transfers, UTXOs and accepted containers | open |
-| [#7854](https://github.com/Chain-Love/chain-love/pull/7854) | data(filecoin): document where Forest, Boost, F3 and Lotus store node data | open |
-| [#7724](https://github.com/Chain-Love/chain-love/pull/7724) | Record the public-apis-cn outreach as rejected | open |
-| [#7723](https://github.com/Chain-Love/chain-love/pull/7723) | Record the awesome-LLM-resources outreach as rejected | open |
-| [#7722](https://github.com/Chain-Love/chain-love/pull/7722) | Record the electrs outreach as rejected | open |
+| [#7856](https://github.com/Chain-Love/chain-love/pull/7856) | data(storages): add Tarlo Starter and Pro IPFS pinning plans | **merged** |
+| [#7855](https://github.com/Chain-Love/chain-love/pull/7855) | data(avalanche): list AvalancheGo stores for EVM state, transfers, UTXOs and accepted containers | **merged** |
+| [#7854](https://github.com/Chain-Love/chain-love/pull/7854) | data(filecoin): document where Forest, Boost, F3 and Lotus store node data | **merged** |
+| [#7724](https://github.com/Chain-Love/chain-love/pull/7724) | Record the public-apis-cn outreach as rejected | **merged** |
+| [#7723](https://github.com/Chain-Love/chain-love/pull/7723) | Record the awesome-LLM-resources outreach as rejected | **merged** |
+| [#7722](https://github.com/Chain-Love/chain-love/pull/7722) | Record the electrs outreach as rejected | **merged** |
 | [#7721](https://github.com/Chain-Love/chain-love/pull/7721) | Track the MCP Go client documentation issue in the outreach registry | open |
-| [#7720](https://github.com/Chain-Love/chain-love/pull/7720) | Record Sui faucet guidance in the outreach registry | open |
+| [#7720](https://github.com/Chain-Love/chain-love/pull/7720) | Record Sui faucet guidance in the outreach registry | **merged** |
 | [#7719](https://github.com/Chain-Love/chain-love/pull/7719) | Remove the outdated row number from the Collabnix outreach note | open |
 | [#6863](https://github.com/Chain-Love/chain-love/pull/6863) | fix(ci): keep link reports when LinkedIn returns HTTP 999 | open |
 | [#6666](https://github.com/Chain-Love/chain-love/pull/6666) | data(reya): document Stork price feeds through Reya oracle adapters | open |
@@ -1488,6 +1490,7 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 | [#5116](https://github.com/Chain-Love/chain-love/pull/5116) | docs: add a before-you-submit checklist to AGENTS.md and CONTRIBUTING.md | **merged** |
 | [#5068](https://github.com/Chain-Love/chain-love/pull/5068) | Mark the Optimism outreach PR as rejected in the registry | **merged** |
 | [#4948](https://github.com/Chain-Love/chain-love/pull/4948) | Add the registry row for the Rootstock outreach PR | **merged** |
+| [#4764](https://github.com/Chain-Love/chain-love/pull/4764) | data(ramps): add Bitnovo Ramp on Avalanche | **merged** |
 | [#4750](https://github.com/Chain-Love/chain-love/pull/4750) | data(optimism): correct availableApis and inherited values on the GetBlock and NOWNodes rows | **merged** |
 | [#4633](https://github.com/Chain-Love/chain-love/pull/4633) | data(rootstock): correct availableApis on the GetBlock and NOWNodes free plans | **merged** |
 | [#4487](https://github.com/Chain-Love/chain-love/pull/4487) | Mark the toolsdk-ai outreach PR as merged in the registry | **merged** |
@@ -1829,6 +1832,10 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#78](https://github.com/zerocracy/words/pull/78) | #77 Distinguish direct contributions from applications to join a team | open |
+| [#77](https://github.com/zerocracy/words/issues/77) | How to Earn skips the selection step for products that take applications | open |
+| [#76](https://github.com/zerocracy/words/pull/76) | #75 Show how a delay and the minimum affect a bug resolution award | open |
+| [#75](https://github.com/zerocracy/words/issues/75) | The L.A.P. guide doesn’t show when a larger delay penalty leaves the award unchanged | open |
 | [#74](https://github.com/zerocracy/words/pull/74) | #73 Explain the award and running score in a GitHub notification | open |
 | [#73](https://github.com/zerocracy/words/issues/73) | The earning guide does not explain the two scores in a GitHub award comment | open |
 | [#72](https://github.com/zerocracy/words/pull/72) | #71 Run the Markdown check on the published guides | open |
@@ -1869,6 +1876,8 @@ Generated automatically on 2026-12-29. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#125](https://github.com/zerocracy/brand-book/pull/125) | #124 Keep each brand asset refresh in one shell on GNU Make 3.81 | open |
+| [#124](https://github.com/zerocracy/brand-book/issues/124) | Refreshing the logo and palette fails on GNU Make 3.81 even with the font installed | open |
 | [#123](https://github.com/zerocracy/brand-book/pull/123) | #122 Prevent HTML error pages from replacing the brand book logo | open |
 | [#122](https://github.com/zerocracy/brand-book/issues/122) | A successful HTML response replaces the cached brand logo | open |
 | [#120](https://github.com/zerocracy/brand-book/pull/120) | #119 Check the font signature before caching the Molot download | open |
