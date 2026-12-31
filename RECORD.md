@@ -474,6 +474,12 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1999](https://github.com/zerocracy/pages-action/pull/1999) | #1998: Check a date-only correction to the latest assessment across three report runs | open |
+| [#1998](https://github.com/zerocracy/pages-action/issues/1998) | The latest-assessment tests miss a corrected date when the report text and count stay the same | open |
+| [#1997](https://github.com/zerocracy/pages-action/pull/1997) | #1996: Test independent composite baselines for service and delivery | open |
+| [#1996](https://github.com/zerocracy/pages-action/issues/1996) | The normalization tests pass when service and delivery composites share a baseline | open |
+| [#1995](https://github.com/zerocracy/pages-action/pull/1995) | #1994: Keep recorded logins intact when testing new awards and reconciliations | open |
+| [#1994](https://github.com/zerocracy/pages-action/issues/1994) | The copy-who-names tests miss a second login appended to an already credited recipient | open |
 | [#1992](https://github.com/zerocracy/pages-action/pull/1992) | #1991: Route each Vitals checkbox to its own chart in the renderer test | open |
 | [#1991](https://github.com/zerocracy/pages-action/issues/1991) | The renderer tests let three Vitals charts share the first line selector | open |
 | [#1990](https://github.com/zerocracy/pages-action/pull/1990) | #1989: Check report ages on both sides of a leap day anniversary | open |
@@ -892,6 +898,286 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#1462](https://github.com/zerocracy/pages-action/pull/1462) | #1433: invalidate the Docker image when a source is deleted | **merged** |
 | [#1361](https://github.com/zerocracy/pages-action/pull/1361) | #1356: round decimal halves away from zero | **merged** |
 
+## yegor256/factbase
+
+| | Title | State |
+| --- | --- | --- |
+| [#2362](https://github.com/yegor256/factbase/pull/2362) | #2361: Distinguish index work from result ordering in the Rake checks | open |
+| [#2361](https://github.com/yegor256/factbase/issues/2361) | Rake counts result ordering as a range index rebuild, then flags the syntax test header | open |
+| [#2356](https://github.com/yegor256/factbase/pull/2356) | #2355: Check where empty stops evaluating its inner predicate | open |
+| [#2355](https://github.com/yegor256/factbase/issues/2355) | The empty tests still pass when a subquery scans every row after its first match | open |
+| [#2354](https://github.com/yegor256/factbase/pull/2354) | #2353: Filter on the last value of an alias and reuse a parameterized projection | open |
+| [#2353](https://github.com/yegor256/factbase/issues/2353) | An alias can lose later values without failing the as tests | open |
+| [#2352](https://github.com/yegor256/factbase/pull/2352) | #2351: Check both output columns of a join across several matching rows | open |
+| [#2351](https://github.com/yegor256/factbase/issues/2351) | The join tests miss a lost second mapping in the README example | open |
+| [#2350](https://github.com/yegor256/factbase/pull/2350) | #2349: Exercise negated field comparisons when the index cannot predict equality | open |
+| [#2349](https://github.com/yegor256/factbase/issues/2349) | The index tests let an unavailable prediction erase every match of a negated comparison | open |
+| [#2348](https://github.com/yegor256/factbase/pull/2348) | #2347: Keep matching scores when only part of a range parameter is comparable | open |
+| [#2347](https://github.com/yegor256/factbase/issues/2347) | The range tests let an index drop matches when mixed limits have no common ordering | open |
+| [#2346](https://github.com/yegor256/factbase/pull/2346) | #2345: Use the same input batch before and after import callbacks | open |
+| [#2345](https://github.com/yegor256/factbase/issues/2345) | Refilling a buffer in an import callback changes which batch reaches the factbase | open |
+| [#2344](https://github.com/yegor256/factbase/pull/2344) | #2343: Check order and multiplicity of typed values in XML | open |
+| [#2343](https://github.com/yegor256/factbase/issues/2343) | XML tests allow reversing a property or dropping repeated values | open |
+| [#2342](https://github.com/yegor256/factbase/pull/2342) | #2341: Keep chained and deferred delete_if calls on the tape | open |
+| [#2341](https://github.com/yegor256/factbase/issues/2341) | Chaining delete_if on a tape silently drops the second deletion from its log | open |
+| [#2340](https://github.com/yegor256/factbase/pull/2340) | #2339: Validate the slow operation threshold before the first write | open |
+| [#2339](https://github.com/yegor256/factbase/issues/2339) | A bad time_tolerate can make a failed Logged insert leave a new row | open |
+| [#2338](https://github.com/yegor256/factbase/pull/2338) | #2337: Test range and lazy results from a custom query term | open |
+| [#2337](https://github.com/yegor256/factbase/issues/2337) | No query test notices when an enumerable returned by defn loses its later values | open |
+| [#2336](https://github.com/yegor256/factbase/pull/2336) | #2335: Check that Tallied can call append before allowing changes | open |
+| [#2335](https://github.com/yegor256/factbase/issues/2335) | Tallied can delete a row before reporting a missing churn recorder | open |
+| [#2334](https://github.com/yegor256/factbase/pull/2334) | #2333: Check missing Rules dependencies and the validator used on writes | open |
+| [#2333](https://github.com/yegor256/factbase/issues/2333) | Removing all three nil checks from Rules leaves the suite green | open |
+| [#2332](https://github.com/yegor256/factbase/pull/2332) | #2331: Keep map insertions on the tape when chaining appends | open |
+| [#2331](https://github.com/yegor256/factbase/issues/2331) | Chaining two map insertions puts the second map into the list of inserted IDs | open |
+| [#2330](https://github.com/yegor256/factbase/pull/2330) | #2329: Verify numeric zero through selection, deletion and computed expressions | open |
+| [#2329](https://github.com/yegor256/factbase/issues/2329) | The zero tests allow a string containing 0 to select a row for deletion | open |
+| [#2328](https://github.com/yegor256/factbase/pull/2328) | #2327: Check the stored and exported values of a mixed JSON history | open |
+| [#2327](https://github.com/yegor256/factbase/issues/2327) | The JSON tests pass when exporting a list permanently replaces its timestamps with strings | open |
+| [#2326](https://github.com/yegor256/factbase/pull/2326) | #2325: Exercise multivalued sorters with prefixes, ties and mixed components | open |
+| [#2325](https://github.com/yegor256/factbase/issues/2325) | Flatten tests miss later components of a multivalued sorter | open |
+| [#2324](https://github.com/yegor256/factbase/pull/2324) | #2323: Name the query receiver when a logged deletion returns an invalid count | open |
+| [#2323](https://github.com/yegor256/factbase/issues/2323) | Logged names the wrong class when delete! returns an invalid count | open |
+| [#2322](https://github.com/yegor256/factbase/pull/2322) | #2321: Check the accepted and rejected arguments of CachedFactbase | open |
+| [#2321](https://github.com/yegor256/factbase/issues/2321) | CachedFactbase tests let either constructor check disappear | open |
+| [#2320](https://github.com/yegor256/factbase/pull/2320) | #2319: Compute all three churn totals before updating the counters | open |
+| [#2319](https://github.com/yegor256/factbase/issues/2319) | Churn counts part of a rejected append again on retry | open |
+| [#2318](https://github.com/yegor256/factbase/pull/2318) | #2317: Check deferred reads and chained writes through TapedArray#each | open |
+| [#2317](https://github.com/yegor256/factbase/issues/2317) | TapedArray tests miss two ways to bypass change tracking through each | open |
+| [#2316](https://github.com/yegor256/factbase/pull/2316) | #2315: Read transaction property lists when rendering a single fact as YAML | open |
+| [#2315](https://github.com/yegor256/factbase/issues/2315) | Single-fact YAML loses the values of a fact built from a transaction map | open |
+| [#2314](https://github.com/yegor256/factbase/pull/2314) | #2313: Separate the array returned by a synchronized import from live storage | open |
+| [#2313](https://github.com/yegor256/factbase/issues/2313) | Clearing the return value of SyncFactbase#import removes the stored facts | open |
+| [#2312](https://github.com/yegor256/factbase/pull/2312) | #2311: Check transaction map reads when iteration is deferred | open |
+| [#2311](https://github.com/yegor256/factbase/issues/2311) | The transaction map tests miss a write through a deferred read | open |
+| [#2310](https://github.com/yegor256/factbase/pull/2310) | #2309: Materialize transaction property lists on direct assignment and store | open |
+| [#2309](https://github.com/yegor256/factbase/issues/2309) | Assigning one property list to another in a transaction stores the transaction wrapper | open |
+| [#2308](https://github.com/yegor256/factbase/pull/2308) | #2307: Detach duplicated transaction rows and property lists from the journal | open |
+| [#2307](https://github.com/yegor256/factbase/issues/2307) | Editing a duplicate of a transaction row or its property can change the original | open |
+| [#2306](https://github.com/yegor256/factbase/pull/2306) | #2305: Read the installed rows when a deferred transaction query runs after exit | open |
+| [#2305](https://github.com/yegor256/factbase/issues/2305) | A deferred query counts the same insertion twice after a transaction commits | open |
+| [#2304](https://github.com/yegor256/factbase/pull/2304) | #2303: Fall back to range evaluation for unsupported bound lists | open |
+| [#2303](https://github.com/yegor256/factbase/issues/2303) | An indexed range with no hits can hide an unsupported parameter value | open |
+| [#2302](https://github.com/yegor256/factbase/pull/2302) | #2301: Include the query owner in shared row and scalar cache keys | open |
+| [#2301](https://github.com/yegor256/factbase/issues/2301) | A shared hash can return rows from a different CachedFactbase | open |
+| [#2300](https://github.com/yegor256/factbase/pull/2300) | #2299: Keep the transaction property handle when chaining an append | open |
+| [#2299](https://github.com/yegor256/factbase/issues/2299) | Retaining the result of a property append can lose the next write after rollback | open |
+| [#2298](https://github.com/yegor256/factbase/pull/2298) | #2297: Return a copy of the logged query text | open |
+| [#2297](https://github.com/yegor256/factbase/issues/2297) | Editing a Logged query label can make the next cached query return the wrong row | open |
+| [#2295](https://github.com/yegor256/factbase/pull/2295) | #2294 Compare text consistently in min and max without rewriting imported values | open |
+| [#2294](https://github.com/yegor256/factbase/issues/2294) | Importing the same city names as UTF-16LE swaps min and max | open |
+| [#2293](https://github.com/yegor256/factbase/pull/2293) | #2292 Keep retained property handles with their own array on deletion or replacement | open |
+| [#2292](https://github.com/yegor256/factbase/issues/2292) | An old property handle writes into a replacement array inside a transaction | open |
+| [#2291](https://github.com/yegor256/factbase/pull/2291) | #2290 Check surviving facts before committing a direct Rules deletion | open |
+| [#2290](https://github.com/yegor256/factbase/issues/2290) | Direct deletes through Rules can leave a child without its parent | open |
+| [#2289](https://github.com/yegor256/factbase/pull/2289) | #2288 Look up environment names supplied as wide query parameters | open |
+| [#2288](https://github.com/yegor256/factbase/issues/2288) | Looking up an environment setting fails when its name comes from a UTF-16 parameter | open |
+| [#2287](https://github.com/yegor256/factbase/pull/2287) | #2286 Keep matches anchors on the whole value across text encodings | open |
+| [#2286](https://github.com/yegor256/factbase/issues/2286) | A UTF-16 pattern with whole-value anchors accepts a single matching line | open |
+| [#2281](https://github.com/yegor256/factbase/pull/2281) | #2280 Preserve XML labels that have no Unicode mapping in their declared encoding | open |
+| [#2280](https://github.com/yegor256/factbase/issues/2280) | XML export silently turns unmappable Windows-1252 bytes into a different label | open |
+| [#2279](https://github.com/yegor256/factbase/pull/2279) | #2278 Count edits made through transaction maps in Tallied | open |
+| [#2278](https://github.com/yegor256/factbase/issues/2278) | A transaction can commit an edit through each while Tallied reports no changes | open |
+| [#2277](https://github.com/yegor256/factbase/pull/2277) | #2276 Preserve individual values when reading and appending fact properties | open |
+| [#2276](https://github.com/yegor256/factbase/issues/2276) | Appending values to a row read from JSON can lose a number and concatenate two names | open |
+| [#2275](https://github.com/yegor256/factbase/pull/2275) | #2274 Check symbol keys on modified transaction maps before commit | open |
+| [#2274](https://github.com/yegor256/factbase/issues/2274) | A committed sum changes after a binary round trip when a transaction writes symbol keys | open |
+| [#2273](https://github.com/yegor256/factbase/pull/2273) | #2272 Compare transaction rows and property lists by value without recording writes | open |
+| [#2272](https://github.com/yegor256/factbase/issues/2272) | Comparing a transaction row with the same hash gives false and can register a write | open |
+| [#2271](https://github.com/yegor256/factbase/pull/2271) | #2270 Keep edits to an env fallback separate from the query input | open |
+| [#2270](https://github.com/yegor256/factbase/issues/2270) | Appending to an env fallback changes the path used by later queries | open |
+| [#2269](https://github.com/yegor256/factbase/pull/2269) | #2268 Identify the fact behind a failed JSON character conversion | open |
+| [#2268](https://github.com/yegor256/factbase/issues/2268) | JSON export loses the fact and property names for an unmappable Windows-1252 byte | open |
+| [#2267](https://github.com/yegor256/factbase/pull/2267) | #2266 Allow property readers to handle a symbol before the full dispatcher is loaded | open |
+| [#2266](https://github.com/yegor256/factbase/issues/2266) | Exists raises an uninitialized constant error on a property name in a fresh process | open |
+| [#2265](https://github.com/yegor256/factbase/pull/2265) | #2264 Invalidate an index when a shared plain fact handle appends a value | open |
+| [#2264](https://github.com/yegor256/factbase/issues/2264) | A warmed equality index misses values appended through the original plain factbase | open |
+| [#2263](https://github.com/yegor256/factbase/pull/2263) | #2262 Normalize symbol keys on explicit query subsets | open |
+| [#2262](https://github.com/yegor256/factbase/issues/2262) | Restricting a sum to the original input maps drops rows with symbol keys | open |
+| [#2261](https://github.com/yegor256/factbase/pull/2261) | #2260 Read individual index values as a single entry when a column also contains lists | open |
+| [#2260](https://github.com/yegor256/factbase/issues/2260) | An index drops a single integer from a one-value query and raises on equality | open |
+| [#2259](https://github.com/yegor256/factbase/pull/2259) | #2258 Preserve a timeout raised by an inner decorator in Impatient queries | open |
+| [#2258](https://github.com/yegor256/factbase/issues/2258) | Impatient reports its full deadline when a nested logger times out immediately | open |
+| [#2257](https://github.com/yegor256/factbase/pull/2257) | #2256 Apply transaction deletions by occurrence when a source map repeats | open |
+| [#2256](https://github.com/yegor256/factbase/issues/2256) | A transactional unique delete removes a repeated row that survives the same plain delete | open |
+| [#2255](https://github.com/yegor256/factbase/pull/2255) | #2254 Preserve scalar values and sort timestamps chronologically when flattening maps | open |
+| [#2254](https://github.com/yegor256/factbase/issues/2254) | A scalar false, float or timestamp stops JSON, YAML and XML export | open |
+| [#2253](https://github.com/yegor256/factbase/pull/2253) | #2252 Check transaction map edits against Inv before commit | open |
+| [#2252](https://github.com/yegor256/factbase/issues/2252) | Editing units through a transaction map lets a negative value pass an Inv check | open |
+| [#2251](https://github.com/yegor256/factbase/pull/2251) | #2250 Keep unmappable bytes alongside readable text in YAML exports | open |
+| [#2250](https://github.com/yegor256/factbase/issues/2250) | A Windows-1252 byte without a Unicode mapping stops the entire YAML export | open |
+| [#2249](https://github.com/yegor256/factbase/pull/2249) | #2248 Report the first failed condition without evaluating the rule again | open |
+| [#2248](https://github.com/yegor256/factbase/issues/2248) | Reporting a failed rule can run a skipped assertion or blame a property that passed | open |
+| [#2247](https://github.com/yegor256/factbase/pull/2247) | #2246 Report partial reads when a caller stops a logged query early | open |
+| [#2246](https://github.com/yegor256/factbase/issues/2246) | Logged records no query when the caller takes the first match | open |
+| [#2245](https://github.com/yegor256/factbase/pull/2245) | #2244 Check operator tokens before building the query tree | closed unmerged |
+| [#2244](https://github.com/yegor256/factbase/issues/2244) | Printing a query with a quoted operator turns a failing expression into a matching one | closed |
+| [#2243](https://github.com/yegor256/factbase/pull/2243) | #2242 Refresh cached and indexed lookups after a transaction map changes | open |
+| [#2242](https://github.com/yegor256/factbase/issues/2242) | A transaction misses a newly added tag when the map came from each | open |
+| [#2241](https://github.com/yegor256/factbase/pull/2241) | #2240 Preserve invalid equality filter errors when an index predicts no rows | open |
+| [#2240](https://github.com/yegor256/factbase/issues/2240) | An indexed lookup silently accepts a malformed list of issue numbers when no key matches | open |
+| [#2239](https://github.com/yegor256/factbase/pull/2239) | #2238 Preserve repeated concrete assignments when simplifying query trees | open |
+| [#2238](https://github.com/yegor256/factbase/issues/2238) | Simplifying a query built with concrete As operands loses one projected value | open |
+| [#2237](https://github.com/yegor256/factbase/pull/2237) | #2236 Clear fresh fact IDs even if a scalar indexed query raises | open |
+| [#2236](https://github.com/yegor256/factbase/issues/2236) | A failed scalar allocation leaves a later write invisible to an indexed lookup | open |
+| [#2235](https://github.com/yegor256/factbase/pull/2235) | #2234 Detach mutable scalar answers from query and term caches | open |
+| [#2234](https://github.com/yegor256/factbase/issues/2234) | Editing a label returned by one query changes the outcome of a different cached predicate | open |
+| [#2232](https://github.com/yegor256/factbase/pull/2232) | #2231 Decode text parameters before combining them in concat and sprintf | open |
+| [#2231](https://github.com/yegor256/factbase/issues/2231) | Building a label with concat or sprintf fails for text from different encodings | open |
+| [#2230](https://github.com/yegor256/factbase/pull/2230) | #2229 Keep projections computed by transaction rules out of stored facts | open |
+| [#2229](https://github.com/yegor256/factbase/issues/2229) | Transaction validation stores a rule’s temporary total on every fact | open |
+| [#2228](https://github.com/yegor256/factbase/pull/2228) | #2227 Reset nested unique filters when reusing a query built with concrete operators | open |
+| [#2227](https://github.com/yegor256/factbase/issues/2227) | A reused query skips every row on its second run when a concrete operator wraps unique | open |
+| [#2226](https://github.com/yegor256/factbase/pull/2226) | #2225 Build missing index entries independently of the supplied Hash default | open |
+| [#2225](https://github.com/yegor256/factbase/issues/2225) | A default value in the supplied index makes the first equality lookup fail | open |
+| [#2224](https://github.com/yegor256/factbase/pull/2224) | #2223 Print wide strings in traces while preserving the original query result | open |
+| [#2223](https://github.com/yegor256/factbase/issues/2223) | Tracing a UTF-16LE query parameter raises instead of returning its value | open |
+| [#2222](https://github.com/yegor256/factbase/pull/2222) | #2221 Deduplicate normalized values before building compound equality keys | open |
+| [#2221](https://github.com/yegor256/factbase/issues/2221) | The compound equality index keeps hundreds of references to one fact for two distinct keys | open |
+| [#2220](https://github.com/yegor256/factbase/pull/2220) | #2219 Check writes against stored properties when a query adds aliases | open |
+| [#2219](https://github.com/yegor256/factbase/issues/2219) | A query alias counts as a stored property when Rules checks a write | open |
+| [#2213](https://github.com/yegor256/factbase/pull/2213) | #2212 Run concrete selectors through the query lifecycle in join, empty and agg | open |
+| [#2212](https://github.com/yegor256/factbase/issues/2212) | Join accepts a concrete selector but the inner query still rejects it | open |
+| [#2211](https://github.com/yegor256/factbase/pull/2211) | #2210 Validate scalar query results with the same types as term operands | open |
+| [#2210](https://github.com/yegor256/factbase/issues/2210) | An at expression accepts a String subclass inside eq but fails when read through Query#one | open |
+| [#2209](https://github.com/yegor256/factbase/pull/2209) | #2208 Accept boolean operands in when the same way as in other logical terms | open |
+| [#2208](https://github.com/yegor256/factbase/issues/2208) | When rejects a boolean property even though its equivalent disjunction accepts it | open |
+| [#2207](https://github.com/yegor256/factbase/pull/2207) | #2206 Treat an individual timestamp as one value in aggregate scans | open |
+| [#2206](https://github.com/yegor256/factbase/issues/2206) | Min and max try to iterate a Time when the input mixes scalar values and lists | open |
+| [#2205](https://github.com/yegor256/factbase/pull/2205) | #2204 Decode wide query parameters before parsing numbers, timestamps and durations | open |
+| [#2204](https://github.com/yegor256/factbase/issues/2204) | Numeric and time conversions reject valid UTF-16 parameters before parsing the text | open |
+| [#2203](https://github.com/yegor256/factbase/pull/2203) | #2202 Resolve aggregate parameters when the selector reads them | open |
+| [#2202](https://github.com/yegor256/factbase/issues/2202) | An aggregate enumerates unused parameters even when the selector has no variables | open |
+| [#2201](https://github.com/yegor256/factbase/pull/2201) | #2200 Load arithmetic operators independently of the full query parser | open |
+| [#2200](https://github.com/yegor256/factbase/issues/2200) | Using Div directly requires an unrelated arithmetic operator to have loaded first | open |
+| [#2199](https://github.com/yegor256/factbase/pull/2199) | #2198 Detect duplicate query bindings when normalizing parameter names | open |
+| [#2198](https://github.com/yegor256/factbase/issues/2198) | Two equal parameter hashes can select different facts depending on key order | open |
+| [#2197](https://github.com/yegor256/factbase/pull/2197) | #2196 Remember parameter values at the time prev and unique see them | open |
+| [#2196](https://github.com/yegor256/factbase/issues/2196) | Editing a string between rows changes what prev remembers and which tuples unique has seen | open |
+| [#2195](https://github.com/yegor256/factbase/pull/2195) | #2194 Delete the selected position when a backing array repeats a fact | open |
+| [#2194](https://github.com/yegor256/factbase/issues/2194) | Deleting the last fact removes the first when both positions reuse one map | open |
+| [#2193](https://github.com/yegor256/factbase/pull/2193) | #2192 Detach selections returned by either and at from parameter arrays | open |
+| [#2192](https://github.com/yegor256/factbase/issues/2192) | Removing an item from an either result also removes it from later query inputs | open |
+| [#2191](https://github.com/yegor256/factbase/pull/2191) | #2190 Check for a stored selection before reading a caller-supplied cache | open |
+| [#2190](https://github.com/yegor256/factbase/issues/2190) | A Hash default can turn the first query on a populated cached factbase into an empty result | open |
+| [#2189](https://github.com/yegor256/factbase/pull/2189) | #2188 Report scope changes while a logged query yields its facts | open |
+| [#2188](https://github.com/yegor256/factbase/issues/2188) | Logged reports finding one fact out of zero if the consumer removes the last match | open |
+| [#2187](https://github.com/yegor256/factbase/pull/2187) | #2186 Discard rolled-back assignments on retained query results | open |
+| [#2186](https://github.com/yegor256/factbase/issues/2186) | A fact kept from a rolled-back transaction reports a value it no longer contains | open |
+| [#2185](https://github.com/yegor256/factbase/pull/2185) | #2184 Sort exported text by its characters across source encodings | open |
+| [#2184](https://github.com/yegor256/factbase/issues/2184) | Exporting the same names from UTF-16LE instead of UTF-8 changes their order | open |
+| [#2183](https://github.com/yegor256/factbase/pull/2183) | #2182 Resolve lazy equality parameters before merging index hits | open |
+| [#2182](https://github.com/yegor256/factbase/issues/2182) | An equality query with a lazy filter as a parameter fails only on the indexed factbase | open |
+| [#2181](https://github.com/yegor256/factbase/pull/2181) | #2180 Reevaluate queries that call user-defined predicates | open |
+| [#2180](https://github.com/yegor256/factbase/issues/2180) | A cached selection keeps matching the previous definition of a predicate | open |
+| [#2179](https://github.com/yegor256/factbase/pull/2179) | #2178 Validate postprocessor operands when evaluation skips prediction | open |
+| [#2178](https://github.com/yegor256/factbase/issues/2178) | Negative head limits and malformed sort expressions quietly return true through Query#one | open |
+| [#2177](https://github.com/yegor256/factbase/pull/2177) | #2176 Reject projected property names that shadow public result methods | open |
+| [#2176](https://github.com/yegor256/factbase/issues/2176) | An alias named class gives different answers through dot and bracket access | open |
+| [#2175](https://github.com/yegor256/factbase/pull/2175) | #2174 Normalize identity hashes before looking up property names | open |
+| [#2174](https://github.com/yegor256/factbase/issues/2174) | Properties from an identity hash appear in each but disappear from queries | open |
+| [#2173](https://github.com/yegor256/factbase/pull/2173) | #2172 Keep term declarations and removals in execution order during simplification | open |
+| [#2172](https://github.com/yegor256/factbase/issues/2172) | Repeating a definition after undef in one expression leaves the term undefined | open |
+| [#2171](https://github.com/yegor256/factbase/pull/2171) | #2170 Isolate editable strings in transactional snapshots | open |
+| [#2170](https://github.com/yegor256/factbase/issues/2170) | Rolling back an in-place change to imported text leaves the original fact changed | open |
+| [#2169](https://github.com/yegor256/factbase/pull/2169) | #2168 Preserve search history when an aggregate evaluates unique or prev | open |
+| [#2168](https://github.com/yegor256/factbase/issues/2168) | CachedFactbase changes which rows pass an aggregate containing unique or prev | open |
+| [#2167](https://github.com/yegor256/factbase/pull/2167) | #2166 Recheck existing facts against a nonempty import in Rules | open |
+| [#2166](https://github.com/yegor256/factbase/issues/2166) | An import can break a limit on an existing fact even when every incoming row passes its rule | open |
+| [#2165](https://github.com/yegor256/factbase/pull/2165) | #2164 Return a separate array for projected properties in query results | open |
+| [#2164](https://github.com/yegor256/factbase/issues/2164) | Changing an array returned by a projected row alters subsequent cached queries | open |
+| [#2163](https://github.com/yegor256/factbase/pull/2163) | #2162 Preserve group names in regexp backreferences and subexpression calls | open |
+| [#2162](https://github.com/yegor256/factbase/issues/2162) | Referencing a named group can disable the final whole-value anchor in matches | open |
+| [#2161](https://github.com/yegor256/factbase/pull/2161) | #2160 Decode valid UTF-8 byte strings in single-fact YAML | open |
+| [#2160](https://github.com/yegor256/factbase/issues/2160) | Single-fact YAML prints UTF-8 bytes as unrelated characters after a binary import | open |
+| [#2159](https://github.com/yegor256/factbase/pull/2159) | #2158 Reject text stuck to the opening quote of a multiline literal | open |
+| [#2158](https://github.com/yegor256/factbase/issues/2158) | A multiline string glued to a property can become a nonexistent property name | open |
+| [#2157](https://github.com/yegor256/factbase/pull/2157) | #2156 Merge equality index hits by input position | open |
+| [#2156](https://github.com/yegor256/factbase/issues/2156) | Combining equality buckets loses one occurrence of a repeated fact and changes the result order | open |
+| [#2155](https://github.com/yegor256/factbase/pull/2155) | #2154 Keep empty query parameter lists distinct from missing values | open |
+| [#2154](https://github.com/yegor256/factbase/issues/2154) | An empty department filter inside agg unexpectedly selects the department of each outer fact | open |
+| [#2152](https://github.com/yegor256/factbase/pull/2152) | #2151 Detach converted strings and times from the original query parameters | **merged** |
+| [#2151](https://github.com/yegor256/factbase/issues/2151) | Changing the result of a conversion can modify the original query parameters | closed |
+| [#2150](https://github.com/yegor256/factbase/pull/2150) | #2149 Recheck duplicate predicates after an intervening write | open |
+| [#2149](https://github.com/yegor256/factbase/issues/2149) | Simplification drops a repeated predicate even when an intervening assignment changes its result | open |
+| [#2148](https://github.com/yegor256/factbase/pull/2148) | #2147 Validate transaction maps changed through `Rules#each` | open |
+| [#2147](https://github.com/yegor256/factbase/issues/2147) | `Rules#txn` commits a second value for a single-valued property edited through `each` | open |
+| [#2146](https://github.com/yegor256/factbase/pull/2146) | #2145 Preserve terminating subnanosecond fractions in ISO 8601 exports | **merged** |
+| [#2145](https://github.com/yegor256/factbase/issues/2145) | JSON, XML and single-fact YAML print two distinct subnanosecond times as one instant | closed |
+| [#2144](https://github.com/yegor256/factbase/pull/2144) | #2143 Delay rounding large integer operands in mixed arithmetic | **merged** |
+| [#2143](https://github.com/yegor256/factbase/issues/2143) | Subtracting a Float from a larger integer can turn a positive balance into zero | closed |
+| [#2142](https://github.com/yegor256/factbase/pull/2142) | #2141 Treat missing keys as absent when normalizing maps with defaults | **merged** |
+| [#2141](https://github.com/yegor256/factbase/issues/2141) | A Hash default makes a write to one property match unrelated missing properties | closed |
+| [#2140](https://github.com/yegor256/factbase/pull/2140) | #2139 Give imported rows and property arrays independent storage | open |
+| [#2139](https://github.com/yegor256/factbase/issues/2139) | Imported rows can disappear together when a transaction deletes only one | open |
+| [#2138](https://github.com/yegor256/factbase/pull/2138) | #2137 Recheck dependent facts after inserts in transactions with a UID | **merged** |
+| [#2137](https://github.com/yegor256/factbase/issues/2137) | A transaction with `uid` can insert a fact that breaks a rule on an existing row | closed |
+| [#2136](https://github.com/yegor256/factbase/pull/2136) | #2135 Validate each incoming fact's UID before importing a batch | **merged** |
+| [#2135](https://github.com/yegor256/factbase/issues/2135) | `Rules#import` accepts two values for the configured UID on one fact | closed |
+| [#2134](https://github.com/yegor256/factbase/pull/2134) | #2133 Render wide query parameters as UTF-8 in `Logged` | **merged** |
+| [#2133](https://github.com/yegor256/factbase/issues/2133) | Logging a scalar UTF-16 parameter raises after a successful query | closed |
+| [#2132](https://github.com/yegor256/factbase/pull/2132) | #2131 Snapshot strings assigned through query results | **merged** |
+| [#2131](https://github.com/yegor256/factbase/issues/2131) | Editing an assigned string changes the getter on a query result but leaves the stored value intact | closed |
+| [#2130](https://github.com/yegor256/factbase/pull/2130) | #2129 Defer unsupported equality parameters to ordinary evaluation | **merged** |
+| [#2129](https://github.com/yegor256/factbase/issues/2129) | An equality index miss hides an invalid query parameter | closed |
+| [#2128](https://github.com/yegor256/factbase/pull/2128) | #2127 Keep static terms fresh when a caller edits a query subset | **merged** |
+| [#2127](https://github.com/yegor256/factbase/issues/2127) | `CachedFactbase` keeps a stale count after the supplied query subset changes | closed |
+| [#2126](https://github.com/yegor256/factbase/pull/2126) | #2125 Deduplicate range matches by input position | **merged** |
+| [#2125](https://github.com/yegor256/factbase/issues/2125) | Range indexes omit a matching row when a map occupies two input positions | closed |
+| [#2124](https://github.com/yegor256/factbase/pull/2124) | #2123 Report decimal underflow in `to_float` | **merged** |
+| [#2123](https://github.com/yegor256/factbase/issues/2123) | `to_float` silently matches a nonzero decimal string as zero | closed |
+| [#2122](https://github.com/yegor256/factbase/pull/2122) | #2121 Preserve finite fractions when `div` receives very large integers | **merged** |
+| [#2121](https://github.com/yegor256/factbase/issues/2121) | `div` returns NaN for a finite fraction of two large integers | closed |
+| [#2120](https://github.com/yegor256/factbase/pull/2120) | #2119 Keep operand-count errors visible when an index predicts no matches | **merged** |
+| [#2119](https://github.com/yegor256/factbase/issues/2119) | Indexed queries can hide an extra operand by predicting an empty result | closed |
+| [#2118](https://github.com/yegor256/factbase/pull/2118) | #2117 Reject overflowing offset minutes in strings converted by `to_time` | **merged** |
+| [#2117](https://github.com/yegor256/factbase/issues/2117) | `to_time` interprets a string ending in `+01:60` as an instant at `+02:00` | closed |
+| [#2116](https://github.com/yegor256/factbase/pull/2116) | #2115 Detach mutable `min` and `max` results from imported facts | **merged** |
+| [#2115](https://github.com/yegor256/factbase/issues/2115) | Editing a string returned by `min` or `max` rewrites an imported fact | closed |
+| [#2111](https://github.com/yegor256/factbase/pull/2111) | Reject overflowing offset minutes in query timestamps | open |
+| [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
+| [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | closed unmerged |
+| [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | closed |
+| [#2100](https://github.com/yegor256/factbase/pull/2100) | #2099: Resolve symbol property names in export sorters | **merged** |
+| [#2099](https://github.com/yegor256/factbase/issues/2099) | Exporting with a symbol sorter silently leaves facts in insertion order | closed |
+| [#2098](https://github.com/yegor256/factbase/pull/2098) | #2097: Preserve small contributions when summing floating point values | **merged** |
+| [#2097](https://github.com/yegor256/factbase/issues/2097) | sum loses a representable residual when large positive and negative amounts cancel | closed |
+| [#2095](https://github.com/yegor256/factbase/issues/2095) | The documented ToYAML safe_load call raises on two facts sharing a Time | open |
+| [#2094](https://github.com/yegor256/factbase/pull/2094) | #2093: Preserve valid UTF-8 bytes when encoding facts as JSON | **merged** |
+| [#2093](https://github.com/yegor256/factbase/issues/2093) | ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text | closed |
+| [#2092](https://github.com/yegor256/factbase/pull/2092) | #2091: Evaluate scalar literals in size and type queries | **merged** |
+| [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | closed |
+| [#2090](https://github.com/yegor256/factbase/pull/2090) | #2089: Print an empty YAML mapping for an empty fact | **merged** |
+| [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | closed |
+| [#2088](https://github.com/yegor256/factbase/pull/2088) | #1494: Count plain tallied imports without decoding the batch twice | **merged** |
+| [#2085](https://github.com/yegor256/factbase/pull/2085) | #1410: Invalidate scoped indexes when a fact is replaced at the same position | **merged** |
+| [#2084](https://github.com/yegor256/factbase/pull/2084) | #1323: Migrate the coverage configuration without changing measured files | **merged** |
+| [#2083](https://github.com/yegor256/factbase/pull/2083) | #1063: Reject an hour that silently advances a time literal to the next day | **merged** |
+| [#2080](https://github.com/yegor256/factbase/pull/2080) | #1222: Reuse comparability and merge new values into warm range indexes | **merged** |
+| [#2079](https://github.com/yegor256/factbase/pull/2079) | #1306: Log the number of facts added by successful imports | **merged** |
+| [#2078](https://github.com/yegor256/factbase/pull/2078) | #1392: Delegate plain array imports without decoding the same stream twice | **merged** |
+| [#2077](https://github.com/yegor256/factbase/pull/2077) | #1140: Document inclusive comparisons, time conversion and diagnostics | **merged** |
+| [#2076](https://github.com/yegor256/factbase/pull/2076) | #1153: Verify an exhausted iteration budget before the next fetch | **merged** |
+| [#2075](https://github.com/yegor256/factbase/pull/2075) | #1343: Cover a warm index after a property-only transaction | **merged** |
+| [#2074](https://github.com/yegor256/factbase/pull/2074) | #1357: Protect head deletion when two facts have equal contents | **merged** |
+| [#2073](https://github.com/yegor256/factbase/pull/2073) | #1150: Check commit-time validation of identified facts | **merged** |
+| [#2072](https://github.com/yegor256/factbase/pull/2072) | #1344: Verify that indexed conjunctions yield a repeated property value once | **merged** |
+| [#2071](https://github.com/yegor256/factbase/pull/2071) | #1397: Cover positional queries after updating existing facts in a transaction | **merged** |
+| [#2070](https://github.com/yegor256/factbase/pull/2070) | #1299: Exercise rollback after an insertion in a logged transaction | **merged** |
+| [#2044](https://github.com/yegor256/factbase/pull/2044) | #1356: show effective fact values in rule failure diagnostics | **merged** |
+| [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | **merged** |
+| [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
+| [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
+| [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | **merged** |
+| [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
+| [#2033](https://github.com/yegor256/factbase/pull/2033) | Document repeated property values and append semantics | **merged** |
+| [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
+| [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
+| [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
+| [#1967](https://github.com/yegor256/factbase/pull/1967) | Publish benchmark results only from the canonical repository | **merged** |
+| [#1966](https://github.com/yegor256/factbase/issues/1966) | Benchmark workflow tries to publish maintenance pull requests from contributor forks | closed |
+| [#1965](https://github.com/yegor256/factbase/pull/1965) | #894: document how to read YAML timestamps safely | **merged** |
+
 ## zerocracy/fbe
 
 | | Title | State |
@@ -1132,7 +1418,6 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#2120](https://github.com/zerocracy/fbe/issues/2120) | Hash-form overwrite coverage misses loss of repeated observations from an untouched property | open |
 | [#2119](https://github.com/zerocracy/fbe/pull/2119) | Keep issue and pull creation searches within fractional time bounds | open |
 | [#2118](https://github.com/zerocracy/fbe/issues/2118) | The issue creation search counts items created before a fractional start time | open |
-| [#2117](https://github.com/zerocracy/fbe/pull/2117) | Recognize is:pr in fake Octokit searches | open |
 | [#2116](https://github.com/zerocracy/fbe/issues/2116) | The fake Octokit search returns an issue when the query asks for pull requests using is:pr | open |
 | [#2114](https://github.com/zerocracy/fbe/pull/2114) | #1760: Cover contribution size boundaries and published reward wording | **merged** |
 | [#2113](https://github.com/zerocracy/fbe/pull/2113) | #2112: Reuse successful owner listings across wildcard masks | **merged** |
@@ -1163,267 +1448,20 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#2012](https://github.com/zerocracy/fbe/pull/2012) | #1380: expose review authors and states | **merged** |
 | [#2009](https://github.com/zerocracy/fbe/pull/2009) | #1912: validate the project name before entering a valve | **merged** |
 
-## yegor256/factbase
-
-| | Title | State |
-| --- | --- | --- |
-| [#2356](https://github.com/yegor256/factbase/pull/2356) | #2355: Check where empty stops evaluating its inner predicate | open |
-| [#2355](https://github.com/yegor256/factbase/issues/2355) | The empty tests still pass when a subquery scans every row after its first match | open |
-| [#2354](https://github.com/yegor256/factbase/pull/2354) | #2353: Filter on the last value of an alias and reuse a parameterized projection | open |
-| [#2353](https://github.com/yegor256/factbase/issues/2353) | An alias can lose later values without failing the as tests | open |
-| [#2352](https://github.com/yegor256/factbase/pull/2352) | #2351: Check both output columns of a join across several matching rows | open |
-| [#2351](https://github.com/yegor256/factbase/issues/2351) | The join tests miss a lost second mapping in the README example | open |
-| [#2350](https://github.com/yegor256/factbase/pull/2350) | #2349: Exercise negated field comparisons when the index cannot predict equality | open |
-| [#2349](https://github.com/yegor256/factbase/issues/2349) | The index tests let an unavailable prediction erase every match of a negated comparison | open |
-| [#2348](https://github.com/yegor256/factbase/pull/2348) | #2347: Keep matching scores when only part of a range parameter is comparable | open |
-| [#2347](https://github.com/yegor256/factbase/issues/2347) | The range tests let an index drop matches when mixed limits have no common ordering | open |
-| [#2346](https://github.com/yegor256/factbase/pull/2346) | #2345: Use the same input batch before and after import callbacks | open |
-| [#2345](https://github.com/yegor256/factbase/issues/2345) | Refilling a buffer in an import callback changes which batch reaches the factbase | open |
-| [#2344](https://github.com/yegor256/factbase/pull/2344) | #2343: Check order and multiplicity of typed values in XML | open |
-| [#2343](https://github.com/yegor256/factbase/issues/2343) | XML tests allow reversing a property or dropping repeated values | open |
-| [#2342](https://github.com/yegor256/factbase/pull/2342) | #2341: Keep chained and deferred delete_if calls on the tape | open |
-| [#2341](https://github.com/yegor256/factbase/issues/2341) | Chaining delete_if on a tape silently drops the second deletion from its log | open |
-| [#2340](https://github.com/yegor256/factbase/pull/2340) | #2339: Validate the slow operation threshold before the first write | open |
-| [#2339](https://github.com/yegor256/factbase/issues/2339) | A bad time_tolerate can make a failed Logged insert leave a new row | open |
-| [#2338](https://github.com/yegor256/factbase/pull/2338) | #2337: Test range and lazy results from a custom query term | open |
-| [#2337](https://github.com/yegor256/factbase/issues/2337) | No query test notices when an enumerable returned by defn loses its later values | open |
-| [#2336](https://github.com/yegor256/factbase/pull/2336) | #2335: Check that Tallied can call append before allowing changes | open |
-| [#2335](https://github.com/yegor256/factbase/issues/2335) | Tallied can delete a row before reporting a missing churn recorder | open |
-| [#2334](https://github.com/yegor256/factbase/pull/2334) | #2333: Check missing Rules dependencies and the validator used on writes | open |
-| [#2333](https://github.com/yegor256/factbase/issues/2333) | Removing all three nil checks from Rules leaves the suite green | open |
-| [#2332](https://github.com/yegor256/factbase/pull/2332) | #2331: Keep map insertions on the tape when chaining appends | open |
-| [#2331](https://github.com/yegor256/factbase/issues/2331) | Chaining two map insertions puts the second map into the list of inserted IDs | open |
-| [#2330](https://github.com/yegor256/factbase/pull/2330) | #2329: Verify numeric zero through selection, deletion and computed expressions | open |
-| [#2329](https://github.com/yegor256/factbase/issues/2329) | The zero tests allow a string containing 0 to select a row for deletion | open |
-| [#2328](https://github.com/yegor256/factbase/pull/2328) | #2327: Check the stored and exported values of a mixed JSON history | open |
-| [#2327](https://github.com/yegor256/factbase/issues/2327) | The JSON tests pass when exporting a list permanently replaces its timestamps with strings | open |
-| [#2326](https://github.com/yegor256/factbase/pull/2326) | #2325: Exercise multivalued sorters with prefixes, ties and mixed components | open |
-| [#2325](https://github.com/yegor256/factbase/issues/2325) | Flatten tests miss later components of a multivalued sorter | open |
-| [#2324](https://github.com/yegor256/factbase/pull/2324) | #2323: Name the query receiver when a logged deletion returns an invalid count | open |
-| [#2323](https://github.com/yegor256/factbase/issues/2323) | Logged names the wrong class when delete! returns an invalid count | open |
-| [#2322](https://github.com/yegor256/factbase/pull/2322) | #2321: Check the accepted and rejected arguments of CachedFactbase | open |
-| [#2321](https://github.com/yegor256/factbase/issues/2321) | CachedFactbase tests let either constructor check disappear | open |
-| [#2320](https://github.com/yegor256/factbase/pull/2320) | #2319: Compute all three churn totals before updating the counters | open |
-| [#2319](https://github.com/yegor256/factbase/issues/2319) | Churn counts part of a rejected append again on retry | open |
-| [#2318](https://github.com/yegor256/factbase/pull/2318) | #2317: Check deferred reads and chained writes through TapedArray#each | open |
-| [#2317](https://github.com/yegor256/factbase/issues/2317) | TapedArray tests miss two ways to bypass change tracking through each | open |
-| [#2316](https://github.com/yegor256/factbase/pull/2316) | #2315: Read transaction property lists when rendering a single fact as YAML | open |
-| [#2315](https://github.com/yegor256/factbase/issues/2315) | Single-fact YAML loses the values of a fact built from a transaction map | open |
-| [#2314](https://github.com/yegor256/factbase/pull/2314) | #2313: Separate the array returned by a synchronized import from live storage | open |
-| [#2313](https://github.com/yegor256/factbase/issues/2313) | Clearing the return value of SyncFactbase#import removes the stored facts | open |
-| [#2312](https://github.com/yegor256/factbase/pull/2312) | #2311: Check transaction map reads when iteration is deferred | open |
-| [#2311](https://github.com/yegor256/factbase/issues/2311) | The transaction map tests miss a write through a deferred read | open |
-| [#2310](https://github.com/yegor256/factbase/pull/2310) | #2309: Materialize transaction property lists on direct assignment and store | open |
-| [#2309](https://github.com/yegor256/factbase/issues/2309) | Assigning one property list to another in a transaction stores the transaction wrapper | open |
-| [#2308](https://github.com/yegor256/factbase/pull/2308) | #2307: Detach duplicated transaction rows and property lists from the journal | open |
-| [#2307](https://github.com/yegor256/factbase/issues/2307) | Editing a duplicate of a transaction row or its property can change the original | open |
-| [#2306](https://github.com/yegor256/factbase/pull/2306) | #2305: Read the installed rows when a deferred transaction query runs after exit | open |
-| [#2305](https://github.com/yegor256/factbase/issues/2305) | A deferred query counts the same insertion twice after a transaction commits | open |
-| [#2304](https://github.com/yegor256/factbase/pull/2304) | #2303: Fall back to range evaluation for unsupported bound lists | open |
-| [#2303](https://github.com/yegor256/factbase/issues/2303) | An indexed range with no hits can hide an unsupported parameter value | open |
-| [#2302](https://github.com/yegor256/factbase/pull/2302) | #2301: Include the query owner in shared row and scalar cache keys | open |
-| [#2301](https://github.com/yegor256/factbase/issues/2301) | A shared hash can return rows from a different CachedFactbase | open |
-| [#2300](https://github.com/yegor256/factbase/pull/2300) | #2299: Keep the transaction property handle when chaining an append | open |
-| [#2299](https://github.com/yegor256/factbase/issues/2299) | Retaining the result of a property append can lose the next write after rollback | open |
-| [#2298](https://github.com/yegor256/factbase/pull/2298) | #2297: Return a copy of the logged query text | open |
-| [#2297](https://github.com/yegor256/factbase/issues/2297) | Editing a Logged query label can make the next cached query return the wrong row | open |
-| [#2295](https://github.com/yegor256/factbase/pull/2295) | #2294 Compare text consistently in min and max without rewriting imported values | open |
-| [#2294](https://github.com/yegor256/factbase/issues/2294) | Importing the same city names as UTF-16LE swaps min and max | open |
-| [#2293](https://github.com/yegor256/factbase/pull/2293) | #2292 Keep retained property handles with their own array on deletion or replacement | open |
-| [#2292](https://github.com/yegor256/factbase/issues/2292) | An old property handle writes into a replacement array inside a transaction | open |
-| [#2291](https://github.com/yegor256/factbase/pull/2291) | #2290 Check surviving facts before committing a direct Rules deletion | open |
-| [#2290](https://github.com/yegor256/factbase/issues/2290) | Direct deletes through Rules can leave a child without its parent | open |
-| [#2289](https://github.com/yegor256/factbase/pull/2289) | #2288 Look up environment names supplied as wide query parameters | open |
-| [#2288](https://github.com/yegor256/factbase/issues/2288) | Looking up an environment setting fails when its name comes from a UTF-16 parameter | open |
-| [#2287](https://github.com/yegor256/factbase/pull/2287) | #2286 Keep matches anchors on the whole value across text encodings | open |
-| [#2286](https://github.com/yegor256/factbase/issues/2286) | A UTF-16 pattern with whole-value anchors accepts a single matching line | open |
-| [#2281](https://github.com/yegor256/factbase/pull/2281) | #2280 Preserve XML labels that have no Unicode mapping in their declared encoding | open |
-| [#2280](https://github.com/yegor256/factbase/issues/2280) | XML export silently turns unmappable Windows-1252 bytes into a different label | open |
-| [#2279](https://github.com/yegor256/factbase/pull/2279) | #2278 Count edits made through transaction maps in Tallied | open |
-| [#2278](https://github.com/yegor256/factbase/issues/2278) | A transaction can commit an edit through each while Tallied reports no changes | open |
-| [#2277](https://github.com/yegor256/factbase/pull/2277) | #2276 Preserve individual values when reading and appending fact properties | open |
-| [#2276](https://github.com/yegor256/factbase/issues/2276) | Appending values to a row read from JSON can lose a number and concatenate two names | open |
-| [#2275](https://github.com/yegor256/factbase/pull/2275) | #2274 Check symbol keys on modified transaction maps before commit | open |
-| [#2274](https://github.com/yegor256/factbase/issues/2274) | A committed sum changes after a binary round trip when a transaction writes symbol keys | open |
-| [#2273](https://github.com/yegor256/factbase/pull/2273) | #2272 Compare transaction rows and property lists by value without recording writes | open |
-| [#2272](https://github.com/yegor256/factbase/issues/2272) | Comparing a transaction row with the same hash gives false and can register a write | open |
-| [#2271](https://github.com/yegor256/factbase/pull/2271) | #2270 Keep edits to an env fallback separate from the query input | open |
-| [#2270](https://github.com/yegor256/factbase/issues/2270) | Appending to an env fallback changes the path used by later queries | open |
-| [#2269](https://github.com/yegor256/factbase/pull/2269) | #2268 Identify the fact behind a failed JSON character conversion | open |
-| [#2268](https://github.com/yegor256/factbase/issues/2268) | JSON export loses the fact and property names for an unmappable Windows-1252 byte | open |
-| [#2267](https://github.com/yegor256/factbase/pull/2267) | #2266 Allow property readers to handle a symbol before the full dispatcher is loaded | open |
-| [#2266](https://github.com/yegor256/factbase/issues/2266) | Exists raises an uninitialized constant error on a property name in a fresh process | open |
-| [#2265](https://github.com/yegor256/factbase/pull/2265) | #2264 Invalidate an index when a shared plain fact handle appends a value | open |
-| [#2264](https://github.com/yegor256/factbase/issues/2264) | A warmed equality index misses values appended through the original plain factbase | open |
-| [#2263](https://github.com/yegor256/factbase/pull/2263) | #2262 Normalize symbol keys on explicit query subsets | open |
-| [#2262](https://github.com/yegor256/factbase/issues/2262) | Restricting a sum to the original input maps drops rows with symbol keys | open |
-| [#2261](https://github.com/yegor256/factbase/pull/2261) | #2260 Read individual index values as a single entry when a column also contains lists | open |
-| [#2260](https://github.com/yegor256/factbase/issues/2260) | An index drops a single integer from a one-value query and raises on equality | open |
-| [#2259](https://github.com/yegor256/factbase/pull/2259) | #2258 Preserve a timeout raised by an inner decorator in Impatient queries | open |
-| [#2258](https://github.com/yegor256/factbase/issues/2258) | Impatient reports its full deadline when a nested logger times out immediately | open |
-| [#2257](https://github.com/yegor256/factbase/pull/2257) | #2256 Apply transaction deletions by occurrence when a source map repeats | open |
-| [#2256](https://github.com/yegor256/factbase/issues/2256) | A transactional unique delete removes a repeated row that survives the same plain delete | open |
-| [#2255](https://github.com/yegor256/factbase/pull/2255) | #2254 Preserve scalar values and sort timestamps chronologically when flattening maps | open |
-| [#2254](https://github.com/yegor256/factbase/issues/2254) | A scalar false, float or timestamp stops JSON, YAML and XML export | open |
-| [#2253](https://github.com/yegor256/factbase/pull/2253) | #2252 Check transaction map edits against Inv before commit | open |
-| [#2252](https://github.com/yegor256/factbase/issues/2252) | Editing units through a transaction map lets a negative value pass an Inv check | open |
-| [#2251](https://github.com/yegor256/factbase/pull/2251) | #2250 Keep unmappable bytes alongside readable text in YAML exports | open |
-| [#2250](https://github.com/yegor256/factbase/issues/2250) | A Windows-1252 byte without a Unicode mapping stops the entire YAML export | open |
-| [#2249](https://github.com/yegor256/factbase/pull/2249) | #2248 Report the first failed condition without evaluating the rule again | open |
-| [#2248](https://github.com/yegor256/factbase/issues/2248) | Reporting a failed rule can run a skipped assertion or blame a property that passed | open |
-| [#2247](https://github.com/yegor256/factbase/pull/2247) | #2246 Report partial reads when a caller stops a logged query early | open |
-| [#2246](https://github.com/yegor256/factbase/issues/2246) | Logged records no query when the caller takes the first match | open |
-| [#2245](https://github.com/yegor256/factbase/pull/2245) | #2244 Check operator tokens before building the query tree | closed unmerged |
-| [#2244](https://github.com/yegor256/factbase/issues/2244) | Printing a query with a quoted operator turns a failing expression into a matching one | closed |
-| [#2243](https://github.com/yegor256/factbase/pull/2243) | #2242 Refresh cached and indexed lookups after a transaction map changes | open |
-| [#2242](https://github.com/yegor256/factbase/issues/2242) | A transaction misses a newly added tag when the map came from each | open |
-| [#2241](https://github.com/yegor256/factbase/pull/2241) | #2240 Preserve invalid equality filter errors when an index predicts no rows | open |
-| [#2240](https://github.com/yegor256/factbase/issues/2240) | An indexed lookup silently accepts a malformed list of issue numbers when no key matches | open |
-| [#2239](https://github.com/yegor256/factbase/pull/2239) | #2238 Preserve repeated concrete assignments when simplifying query trees | open |
-| [#2238](https://github.com/yegor256/factbase/issues/2238) | Simplifying a query built with concrete As operands loses one projected value | open |
-| [#2237](https://github.com/yegor256/factbase/pull/2237) | #2236 Clear fresh fact IDs even if a scalar indexed query raises | open |
-| [#2236](https://github.com/yegor256/factbase/issues/2236) | A failed scalar allocation leaves a later write invisible to an indexed lookup | open |
-| [#2235](https://github.com/yegor256/factbase/pull/2235) | #2234 Detach mutable scalar answers from query and term caches | open |
-| [#2234](https://github.com/yegor256/factbase/issues/2234) | Editing a label returned by one query changes the outcome of a different cached predicate | open |
-| [#2232](https://github.com/yegor256/factbase/pull/2232) | #2231 Decode text parameters before combining them in concat and sprintf | open |
-| [#2231](https://github.com/yegor256/factbase/issues/2231) | Building a label with concat or sprintf fails for text from different encodings | open |
-| [#2230](https://github.com/yegor256/factbase/pull/2230) | #2229 Keep projections computed by transaction rules out of stored facts | open |
-| [#2229](https://github.com/yegor256/factbase/issues/2229) | Transaction validation stores a rule’s temporary total on every fact | open |
-| [#2228](https://github.com/yegor256/factbase/pull/2228) | #2227 Reset nested unique filters when reusing a query built with concrete operators | open |
-| [#2227](https://github.com/yegor256/factbase/issues/2227) | A reused query skips every row on its second run when a concrete operator wraps unique | open |
-| [#2226](https://github.com/yegor256/factbase/pull/2226) | #2225 Build missing index entries independently of the supplied Hash default | open |
-| [#2225](https://github.com/yegor256/factbase/issues/2225) | A default value in the supplied index makes the first equality lookup fail | open |
-| [#2224](https://github.com/yegor256/factbase/pull/2224) | #2223 Print wide strings in traces while preserving the original query result | open |
-| [#2223](https://github.com/yegor256/factbase/issues/2223) | Tracing a UTF-16LE query parameter raises instead of returning its value | open |
-| [#2222](https://github.com/yegor256/factbase/pull/2222) | #2221 Deduplicate normalized values before building compound equality keys | open |
-| [#2221](https://github.com/yegor256/factbase/issues/2221) | The compound equality index keeps hundreds of references to one fact for two distinct keys | open |
-| [#2220](https://github.com/yegor256/factbase/pull/2220) | #2219 Check writes against stored properties when a query adds aliases | open |
-| [#2219](https://github.com/yegor256/factbase/issues/2219) | A query alias counts as a stored property when Rules checks a write | open |
-| [#2213](https://github.com/yegor256/factbase/pull/2213) | #2212 Run concrete selectors through the query lifecycle in join, empty and agg | open |
-| [#2212](https://github.com/yegor256/factbase/issues/2212) | Join accepts a concrete selector but the inner query still rejects it | open |
-| [#2211](https://github.com/yegor256/factbase/pull/2211) | #2210 Validate scalar query results with the same types as term operands | open |
-| [#2210](https://github.com/yegor256/factbase/issues/2210) | An at expression accepts a String subclass inside eq but fails when read through Query#one | open |
-| [#2209](https://github.com/yegor256/factbase/pull/2209) | #2208 Accept boolean operands in when the same way as in other logical terms | open |
-| [#2208](https://github.com/yegor256/factbase/issues/2208) | When rejects a boolean property even though its equivalent disjunction accepts it | open |
-| [#2207](https://github.com/yegor256/factbase/pull/2207) | #2206 Treat an individual timestamp as one value in aggregate scans | open |
-| [#2206](https://github.com/yegor256/factbase/issues/2206) | Min and max try to iterate a Time when the input mixes scalar values and lists | open |
-| [#2205](https://github.com/yegor256/factbase/pull/2205) | #2204 Decode wide query parameters before parsing numbers, timestamps and durations | open |
-| [#2204](https://github.com/yegor256/factbase/issues/2204) | Numeric and time conversions reject valid UTF-16 parameters before parsing the text | open |
-| [#2203](https://github.com/yegor256/factbase/pull/2203) | #2202 Resolve aggregate parameters when the selector reads them | open |
-| [#2202](https://github.com/yegor256/factbase/issues/2202) | An aggregate enumerates unused parameters even when the selector has no variables | open |
-| [#2201](https://github.com/yegor256/factbase/pull/2201) | #2200 Load arithmetic operators independently of the full query parser | open |
-| [#2200](https://github.com/yegor256/factbase/issues/2200) | Using Div directly requires an unrelated arithmetic operator to have loaded first | open |
-| [#2199](https://github.com/yegor256/factbase/pull/2199) | #2198 Detect duplicate query bindings when normalizing parameter names | open |
-| [#2198](https://github.com/yegor256/factbase/issues/2198) | Two equal parameter hashes can select different facts depending on key order | open |
-| [#2197](https://github.com/yegor256/factbase/pull/2197) | #2196 Remember parameter values at the time prev and unique see them | open |
-| [#2196](https://github.com/yegor256/factbase/issues/2196) | Editing a string between rows changes what prev remembers and which tuples unique has seen | open |
-| [#2195](https://github.com/yegor256/factbase/pull/2195) | #2194 Delete the selected position when a backing array repeats a fact | open |
-| [#2194](https://github.com/yegor256/factbase/issues/2194) | Deleting the last fact removes the first when both positions reuse one map | open |
-| [#2193](https://github.com/yegor256/factbase/pull/2193) | #2192 Detach selections returned by either and at from parameter arrays | open |
-| [#2192](https://github.com/yegor256/factbase/issues/2192) | Removing an item from an either result also removes it from later query inputs | open |
-| [#2191](https://github.com/yegor256/factbase/pull/2191) | #2190 Check for a stored selection before reading a caller-supplied cache | open |
-| [#2190](https://github.com/yegor256/factbase/issues/2190) | A Hash default can turn the first query on a populated cached factbase into an empty result | open |
-| [#2189](https://github.com/yegor256/factbase/pull/2189) | #2188 Report scope changes while a logged query yields its facts | open |
-| [#2188](https://github.com/yegor256/factbase/issues/2188) | Logged reports finding one fact out of zero if the consumer removes the last match | open |
-| [#2187](https://github.com/yegor256/factbase/pull/2187) | #2186 Discard rolled-back assignments on retained query results | open |
-| [#2186](https://github.com/yegor256/factbase/issues/2186) | A fact kept from a rolled-back transaction reports a value it no longer contains | open |
-| [#2185](https://github.com/yegor256/factbase/pull/2185) | #2184 Sort exported text by its characters across source encodings | open |
-| [#2184](https://github.com/yegor256/factbase/issues/2184) | Exporting the same names from UTF-16LE instead of UTF-8 changes their order | open |
-| [#2183](https://github.com/yegor256/factbase/pull/2183) | #2182 Resolve lazy equality parameters before merging index hits | open |
-| [#2182](https://github.com/yegor256/factbase/issues/2182) | An equality query with a lazy filter as a parameter fails only on the indexed factbase | open |
-| [#2181](https://github.com/yegor256/factbase/pull/2181) | #2180 Reevaluate queries that call user-defined predicates | open |
-| [#2180](https://github.com/yegor256/factbase/issues/2180) | A cached selection keeps matching the previous definition of a predicate | open |
-| [#2179](https://github.com/yegor256/factbase/pull/2179) | #2178 Validate postprocessor operands when evaluation skips prediction | open |
-| [#2178](https://github.com/yegor256/factbase/issues/2178) | Negative head limits and malformed sort expressions quietly return true through Query#one | open |
-| [#2177](https://github.com/yegor256/factbase/pull/2177) | #2176 Reject projected property names that shadow public result methods | open |
-| [#2176](https://github.com/yegor256/factbase/issues/2176) | An alias named class gives different answers through dot and bracket access | open |
-| [#2175](https://github.com/yegor256/factbase/pull/2175) | #2174 Normalize identity hashes before looking up property names | open |
-| [#2174](https://github.com/yegor256/factbase/issues/2174) | Properties from an identity hash appear in each but disappear from queries | open |
-| [#2173](https://github.com/yegor256/factbase/pull/2173) | #2172 Keep term declarations and removals in execution order during simplification | open |
-| [#2172](https://github.com/yegor256/factbase/issues/2172) | Repeating a definition after undef in one expression leaves the term undefined | open |
-| [#2171](https://github.com/yegor256/factbase/pull/2171) | #2170 Isolate editable strings in transactional snapshots | open |
-| [#2170](https://github.com/yegor256/factbase/issues/2170) | Rolling back an in-place change to imported text leaves the original fact changed | open |
-| [#2169](https://github.com/yegor256/factbase/pull/2169) | #2168 Preserve search history when an aggregate evaluates unique or prev | open |
-| [#2168](https://github.com/yegor256/factbase/issues/2168) | CachedFactbase changes which rows pass an aggregate containing unique or prev | open |
-| [#2167](https://github.com/yegor256/factbase/pull/2167) | #2166 Recheck existing facts against a nonempty import in Rules | open |
-| [#2166](https://github.com/yegor256/factbase/issues/2166) | An import can break a limit on an existing fact even when every incoming row passes its rule | open |
-| [#2165](https://github.com/yegor256/factbase/pull/2165) | #2164 Return a separate array for projected properties in query results | open |
-| [#2164](https://github.com/yegor256/factbase/issues/2164) | Changing an array returned by a projected row alters subsequent cached queries | open |
-| [#2163](https://github.com/yegor256/factbase/pull/2163) | #2162 Preserve group names in regexp backreferences and subexpression calls | open |
-| [#2162](https://github.com/yegor256/factbase/issues/2162) | Referencing a named group can disable the final whole-value anchor in matches | open |
-| [#2161](https://github.com/yegor256/factbase/pull/2161) | #2160 Decode valid UTF-8 byte strings in single-fact YAML | open |
-| [#2160](https://github.com/yegor256/factbase/issues/2160) | Single-fact YAML prints UTF-8 bytes as unrelated characters after a binary import | open |
-| [#2159](https://github.com/yegor256/factbase/pull/2159) | #2158 Reject text stuck to the opening quote of a multiline literal | open |
-| [#2158](https://github.com/yegor256/factbase/issues/2158) | A multiline string glued to a property can become a nonexistent property name | open |
-| [#2157](https://github.com/yegor256/factbase/pull/2157) | #2156 Merge equality index hits by input position | open |
-| [#2156](https://github.com/yegor256/factbase/issues/2156) | Combining equality buckets loses one occurrence of a repeated fact and changes the result order | open |
-| [#2155](https://github.com/yegor256/factbase/pull/2155) | #2154 Keep empty query parameter lists distinct from missing values | open |
-| [#2154](https://github.com/yegor256/factbase/issues/2154) | An empty department filter inside agg unexpectedly selects the department of each outer fact | open |
-| [#2152](https://github.com/yegor256/factbase/pull/2152) | #2151 Detach converted strings and times from the original query parameters | open |
-| [#2151](https://github.com/yegor256/factbase/issues/2151) | Changing the result of a conversion can modify the original query parameters | open |
-| [#2150](https://github.com/yegor256/factbase/pull/2150) | #2149 Recheck duplicate predicates after an intervening write | open |
-| [#2149](https://github.com/yegor256/factbase/issues/2149) | Simplification drops a repeated predicate even when an intervening assignment changes its result | open |
-| [#2148](https://github.com/yegor256/factbase/pull/2148) | #2147 Validate transaction maps changed through `Rules#each` | open |
-| [#2147](https://github.com/yegor256/factbase/issues/2147) | `Rules#txn` commits a second value for a single-valued property edited through `each` | open |
-| [#2146](https://github.com/yegor256/factbase/pull/2146) | #2145 Preserve terminating subnanosecond fractions in ISO 8601 exports | open |
-| [#2145](https://github.com/yegor256/factbase/issues/2145) | JSON, XML and single-fact YAML print two distinct subnanosecond times as one instant | open |
-| [#2144](https://github.com/yegor256/factbase/pull/2144) | #2143 Delay rounding large integer operands in mixed arithmetic | open |
-| [#2143](https://github.com/yegor256/factbase/issues/2143) | Subtracting a Float from a larger integer can turn a positive balance into zero | open |
-| [#2142](https://github.com/yegor256/factbase/pull/2142) | #2141 Treat missing keys as absent when normalizing maps with defaults | open |
-| [#2141](https://github.com/yegor256/factbase/issues/2141) | A Hash default makes a write to one property match unrelated missing properties | open |
-| [#2140](https://github.com/yegor256/factbase/pull/2140) | #2139 Give imported rows and property arrays independent storage | open |
-| [#2139](https://github.com/yegor256/factbase/issues/2139) | Imported rows can disappear together when a transaction deletes only one | open |
-| [#2138](https://github.com/yegor256/factbase/pull/2138) | #2137 Recheck dependent facts after inserts in transactions with a UID | open |
-| [#2137](https://github.com/yegor256/factbase/issues/2137) | A transaction with `uid` can insert a fact that breaks a rule on an existing row | open |
-| [#2136](https://github.com/yegor256/factbase/pull/2136) | #2135 Validate each incoming fact's UID before importing a batch | open |
-| [#2135](https://github.com/yegor256/factbase/issues/2135) | `Rules#import` accepts two values for the configured UID on one fact | open |
-| [#2134](https://github.com/yegor256/factbase/pull/2134) | #2133 Render wide query parameters as UTF-8 in `Logged` | open |
-| [#2133](https://github.com/yegor256/factbase/issues/2133) | Logging a scalar UTF-16 parameter raises after a successful query | open |
-| [#2132](https://github.com/yegor256/factbase/pull/2132) | #2131 Snapshot strings assigned through query results | open |
-| [#2131](https://github.com/yegor256/factbase/issues/2131) | Editing an assigned string changes the getter on a query result but leaves the stored value intact | open |
-| [#2130](https://github.com/yegor256/factbase/pull/2130) | #2129 Defer unsupported equality parameters to ordinary evaluation | open |
-| [#2129](https://github.com/yegor256/factbase/issues/2129) | An equality index miss hides an invalid query parameter | open |
-| [#2128](https://github.com/yegor256/factbase/pull/2128) | #2127 Keep static terms fresh when a caller edits a query subset | open |
-| [#2127](https://github.com/yegor256/factbase/issues/2127) | `CachedFactbase` keeps a stale count after the supplied query subset changes | open |
-| [#2126](https://github.com/yegor256/factbase/pull/2126) | #2125 Deduplicate range matches by input position | open |
-| [#2125](https://github.com/yegor256/factbase/issues/2125) | Range indexes omit a matching row when a map occupies two input positions | open |
-| [#2124](https://github.com/yegor256/factbase/pull/2124) | #2123 Report decimal underflow in `to_float` | open |
-| [#2123](https://github.com/yegor256/factbase/issues/2123) | `to_float` silently matches a nonzero decimal string as zero | open |
-| [#2122](https://github.com/yegor256/factbase/pull/2122) | #2121 Preserve finite fractions when `div` receives very large integers | open |
-| [#2121](https://github.com/yegor256/factbase/issues/2121) | `div` returns NaN for a finite fraction of two large integers | open |
-| [#2120](https://github.com/yegor256/factbase/pull/2120) | #2119 Keep operand-count errors visible when an index predicts no matches | open |
-| [#2119](https://github.com/yegor256/factbase/issues/2119) | Indexed queries can hide an extra operand by predicting an empty result | open |
-| [#2118](https://github.com/yegor256/factbase/pull/2118) | #2117 Reject overflowing offset minutes in strings converted by `to_time` | open |
-| [#2117](https://github.com/yegor256/factbase/issues/2117) | `to_time` interprets a string ending in `+01:60` as an instant at `+02:00` | open |
-| [#2116](https://github.com/yegor256/factbase/pull/2116) | #2115 Detach mutable `min` and `max` results from imported facts | open |
-| [#2115](https://github.com/yegor256/factbase/issues/2115) | Editing a string returned by `min` or `max` rewrites an imported fact | open |
-| [#2111](https://github.com/yegor256/factbase/pull/2111) | Reject overflowing offset minutes in query timestamps | open |
-| [#2110](https://github.com/yegor256/factbase/pull/2110) | Preserve malformed source-encoded bytes in XML exports | open |
-| [#2105](https://github.com/yegor256/factbase/pull/2105) | #2104: Move the SPDX header up and give the failed-copy double `copied?` | closed unmerged |
-| [#2104](https://github.com/yegor256/factbase/issues/2104) | `rake` fails on master: RuboCop rejects an SPDX header and a test double lacks `copied?` | closed |
-| [#2099](https://github.com/yegor256/factbase/issues/2099) | Exporting with a symbol sorter silently leaves facts in insertion order | open |
-| [#2097](https://github.com/yegor256/factbase/issues/2097) | sum loses a representable residual when large positive and negative amounts cancel | open |
-| [#2095](https://github.com/yegor256/factbase/issues/2095) | The documented ToYAML safe_load call raises on two facts sharing a Time | open |
-| [#2093](https://github.com/yegor256/factbase/issues/2093) | ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text | open |
-| [#2091](https://github.com/yegor256/factbase/issues/2091) | size and type reject literal values that work when supplied through parameters | open |
-| [#2089](https://github.com/yegor256/factbase/issues/2089) | FactAsYaml turns an empty fact into YAML null | open |
-| [#2042](https://github.com/yegor256/factbase/pull/2042) | Check parser diagnostics for empty and non-term queries | **merged** |
-| [#2041](https://github.com/yegor256/factbase/pull/2041) | Test cache invalidation after inserting an empty fact | **merged** |
-| [#2040](https://github.com/yegor256/factbase/pull/2040) | Keep transaction decorators covered through their public entry points | **merged** |
-| [#2039](https://github.com/yegor256/factbase/pull/2039) | Test computed operands in inclusive range indexes | **merged** |
-| [#2038](https://github.com/yegor256/factbase/pull/2038) | Exercise the closing anchor after a negated Unicode property | **merged** |
-| [#2033](https://github.com/yegor256/factbase/pull/2033) | Document repeated property values and append semantics | **merged** |
-| [#2029](https://github.com/yegor256/factbase/pull/2029) | Show query parameters in single-result logs | **merged** |
-| [#1969](https://github.com/yegor256/factbase/pull/1969) | #1947: skip incompatible encodings while comparing remaining values | **merged** |
-| [#1968](https://github.com/yegor256/factbase/pull/1968) | #1943: detach query text from the memoized cache identity | **merged** |
-| [#1967](https://github.com/yegor256/factbase/pull/1967) | Publish benchmark results only from the canonical repository | **merged** |
-| [#1966](https://github.com/yegor256/factbase/issues/1966) | Benchmark workflow tries to publish maintenance pull requests from contributor forks | closed |
-| [#1965](https://github.com/yegor256/factbase/pull/1965) | #894: document how to read YAML timestamps safely | **merged** |
-
 ## yegor256/judges
 
 | | Title | State |
 | --- | --- | --- |
+| [#1595](https://github.com/yegor256/judges/pull/1595) | #1594: Verify that push stops at a lock conflict without calling unlock | open |
+| [#1594](https://github.com/yegor256/judges/issues/1594) | The push tests allow an unlock after a rejected lock attempt | open |
+| [#1593](https://github.com/yegor256/judges/pull/1593) | #1592: Check the working directory seen by the next pack after a failed assertion | open |
+| [#1592](https://github.com/yegor256/judges/issues/1592) | The directory cleanup test misses a failing assertion script | open |
+| [#1591](https://github.com/yegor256/judges/pull/1591) | #1590: Check log isolation and replay time in Judge#with_loog | open |
+| [#1590](https://github.com/yegor256/judges/issues/1590) | The tests pass if Judge#with_loog redirects the original log or resets the epoch | open |
+| [#1589](https://github.com/yegor256/judges/pull/1589) | #1588: Test both ways of raising PrettyException and retain the Octokit response | open |
+| [#1588](https://github.com/yegor256/judges/issues/1588) | The PrettyException tests pass when raising with an explicit message discards it | open |
+| [#1587](https://github.com/yegor256/judges/pull/1587) | #1586: Keep temporary trim row numbers out of user queries in the command tests | open |
+| [#1586](https://github.com/yegor256/judges/issues/1586) | A trim query can see the internal row number without failing the current tests | open |
 | [#1585](https://github.com/yegor256/judges/pull/1585) | #1584: Check changes per judge when a skipped cycle has no churn | open |
 | [#1584](https://github.com/yegor256/judges/issues/1584) | Statistics tests allow a skipped cycle to erase measured churn | open |
 | [#1583](https://github.com/yegor256/judges/pull/1583) | #1582: Verify the bytes delivered to the import callback | open |
@@ -1442,9 +1480,9 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#1570](https://github.com/yegor256/judges/issues/1570) | The test summary checks allow timings to be sorted as text or rounded too early | open |
 | [#1569](https://github.com/yegor256/judges/pull/1569) | #1568: Exercise update statistics on both sides of the remaining-time check | open |
 | [#1568](https://github.com/yegor256/judges/issues/1568) | The update tests miss a skipped judge in the timeout statistics | open |
-| [#1567](https://github.com/yegor256/judges/pull/1567) | #1566: Check that extra CLI paths leave the destination fact count unchanged | open |
+| [#1567](https://github.com/yegor256/judges/pull/1567) | #1566: Check that extra CLI paths leave the destination bytes unchanged | open |
 | [#1566](https://github.com/yegor256/judges/issues/1566) | The CLI scenarios allow trim, join and import to ignore extra file arguments | open |
-| [#1565](https://github.com/yegor256/judges/pull/1565) | #1564: Check forced and timestamp-based refresh of cached reports | open |
+| [#1565](https://github.com/yegor256/judges/pull/1565) | #1564: Check timestamp ties and refreshes with automatic print paths | open |
 | [#1564](https://github.com/yegor256/judges/issues/1564) | Print tests miss both ways to rebuild a report with a matching cache stamp | closed |
 | [#1563](https://github.com/yegor256/judges/pull/1563) | #1562: Verify repeated judge selections in the saved update result | open |
 | [#1562](https://github.com/yegor256/judges/issues/1562) | The update CLI tests miss a lost second --judge selection | open |
@@ -1701,7 +1739,6 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#660](https://github.com/zerocracy/baza.rb/issues/660) | The released Pact rejects product names containing hyphens | open |
 | [#659](https://github.com/zerocracy/baza.rb/pull/659) | Cover the exact threshold for chunked job uploads | open |
 | [#658](https://github.com/zerocracy/baza.rb/issues/658) | The upload tests accept a chunk header on a payload that exactly fits one request | open |
-| [#657](https://github.com/zerocracy/baza.rb/pull/657) | Keep ranged durable downloads on the same file version | open |
 | [#655](https://github.com/zerocracy/baza.rb/issues/655) | durable_load combines byte ranges from different versions of the same file | open |
 | [#654](https://github.com/zerocracy/baza.rb/issues/654) | Cover an empty cached valve result without invoking the computation | open |
 | [#651](https://github.com/zerocracy/baza.rb/issues/651) | Job stdout diagnostics lose trailing blank lines and allocate an array as large as the log | open |
@@ -1988,7 +2025,6 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#63](https://github.com/zerocracy/sales-deck/issues/63) | The shared pitch class loses its sans-serif body font when each document begins | closed |
 | [#62](https://github.com/zerocracy/sales-deck/pull/62) | Make the comparison ratings and Zerocracy column readable as text | **merged** |
 | [#61](https://github.com/zerocracy/sales-deck/issues/61) | The comparison slide loses all 25 ratings and its fifth column heading when copied as text | closed |
-| [#60](https://github.com/zerocracy/sales-deck/pull/60) | Keep asset refresh recipes in one shell on GNU Make 3.81 | open |
 | [#59](https://github.com/zerocracy/sales-deck/issues/59) | GNU Make 3.81 loses the temporary filename while refreshing deck assets | open |
 | [#57](https://github.com/zerocracy/sales-deck/pull/57) | #55 Include the build and SVG tools in the Linux setup command | **merged** |
 | [#56](https://github.com/zerocracy/sales-deck/pull/56) | #53 Keep the cached asset when a successful download is empty | **merged** |
@@ -2141,7 +2177,6 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#351](https://github.com/zerocracy/swarm-template/issues/351) | The tutorial judge repeats the existing say-hello rule and makes no distinguishable change | open |
 | [#348](https://github.com/zerocracy/swarm-template/pull/348) | #347: Cover mixed fact eligibility in the say-hello judge | **merged** |
 | [#347](https://github.com/zerocracy/swarm-template/issues/347) | The say-hello tests stay green when the judge greets facts without hi | closed |
-| [#346](https://github.com/zerocracy/swarm-template/pull/346) | Check .bash scripts in the Bashate workflow | open |
 | [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
 | [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | **merged** |
 
@@ -2413,8 +2448,8 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#120](https://github.com/codepacct/codepact-action/pull/120) | test: cover reserved characters in one workflow annotation | **merged** |
-| [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | **merged** |
 | [#106](https://github.com/codepacct/codepact-action/pull/106) | test: verify write-baseline preserves existing files on retry | **merged** |
+| [#107](https://github.com/codepacct/codepact-action/pull/107) | test: check the input name and original value in boolean errors | **merged** |
 
 ## objectionary/jucs
 

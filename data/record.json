@@ -1,14 +1,194 @@
 {
   "totals": {
     "generatedAt": "2026-12-31",
-    "prsOpened": 1767,
-    "prsMerged": 753,
-    "issuesOpened": 962,
-    "issuesClosed": 394,
+    "prsOpened": 1776,
+    "prsMerged": 790,
+    "issuesOpened": 971,
+    "issuesClosed": 415,
     "organizations": 52,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "yegor256/judges",
+      "number": 1595,
+      "title": "#1594: Verify that push stops at a lock conflict without calling unlock",
+      "url": "https://github.com/yegor256/judges/pull/1595",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:52:02Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1594,
+      "title": "The push tests allow an unlock after a rejected lock attempt",
+      "url": "https://github.com/yegor256/judges/issues/1594",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:51:48Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1593,
+      "title": "#1592: Check the working directory seen by the next pack after a failed assertion",
+      "url": "https://github.com/yegor256/judges/pull/1593",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:46:24Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1592,
+      "title": "The directory cleanup test misses a failing assertion script",
+      "url": "https://github.com/yegor256/judges/issues/1592",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:46:12Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1591,
+      "title": "#1590: Check log isolation and replay time in Judge#with_loog",
+      "url": "https://github.com/yegor256/judges/pull/1591",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:41:16Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1590,
+      "title": "The tests pass if Judge#with_loog redirects the original log or resets the epoch",
+      "url": "https://github.com/yegor256/judges/issues/1590",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:41:02Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1999,
+      "title": "#1998: Check a date-only correction to the latest assessment across three report runs",
+      "url": "https://github.com/zerocracy/pages-action/pull/1999",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:40:10Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1998,
+      "title": "The latest-assessment tests miss a corrected date when the report text and count stay the same",
+      "url": "https://github.com/zerocracy/pages-action/issues/1998",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:39:56Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1997,
+      "title": "#1996: Test independent composite baselines for service and delivery",
+      "url": "https://github.com/zerocracy/pages-action/pull/1997",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:39:42Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1996,
+      "title": "The normalization tests pass when service and delivery composites share a baseline",
+      "url": "https://github.com/zerocracy/pages-action/issues/1996",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:39:27Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1589,
+      "title": "#1588: Test both ways of raising PrettyException and retain the Octokit response",
+      "url": "https://github.com/yegor256/judges/pull/1589",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:33:10Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1588,
+      "title": "The PrettyException tests pass when raising with an explicit message discards it",
+      "url": "https://github.com/yegor256/judges/issues/1588",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:32:58Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1995,
+      "title": "#1994: Keep recorded logins intact when testing new awards and reconciliations",
+      "url": "https://github.com/zerocracy/pages-action/pull/1995",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:26:58Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 1994,
+      "title": "The copy-who-names tests miss a second login appended to an already credited recipient",
+      "url": "https://github.com/zerocracy/pages-action/issues/1994",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:26:44Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1587,
+      "title": "#1586: Keep temporary trim row numbers out of user queries in the command tests",
+      "url": "https://github.com/yegor256/judges/pull/1587",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:22:09Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1586,
+      "title": "A trim query can see the internal row number without failing the current tests",
+      "url": "https://github.com/yegor256/judges/issues/1586",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:21:55Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2362,
+      "title": "#2361: Distinguish index work from result ordering in the Rake checks",
+      "url": "https://github.com/yegor256/factbase/pull/2362",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2026-12-31T16:10:59Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2361,
+      "title": "Rake counts result ordering as a range index rebuild, then flags the syntax test header",
+      "url": "https://github.com/yegor256/factbase/issues/2361",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2026-12-31T16:10:45Z"
+    },
     {
       "repo": "yegor256/factbase",
       "number": 2356,
@@ -1072,7 +1252,7 @@
     {
       "repo": "yegor256/judges",
       "number": 1567,
-      "title": "#1566: Check that extra CLI paths leave the destination fact count unchanged",
+      "title": "#1566: Check that extra CLI paths leave the destination bytes unchanged",
       "url": "https://github.com/yegor256/judges/pull/1567",
       "state": "open",
       "merged": false,
@@ -1252,7 +1432,7 @@
     {
       "repo": "yegor256/judges",
       "number": 1565,
-      "title": "#1564: Check forced and timestamp-based refresh of cached reports",
+      "title": "#1564: Check timestamp ties and refreshes with automatic print paths",
       "url": "https://github.com/yegor256/judges/pull/1565",
       "state": "open",
       "merged": false,
@@ -5281,9 +5461,9 @@
     },
     {
       "repo": "codepacct/codepact-action",
-      "number": 107,
-      "title": "test: check the input name and original value in boolean errors",
-      "url": "https://github.com/codepacct/codepact-action/pull/107",
+      "number": 106,
+      "title": "test: verify write-baseline preserves existing files on retry",
+      "url": "https://github.com/codepacct/codepact-action/pull/106",
       "state": "closed",
       "merged": true,
       "isPullRequest": true,
@@ -5291,9 +5471,9 @@
     },
     {
       "repo": "codepacct/codepact-action",
-      "number": 106,
-      "title": "test: verify write-baseline preserves existing files on retry",
-      "url": "https://github.com/codepacct/codepact-action/pull/106",
+      "number": 107,
+      "title": "test: check the input name and original value in boolean errors",
+      "url": "https://github.com/codepacct/codepact-action/pull/107",
       "state": "closed",
       "merged": true,
       "isPullRequest": true,
@@ -9534,8 +9714,8 @@
       "number": 2152,
       "title": "#2151 Detach converted strings and times from the original query parameters",
       "url": "https://github.com/yegor256/factbase/pull/2152",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T16:21:43Z"
     },
@@ -9544,7 +9724,7 @@
       "number": 2151,
       "title": "Changing the result of a conversion can modify the original query parameters",
       "url": "https://github.com/yegor256/factbase/issues/2151",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T16:21:28Z"
@@ -9874,8 +10054,8 @@
       "number": 2146,
       "title": "#2145 Preserve terminating subnanosecond fractions in ISO 8601 exports",
       "url": "https://github.com/yegor256/factbase/pull/2146",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T16:03:52Z"
     },
@@ -9884,7 +10064,7 @@
       "number": 2145,
       "title": "JSON, XML and single-fact YAML print two distinct subnanosecond times as one instant",
       "url": "https://github.com/yegor256/factbase/issues/2145",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T16:03:32Z"
@@ -9894,8 +10074,8 @@
       "number": 2144,
       "title": "#2143 Delay rounding large integer operands in mixed arithmetic",
       "url": "https://github.com/yegor256/factbase/pull/2144",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T16:03:20Z"
     },
@@ -9904,7 +10084,7 @@
       "number": 2143,
       "title": "Subtracting a Float from a larger integer can turn a positive balance into zero",
       "url": "https://github.com/yegor256/factbase/issues/2143",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T16:02:55Z"
@@ -9914,8 +10094,8 @@
       "number": 2142,
       "title": "#2141 Treat missing keys as absent when normalizing maps with defaults",
       "url": "https://github.com/yegor256/factbase/pull/2142",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T16:02:41Z"
     },
@@ -9924,7 +10104,7 @@
       "number": 2141,
       "title": "A Hash default makes a write to one property match unrelated missing properties",
       "url": "https://github.com/yegor256/factbase/issues/2141",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T16:02:23Z"
@@ -10354,8 +10534,8 @@
       "number": 2138,
       "title": "#2137 Recheck dependent facts after inserts in transactions with a UID",
       "url": "https://github.com/yegor256/factbase/pull/2138",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:41:22Z"
     },
@@ -10364,7 +10544,7 @@
       "number": 2137,
       "title": "A transaction with `uid` can insert a fact that breaks a rule on an existing row",
       "url": "https://github.com/yegor256/factbase/issues/2137",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:41:08Z"
@@ -10374,8 +10554,8 @@
       "number": 2136,
       "title": "#2135 Validate each incoming fact's UID before importing a batch",
       "url": "https://github.com/yegor256/factbase/pull/2136",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:40:58Z"
     },
@@ -10384,7 +10564,7 @@
       "number": 2135,
       "title": "`Rules#import` accepts two values for the configured UID on one fact",
       "url": "https://github.com/yegor256/factbase/issues/2135",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:40:44Z"
@@ -10394,8 +10574,8 @@
       "number": 2134,
       "title": "#2133 Render wide query parameters as UTF-8 in `Logged`",
       "url": "https://github.com/yegor256/factbase/pull/2134",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:40:34Z"
     },
@@ -10404,7 +10584,7 @@
       "number": 2133,
       "title": "Logging a scalar UTF-16 parameter raises after a successful query",
       "url": "https://github.com/yegor256/factbase/issues/2133",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:40:21Z"
@@ -10414,8 +10594,8 @@
       "number": 2132,
       "title": "#2131 Snapshot strings assigned through query results",
       "url": "https://github.com/yegor256/factbase/pull/2132",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:40:11Z"
     },
@@ -10424,7 +10604,7 @@
       "number": 2131,
       "title": "Editing an assigned string changes the getter on a query result but leaves the stored value intact",
       "url": "https://github.com/yegor256/factbase/issues/2131",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:39:59Z"
@@ -10434,8 +10614,8 @@
       "number": 2130,
       "title": "#2129 Defer unsupported equality parameters to ordinary evaluation",
       "url": "https://github.com/yegor256/factbase/pull/2130",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:39:48Z"
     },
@@ -10444,7 +10624,7 @@
       "number": 2129,
       "title": "An equality index miss hides an invalid query parameter",
       "url": "https://github.com/yegor256/factbase/issues/2129",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:39:36Z"
@@ -10524,8 +10704,8 @@
       "number": 2128,
       "title": "#2127 Keep static terms fresh when a caller edits a query subset",
       "url": "https://github.com/yegor256/factbase/pull/2128",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:30:48Z"
     },
@@ -10544,7 +10724,7 @@
       "number": 2127,
       "title": "`CachedFactbase` keeps a stale count after the supplied query subset changes",
       "url": "https://github.com/yegor256/factbase/issues/2127",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:30:35Z"
@@ -10564,8 +10744,8 @@
       "number": 2126,
       "title": "#2125 Deduplicate range matches by input position",
       "url": "https://github.com/yegor256/factbase/pull/2126",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:30:24Z"
     },
@@ -10584,7 +10764,7 @@
       "number": 2125,
       "title": "Range indexes omit a matching row when a map occupies two input positions",
       "url": "https://github.com/yegor256/factbase/issues/2125",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:30:12Z"
@@ -10604,8 +10784,8 @@
       "number": 2124,
       "title": "#2123 Report decimal underflow in `to_float`",
       "url": "https://github.com/yegor256/factbase/pull/2124",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:30:01Z"
     },
@@ -10624,7 +10804,7 @@
       "number": 2123,
       "title": "`to_float` silently matches a nonzero decimal string as zero",
       "url": "https://github.com/yegor256/factbase/issues/2123",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:29:49Z"
@@ -10634,8 +10814,8 @@
       "number": 2122,
       "title": "#2121 Preserve finite fractions when `div` receives very large integers",
       "url": "https://github.com/yegor256/factbase/pull/2122",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:29:38Z"
     },
@@ -10644,7 +10824,7 @@
       "number": 2121,
       "title": "`div` returns NaN for a finite fraction of two large integers",
       "url": "https://github.com/yegor256/factbase/issues/2121",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:29:23Z"
@@ -11154,8 +11334,8 @@
       "number": 2120,
       "title": "#2119 Keep operand-count errors visible when an index predicts no matches",
       "url": "https://github.com/yegor256/factbase/pull/2120",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:01:13Z"
     },
@@ -11164,7 +11344,7 @@
       "number": 2119,
       "title": "Indexed queries can hide an extra operand by predicting an empty result",
       "url": "https://github.com/yegor256/factbase/issues/2119",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:01:00Z"
@@ -11174,8 +11354,8 @@
       "number": 2118,
       "title": "#2117 Reject overflowing offset minutes in strings converted by `to_time`",
       "url": "https://github.com/yegor256/factbase/pull/2118",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:00:50Z"
     },
@@ -11184,7 +11364,7 @@
       "number": 2117,
       "title": "`to_time` interprets a string ending in `+01:60` as an instant at `+02:00`",
       "url": "https://github.com/yegor256/factbase/issues/2117",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:00:36Z"
@@ -11194,8 +11374,8 @@
       "number": 2116,
       "title": "#2115 Detach mutable `min` and `max` results from imported facts",
       "url": "https://github.com/yegor256/factbase/pull/2116",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-13T15:00:26Z"
     },
@@ -11204,7 +11384,7 @@
       "number": 2115,
       "title": "Editing a string returned by `min` or `max` rewrites an imported fact",
       "url": "https://github.com/yegor256/factbase/issues/2115",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-13T15:00:03Z"
@@ -17850,16 +18030,6 @@
       "createdAt": "2026-12-03T15:40:22Z"
     },
     {
-      "repo": "zerocracy/fbe",
-      "number": 2117,
-      "title": "Recognize is:pr in fake Octokit searches",
-      "url": "https://github.com/zerocracy/fbe/pull/2117",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-03T15:39:09Z"
-    },
-    {
       "repo": "zerocracy/baza.rb",
       "number": 658,
       "title": "The upload tests accept a chunk header on a payload that exactly fits one request",
@@ -17960,16 +18130,6 @@
       "createdAt": "2026-12-03T15:18:02Z"
     },
     {
-      "repo": "zerocracy/swarm-template",
-      "number": 346,
-      "title": "Check .bash scripts in the Bashate workflow",
-      "url": "https://github.com/zerocracy/swarm-template/pull/346",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-03T15:15:51Z"
-    },
-    {
       "repo": "zerocracy/zerocracy-mcp-server",
       "number": 206,
       "title": "Launch Jest through its JavaScript entry point on Windows",
@@ -18001,16 +18161,6 @@
     },
     {
       "repo": "zerocracy/sales-deck",
-      "number": 60,
-      "title": "Keep asset refresh recipes in one shell on GNU Make 3.81",
-      "url": "https://github.com/zerocracy/sales-deck/pull/60",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-03T15:09:56Z"
-    },
-    {
-      "repo": "zerocracy/sales-deck",
       "number": 59,
       "title": "GNU Make 3.81 loses the temporary filename while refreshing deck assets",
       "url": "https://github.com/zerocracy/sales-deck/issues/59",
@@ -18018,16 +18168,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T15:09:04Z"
-    },
-    {
-      "repo": "zerocracy/baza.rb",
-      "number": 657,
-      "title": "Keep ranged durable downloads on the same file version",
-      "url": "https://github.com/zerocracy/baza.rb/pull/657",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-03T15:08:36Z"
     },
     {
       "repo": "gonka-ai/gonka",
@@ -18211,20 +18351,40 @@
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2100,
+      "title": "#2099: Resolve symbol property names in export sorters",
+      "url": "https://github.com/yegor256/factbase/pull/2100",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:52Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2099,
       "title": "Exporting with a symbol sorter silently leaves facts in insertion order",
       "url": "https://github.com/yegor256/factbase/issues/2099",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:44Z"
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2098,
+      "title": "#2097: Preserve small contributions when summing floating point values",
+      "url": "https://github.com/yegor256/factbase/pull/2098",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:39Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2097,
       "title": "sum loses a representable residual when large positive and negative amounts cancel",
       "url": "https://github.com/yegor256/factbase/issues/2097",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:31Z"
@@ -18241,30 +18401,60 @@
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2094,
+      "title": "#2093: Preserve valid UTF-8 bytes when encoding facts as JSON",
+      "url": "https://github.com/yegor256/factbase/pull/2094",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:15Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2093,
       "title": "ToJSON raises JSON::GeneratorError for binary strings containing valid UTF-8 text",
       "url": "https://github.com/yegor256/factbase/issues/2093",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:26:08Z"
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2092,
+      "title": "#2091: Evaluate scalar literals in size and type queries",
+      "url": "https://github.com/yegor256/factbase/pull/2092",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:26:04Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2091,
       "title": "size and type reject literal values that work when supplied through parameters",
       "url": "https://github.com/yegor256/factbase/issues/2091",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:25:57Z"
     },
     {
       "repo": "yegor256/factbase",
+      "number": 2090,
+      "title": "#2089: Print an empty YAML mapping for an empty fact",
+      "url": "https://github.com/yegor256/factbase/pull/2090",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:25:53Z"
+    },
+    {
+      "repo": "yegor256/factbase",
       "number": 2089,
       "title": "FactAsYaml turns an empty fact into YAML null",
       "url": "https://github.com/yegor256/factbase/issues/2089",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-01T04:25:44Z"
@@ -18530,6 +18720,16 @@
       "createdAt": "2026-12-01T04:20:00Z"
     },
     {
+      "repo": "yegor256/factbase",
+      "number": 2088,
+      "title": "#1494: Count plain tallied imports without decoding the batch twice",
+      "url": "https://github.com/yegor256/factbase/pull/2088",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:07:52Z"
+    },
+    {
       "repo": "zerocracy/judges-action",
       "number": 3254,
       "title": "#2176: Report individual terrain metric failures in separate tests",
@@ -18540,6 +18740,86 @@
       "createdAt": "2026-12-01T04:01:19Z"
     },
     {
+      "repo": "yegor256/factbase",
+      "number": 2085,
+      "title": "#1410: Invalidate scoped indexes when a fact is replaced at the same position",
+      "url": "https://github.com/yegor256/factbase/pull/2085",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T04:01:09Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2084,
+      "title": "#1323: Migrate the coverage configuration without changing measured files",
+      "url": "https://github.com/yegor256/factbase/pull/2084",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:56:33Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2083,
+      "title": "#1063: Reject an hour that silently advances a time literal to the next day",
+      "url": "https://github.com/yegor256/factbase/pull/2083",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:54:45Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2080,
+      "title": "#1222: Reuse comparability and merge new values into warm range indexes",
+      "url": "https://github.com/yegor256/factbase/pull/2080",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:53Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2079,
+      "title": "#1306: Log the number of facts added by successful imports",
+      "url": "https://github.com/yegor256/factbase/pull/2079",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:46Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2078,
+      "title": "#1392: Delegate plain array imports without decoding the same stream twice",
+      "url": "https://github.com/yegor256/factbase/pull/2078",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:32Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2077,
+      "title": "#1140: Document inclusive comparisons, time conversion and diagnostics",
+      "url": "https://github.com/yegor256/factbase/pull/2077",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:25Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2076,
+      "title": "#1153: Verify an exhausted iteration budget before the next fetch",
+      "url": "https://github.com/yegor256/factbase/pull/2076",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:53:16Z"
+    },
+    {
       "repo": "zerocracy/judges-action",
       "number": 3253,
       "title": "#760: Exercise issue details and label events with FakeGithub",
@@ -18548,6 +18828,66 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-12-01T03:51:22Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2075,
+      "title": "#1343: Cover a warm index after a property-only transaction",
+      "url": "https://github.com/yegor256/factbase/pull/2075",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:55Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2074,
+      "title": "#1357: Protect head deletion when two facts have equal contents",
+      "url": "https://github.com/yegor256/factbase/pull/2074",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:47Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2073,
+      "title": "#1150: Check commit-time validation of identified facts",
+      "url": "https://github.com/yegor256/factbase/pull/2073",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:39Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2072,
+      "title": "#1344: Verify that indexed conjunctions yield a repeated property value once",
+      "url": "https://github.com/yegor256/factbase/pull/2072",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:47:08Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2071,
+      "title": "#1397: Cover positional queries after updating existing facts in a transaction",
+      "url": "https://github.com/yegor256/factbase/pull/2071",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:46:58Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2070,
+      "title": "#1299: Exercise rollback after an insertion in a logged transaction",
+      "url": "https://github.com/yegor256/factbase/pull/2070",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-12-01T03:46:51Z"
     },
     {
       "repo": "Chain-Love/chain-love",
@@ -19708,6 +20048,16 @@
       "merged": true,
       "isPullRequest": true,
       "createdAt": "2026-11-13T14:42:49Z"
+    },
+    {
+      "repo": "yegor256/factbase",
+      "number": 2044,
+      "title": "#1356: show effective fact values in rule failure diagnostics",
+      "url": "https://github.com/yegor256/factbase/pull/2044",
+      "state": "closed",
+      "merged": true,
+      "isPullRequest": true,
+      "createdAt": "2026-11-13T14:39:24Z"
     },
     {
       "repo": "objectionary/eo",
