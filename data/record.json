@@ -1,14 +1,64 @@
 {
   "totals": {
-    "generatedAt": "2026-12-31",
-    "prsOpened": 1776,
+    "generatedAt": "2027-01-01",
+    "prsOpened": 1779,
     "prsMerged": 790,
-    "issuesOpened": 971,
+    "issuesOpened": 973,
     "issuesClosed": 415,
     "organizations": 52,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3713,
+      "title": "#3712: Distinguish label events on different issues and services",
+      "url": "https://github.com/zerocracy/judges-action/pull/3713",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-01T06:25:55Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3712,
+      "title": "The Jp.twice? tests let one issue suppress the same label on a different issue",
+      "url": "https://github.com/zerocracy/judges-action/issues/3712",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2027-01-01T06:25:40Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 2002,
+      "title": "#2001: Install Node 26 before Rultor runs Make",
+      "url": "https://github.com/zerocracy/pages-action/pull/2002",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-01T06:05:20Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 2001,
+      "title": "Rultor installs Node 18 and fails to start Stylelint during merges and releases",
+      "url": "https://github.com/zerocracy/pages-action/issues/2001",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2027-01-01T06:05:04Z"
+    },
+    {
+      "repo": "zerocracy/judges-action",
+      "number": 3711,
+      "title": "#760: Exercise ghost author recovery through the fake GitHub server",
+      "url": "https://github.com/zerocracy/judges-action/pull/3711",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-01T06:05:00Z"
+    },
     {
       "repo": "yegor256/judges",
       "number": 1595,
@@ -18018,16 +18068,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-03T15:47:21Z"
-    },
-    {
-      "repo": "zerocracy/baza.rb",
-      "number": 659,
-      "title": "Cover the exact threshold for chunked job uploads",
-      "url": "https://github.com/zerocracy/baza.rb/pull/659",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-03T15:40:22Z"
     },
     {
       "repo": "zerocracy/baza.rb",

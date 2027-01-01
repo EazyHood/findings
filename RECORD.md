@@ -2,12 +2,15 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
 | | Title | State |
 | --- | --- | --- |
+| [#3713](https://github.com/zerocracy/judges-action/pull/3713) | #3712: Distinguish label events on different issues and services | open |
+| [#3712](https://github.com/zerocracy/judges-action/issues/3712) | The Jp.twice? tests let one issue suppress the same label on a different issue | open |
+| [#3711](https://github.com/zerocracy/judges-action/pull/3711) | #760: Exercise ghost author recovery through the fake GitHub server | open |
 | [#3709](https://github.com/zerocracy/judges-action/pull/3709) | #3707: Run the forbidden predecessor retry against the local GitHub server | open |
 | [#3707](https://github.com/zerocracy/judges-action/issues/3707) | The forbidden predecessor test still calls stub_event after the GitHub events tests switched fixtures | open |
 | [#3706](https://github.com/zerocracy/judges-action/pull/3706) | #3705: Check that two reporting windows rotate their own pending metrics | open |
@@ -474,6 +477,8 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2002](https://github.com/zerocracy/pages-action/pull/2002) | #2001: Install Node 26 before Rultor runs Make | open |
+| [#2001](https://github.com/zerocracy/pages-action/issues/2001) | Rultor installs Node 18 and fails to start Stylelint during merges and releases | open |
 | [#1999](https://github.com/zerocracy/pages-action/pull/1999) | #1998: Check a date-only correction to the latest assessment across three report runs | open |
 | [#1998](https://github.com/zerocracy/pages-action/issues/1998) | The latest-assessment tests miss a corrected date when the report text and count stay the same | open |
 | [#1997](https://github.com/zerocracy/pages-action/pull/1997) | #1996: Test independent composite baselines for service and delivery | open |
@@ -1737,7 +1742,6 @@ Generated automatically on 2026-12-31. Do not edit by hand: `scripts/update.mjs`
 | [#662](https://github.com/zerocracy/baza.rb/pull/662) | #660 Accept hyphenated product names in the Baza consumer contract | open |
 | [#661](https://github.com/zerocracy/baza.rb/issues/661) | The released Pact loses all field matchers for URL-encoded forms | open |
 | [#660](https://github.com/zerocracy/baza.rb/issues/660) | The released Pact rejects product names containing hyphens | open |
-| [#659](https://github.com/zerocracy/baza.rb/pull/659) | Cover the exact threshold for chunked job uploads | open |
 | [#658](https://github.com/zerocracy/baza.rb/issues/658) | The upload tests accept a chunk header on a payload that exactly fits one request | open |
 | [#655](https://github.com/zerocracy/baza.rb/issues/655) | durable_load combines byte ranges from different versions of the same file | open |
 | [#654](https://github.com/zerocracy/baza.rb/issues/654) | Cover an empty cached valve result without invoking the computation | open |
