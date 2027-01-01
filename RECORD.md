@@ -8,6 +8,32 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#3739](https://github.com/zerocracy/judges-action/pull/3739) | #3738: Check that review pagination advances separately for each pull | open |
+| [#3738](https://github.com/zerocracy/judges-action/issues/3738) | The submitted review tests can lose a whole repository when two pulls return the same cursor | open |
+| [#3737](https://github.com/zerocracy/judges-action/pull/3737) | #3736: Check a replacement assignment after three events in one second | open |
+| [#3736](https://github.com/zerocracy/judges-action/issues/3736) | The same-second tests allow a quick reassignment to end at the first removal | open |
+| [#3735](https://github.com/zerocracy/judges-action/pull/3735) | #3734: Retry a single deferred collector without rewriting its reporting window | open |
+| [#3734](https://github.com/zerocracy/judges-action/issues/3734) | An unchanged retry cursor can force a new fact ID without failing the deferred metric tests | open |
+| [#3733](https://github.com/zerocracy/judges-action/pull/3733) | #3732: Check for a missing branch when the issue scans discover a pull | open |
+| [#3732](https://github.com/zerocracy/judges-action/issues/3732) | Issue discovery tests miss a pull recorded with the wrong stale reason when its branch is unavailable | open |
+| [#3731](https://github.com/zerocracy/judges-action/pull/3731) | #3730: Check pull authors recovered from reward and branch penalty facts | open |
+| [#3730](https://github.com/zerocracy/judges-action/issues/3730) | Opening a pull from a reward or a branch penalty lacks a positive author check | open |
+| [#3729](https://github.com/zerocracy/judges-action/pull/3729) | #3728: Check the churn passed to push and the run summary using the private file | open |
+| [#3728](https://github.com/zerocracy/judges-action/issues/3728) | Two entry tests pass with an empty churn value in every push | open |
+| [#3727](https://github.com/zerocracy/judges-action/pull/3727) | #3726: Use the author check when recovering missing authorship | open |
+| [#3726](https://github.com/zerocracy/judges-action/issues/3726) | fix-missing-who credits GitHub ghost when recovering a deleted account | open |
+| [#3725](https://github.com/zerocracy/judges-action/pull/3725) | #3724: Check the start time boundary in the job duration fallback | open |
+| [#3724](https://github.com/zerocracy/judges-action/issues/3724) | The Jp.duration tests let a negative job duration through and can lose a zero-length attempt | open |
+| [#3723](https://github.com/zerocracy/judges-action/pull/3723) | #3722: Check recovery when GitHub denies or loses the last workflow page | open |
+| [#3722](https://github.com/zerocracy/judges-action/issues/3722) | A failed last page in Jp.recovered has no regression test for 403, 404 or 410 | open |
+| [#3721](https://github.com/zerocracy/judges-action/pull/3721) | #3720: Check repository recovery across services with overlapping IDs | open |
+| [#3720](https://github.com/zerocracy/judges-action/issues/3720) | The revive-repository tests miss a GitHub lookup or update on a GitLab fact | open |
+| [#3719](https://github.com/zerocracy/judges-action/pull/3719) | #3718: Skip facts with a tombstone when checking missing repositories | open |
+| [#3718](https://github.com/zerocracy/judges-action/issues/3718) | erase-repository probes and marks facts that already carry a tombstone | open |
+| [#3717](https://github.com/zerocracy/judges-action/pull/3717) | #3716: Check which users the classifier looks up on GitHub | open |
+| [#3716](https://github.com/zerocracy/judges-action/issues/3716) | The is-human-or-robot tests miss lookups for completed and non-GitHub facts | open |
+| [#3715](https://github.com/zerocracy/judges-action/pull/3715) | #3714: Check milestone numbers against both the repository and the service | open |
+| [#3714](https://github.com/zerocracy/judges-action/issues/3714) | The milestone-was-set tests miss collisions between repositories and services | open |
 | [#3713](https://github.com/zerocracy/judges-action/pull/3713) | #3712: Distinguish label events on different issues and services | open |
 | [#3712](https://github.com/zerocracy/judges-action/issues/3712) | The Jp.twice? tests let one issue suppress the same label on a different issue | open |
 | [#3711](https://github.com/zerocracy/judges-action/pull/3711) | #760: Exercise ghost author recovery through the fake GitHub server | open |
@@ -409,7 +435,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#3284](https://github.com/zerocracy/judges-action/issues/3284) | Comments are attributed to a missing pull author | closed |
 | [#3283](https://github.com/zerocracy/judges-action/issues/3283) | Suggestion metrics count fenced code samples in unrelated languages starting with suggestion | closed |
 | [#3282](https://github.com/zerocracy/judges-action/pull/3282) | Validate all input properties before filling a fact | **merged** |
-| [#3281](https://github.com/zerocracy/judges-action/pull/3281) | Reject unknown expectations in run_entry_script | open |
 | [#3280](https://github.com/zerocracy/judges-action/pull/3280) | Protect the factbase from a colliding SQLite cache path | **merged** |
 | [#3279](https://github.com/zerocracy/judges-action/pull/3279) | Require regular files in the entry artifact assertions | **merged** |
 | [#3278](https://github.com/zerocracy/judges-action/pull/3278) | Reject an invalid cycle count before pulling the factbase | **merged** |
@@ -421,7 +446,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#3269](https://github.com/zerocracy/judges-action/pull/3269) | #3268 Test QoD review counting across two pages of pull requests | **merged** |
 | [#3268](https://github.com/zerocracy/judges-action/issues/3268) | The QoD review-count tests miss the second page of pull requests | closed |
 | [#3267](https://github.com/zerocracy/judges-action/pull/3267) | #5 Track the full release tag of the issue title action | **merged** |
-| [#3266](https://github.com/zerocracy/judges-action/pull/3266) | #3265 Limit daily backlog searches to the QoS window | open |
 | [#3265](https://github.com/zerocracy/judges-action/issues/3265) | Backlog samples include issues outside the hours covered by the QoS fact | open |
 | [#3264](https://github.com/zerocracy/judges-action/pull/3264) | #3263 Count human PR conversation participants in QoS | **merged** |
 | [#3263](https://github.com/zerocracy/judges-action/issues/3263) | QoS misses a participant who comments on a merged PR without submitting a formal review | closed |
@@ -477,8 +501,33 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#2002](https://github.com/zerocracy/pages-action/pull/2002) | #2001: Install Node 26 before Rultor runs Make | open |
-| [#2001](https://github.com/zerocracy/pages-action/issues/2001) | Rultor installs Node 18 and fails to start Stylelint during merges and releases | open |
+| [#2030](https://github.com/zerocracy/pages-action/issues/2030) | The Pages URL tests miss incomplete repository metadata | open |
+| [#2029](https://github.com/zerocracy/pages-action/pull/2029) | #2028: Exercise the metric selector after replacing its chart | open |
+| [#2028](https://github.com/zerocracy/pages-action/issues/2028) | The chart reuse test misses a selector that still queries a destroyed chart | open |
+| [#2027](https://github.com/zerocracy/pages-action/pull/2027) | #2026: Separate the staged Vitals report from existing Markdown in the step summary | open |
+| [#2026](https://github.com/zerocracy/pages-action/issues/2026) | The Vitals paragraph can run into a closing Markdown fence in the step summary | open |
+| [#2025](https://github.com/zerocracy/pages-action/pull/2025) | #2024: Run the queued fade callbacks after the clipboard handler returns in the badge test | open |
+| [#2024](https://github.com/zerocracy/pages-action/issues/2024) | The badge copy test accepts a checkmark removed before its fade completes | open |
+| [#2023](https://github.com/zerocracy/pages-action/pull/2023) | #2022: Keep automatic factbase discovery case-sensitive under inherited Bash options | open |
+| [#2022](https://github.com/zerocracy/pages-action/issues/2022) | Automatic factbase selection treats backup.FB as a second input under nocaseglob | open |
+| [#2021](https://github.com/zerocracy/pages-action/pull/2021) | #2020: Check the contents of both HTML reports during Docker output verification | open |
+| [#2020](https://github.com/zerocracy/pages-action/issues/2020) | Docker output verification accepts a Vitals page in place of the facts table and vice versa | open |
+| [#2019](https://github.com/zerocracy/pages-action/pull/2019) | #2018: Check the output directory lock at each report rename | open |
+| [#2018](https://github.com/zerocracy/pages-action/issues/2018) | Publisher tests still pass with a shared lock or an unlock before the renames | open |
+| [#2017](https://github.com/zerocracy/pages-action/pull/2017) | #2016: Check when the existing age warning changes from one day to two | open |
+| [#2016](https://github.com/zerocracy/pages-action/issues/2016) | The outdated warning test counts paragraphs but misses a frozen age or repeated rewrites | open |
+| [#2015](https://github.com/zerocracy/pages-action/pull/2015) | #2014: Check the earliest timestamp across a year boundary within one second | open |
+| [#2014](https://github.com/zerocracy/pages-action/issues/2014) | The z:when tests miss a change of calendar day when fractions of a second are lost | open |
+| [#2013](https://github.com/zerocracy/pages-action/pull/2013) | #2012: Check that only HR policy formulas appear in the bylaws | open |
+| [#2012](https://github.com/zerocracy/pages-action/issues/2012) | The add-bylaws-html fixture accepts rules from outside the HR policy | open |
+| [#2010](https://github.com/zerocracy/pages-action/pull/2010) | #2009: Skip incompatible award and reason fields when copying logins | open |
+| [#2009](https://github.com/zerocracy/pages-action/issues/2009) | An award with no reason stops copy-who-names before it reaches valid recipients | open |
+| [#2008](https://github.com/zerocracy/pages-action/pull/2008) | #2007: Protect unrelated facts when removing stale earned-value indices | open |
+| [#2007](https://github.com/zerocracy/pages-action/issues/2007) | Clearing a cached index in index-eva can delete a note with the same ID | open |
+| [#2006](https://github.com/zerocracy/pages-action/pull/2006) | #2005: Check what happens to cached repository details when the name disappears | open |
+| [#2005](https://github.com/zerocracy/pages-action/issues/2005) | The copy-repo-names test for a missing name misses cached records and empty strings | open |
+| [#2002](https://github.com/zerocracy/pages-action/pull/2002) | #2001: Install Node 26 before Rultor runs Make | **merged** |
+| [#2001](https://github.com/zerocracy/pages-action/issues/2001) | Rultor installs Node 18 and fails to start Stylelint during merges and releases | closed |
 | [#1999](https://github.com/zerocracy/pages-action/pull/1999) | #1998: Check a date-only correction to the latest assessment across three report runs | open |
 | [#1998](https://github.com/zerocracy/pages-action/issues/1998) | The latest-assessment tests miss a corrected date when the report text and count stay the same | open |
 | [#1997](https://github.com/zerocracy/pages-action/pull/1997) | #1996: Test independent composite baselines for service and delivery | open |
@@ -1417,11 +1466,8 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#2130](https://github.com/zerocracy/fbe/issues/2130) | Commit statistics include a commit from before the start of a fractional time window | open |
 | [#2129](https://github.com/zerocracy/fbe/issues/2129) | The fake shellcheck workflow reports an event GitHub Actions never emits | open |
 | [#2128](https://github.com/zerocracy/fbe/issues/2128) | The same simulated release changes its publication time between list and detail requests | open |
-| [#2123](https://github.com/zerocracy/fbe/pull/2123) | #2122 Preserve logical grouping in published award policies | open |
 | [#2122](https://github.com/zerocracy/fbe/issues/2122) | Different logical award conditions publish identical bylaw text | open |
-| [#2121](https://github.com/zerocracy/fbe/pull/2121) | Verify hash-form overwrite preserves repeated values in untouched properties | open |
 | [#2120](https://github.com/zerocracy/fbe/issues/2120) | Hash-form overwrite coverage misses loss of repeated observations from an untouched property | open |
-| [#2119](https://github.com/zerocracy/fbe/pull/2119) | Keep issue and pull creation searches within fractional time bounds | open |
 | [#2118](https://github.com/zerocracy/fbe/issues/2118) | The issue creation search counts items created before a fractional start time | open |
 | [#2116](https://github.com/zerocracy/fbe/issues/2116) | The fake Octokit search returns an issue when the query asks for pull requests using is:pr | open |
 | [#2114](https://github.com/zerocracy/fbe/pull/2114) | #1760: Cover contribution size boundaries and published reward wording | **merged** |
@@ -1457,6 +1503,33 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1623](https://github.com/yegor256/judges/pull/1623) | #1622: Enable ESLint’s recommended checks for Node test modules | open |
+| [#1622](https://github.com/yegor256/judges/issues/1622) | ESLint accepts unused variables in the Node test module | open |
+| [#1621](https://github.com/yegor256/judges/pull/1621) | #1620: Check both library path errors when constructing the judge collection | open |
+| [#1620](https://github.com/yegor256/judges/issues/1620) | The discovery tests allow an ordinary file as the library directory | open |
+| [#1619](https://github.com/yegor256/judges/pull/1619) | #1618: Check each log for a single warning after a failed unlock | open |
+| [#1618](https://github.com/yegor256/judges/issues/1618) | Unlock warnings can disappear from the judge log or appear twice without failing the command tests | open |
+| [#1617](https://github.com/yegor256/judges/pull/1617) | #1616: Test numeric sorters on both sides of a text column | open |
+| [#1616](https://github.com/yegor256/judges/issues/1616) | The Node tests pass if only the first numeric column gets an exact sorter | open |
+| [#1615](https://github.com/yegor256/judges/pull/1615) | #1614: Recheck the selected job under the name lock before downloading its facts | open |
+| [#1614](https://github.com/yegor256/judges/issues/1614) | Judges::Pull can replace local facts with a job superseded before the name is locked | open |
+| [#1613](https://github.com/yegor256/judges/pull/1613) | #1612: Keep the local factbase intact when a successful job returns a truncated download | open |
+| [#1612](https://github.com/yegor256/judges/issues/1612) | Judges::Pull tests allow a truncated download to overwrite the local factbase | open |
+| [#1611](https://github.com/yegor256/judges/pull/1611) | #907: Check both output directories before the first factbase read | open |
+| [#1610](https://github.com/yegor256/judges/pull/1610) | #1609: Check the first equals sign in options with a query string, an empty label and a flag | open |
+| [#1609](https://github.com/yegor256/judges/issues/1609) | Judges::Options tests allow a query string to be cut off and an empty option to become a flag | open |
+| [#1608](https://github.com/yegor256/judges/pull/1608) | #1607: Reject repeated keys within each merged YAML mapping | open |
+| [#1607](https://github.com/yegor256/judges/issues/1607) | judges import silently drops a duplicate property inside an inline YAML merge | open |
+| [#1606](https://github.com/yegor256/judges/pull/1606) | #1605: Check that an empty download clears the previous local contents | open |
+| [#1605](https://github.com/yegor256/judges/issues/1605) | Judges::Download tests pass when a zero-byte durable leaves old contents on disk | open |
+| [#1604](https://github.com/yegor256/judges/pull/1604) | #1603: Check that logged eval keeps existing facts and persists edits | open |
+| [#1603](https://github.com/yegor256/judges/issues/1603) | The Judges::Eval logging test can pass after losing the existing or newly inserted fact | open |
+| [#1602](https://github.com/yegor256/judges/pull/1602) | #1601: Check both category filters in a single test run | open |
+| [#1601](https://github.com/yegor256/judges/issues/1601) | Judges::Test lacks a command test for simultaneous category filters on YAML lists | open |
+| [#1600](https://github.com/yegor256/judges/pull/1600) | #1599: Check fixed judge positions after an update with a shuffle prefix | open |
+| [#1599](https://github.com/yegor256/judges/issues/1599) | The update tests miss a dropped shuffle prefix when running the judges | open |
+| [#1598](https://github.com/yegor256/judges/pull/1598) | #1597: Report empty property lists when preparing test facts | open |
+| [#1597](https://github.com/yegor256/judges/issues/1597) | A test pack can pass after dropping an empty property list from its input | open |
 | [#1595](https://github.com/yegor256/judges/pull/1595) | #1594: Verify that push stops at a lock conflict without calling unlock | open |
 | [#1594](https://github.com/yegor256/judges/issues/1594) | The push tests allow an unlock after a rejected lock attempt | open |
 | [#1593](https://github.com/yegor256/judges/pull/1593) | #1592: Check the working directory seen by the next pack after a failed assertion | open |
@@ -1622,6 +1695,8 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#822](https://github.com/zerocracy/baza.rb/pull/822) | #821: Align the fake durable tests with zero-byte file support | open |
+| [#821](https://github.com/zerocracy/baza.rb/issues/821) | Two test_fake.rb assertions still require zero-byte durables to fail after #592 | open |
 | [#819](https://github.com/zerocracy/baza.rb/pull/819) | #818: Cover the durable upload limit with adjacent UTF-8 file sizes | open |
 | [#818](https://github.com/zerocracy/baza.rb/issues/818) | Tests let the durable upload limit count characters instead of bytes | open |
 | [#817](https://github.com/zerocracy/baza.rb/pull/817) | #816: Check job identity across interleaved reads of jobs 1 and 2 | open |
@@ -1630,16 +1705,16 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#814](https://github.com/zerocracy/baza.rb/issues/814) | The lookup tests let both product queries send 33-character names to Baza | open |
 | [#813](https://github.com/zerocracy/baza.rb/pull/813) | #812: Exercise the decoded size limit through a factbase pull | open |
 | [#812](https://github.com/zerocracy/baza.rb/issues/812) | The download tests accept a client that refuses a factbase exactly at the gzip size limit | open |
-| [#811](https://github.com/zerocracy/baza.rb/pull/811) | #810: Read back every compressed chunk of a job, including its terminator | open |
-| [#810](https://github.com/zerocracy/baza.rb/issues/810) | The compressed push tests miss a lost chunk number on the wire | open |
+| [#811](https://github.com/zerocracy/baza.rb/pull/811) | #810: Read back every compressed chunk of a job, including its terminator | **merged** |
+| [#810](https://github.com/zerocracy/baza.rb/issues/810) | The compressed push tests miss a lost chunk number on the wire | closed |
 | [#809](https://github.com/zerocracy/baza.rb/pull/809) | #808: Read back the durable placement form from a loopback server | open |
 | [#808](https://github.com/zerocracy/baza.rb/issues/808) | The durable_place tests accept a local path in the multipart file field | open |
-| [#807](https://github.com/zerocracy/baza.rb/pull/807) | #806: Reassemble a compressed durable from the recorded chunk bodies | open |
-| [#806](https://github.com/zerocracy/baza.rb/issues/806) | Compressed upload tests do not reconstruct the durable from its PUT bodies | open |
+| [#807](https://github.com/zerocracy/baza.rb/pull/807) | #806: Reassemble a compressed durable from the recorded chunk bodies | **merged** |
+| [#806](https://github.com/zerocracy/baza.rb/issues/806) | Compressed upload tests do not reconstruct the durable from its PUT bodies | closed |
 | [#804](https://github.com/zerocracy/baza.rb/pull/804) | #803 Decode each gzip coding in a download | open |
 | [#803](https://github.com/zerocracy/baza.rb/issues/803) | pull returns compressed bytes for a response with two gzip codings | open |
-| [#802](https://github.com/zerocracy/baza.rb/pull/802) | #801 Report the file size and acknowledged bodies across upload retries | open |
-| [#801](https://github.com/zerocracy/baza.rb/issues/801) | The upload log loses the acknowledged prefix when resuming at chunk one | open |
+| [#802](https://github.com/zerocracy/baza.rb/pull/802) | #801 Report the file size and acknowledged bodies across upload retries | **merged** |
+| [#801](https://github.com/zerocracy/baza.rb/issues/801) | The upload log loses the acknowledged prefix when resuming at chunk one | closed |
 | [#792](https://github.com/zerocracy/baza.rb/pull/792) | #791 Keep the valve computation outside the timing helper | open |
 | [#791](https://github.com/zerocracy/baza.rb/issues/791) | A missing catch in a valve block is mistaken for a successful computation | open |
 | [#790](https://github.com/zerocracy/baza.rb/pull/790) | #789 Keep a single known length across partial downloads | open |
@@ -1736,20 +1811,21 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#672](https://github.com/zerocracy/baza.rb/issues/672) | BazaRb#push discards the JobId returned by the server | open |
 | [#671](https://github.com/zerocracy/baza.rb/issues/671) | The consumer Pact cannot serve a binary factbase response containing NUL bytes | open |
 | [#670](https://github.com/zerocracy/baza.rb/issues/670) | Chunked durable uploads mix file versions after an atomic replacement of the source path | open |
-| [#665](https://github.com/zerocracy/baza.rb/pull/665) | #664 Check that the client returns the server's verification verdict | open |
 | [#664](https://github.com/zerocracy/baza.rb/issues/664) | The client tests accept a constant successful result from verified for every job | open |
-| [#663](https://github.com/zerocracy/baza.rb/pull/663) | #661 Preserve field matchers in the Baza URL-encoded Pact forms | open |
-| [#662](https://github.com/zerocracy/baza.rb/pull/662) | #660 Accept hyphenated product names in the Baza consumer contract | open |
 | [#661](https://github.com/zerocracy/baza.rb/issues/661) | The released Pact loses all field matchers for URL-encoded forms | open |
 | [#660](https://github.com/zerocracy/baza.rb/issues/660) | The released Pact rejects product names containing hyphens | open |
 | [#658](https://github.com/zerocracy/baza.rb/issues/658) | The upload tests accept a chunk header on a payload that exactly fits one request | open |
+| [#656](https://github.com/zerocracy/baza.rb/pull/656) | Cover an empty cached valve result | **merged** |
 | [#655](https://github.com/zerocracy/baza.rb/issues/655) | durable_load combines byte ranges from different versions of the same file | open |
-| [#654](https://github.com/zerocracy/baza.rb/issues/654) | Cover an empty cached valve result without invoking the computation | open |
-| [#651](https://github.com/zerocracy/baza.rb/issues/651) | Job stdout diagnostics lose trailing blank lines and allocate an array as large as the log | open |
+| [#654](https://github.com/zerocracy/baza.rb/issues/654) | Cover an empty cached valve result without invoking the computation | closed |
+| [#652](https://github.com/zerocracy/baza.rb/pull/652) | #651: Count stdout lines without splitting the response | **merged** |
+| [#651](https://github.com/zerocracy/baza.rb/issues/651) | Job stdout diagnostics lose trailing blank lines and allocate an array as large as the log | closed |
 | [#649](https://github.com/zerocracy/baza.rb/issues/649) | Downloading large HTTP responses repeatedly copies the entire prefix | open |
-| [#639](https://github.com/zerocracy/baza.rb/issues/639) | HTTP retries ignore the server's Retry-After cooldown | open |
+| [#642](https://github.com/zerocracy/baza.rb/pull/642) | #639 Honor longer Retry-After cooldowns for transient responses | **merged** |
+| [#640](https://github.com/zerocracy/baza.rb/pull/640) | #637 Request identity encoding for downloads when compression is disabled | **merged** |
+| [#639](https://github.com/zerocracy/baza.rb/issues/639) | HTTP retries ignore the server's Retry-After cooldown | closed |
 | [#638](https://github.com/zerocracy/baza.rb/issues/638) | Chunk recovery rejects the valid terminator after the server has accepted the last data chunk | open |
-| [#637](https://github.com/zerocracy/baza.rb/issues/637) | Downloads still advertise gzip when the client is configured with compress: false | open |
+| [#637](https://github.com/zerocracy/baza.rb/issues/637) | Downloads still advertise gzip when the client is configured with compress: false | closed |
 | [#606](https://github.com/zerocracy/baza.rb/pull/606) | Reject fake payments below the supported decimal precision | **merged** |
 | [#605](https://github.com/zerocracy/baza.rb/pull/605) | Reject upload hints that skip unattempted chunks | **merged** |
 | [#604](https://github.com/zerocracy/baza.rb/pull/604) | Validate upload chunk sizes in the fake client | **merged** |
@@ -1865,7 +1941,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#2452](https://github.com/Chain-Love/chain-love/pull/2452) | Add Code4rena, Sherlock and Immunefi audit platforms | **merged** |
 | [#2451](https://github.com/Chain-Love/chain-love/pull/2451) | Add Certora and Dedaub formal-verification and analysis tooling | **merged** |
 | [#2448](https://github.com/Chain-Love/chain-love/pull/2448) | Remove ERCx: product discontinued, domain no longer resolves | **merged** |
-| [#2447](https://github.com/Chain-Love/chain-love/issues/2447) | [DBIP] Automated link-health validation with severity bands (1,861 URLs scanned: 2 dead pages, 5 dead domains, 169 silent redirects) | closed |
 | [#2446](https://github.com/Chain-Love/chain-love/pull/2446) | Update six offer URLs that permanently moved | **merged** |
 | [#2445](https://github.com/Chain-Love/chain-love/pull/2445) | Remove Martian Wallet: every domain is dead or repointed elsewhere | **merged** |
 | [#2444](https://github.com/Chain-Love/chain-love/pull/2444) | Update five provider URLs that permanently moved | **merged** |
@@ -1884,8 +1959,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#1977](https://github.com/Chain-Love/chain-love/pull/1977) | Fix GeroWallet GitHub link | **merged** |
 | [#1976](https://github.com/Chain-Love/chain-love/pull/1976) | Replace Crypto APIs referral links | **merged** |
 | [#1975](https://github.com/Chain-Love/chain-love/pull/1975) | Fix Tenderly canonical documentation links | **merged** |
-| [#1900](https://github.com/Chain-Love/chain-love/issues/1900) | [DBIP] Add sourceUrls column for offer evidence provenance | closed |
-| [#1870](https://github.com/Chain-Love/chain-love/issues/1870) | [DBIP] Clarify MCP endpoint and source URL fields | closed |
 | [#1866](https://github.com/Chain-Love/chain-love/pull/1866) | Fix stale Meld, Moralis, and LunarCrush links | **merged** |
 
 ## zerocracy/zerocracy-mcp-server
@@ -2207,9 +2280,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
 | [#52037](https://github.com/tenstorrent/tt-metal/issues/52037) | [Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation | closed |
 | [#52036](https://github.com/tenstorrent/tt-metal/issues/52036) | [kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89 | open |
-| [#51976](https://github.com/tenstorrent/tt-metal/issues/51976) | [kernels]: lgamma (fp32) returns one identical value for all 167,773 floats in [0.5, 0.51], then jumps 0.071 | open |
-| [#51866](https://github.com/tenstorrent/tt-metal/issues/51866) | [kernels]: softplus (bf16) returns exactly 0 for x < -5, breaking the (0, inf) range | closed |
-| [#51845](https://github.com/tenstorrent/tt-metal/issues/51845) | [kernels]: sin/cos lose all accuracy past \|x\| ~1.04e5 and return \|result\| > 1 past ~1.68e7 (Cody-Waite reduction limit) | open |
 
 ## Hazyshades/Sendly-Test-Repo
 
@@ -2277,23 +2347,19 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#110](https://github.com/objectionary/eo-graphs/pull/110) | Preserve parallel capacities and large maximum flows | **merged** |
 | [#109](https://github.com/objectionary/eo-graphs/pull/109) | Keep the lightest parallel edge in C++ Dijkstra | **merged** |
 
-## gonka-ai/gonka
+## objectionary/eolang.sty
 
 | | Title | State |
 | --- | --- | --- |
-| [#2508](https://github.com/gonka-ai/gonka/issues/2508) | [BUG] Testermint starts multiple devshardctl proxies on the first escrow | open |
-| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
-| [#2388](https://github.com/gonka-ai/gonka/pull/2388) | fix(bls): refuse a DKG quorum fraction below one half | open |
-| [#2381](https://github.com/gonka-ai/gonka/pull/2381) | fix(devshard): report the block feed not live when polls keep failing | closed unmerged |
-| [#2380](https://github.com/gonka-ai/gonka/pull/2380) | fix(gateway): name every PG* variable pgx reads in the SQLite warning | closed unmerged |
-| [#2379](https://github.com/gonka-ai/gonka/pull/2379) | fix(devshard): send the mempool tail when execution fails after a chunked receipt | closed unmerged |
-| [#2378](https://github.com/gonka-ai/gonka/pull/2378) | fix(gateway): count a verifier reject cause spelled "unknown" as other | closed unmerged |
-| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
-| [#2376](https://github.com/gonka-ai/gonka/pull/2376) | fix(devshard): keep the previous epoch's restored heights at the first epoch advance | open |
-| [#2375](https://github.com/gonka-ai/gonka/pull/2375) | fix(gateway): refuse a height-sync cadence whose slots exceed K | closed unmerged |
-| [#2371](https://github.com/gonka-ai/gonka/pull/2371) | fix(probe): reject timestamps that cannot be a nanosecond wall clock | open |
-| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
-| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
+| [#223](https://github.com/objectionary/eolang.sty/pull/223) | Preserve literal TeX examples when replacing formulas | **merged** |
+| [#222](https://github.com/objectionary/eolang.sty/pull/222) | Load generated fragments from percent-containing paths | **merged** |
+| [#221](https://github.com/objectionary/eolang.sty/pull/221) | Recognize CRLF equation environments and closing tags at EOF | **merged** |
+| [#220](https://github.com/objectionary/eolang.sty/pull/220) | Match whitespace after TeX control words | **merged** |
+| [#219](https://github.com/objectionary/eolang.sty/pull/219) | Read generated fragments from literal directory paths | **merged** |
+| [#218](https://github.com/objectionary/eolang.sty/pull/218) | Reject extra positional file paths | **merged** |
+| [#217](https://github.com/objectionary/eolang.sty/pull/217) | Use the requested release date when tagging | **merged** |
+| [#216](https://github.com/objectionary/eolang.sty/pull/216) | Run each CTAN pre-action test once | **merged** |
+| [#215](https://github.com/objectionary/eolang.sty/pull/215) | Fail when the rewritten output cannot be saved | **merged** |
 
 ## APN-Network/bugs
 
@@ -2308,22 +2374,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#198](https://github.com/APN-Network/bugs/issues/198) | Site language lives only in a cookie, so four of the five locales have no URL and cannot be indexed | closed |
 | [#197](https://github.com/APN-Network/bugs/issues/197) | apn.tech sends no Strict-Transport-Security header, so the first visit is downgradeable | closed |
 | [#195](https://github.com/APN-Network/bugs/issues/195) | Homepage password field has no accessible name: placeholder is its only label | closed |
-| [#144](https://github.com/APN-Network/bugs/issues/144) | Public bug page uses bug@apn.tech while reward docs use bugs@apn.tech | closed |
-| [#143](https://github.com/APN-Network/bugs/issues/143) | README tells testers to sign in even though APN advertises no signup/no email | open |
-
-## objectionary/eolang.sty
-
-| | Title | State |
-| --- | --- | --- |
-| [#223](https://github.com/objectionary/eolang.sty/pull/223) | Preserve literal TeX examples when replacing formulas | **merged** |
-| [#222](https://github.com/objectionary/eolang.sty/pull/222) | Load generated fragments from percent-containing paths | **merged** |
-| [#221](https://github.com/objectionary/eolang.sty/pull/221) | Recognize CRLF equation environments and closing tags at EOF | **merged** |
-| [#220](https://github.com/objectionary/eolang.sty/pull/220) | Match whitespace after TeX control words | **merged** |
-| [#219](https://github.com/objectionary/eolang.sty/pull/219) | Read generated fragments from literal directory paths | **merged** |
-| [#218](https://github.com/objectionary/eolang.sty/pull/218) | Reject extra positional file paths | **merged** |
-| [#217](https://github.com/objectionary/eolang.sty/pull/217) | Use the requested release date when tagging | **merged** |
-| [#216](https://github.com/objectionary/eolang.sty/pull/216) | Run each CTAN pre-action test once | **merged** |
-| [#215](https://github.com/objectionary/eolang.sty/pull/215) | Fail when the rewritten output cannot be saved | **merged** |
 
 ## jcabi/jcabi-xml
 
@@ -2381,6 +2431,16 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#1420](https://github.com/cqfn/aibolit/issues/1420) | MethodSiblings misses a sibling pair when an unrelated method comes first | open |
 | [#1419](https://github.com/cqfn/aibolit/issues/1419) | SendNull omits direct null arguments in superclass method and constructor calls | open |
 | [#1418](https://github.com/cqfn/aibolit/issues/1418) | ClassicGetter raises StopIteration for a valid return this statement | open |
+
+## gonka-ai/gonka
+
+| | Title | State |
+| --- | --- | --- |
+| [#2508](https://github.com/gonka-ai/gonka/issues/2508) | [BUG] Testermint starts multiple devshardctl proxies on the first escrow | open |
+| [#2459](https://github.com/gonka-ai/gonka/issues/2459) | [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule | open |
+| [#2377](https://github.com/gonka-ai/gonka/pull/2377) | docs(gateway): say the owed timeout votes gauge counts error-miss claims | **merged** |
+| [#2362](https://github.com/gonka-ai/gonka/pull/2362) | fix(devshard): handle every Unimplemented episode of the host-event feed | **merged** |
+| [#1965](https://github.com/gonka-ai/gonka/issues/1965) | [BUG] Incomplete JSON clock timestamps produce a false divergence sample | open |
 
 ## objectionary/eo-vscode
 
@@ -2479,14 +2539,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#9614](https://github.com/Mudlet/Mudlet/pull/9614) | fix: compare() no longer rejects tables that hold false | **merged** |
 | [#9613](https://github.com/Mudlet/Mudlet/pull/9613) | fix: stop table.union modifying a table it was given | **merged** |
 
-## datahub-project/datahub
-
-| | Title | State |
-| --- | --- | --- |
-| [#18820](https://github.com/datahub-project/datahub/issues/18820) | testIntegrationBatch1 segfaults on master after tests pass; exit 139 is reported as a test failure | open |
-| [#18819](https://github.com/datahub-project/datahub/issues/18819) | Three sources disagree on whether Python 3.12 is supported; python_requires has no upper bound so new Pythons fail opaquely | open |
-| [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
-
 ## mark3labs/mcp-go
 
 | | Title | State |
@@ -2535,20 +2587,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#94](https://github.com/objectionary/game-of-life/pull/94) | Accept slow CLI arguments without the optional batch flag | **merged** |
 | [#93](https://github.com/objectionary/game-of-life/pull/93) | Return failure for invalid fast CLI arguments | **merged** |
-
-## scipy/xsf
-
-| | Title | State |
-| --- | --- | --- |
-| [#236](https://github.com/scipy/xsf/pull/236) | TST: kelvin: add a Wronskian identity test | **merged** |
-| [#232](https://github.com/scipy/xsf/issues/232) | BUG: kelvin: the shared `\|x\| < 10` branch point costs `ber/bei/berp/beip` ~6 digits, and `ker/kei` return NaN at the domain edges | open |
-
-## Paritok-official/paritok-4b-v1
-
-| | Title | State |
-| --- | --- | --- |
-| [#16](https://github.com/Paritok-official/paritok-4b-v1/issues/16) | [hackathon-feedback] Three findings from auditing 1.2.8 on real agent traffic (one already fixed in #15) | closed |
-| [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
 
 ## llf007/public-apis-cn
 
@@ -2652,18 +2690,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#5046](https://github.com/new-frontiers-14/frontier-station-14/pull/5046) | Add FSC Crossfell, a tier-one cross-dock freighter | closed unmerged |
 
-## davila7/claude-code-templates
-
-| | Title | State |
-| --- | --- | --- |
-| [#1873](https://github.com/davila7/claude-code-templates/pull/1873) | Add Chain.Love remote MCP server (devtools) | open |
-
-## bkrem/awesome-solidity
-
-| | Title | State |
-| --- | --- | --- |
-| [#243](https://github.com/bkrem/awesome-solidity/pull/243) | Add Chain-Love/chain-love to Tools > General | open |
-
 ## jcabi/jcabi-latex-maven-plugin
 
 | | Title | State |
@@ -2766,6 +2792,24 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#412285](https://github.com/microsoft/winget-pkgs/pull/412285) | New package: EazyHood.AppCloner version 4.0.0 | **merged** |
 
+## scipy/xsf
+
+| | Title | State |
+| --- | --- | --- |
+| [#236](https://github.com/scipy/xsf/pull/236) | TST: kelvin: add a Wronskian identity test | **merged** |
+
+## datahub-project/datahub
+
+| | Title | State |
+| --- | --- | --- |
+| [#18811](https://github.com/datahub-project/datahub/pull/18811) | fix(ingest): use tempfile.gettempdir() instead of hardcoded /tmp | **merged** |
+
+## Paritok-official/paritok-4b-v1
+
+| | Title | State |
+| --- | --- | --- |
+| [#15](https://github.com/Paritok-official/paritok-4b-v1/pull/15) | fix(chunking): split a single line larger than CHUNK_SIZE (fixes HTTP 400 on one-line inputs) | **merged** |
+
 ## rsksmart/devportal
 
 | | Title | State |
@@ -2783,10 +2827,4 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | | Title | State |
 | --- | --- | --- |
 | [#1599](https://github.com/worknenjoy/gitpay/issues/1599) | [Bug]: Organization task sorting is ignored before pagination | closed |
-
-## iv-org/invidious
-
-| | Title | State |
-| --- | --- | --- |
-| [#5868](https://github.com/iv-org/invidious/issues/5868) | [Bug] Auto-generated channels using carouselHeaderRenderer are unsupported (e.g. YouTube Sports) | open |
 
