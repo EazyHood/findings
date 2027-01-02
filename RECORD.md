@@ -883,7 +883,6 @@ Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs`
 | [#1612](https://github.com/zerocracy/pages-action/issues/1612) | The award-details link does not expose whether its rows are expanded | closed |
 | [#1611](https://github.com/zerocracy/pages-action/issues/1611) | Whitespace in days_of_running_balance prevents the awards window from rendering | open |
 | [#1610](https://github.com/zerocracy/pages-action/issues/1610) | Multiple payouts in a weekly cell appear in import order instead of transaction order | closed |
-| [#1609](https://github.com/zerocracy/pages-action/pull/1609) | #1599 Drop cached repositories after their last source reference disappears | open |
 | [#1608](https://github.com/zerocracy/pages-action/issues/1608) | A zero in a later cost or planned-value entry hides a valid earned-value chart index | closed |
 | [#1607](https://github.com/zerocracy/pages-action/issues/1607) | Publishing to the source directory can replace the input factbase with its XML dump | closed |
 | [#1606](https://github.com/zerocracy/pages-action/pull/1606) | #1598 Identify award recipients by account ID when their login is unavailable | **merged** |
@@ -1457,11 +1456,7 @@ Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs`
 | [#2140](https://github.com/zerocracy/fbe/pull/2140) | #2132 Recognize the GitHub Enterprise Server REST path prefix in quota tracking | open |
 | [#2139](https://github.com/zerocracy/fbe/issues/2139) | A 403 carrying the GitHub vendor JSON media type loses its compact diagnostic | open |
 | [#2138](https://github.com/zerocracy/fbe/issues/2138) | GraphQL queries abort after a single dropped TCP connection | open |
-| [#2137](https://github.com/zerocracy/fbe/pull/2137) | #2131 Keep review pages distinct in batched GraphQL requests | open |
-| [#2136](https://github.com/zerocracy/fbe/pull/2136) | #2130 Keep Git commit history inside the requested time window | open |
 | [#2135](https://github.com/zerocracy/fbe/issues/2135) | HTTP requests to different ports are merged into one GitHub API trace entry | open |
-| [#2134](https://github.com/zerocracy/fbe/pull/2134) | #2129 Report the push trigger on the simulated shellcheck workflow | open |
-| [#2133](https://github.com/zerocracy/fbe/pull/2133) | #2128 Keep simulated release timestamps stable between requests | open |
 | [#2132](https://github.com/zerocracy/fbe/issues/2132) | The quota middleware charges Enterprise search requests to the core bucket | open |
 | [#2131](https://github.com/zerocracy/fbe/issues/2131) | A batched review query conflicts when it asks for two pages of the same pull request | open |
 | [#2130](https://github.com/zerocracy/fbe/issues/2130) | Commit statistics include a commit from before the start of a fractional time window | open |
@@ -1811,8 +1806,6 @@ Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs`
 | [#677](https://github.com/zerocracy/baza.rb/pull/677) | #672 Return the server job ID from push | open |
 | [#676](https://github.com/zerocracy/baza.rb/issues/676) | push serializes an empty metadata item identically to an empty metadata list | open |
 | [#675](https://github.com/zerocracy/baza.rb/issues/675) | Durable downloads pause after every streamed range without Content-Length | open |
-| [#674](https://github.com/zerocracy/baza.rb/pull/674) | #671 Exercise binary factbase bodies in the pull Pact | open |
-| [#673](https://github.com/zerocracy/baza.rb/pull/673) | #670 Read all upload chunks from the original file descriptor | open |
 | [#672](https://github.com/zerocracy/baza.rb/issues/672) | BazaRb#push discards the JobId returned by the server | open |
 | [#671](https://github.com/zerocracy/baza.rb/issues/671) | The consumer Pact cannot serve a binary factbase response containing NUL bytes | open |
 | [#670](https://github.com/zerocracy/baza.rb/issues/670) | Chunked durable uploads mix file versions after an atomic replacement of the source path | open |
@@ -1844,6 +1837,12 @@ Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#9582](https://github.com/Chain-Love/chain-love/pull/9582) | Record the Axelar GMP tracking guide submission | open |
+| [#9581](https://github.com/Chain-Love/chain-love/pull/9581) | Record the AVAIL VectorX network guide submission | open |
+| [#9580](https://github.com/Chain-Love/chain-love/pull/9580) | Record the tonutils-go wallet documentation submission | open |
+| [#9579](https://github.com/Chain-Love/chain-love/pull/9579) | Record the Chain.Love llms.txt Hub submission | open |
+| [#9577](https://github.com/Chain-Love/chain-love/pull/9577) | Track the Korean network API directory submission | open |
+| [#9576](https://github.com/Chain-Love/chain-love/pull/9576) | Record the outcome of the MCP Go documentation request | open |
 | [#7856](https://github.com/Chain-Love/chain-love/pull/7856) | data(storages): add Tarlo Starter and Pro IPFS pinning plans | **merged** |
 | [#7855](https://github.com/Chain-Love/chain-love/pull/7855) | data(avalanche): list AvalancheGo stores for EVM state, transfers, UTXOs and accepted containers | **merged** |
 | [#7854](https://github.com/Chain-Love/chain-love/pull/7854) | data(filecoin): document where Forest, Boost, F3 and Lotus store node data | **merged** |
@@ -2187,7 +2186,6 @@ Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs`
 | [#105](https://github.com/zerocracy/brand-book/pull/105) | #104 Retry the PDF build after a failed LaTeX run | **merged** |
 | [#104](https://github.com/zerocracy/brand-book/issues/104) | Make reuses an incomplete PDF after latexmk exits with an error | closed |
 | [#103](https://github.com/zerocracy/brand-book/pull/103) | Give the brand book PDF its document title and default language | **merged** |
-| [#101](https://github.com/zerocracy/brand-book/pull/101) | #100 Keep the font download and cleanup in the same shell on GNU Make 3.81 | open |
 | [#100](https://github.com/zerocracy/brand-book/issues/100) | GNU Make 3.81 loses the temporary font filename during the brand book build | open |
 | [#98](https://github.com/zerocracy/brand-book/pull/98) | Print the palette code below each color swatch | **merged** |
 | [#97](https://github.com/zerocracy/brand-book/issues/97) | The published Colors page prints “hex” instead of the seven palette codes | closed |
@@ -2590,6 +2588,36 @@ Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs`
 | --- | --- | --- |
 | [#94](https://github.com/objectionary/game-of-life/pull/94) | Accept slow CLI arguments without the optional batch flag | **merged** |
 | [#93](https://github.com/objectionary/game-of-life/pull/93) | Return failure for invalid fast CLI arguments | **merged** |
+
+## axelarnetwork/axelar-docs
+
+| | Title | State |
+| --- | --- | --- |
+| [#1491](https://github.com/axelarnetwork/axelar-docs/pull/1491) | docs: show how to find the source log index for a GMP call | open |
+
+## availproject/docs
+
+| | Title | State |
+| --- | --- | --- |
+| [#115](https://github.com/availproject/docs/pull/115) | docs: pair each VectorX bridge API with its Ethereum network | open |
+
+## xssnick/tonutils-go
+
+| | Title | State |
+| --- | --- | --- |
+| [#407](https://github.com/xssnick/tonutils-go/pull/407) | docs: explain the balance check in the testnet wallet example | open |
+
+## thedaviddias/llms-txt-hub
+
+| | Title | State |
+| --- | --- | --- |
+| [#4356](https://github.com/thedaviddias/llms-txt-hub/pull/4356) | feat(content): add the Chain.Love developer directory | open |
+
+## yybmion/public-apis-4Kr
+
+| | Title | State |
+| --- | --- | --- |
+| [#114](https://github.com/yybmion/public-apis-4Kr/pull/114) | 블록체인 목록에 Chain.Love 네트워크 조회 API 추가 | open |
 
 ## llf007/public-apis-cn
 

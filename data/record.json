@@ -1,14 +1,124 @@
 {
   "totals": {
     "generatedAt": "2027-01-02",
-    "prsOpened": 1822,
+    "prsOpened": 1833,
     "prsMerged": 798,
     "issuesOpened": 1015,
     "issuesClosed": 424,
-    "organizations": 49,
+    "organizations": 54,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 9582,
+      "title": "Record the Axelar GMP tracking guide submission",
+      "url": "https://github.com/Chain-Love/chain-love/pull/9582",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:53:50Z"
+    },
+    {
+      "repo": "axelarnetwork/axelar-docs",
+      "number": 1491,
+      "title": "docs: show how to find the source log index for a GMP call",
+      "url": "https://github.com/axelarnetwork/axelar-docs/pull/1491",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:53:01Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 9581,
+      "title": "Record the AVAIL VectorX network guide submission",
+      "url": "https://github.com/Chain-Love/chain-love/pull/9581",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:52:02Z"
+    },
+    {
+      "repo": "availproject/docs",
+      "number": 115,
+      "title": "docs: pair each VectorX bridge API with its Ethereum network",
+      "url": "https://github.com/availproject/docs/pull/115",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:50:02Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 9580,
+      "title": "Record the tonutils-go wallet documentation submission",
+      "url": "https://github.com/Chain-Love/chain-love/pull/9580",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:48:20Z"
+    },
+    {
+      "repo": "xssnick/tonutils-go",
+      "number": 407,
+      "title": "docs: explain the balance check in the testnet wallet example",
+      "url": "https://github.com/xssnick/tonutils-go/pull/407",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:47:38Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 9579,
+      "title": "Record the Chain.Love llms.txt Hub submission",
+      "url": "https://github.com/Chain-Love/chain-love/pull/9579",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:46:14Z"
+    },
+    {
+      "repo": "thedaviddias/llms-txt-hub",
+      "number": 4356,
+      "title": "feat(content): add the Chain.Love developer directory",
+      "url": "https://github.com/thedaviddias/llms-txt-hub/pull/4356",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:45:24Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 9577,
+      "title": "Track the Korean network API directory submission",
+      "url": "https://github.com/Chain-Love/chain-love/pull/9577",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:41:55Z"
+    },
+    {
+      "repo": "yybmion/public-apis-4Kr",
+      "number": 114,
+      "title": "블록체인 목록에 Chain.Love 네트워크 조회 API 추가",
+      "url": "https://github.com/yybmion/public-apis-4Kr/pull/114",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:40:28Z"
+    },
+    {
+      "repo": "Chain-Love/chain-love",
+      "number": 9576,
+      "title": "Record the outcome of the MCP Go documentation request",
+      "url": "https://github.com/Chain-Love/chain-love/pull/9576",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-02T17:23:24Z"
+    },
     {
       "repo": "yegor256/judges",
       "number": 1627,
@@ -17721,26 +17831,6 @@
     },
     {
       "repo": "zerocracy/fbe",
-      "number": 2137,
-      "title": "#2131 Keep review pages distinct in batched GraphQL requests",
-      "url": "https://github.com/zerocracy/fbe/pull/2137",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:31:10Z"
-    },
-    {
-      "repo": "zerocracy/fbe",
-      "number": 2136,
-      "title": "#2130 Keep Git commit history inside the requested time window",
-      "url": "https://github.com/zerocracy/fbe/pull/2136",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:31:00Z"
-    },
-    {
-      "repo": "zerocracy/fbe",
       "number": 2135,
       "title": "HTTP requests to different ports are merged into one GitHub API trace entry",
       "url": "https://github.com/zerocracy/fbe/issues/2135",
@@ -17748,26 +17838,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:30:51Z"
-    },
-    {
-      "repo": "zerocracy/fbe",
-      "number": 2134,
-      "title": "#2129 Report the push trigger on the simulated shellcheck workflow",
-      "url": "https://github.com/zerocracy/fbe/pull/2134",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:30:49Z"
-    },
-    {
-      "repo": "zerocracy/fbe",
-      "number": 2133,
-      "title": "#2128 Keep simulated release timestamps stable between requests",
-      "url": "https://github.com/zerocracy/fbe/pull/2133",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:30:35Z"
     },
     {
       "repo": "zerocracy/baza.rb",
@@ -17798,16 +17868,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:30:21Z"
-    },
-    {
-      "repo": "zerocracy/brand-book",
-      "number": 101,
-      "title": "#100 Keep the font download and cleanup in the same shell on GNU Make 3.81",
-      "url": "https://github.com/zerocracy/brand-book/pull/101",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:30:16Z"
     },
     {
       "repo": "zerocracy/judges-action",
@@ -17850,16 +17910,6 @@
       "createdAt": "2026-12-06T00:30:00Z"
     },
     {
-      "repo": "zerocracy/baza.rb",
-      "number": 674,
-      "title": "#671 Exercise binary factbase bodies in the pull Pact",
-      "url": "https://github.com/zerocracy/baza.rb/pull/674",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:29:56Z"
-    },
-    {
       "repo": "zerocracy/judges-action",
       "number": 3287,
       "title": "A contributor without a GitHub ID prevents the first release event from being recorded",
@@ -17868,26 +17918,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:29:52Z"
-    },
-    {
-      "repo": "zerocracy/baza.rb",
-      "number": 673,
-      "title": "#670 Read all upload chunks from the original file descriptor",
-      "url": "https://github.com/zerocracy/baza.rb/pull/673",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:29:19Z"
-    },
-    {
-      "repo": "zerocracy/pages-action",
-      "number": 1609,
-      "title": "#1599 Drop cached repositories after their last source reference disappears",
-      "url": "https://github.com/zerocracy/pages-action/pull/1609",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": true,
-      "createdAt": "2026-12-06T00:28:47Z"
     },
     {
       "repo": "zerocracy/pages-action",
