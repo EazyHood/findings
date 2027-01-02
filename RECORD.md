@@ -2,7 +2,7 @@
 
 Every public issue and pull request authored by [@EazyHood](https://github.com/EazyHood), newest first within each project.
 
-Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs` overwrites this file.
+Generated automatically on 2027-01-02. Do not edit by hand: `scripts/update.mjs` overwrites this file.
 
 ## zerocracy/judges-action
 
@@ -501,6 +501,7 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#2031](https://github.com/zerocracy/pages-action/pull/2031) | #2030: Test the Pages URL when only one repository variable is present | open |
 | [#2030](https://github.com/zerocracy/pages-action/issues/2030) | The Pages URL tests miss incomplete repository metadata | open |
 | [#2029](https://github.com/zerocracy/pages-action/pull/2029) | #2028: Exercise the metric selector after replacing its chart | open |
 | [#2028](https://github.com/zerocracy/pages-action/issues/2028) | The chart reuse test misses a selector that still queries a destroyed chart | open |
@@ -1503,6 +1504,10 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
+| [#1627](https://github.com/yegor256/judges/pull/1627) | #1626: Check the warning and HTML when only one print asset loads | open |
+| [#1626](https://github.com/yegor256/judges/issues/1626) | The print tests miss a warning that names the wrong file after a partial asset failure | open |
+| [#1625](https://github.com/yegor256/judges/pull/1625) | #1624: Check rejected durable locks in both file transfer commands | open |
+| [#1624](https://github.com/yegor256/judges/issues/1624) | The upload and download tests allow an unlock after the server refuses a durable lock | open |
 | [#1623](https://github.com/yegor256/judges/pull/1623) | #1622: Enable ESLint’s recommended checks for Node test modules | open |
 | [#1622](https://github.com/yegor256/judges/issues/1622) | ESLint accepts unused variables in the Node test module | open |
 | [#1621](https://github.com/yegor256/judges/pull/1621) | #1620: Check both library path errors when constructing the judge collection | open |
@@ -2257,30 +2262,6 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#345](https://github.com/zerocracy/swarm-template/issues/345) | The Bashate workflow skips .bash files that trigger it | open |
 | [#322](https://github.com/zerocracy/swarm-template/pull/322) | #296: remove the unsupported Docker build instruction | **merged** |
 
-## tenstorrent/tt-metal
-
-| | Title | State |
-| --- | --- | --- |
-| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | **merged** |
-| [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
-| [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
-| [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
-| [#60357](https://github.com/tenstorrent/tt-metal/pull/60357) | [Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies | **merged** |
-| [#59763](https://github.com/tenstorrent/tt-metal/pull/59763) | [Bug fix] pow/rpow (fp32): error no longer grows with \|y·log2 x\| (362 → 4 ULP) | **merged** |
-| [#59761](https://github.com/tenstorrent/tt-metal/issues/59761) | [ops]: fp32 ttnn.pow / ttnn.rpow error grows with \|y * log2 x\| (362 ULP on a random sweep) | closed |
-| [#52856](https://github.com/tenstorrent/tt-metal/pull/52856) | [ttnn] logaddexp: overflow-safe fused SFPU implementation | **merged** |
-| [#52614](https://github.com/tenstorrent/tt-metal/issues/52614) | normalize_hw / std_hw / var_hw: the variance composite returns an exact 0 below \|x-mean\| ~1e-19 and saturates above ~1.8e19 | open |
-| [#52613](https://github.com/tenstorrent/tt-metal/pull/52613) | fix(eltwise): drop the stale input-domain guard from sinh_bw and cosh_bw (6 and 8 fewer ops per call) | **merged** |
-| [#52612](https://github.com/tenstorrent/tt-metal/issues/52612) | [ttnn]: sinh_bw / cosh_bw pay for a redundant input-domain guard that also returns inf where the forward op is finite | closed |
-| [#52611](https://github.com/tenstorrent/tt-metal/pull/52611) | fix(eltwise): invert the divisor instead of its square in three backward composites (same op count) | **merged** |
-| [#52376](https://github.com/tenstorrent/tt-metal/issues/52376) | [ttnn]: backward composites invert the divisor's square, losing the gradient for \|x\| < 1.08e-19 and again for \|x\| > 2^63 | closed |
-| [#52144](https://github.com/tenstorrent/tt-metal/pull/52144) | [Bug fix] fix(eltwise): rpow_bw differentiates x**e instead of e**x | **merged** |
-| [#52131](https://github.com/tenstorrent/tt-metal/issues/52131) | The four tickets that blocked numeric_stable in #27995 are all closed; two of the four excepted softmax entry points still default to false and return all zeros above \|x\| ~85 | open |
-| [#52094](https://github.com/tenstorrent/tt-metal/issues/52094) | ttnn.div returns 0 for large denominators — a/a is 0 instead of 1 | open |
-| [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
-| [#52037](https://github.com/tenstorrent/tt-metal/issues/52037) | [Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation | closed |
-| [#52036](https://github.com/tenstorrent/tt-metal/issues/52036) | [kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89 | open |
-
 ## Hazyshades/Sendly-Test-Repo
 
 | | Title | State |
@@ -2304,6 +2285,28 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 | [#141](https://github.com/Hazyshades/Sendly-Test-Repo/pull/141) | ci: run tests and optional typecheck on pushes and PRs | **merged** |
 | [#139](https://github.com/Hazyshades/Sendly-Test-Repo/pull/139) | fix: abort uploads safely on unmount | **merged** |
 | [#138](https://github.com/Hazyshades/Sendly-Test-Repo/pull/138) | fix(test): repair and deduplicate file upload suite | **merged** |
+
+## tenstorrent/tt-metal
+
+| | Title | State |
+| --- | --- | --- |
+| [#69230](https://github.com/tenstorrent/tt-metal/pull/69230) | [Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight | **merged** |
+| [#64094](https://github.com/tenstorrent/tt-metal/pull/64094) | [Bug fix] matmul with a sharded in0: zero K padding on the Reuse path, reject multi-tile transpose_a | **merged** |
+| [#62227](https://github.com/tenstorrent/tt-metal/pull/62227) | [Bug fix] ternary: broadcast a rank-1 operand across rows (where, addcmul, addcdiv, lerp, mac) | **merged** |
+| [#61997](https://github.com/tenstorrent/tt-metal/pull/61997) | [Bug fix] Qwen3-Embedding: embed each request from its own last real token in a padded batch | **merged** |
+| [#60357](https://github.com/tenstorrent/tt-metal/pull/60357) | [Performance] binary_ng/ternary: replicate the bfloat16 broadcast row with local NoC copies | **merged** |
+| [#59763](https://github.com/tenstorrent/tt-metal/pull/59763) | [Bug fix] pow/rpow (fp32): error no longer grows with \|y·log2 x\| (362 → 4 ULP) | **merged** |
+| [#59761](https://github.com/tenstorrent/tt-metal/issues/59761) | [ops]: fp32 ttnn.pow / ttnn.rpow error grows with \|y * log2 x\| (362 ULP on a random sweep) | closed |
+| [#52856](https://github.com/tenstorrent/tt-metal/pull/52856) | [ttnn] logaddexp: overflow-safe fused SFPU implementation | **merged** |
+| [#52614](https://github.com/tenstorrent/tt-metal/issues/52614) | normalize_hw / std_hw / var_hw: the variance composite returns an exact 0 below \|x-mean\| ~1e-19 and saturates above ~1.8e19 | open |
+| [#52613](https://github.com/tenstorrent/tt-metal/pull/52613) | fix(eltwise): drop the stale input-domain guard from sinh_bw and cosh_bw (6 and 8 fewer ops per call) | **merged** |
+| [#52612](https://github.com/tenstorrent/tt-metal/issues/52612) | [ttnn]: sinh_bw / cosh_bw pay for a redundant input-domain guard that also returns inf where the forward op is finite | closed |
+| [#52611](https://github.com/tenstorrent/tt-metal/pull/52611) | fix(eltwise): invert the divisor instead of its square in three backward composites (same op count) | **merged** |
+| [#52376](https://github.com/tenstorrent/tt-metal/issues/52376) | [ttnn]: backward composites invert the divisor's square, losing the gradient for \|x\| < 1.08e-19 and again for \|x\| > 2^63 | closed |
+| [#52144](https://github.com/tenstorrent/tt-metal/pull/52144) | [Bug fix] fix(eltwise): rpow_bw differentiates x**e instead of e**x | **merged** |
+| [#52131](https://github.com/tenstorrent/tt-metal/issues/52131) | The four tickets that blocked numeric_stable in #27995 are all closed; two of the four excepted softmax entry points still default to false and return all zeros above \|x\| ~85 | open |
+| [#52094](https://github.com/tenstorrent/tt-metal/issues/52094) | ttnn.div returns 0 for large denominators — a/a is 0 instead of 1 | open |
+| [#52038](https://github.com/tenstorrent/tt-metal/issues/52038) | [ttnn]: tril/triu are composed as a mask multiply, so an inf in the masked region becomes NaN instead of 0 (fp32) | open |
 
 ## objectionary/eo
 
@@ -2543,7 +2546,7 @@ Generated automatically on 2027-01-01. Do not edit by hand: `scripts/update.mjs`
 
 | | Title | State |
 | --- | --- | --- |
-| [#1622](https://github.com/mark3labs/mcp-go/issues/1622) | docs: explain what simple_client --http does during discovery | open |
+| [#1622](https://github.com/mark3labs/mcp-go/issues/1622) | docs: explain what simple_client --http does during discovery | closed |
 | [#1621](https://github.com/mark3labs/mcp-go/pull/1621) | docs: inspect a StreamableHTTP server with the simple client | closed unmerged |
 
 ## EazyHood/AppCloner

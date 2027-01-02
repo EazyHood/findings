@@ -1,14 +1,64 @@
 {
   "totals": {
-    "generatedAt": "2027-01-01",
-    "prsOpened": 1819,
+    "generatedAt": "2027-01-02",
+    "prsOpened": 1822,
     "prsMerged": 798,
-    "issuesOpened": 1013,
-    "issuesClosed": 423,
+    "issuesOpened": 1015,
+    "issuesClosed": 424,
     "organizations": 49,
     "truncated": true
   },
   "items": [
+    {
+      "repo": "yegor256/judges",
+      "number": 1627,
+      "title": "#1626: Check the warning and HTML when only one print asset loads",
+      "url": "https://github.com/yegor256/judges/pull/1627",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-01T19:59:54Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1626,
+      "title": "The print tests miss a warning that names the wrong file after a partial asset failure",
+      "url": "https://github.com/yegor256/judges/issues/1626",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2027-01-01T19:59:38Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1625,
+      "title": "#1624: Check rejected durable locks in both file transfer commands",
+      "url": "https://github.com/yegor256/judges/pull/1625",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-01T19:59:29Z"
+    },
+    {
+      "repo": "yegor256/judges",
+      "number": 1624,
+      "title": "The upload and download tests allow an unlock after the server refuses a durable lock",
+      "url": "https://github.com/yegor256/judges/issues/1624",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": false,
+      "createdAt": "2027-01-01T19:59:13Z"
+    },
+    {
+      "repo": "zerocracy/pages-action",
+      "number": 2031,
+      "title": "#2030: Test the Pages URL when only one repository variable is present",
+      "url": "https://github.com/zerocracy/pages-action/pull/2031",
+      "state": "open",
+      "merged": false,
+      "isPullRequest": true,
+      "createdAt": "2027-01-01T19:56:36Z"
+    },
     {
       "repo": "zerocracy/pages-action",
       "number": 2030,
@@ -4214,7 +4264,7 @@
       "number": 1622,
       "title": "docs: explain what simple_client --http does during discovery",
       "url": "https://github.com/mark3labs/mcp-go/issues/1622",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-12-26T15:48:24Z"
@@ -23688,26 +23738,6 @@
       "merged": false,
       "isPullRequest": false,
       "createdAt": "2026-08-04T05:40:55Z"
-    },
-    {
-      "repo": "tenstorrent/tt-metal",
-      "number": 52037,
-      "title": "[Bounty $1500] logaddexp / logaddexp2: overflow-safe reformulation",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/52037",
-      "state": "closed",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-08-04T05:37:03Z"
-    },
-    {
-      "repo": "tenstorrent/tt-metal",
-      "number": 52036,
-      "title": "[kernels]: xlogy NaN guard is dead code — `in1 == nan` can never be true, so xlogy(x, NaN) returns ~89",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/52036",
-      "state": "open",
-      "merged": false,
-      "isPullRequest": false,
-      "createdAt": "2026-08-04T05:32:36Z"
     },
     {
       "repo": "EazyHood/AppCloner",
